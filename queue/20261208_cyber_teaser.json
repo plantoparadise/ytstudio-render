@@ -1,0 +1,60 @@
+{
+ "title": "How Hackers Made ATMs Spew $900M",
+ "description": "Inside the Carbanak cyber heist that remotely drained nearly $1 billion from global banks.",
+ "hashtags": [
+  "#shorts",
+  "#cybercrime",
+  "#truecrime"
+ ],
+ "scenes": [
+  {
+   "text": "Hackers made ATMs *spew !900 *million!",
+   "icon": "banknote",
+   "say": "Hackers forced ATMs to spew nine hundred million dollars, but they never touched a single machine."
+  },
+  {
+   "text": "They inflated account balances in *secret!",
+   "icon": "database",
+   "say": "Instead of stealing customer cash directly, the Carbanak syndicate hacked internal bank databases and artificially inflated account balances."
+  },
+  {
+   "num": "95",
+   "prefix": "",
+   "suffix": "%",
+   "label": "Global ATMs on Windows XP",
+   "negative": true,
+   "icon": "bug",
+   "say": "They exploited a hidden vulnerability: ninety-five percent of global cash machines ran standard Windows XP operating systems."
+  },
+  {
+   "text": "Mobsters collected !scheduled *cash drops!",
+   "icon": "briefcase",
+   "say": "The hackers programmed ATMs to drop cash at exact times, where street-level mobsters simply stood by to collect millions."
+  },
+  {
+   "text": "A single *mistake exposed everything!",
+   "icon": "shield-alert",
+   "say": "For years they operated in the shadows, until a single operational security failure blew their entire infrastructure wide open."
+  },
+  {
+   "text": "Watch the *full !investigation now!",
+   "icon": "search",
+   "say": "The real story of how they breached global finance leads back to how..."
+  }
+ ],
+ "teaser": true,
+ "sources": [
+  "Wikipedia: Carbanak",
+  "Wikipedia: ATM",
+  "Wikipedia: FIN7"
+ ],
+ "topic": "How Hackers Made ATMs Spit Out $900M",
+ "kind": "short",
+ "short_kind": "teaser",
+ "channel": "cyber",
+ "cfg": {
+  "voice": "am_onyx",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-09T01:30:00Z"
+}
