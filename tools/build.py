@@ -41,6 +41,7 @@ def main():
     scenes, chapters, credits, at = [], [], [], 0
     for i, s in enumerate(plan["scenes"]):
         s = dict(s)
+        s["type"] = s.get("type") or s.get("kind") or ("fact" if short else "statement")
         q = s.pop("image", None)
         if q:
             dst = os.path.join(pub, f"img{i:03d}.jpg")
