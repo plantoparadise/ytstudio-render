@@ -1,0 +1,12 @@
+{"channel":"business","scenes":[
+{"type":"hook","dur":120,"img":"demo/movie_theater.jpg","text":"Every ticket they sold *lost them !money."},
+{"type":"flow","dur":150,"title":"The MoviePass model","nodes":[{"icon":"user","label":"You","sub":"$9.95 / month"},{"icon":"smartphone","label":"MoviePass","sub":"pays full price"},{"icon":"clapperboard","label":"Theater","sub":"$13 a ticket"}],"edges":[{"label":"$9.95"},{"label":"-$13","negative":true}],"focus":1},
+{"type":"map","dur":150,"title":"Theaters that accepted the card","kicker":"91% OF THE US","highlight":["United States of America"],"pins":[{"lat":40.71,"lon":-74.0,"label":"New York"},{"lat":34.05,"lon":-118.24,"label":"Los Angeles"},{"lat":41.88,"lon":-87.63,"label":"Chicago"}],"arcs":[[0,1],[0,2]],"focus":[-97,39],"zoom":2.6},
+{"type":"phone","dur":150,"title":"July 26, 2018: the app stopped working","kicker":"OUTAGE","date":"Thursday, July 26","items":[{"title":"Service unavailable","body":"Tickets can't be purchased right now.","icon":"wifi-off","alert":true},{"title":"Payment failed","body":"Card declined at the box office.","icon":"credit-card","alert":true},{"title":"Support","body":"We are working on it.","icon":"message-circle"}]},
+{"type":"cash","dur":150,"mode":"burn","value":"$40M","label":"lost in one month","kicker":"MAY 2018"},
+{"type":"statement","dur":120,"icon":"ticket","text":"One flat fee. *Unlimited movies. What could go !wrong?"},
+{"type":"statement","dur":120,"img":"demo/Wall_Street.jpg","text":"Wall Street loved the *growth. Nobody checked the !math."},
+{"type":"photo","dur":120,"mode":"exhibit","img":"demo/credit_cards.jpg","caption":"The card that paid for everything","label":"MOVIEPASS DEBIT CARD, 2012","kicker":"EXHIBIT A"},
+{"type":"photo","dur":120,"img":"demo/Times_Square.jpg","caption":"3 million subscribers in under a year","label":"JUNE 2018"},
+{"type":"list","dur":150,"title":"Why it collapsed","items":["Paid full price for every ticket","Charged less than one ticket","No deal with the big chains"],"icons":["receipt","tag","handshake"]}
+]}

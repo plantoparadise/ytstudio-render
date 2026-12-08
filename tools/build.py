@@ -7,8 +7,10 @@ import json, os, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import voice  # noqa: E402
+import images  # noqa: E402
 
 FPS = 30
+OVER = 10  # scene overlap for transitions (matches Root.tsx)
 TAIL = 6  # frames of breathing room after each line
 
 
@@ -26,6 +28,8 @@ def main():
     plan = json.load(open(os.path.join(job, "plan.json"), encoding="utf-8"))
     ch = plan["cfg"]  # voice, speed (sent by the brain repo)
     jid = os.path.basename(job)
+    short = plan.get("kind") == "short"
+    over = 0 if short else OVER
     pub = os.path.join(ROOT, "video", "public", "jobs", jid)
     os.makedirs(pub, exist_ok=True)
 
@@ -34,10 +38,20 @@ def main():
         os.makedirs(os.path.dirname(music), exist_ok=True)
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "music.py"), channel, music], check=True)
 
-    scenes, chapters, at = [], [], 0
+    scenes, chapters, credits, at = [], [], [], 0
     for i, s in enumerate(plan["scenes"]):
         s = dict(s)
-        say = s.pop("say", "").strip()
+        q = s.pop("image", None)
+        if q:
+            dst = os.path.join(pub, f"img{i:03d}.jpg")
+            cred = images.find(q, dst) if not os.path.exists(dst) else "cached"
+            if cred:
+                s["img"] = f"jobs/{jid}/img{i:03d}.jpg"
+                if cred != "cached":
+                    credits.append(cred)
+            elif s["type"] == "photo":  # no usable photo -> keep the line on screen as a statement
+                s = {"type": "statement", "text": s.get("caption", ""), "icon": s.get("icon"), "say": s.get("say", "")}
+        say = (s.get("say", "") if short else s.pop("say", "")).strip()
         if say:
             wav = os.path.join(pub, f"{i:03d}.wav")
             if not os.path.exists(wav):
@@ -51,7 +65,7 @@ def main():
             s["dur"] = int(2.5 * FPS)
         if s["type"] == "chapter":
             chapters.append((at / FPS, s.get("title", "")))
-        at += s["dur"]
+        at += s["dur"] - over
         scenes.append(s)
         print(f"\rvoice {i + 1}/{len(plan['scenes'])}", end="", flush=True)
     print(f"\nduration {ts(at / FPS)}")
@@ -60,12 +74,20 @@ def main():
     pp = os.path.join(job, "props.json")
     json.dump(props, open(pp, "w", encoding="utf-8"))
     th = dict(plan.get("thumbnail") or {}); th["channel"] = channel
+    tq = th.pop("image", None)
+    if tq and not short:
+        dst = os.path.join(pub, "thumb_img.jpg")
+        c = images.find(tq, dst)
+        if c:
+            th["img"] = f"jobs/{jid}/thumb_img.jpg"
+            credits.append(c)
     tp = os.path.join(job, "thumb_props.json")
     json.dump(th, open(tp, "w", encoding="utf-8"))
 
-    npx("still", "Thumb", os.path.join(job, "thumb.png"), f"--props={tp}")
+    if not short:
+        npx("still", "Thumb", os.path.join(job, "thumb.png"), f"--props={tp}")
     if "--thumb-only" not in sys.argv:
-        npx("render", "Doc", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=50%")
+        npx("render", "Short" if short else "Doc", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
 
     # YouTube chapters need the first at 0:00 and at least 3
     chap = [(0, "Intro")] + [c for c in chapters if c[0] > 10]
@@ -74,8 +96,12 @@ def main():
         desc += "Chapters\n" + "\n".join(f"{ts(t)} {name}" for t, name in chap) + "\n\n"
     if plan.get("sources"):
         desc += "Sources\n" + "\n".join(f"- {s}" for s in plan["sources"][:15]) + "\n\n"
+    if credits:
+        desc += "Images\n" + "\n".join(f"- {c}" for c in credits[:25]) + "\n\n"
     if channel == "money":
         desc += "This video is for education and entertainment only. It is not financial advice.\n"
+    if short:
+        desc = plan.get("description", "").strip() + "\n\n" + ("Full story: {LONG_URL}\n\n" if plan.get("teaser") else "") + " ".join(plan.get("hashtags", ["#shorts"]))
     meta = {"title": plan["title"][:100], "description": desc[:4900], "tags": plan.get("tags", [])[:15],
             "categoryId": "27", "duration": at / FPS}
     json.dump(meta, open(os.path.join(job, "meta.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)

@@ -1,6 +1,8 @@
 import React from 'react';
 import { AbsoluteFill, Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
 import { Theme, hexA, fMono } from './theme';
+import { useDur } from './dur';
+import { PhotoScene, Flow, MapScene, PhoneScene, CashScene, IconStatement, Photo, Icon, iconExists } from './fx';
 
 /* ---------- helpers ---------- */
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
@@ -20,7 +22,7 @@ export const fmt = (v: number, decimals = 0) => {
 };
 
 /** "*word" = accent word, "!word" = alt (danger) word */
-const Kinetic: React.FC<{ text: string; t: Theme; size: number; start?: number; per?: number; align?: 'left' | 'center'; font?: string; weight?: number; maxW?: number }> = ({
+export const Kinetic: React.FC<{ text: string; t: Theme; size: number; start?: number; per?: number; align?: 'left' | 'center'; font?: string; weight?: number; maxW?: number }> = ({
   text, t, size, start = 0, per = 3, align = 'center', font, weight, maxW = 1500,
 }) => {
   const f = useCurrentFrame();
@@ -51,7 +53,7 @@ const Source: React.FC<{ text?: string }> = ({ text }) =>
 
 const Frame: React.FC<{ children: React.ReactNode; pad?: number; center?: boolean }> = ({ children, pad = 140, center = true }) => {
   const f = useCurrentFrame();
-  const { durationInFrames } = useVideoConfig();
+  const durationInFrames = useDur();
   const zoom = interpolate(f, [0, durationInFrames], [1, 1.035]); // slow push-in
   return (
     <AbsoluteFill style={{ padding: pad, justifyContent: center ? 'center' : 'flex-start', alignItems: center ? 'center' : 'stretch', transform: `scale(${zoom})` }}>
@@ -65,9 +67,9 @@ export type SceneData = { type: string; dur: number; audio?: string; source?: st
 type P = { s: SceneData; t: Theme };
 
 const Hook: React.FC<P> = ({ s, t }) => (
-  <Frame><Kinetic text={s.text} t={t} size={s.size ?? 104} per={4} />
+  <>{s.img && <Photo src={s.img} t={t} grade={1.2} style={{ opacity: 0.55 }} />}<Frame><Kinetic text={s.text} t={t} size={s.size ?? 104} per={4} />
     {s.sub && <div style={{ ...useRise(s.text.split(' ').length * 4 + 10), marginTop: 40, fontFamily: t.body, fontSize: 36, color: 'rgba(255,255,255,0.6)' }}>{s.sub}</div>}
-  </Frame>
+  </Frame></>
 );
 
 const Chapter: React.FC<P> = ({ s, t }) => {
@@ -84,19 +86,20 @@ const Chapter: React.FC<P> = ({ s, t }) => {
   );
 };
 
-const Statement: React.FC<P> = ({ s, t }) => (
+const Statement: React.FC<P> = ({ s, t }) => (s.img || iconExists(s.icon)) ? <><IconStatement s={s} t={t} Text={Kinetic} /><Source text={s.source} /></> : (
   <Frame><Kinetic text={s.text} t={t} size={s.size ?? 78} per={3} maxW={1450} /><Source text={s.source} /></Frame>
 );
 
 const BigNumber: React.FC<P> = ({ s, t }) => {
   const f = useCurrentFrame();
-  const { durationInFrames } = useVideoConfig();
+  const durationInFrames = useDur();
   const p = interpolate(f, [6, Math.min(70, durationInFrames * 0.5)], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   const v = (s.from ?? 0) + ((s.value ?? 0) - (s.from ?? 0)) * p;
   const color = s.negative ? t.alt : t.accent;
   return (
     <Frame>
       <div style={{ textAlign: 'center' }}>
+        {iconExists(s.icon) && <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 10 }}><Icon name={s.icon} size={90} color={s.negative ? t.alt : t.accent} ring={false} /></div>}
         {s.kicker && <Label t={t} color="rgba(255,255,255,0.55)">{s.kicker}</Label>}
         <div style={{ fontFamily: t.head, fontWeight: t.headWeight, fontSize: s.size ?? 220, color, lineHeight: 1, margin: '24px 0',
           textShadow: `0 0 80px ${hexA(color, 0.35)}`, fontVariantNumeric: 'tabular-nums' }}>
@@ -142,7 +145,7 @@ const Bars: React.FC<P> = ({ s, t }) => {
 
 const Line: React.FC<P> = ({ s, t }) => {
   const f = useCurrentFrame();
-  const { durationInFrames } = useVideoConfig();
+  const durationInFrames = useDur();
   const pts: { x: string; y: number }[] = s.points ?? [];
   const W = 1500, H = 560;
   const ys = pts.map((p) => p.y);
@@ -177,7 +180,7 @@ const Line: React.FC<P> = ({ s, t }) => {
 
 const Timeline: React.FC<P> = ({ s, t }) => {
   const f = useCurrentFrame();
-  const { durationInFrames } = useVideoConfig();
+  const durationInFrames = useDur();
   const ev: { year: string; text: string }[] = s.events ?? [];
   const step = (durationInFrames - 20) / Math.max(1, ev.length);
   const active = Math.min(ev.length - 1, Math.floor(Math.max(0, f - 10) / step));
@@ -207,7 +210,7 @@ const Timeline: React.FC<P> = ({ s, t }) => {
 
 const List: React.FC<P> = ({ s, t }) => {
   const f = useCurrentFrame();
-  const { durationInFrames } = useVideoConfig();
+  const durationInFrames = useDur();
   const items: string[] = s.items ?? [];
   const step = Math.min(90, (durationInFrames - 30) / Math.max(1, items.length));
   return (
@@ -220,7 +223,8 @@ const List: React.FC<P> = ({ s, t }) => {
         const latest = f >= st && (i === items.length - 1 || f < 16 + (i + 1) * step);
         return (
           <div key={i} style={{ display: 'flex', alignItems: 'baseline', gap: 36, marginBottom: 34, opacity: p * (latest ? 1 : 0.55), transform: `translateX(${(1 - p) * -40}px)` }}>
-            <div style={{ fontFamily: fMono, fontSize: 34, color: t.accent, width: 60 }}>{String(i + 1).padStart(2, '0')}</div>
+            {s.icons?.[i] && iconExists(s.icons[i]) ? <div style={{ width: 90, marginTop: -30 }}><Icon name={s.icons[i]} size={64} color={t.accent} delay={st} ring={false} float={false} /></div>
+              : <div style={{ fontFamily: fMono, fontSize: 34, color: t.accent, width: 60 }}>{String(i + 1).padStart(2, '0')}</div>}
             <div style={{ fontFamily: t.body, fontWeight: 600, fontSize: 46, color: '#f0ede8' }}>{it}</div>
           </div>
         );
@@ -304,4 +308,5 @@ const Outro: React.FC<P> = ({ s, t }) => (
 export const SCENES: Record<string, React.FC<P>> = {
   hook: Hook, chapter: Chapter, statement: Statement, number: BigNumber, bars: Bars, line: Line,
   timeline: Timeline, list: List, compare: Compare, quote: Quote, headline: Headline, terminal: Terminal, outro: Outro,
+  photo: PhotoScene, flow: Flow, map: MapScene, phone: PhoneScene, cash: CashScene,
 };

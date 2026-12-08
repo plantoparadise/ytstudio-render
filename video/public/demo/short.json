@@ -1,0 +1,6 @@
+{"channel":"money","scenes":[
+{"type":"hook","dur":90,"text":"The 5 *biggest !bankruptcies in US history","icon":"landmark","say":"These five companies went bankrupt owing more than some countries."},
+{"type":"rank","dur":110,"rank":5,"title":"Enron","value":"$63.4B","icon":"zap","say":"Number five. Enron, the energy giant that faked its profits."},
+{"type":"rank","dur":110,"rank":1,"title":"Lehman Brothers","value":"$639B","img":"demo/Wall_Street.jpg","negative":true,"say":"Number one. Lehman Brothers, six hundred thirty nine billion dollars."},
+{"type":"number","dur":100,"num":639000000000,"prefix":"$","label":"the largest bankruptcy ever filed","negative":true,"say":"Still the largest bankruptcy ever filed."}
+]}

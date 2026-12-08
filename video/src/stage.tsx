@@ -25,7 +25,7 @@ export const Stage: React.FC<{ t: Theme; seed: number; children?: React.ReactNod
 export const Grain: React.FC<{ o?: number }> = ({ o = 0.07 }) => {
   const f = useCurrentFrame();
   return (
-    <svg width={1920} height={1080} style={{ position: 'absolute', inset: 0, opacity: o, mixBlendMode: 'overlay', pointerEvents: 'none' }}>
+    <svg width="100%" height="100%" style={{ position: "absolute", inset: 0, opacity: o, mixBlendMode: 'overlay', pointerEvents: 'none' }}>
       <filter id={`g${Math.floor(f / 2) % 4}`}><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves={2} seed={Math.floor(f / 2) % 4} /></filter>
       <rect width="100%" height="100%" filter={`url(#g${Math.floor(f / 2) % 4})`} />
     </svg>
