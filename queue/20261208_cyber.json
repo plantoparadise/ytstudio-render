@@ -1,0 +1,917 @@
+{
+ "packages": [
+  {
+   "title": "How Hackers Made ATMs Spit Out $900M",
+   "thumbnail": {
+    "text": "THE *GHOST WITHDRAWAL",
+    "big": "$900M",
+    "tag": "CYBER HEIST",
+    "icon": "banknote",
+    "image": "automated teller machine"
+   }
+  },
+  {
+   "title": "How Carbanak Stole $900M from ATMs in 2014",
+   "thumbnail": {
+    "text": "ZERO *CARDS INSERTED",
+    "big": "$900M",
+    "tag": "BANK EXPLOIT",
+    "icon": "shield-alert",
+    "image": "server room"
+   }
+  },
+  {
+   "title": "The $900 Million ATM Ghost Heist",
+   "thumbnail": {
+    "text": "*REMOTE CASHOUT",
+    "big": "$7.3M",
+    "tag": "EXPOSED",
+    "icon": "terminal",
+    "image": "bank building"
+   }
+  },
+  {
+   "title": "How a Single Email Drained 100 Banks",
+   "thumbnail": {
+    "text": "*WINDOWS XP FLAW",
+    "big": "95%",
+    "tag": "MALWARE",
+    "icon": "cpu",
+    "image": "computer keyboard"
+   }
+  },
+  {
+   "title": "Inside the $900M Carbanak Bank Heist",
+   "thumbnail": {
+    "text": "*PHANTOM BALANCES",
+    "big": "100+",
+    "tag": "SYNDICATE",
+    "icon": "database",
+    "image": "safe deposit boxes"
+   }
+  }
+ ],
+ "pick": 0,
+ "backup": 1,
+ "description": "How the Carbanak syndicate forced automated teller machines across the globe to spew cash without touching a keypad, siphoning over nine hundred million dollars from financial institutions. This forensic breakdown traces how macro-enabled phishing emails, legacy operating systems, and database inflation enabled the largest coordinated cyber bank heist in history.\n\nFrom the corporate front of Combi Security to street-level collusion with the Moldavian mafia, we analyze the operational breakdown uncovered by Kaspersky Lab and PRODAFT, leading to federal prison sentences for key FIN7 syndicate leaders.",
+ "tags": [
+  "Carbanak",
+  "FIN7",
+  "ATM jackpotting",
+  "cyber heist",
+  "Kaspersky Lab",
+  "bank hacking",
+  "cybercrime documentary",
+  "PRODAFT",
+  "SWIFT network",
+  "Windows XP",
+  "malware breakdown",
+  "true crime tech"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "At *midnight, empty cash machines began to spit out !millions",
+   "sub": "No cards inserted. No keypads touched.",
+   "image": "automated teller machine",
+   "say": "In late twenty fourteen, automated teller machines on city streets suddenly woke up in the dead of night and began spitting physical currency onto the pavement."
+  },
+  {
+   "type": "number",
+   "prefix": "> $",
+   "value": 900000000,
+   "suffix": "",
+   "label": "Stolen from financial institutions",
+   "kicker": "KASPERSKY LAB AUDIT",
+   "negative": true,
+   "icon": "dollar-sign",
+   "source": "Kaspersky Lab",
+   "say": "Before security teams understood what was happening, cybersecurity investigators tallied more than nine hundred million dollars stolen across dozens of global institutions."
+  },
+  {
+   "type": "statement",
+   "text": "The vaults were not !cracked. The internal *accounting was rewired.",
+   "icon": "lock",
+   "say": "By the end of this investigation, you will see how a criminal syndicate bypassed physical armor entirely by rewriting internal core banking databases from within."
+  },
+  {
+   "type": "cash",
+   "value": "$7.3M",
+   "label": "Cash spewed by a single bank's ATM fleet",
+   "kicker": "PREDETERMINED SCHEDULE",
+   "mode": "burn",
+   "source": "Kaspersky Lab",
+   "say": "One single bank lost seven point three million dollars when its cash machines were remotely instructed to purge their cassettes on an automated timer."
+  },
+  {
+   "type": "photo",
+   "image": "bank vault door",
+   "caption": "Physical bank security rendered obsolete by remote execution",
+   "label": "THE PERIMETER COLLAPSE",
+   "mode": "full",
+   "say": "For decades, banks built reinforced concrete vaults and armored terminals. But that heavy steel could do nothing against an intruder sitting thousands of miles away."
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "title": "The Ghost in the Terminal",
+   "say": "To understand how this syndicate emptied physical safes without touching them, we have to look at the machines themselves."
+  },
+  {
+   "type": "quote",
+   "text": "It struck me there must be a way I could get my own money, anywhere in the world or the UK. I hit upon the idea of a chocolate bar dispenser, but replacing chocolate with cash.",
+   "author": "John Shepherd-Barron",
+   "say": "When John Shepherd-Barron conceived the automated cash dispenser, his goal was simple convenience modeled on a vending machine."
+  },
+  {
+   "type": "timeline",
+   "title": "THE EVOLUTION OF CASH MACHINES",
+   "events": [
+    {
+     "year": "1967",
+     "text": "First cash machine at Barclays in Enfield"
+    },
+    {
+     "year": "1969",
+     "text": "Docutel prototype deployed in Rockville Centre"
+    },
+    {
+     "year": "1993",
+     "text": "First fake terminal placed in Connecticut"
+    },
+    {
+     "year": "1996",
+     "text": "Andrew Stone clones cards via long-range video"
+    }
+   ],
+   "say": "From the first deployment in Enfield in nineteen sixty-seven to prototypes in New York, cash machines evolved into complex endpoints. And as they spread, criminals took notice."
+  },
+  {
+   "type": "headline",
+   "outlet": "COURT RECORD",
+   "date": "1996",
+   "text": "Consultant Andrew Stone sentenced for harvesting over one million pounds using remote optical surveillance",
+   "sub": "Extraction rate demonstrated at up to ten thousand pounds per hour",
+   "say": "In nineteen ninety-six, British courts sentenced Andrew Stone for stealing over one million pounds using long-range camera rigs, demonstrating extraction speeds of ten thousand pounds per hour."
+  },
+  {
+   "type": "bars",
+   "title": "GLOBAL ATM DENSITY BENCHMARKS",
+   "kicker": "ATMIA DATA",
+   "items": [
+    {
+     "label": "Macau (Peak Regional Density)",
+     "value": 254,
+     "highlight": true
+    },
+    {
+     "label": "Global Peak Density (2020)",
+     "value": 41,
+     "highlight": false
+    },
+    {
+     "label": "Global Density Rate (2021)",
+     "value": 39,
+     "highlight": false
+    }
+   ],
+   "prefix": "",
+   "suffix": " per 100k adults",
+   "source": "ATMIA",
+   "say": "By twenty fifteen, close to three point five million cash machines operated worldwide, averaging one terminal for every three thousand people on Earth."
+  },
+  {
+   "type": "statement",
+   "text": "Terminals stopped using *custom chips and adopted standard !desktop software.",
+   "icon": "cpu",
+   "say": "To cut operational costs, financial institutions made a critical architectural decision that would later backfire disastrously."
+  },
+  {
+   "type": "number",
+   "prefix": "",
+   "value": 95,
+   "suffix": "%",
+   "label": "Global ATMs running Microsoft Windows XP in 2014",
+   "kicker": "OPERATING SYSTEM MONOCULTURE",
+   "negative": true,
+   "icon": "monitor",
+   "source": "Industry data, early 2014",
+   "say": "In early twenty fourteen, ninety-five percent of automated teller machines on the planet were running Microsoft Windows XP."
+  },
+  {
+   "type": "photo",
+   "image": "computer circuit board",
+   "caption": "Commodity personal computer hardware installed inside terminal housings",
+   "label": "HARDWARE CONVERGENCE",
+   "mode": "exhibit",
+   "say": "They were no longer isolated banking appliances. Inside those steel cabinets sat commodity personal computer components running consumer desktop operating systems."
+  },
+  {
+   "type": "statement",
+   "text": "Every cash dispenser was now just a !Windows PC with a money vault attached.",
+   "icon": "server",
+   "say": "The moment an attacker breached a bank's corporate network, every terminal on the street looked like just another office desktop."
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "title": "The First Click",
+   "say": "The assault did not start at the cash machine. It started in the inbox of an ordinary desk worker."
+  },
+  {
+   "type": "flow",
+   "title": "INFILTRATION VECTOR",
+   "kicker": "CARBANAK EXECUTION CHAIN",
+   "nodes": [
+    {
+     "icon": "mail",
+     "label": "Phishing Email",
+     "sub": "Malicious macro document"
+    },
+    {
+     "icon": "laptop",
+     "label": "Staff Workstation",
+     "sub": "Microsoft Windows execution"
+    },
+    {
+     "icon": "server",
+     "label": "Internal Network",
+     "sub": "Privilege escalation"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Attachment opened",
+     "negative": true
+    },
+    {
+     "label": "Admin rights stolen",
+     "negative": true
+    }
+   ],
+   "focus": 0,
+   "say": "The syndicate delivered targeted phishing emails containing macro-enabled documents to staff members running Microsoft Windows workstations inside financial firms."
+  },
+  {
+   "type": "terminal",
+   "title": "CARBANAK LATERAL TRAVERSAL",
+   "lines": [
+    "RECEIVE: mail_payload.docm [STATUS: OPENED]",
+    "EXECUTE: embedded_macro -> host_process",
+    "!ALERT: administrative privileges established",
+    "SCAN: internal banking subnet 10.0.0.0/8",
+    "LOCATE: core transaction server & cash terminal switch",
+    "!FOUND: centralized ATM controller"
+   ],
+   "say": "Once an employee opened the document, malicious code executed locally. The intruders established quiet footholds and methodically traversed the internal banking network."
+  },
+  {
+   "type": "statement",
+   "text": "The attackers spent *months mapping every internal ledger and !camera feed.",
+   "icon": "eye",
+   "say": "They did not smash and grab. They lurked silently, taking administrative workstations and learning the exact routines of bank operators."
+  },
+  {
+   "type": "map",
+   "title": "PRIMARY INTRUSION TARGETS",
+   "kicker": "GLOBAL CAMPAIGN FOOTPRINT",
+   "pins": [
+    {
+     "lat": 55.7558,
+     "lon": 37.6173,
+     "label": "Moscow"
+    },
+    {
+     "lat": 38.9072,
+     "lon": -77.0369,
+     "label": "Washington D.C."
+    },
+    {
+     "lat": 52.52,
+     "lon": 13.405,
+     "label": "Berlin"
+    },
+    {
+     "lat": 39.9042,
+     "lon": 116.4074,
+     "label": "Beijing"
+    },
+    {
+     "lat": 50.4501,
+     "lon": 30.5234,
+     "label": "Kyiv"
+    }
+   ],
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "highlight": [
+    "Russia",
+    "United States of America",
+    "Germany",
+    "China",
+    "Ukraine"
+   ],
+   "focus": [
+    37.61,
+    55.75
+   ],
+   "zoom": 2,
+   "say": "While Russia was the primary target, intrusions spread rapidly across financial entities in the United States, Germany, China, and Ukraine."
+  },
+  {
+   "type": "headline",
+   "outlet": "THREAT INTELLIGENCE REPORT",
+   "date": "2014",
+   "text": "Kaspersky Lab identifies Carbanak Advanced Persistent Threat targeting central financial infrastructure",
+   "sub": "Multi-million dollar unauthorized transfers discovered",
+   "say": "In twenty fourteen, researchers at Kaspersky Lab uncovered the operation, giving the Advanced Persistent Threat campaign its defining name: Carbanak."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "KASPERSKY LAB",
+    "title": "Carbanak Report",
+    "points": [
+     "Worldwide campaign footprint",
+     "Over $900M in cumulative theft",
+     "Compromises confirmed across continents"
+    ]
+   },
+   "right": {
+    "kicker": "GROUP-IB & FOX-IT",
+    "title": "Anunak Assessment",
+    "points": [
+     "Syndicate dubbed Anunak",
+     "Reported smaller overall losses",
+     "Disputed widespread bank compromises outside Russia and Ukraine"
+    ]
+   },
+   "say": "The discovery triggered intense debate. Group-IB in Singapore and Fox-IT in the Netherlands released an earlier assessment dubbing the group Anunak, arguing losses were smaller and primarily isolated to Russia and Ukraine."
+  },
+  {
+   "type": "statement",
+   "text": "Kaspersky stood by the data: over !one thousand direct bank accounts were hit.",
+   "icon": "shield-alert",
+   "source": "Kaspersky Lab",
+   "say": "Kaspersky documented over one thousand private customers whose funds were directly affected, proving the syndicate had cracked open fundamental banking controls."
+  },
+  {
+   "type": "photo",
+   "image": "server room",
+   "caption": "Core banking switches compromised via internal administrative lateral movement",
+   "label": "UNRESTRICTED ACCESS",
+   "mode": "full",
+   "say": "The syndicate now held master administrative access to transaction switches. But they knew that simply stealing money from normal customer accounts would set off instant fraud alarms."
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "title": "The Ghost Inflation Scheme",
+   "say": "Instead of looting existing savings, the hackers invented an entirely new way to rob a financial ledger."
+  },
+  {
+   "type": "flow",
+   "title": "THE DATABASE INFLATION METHOD",
+   "kicker": "UNDETECTED SIPHON",
+   "nodes": [
+    {
+     "icon": "user",
+     "label": "Target Account",
+     "sub": "Real balance: $10,000"
+    },
+    {
+     "icon": "database",
+     "label": "Database Edit",
+     "sub": "Altered to: $100,000"
+    },
+    {
+     "icon": "globe",
+     "label": "SWIFT Transfer",
+     "sub": "Wire $90,000 offshore"
+    },
+    {
+     "icon": "check",
+     "label": "Customer Unaware",
+     "sub": "Original $10,000 remains"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Balance inflated",
+     "negative": true
+    },
+    {
+     "label": "Surplus siphoned",
+     "negative": true
+    },
+    {
+     "label": "Ledger restored",
+     "negative": false
+    }
+   ],
+   "focus": 1,
+   "say": "Rather than draining legitimate customer funds, Carbanak altered internal account databases directly, artificially pumping up the balances on existing accounts."
+  },
+  {
+   "type": "terminal",
+   "title": "CORE DATABASE MANIPULATION",
+   "lines": [
+    "CONNECT: core_ledger_db [AUTH: BYPASSED]",
+    "QUERY: SELECT balance FROM accounts WHERE id = 88412",
+    "OUTPUT: $10,000.00 USD",
+    "!UPDATE: SET balance = 100000.00 WHERE id = 88412",
+    "DISPATCH: SWIFT wire request -> offshore terminal",
+    "VALUE: $90,000.00 USD transferred",
+    "VERIFY: Remaining balance exactly $10,000.00 USD"
+   ],
+   "say": "If an account held ten thousand dollars, they changed the balance in the core ledger to one hundred thousand. Then they wired the ninety thousand dollar difference out across the SWIFT network."
+  },
+  {
+   "type": "statement",
+   "text": "The account holder never called the bank because their *original money never left.",
+   "icon": "check",
+   "say": "Because the original ten thousand dollars remained untouched, the real account owner noticed nothing. The bank books balanced on the surface while millions evaporated into offshore accounts."
+  },
+  {
+   "type": "cash",
+   "value": "$10,000,000",
+   "label": "Stolen from a single firm via online platform",
+   "kicker": "KASPERSKY LAB RECORD",
+   "mode": "grow",
+   "source": "Kaspersky Lab",
+   "say": "A single financial firm lost ten million dollars through its online platform using these digital ledger distortions."
+  },
+  {
+   "type": "statement",
+   "text": "Wire transfers leave a !paper trail. But *physical currency disappears forever.",
+   "icon": "banknote",
+   "say": "Yet electronic transfers carried risk. Wire transfers could occasionally be frozen if international correspondent banks caught them in transit. The hackers needed paper cash."
+  },
+  {
+   "type": "chapter",
+   "n": 4,
+   "title": "The Moldavian Pipeline",
+   "say": "To turn lines of malicious code into stacks of untraceable banknotes, the hackers made a deal with violent street-level organized crime."
+  },
+  {
+   "type": "map",
+   "title": "THE MULE PIPELINE",
+   "kicker": "CRIMINAL COLLUSION",
+   "pins": [
+    {
+     "lat": 55.7558,
+     "lon": 37.6173,
+     "label": "Syndicate Base (Russia)"
+    },
+    {
+     "lat": 47.0105,
+     "lon": 28.8638,
+     "label": "Moldavian Mafia (Moldova)"
+    }
+   ],
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "highlight": [
+    "Russia",
+    "Moldova"
+   ],
+   "focus": [
+    28.86,
+    47.01
+   ],
+   "zoom": 3,
+   "say": "Operating from their base in Russia, the syndicate partnered with the Moldavian mafia to organize and deploy a vast network of physical money mules."
+  },
+  {
+   "type": "phone",
+   "title": "MULE DISPATCH LOG",
+   "kicker": "TIMED DROP NOTIFICATIONS",
+   "items": [
+    {
+     "title": "TERMINAL DISPATCH",
+     "body": "Proceed to Station 14. Be in position by 02:59.",
+     "icon": "map-pin",
+     "alert": false
+    },
+    {
+     "title": "COMMAND SERVER",
+     "body": "Cassette purge sequence initiated. Stand in front of shutter.",
+     "icon": "alarm-clock",
+     "alert": true
+    },
+    {
+     "title": "FIELD STATUS",
+     "body": "Cash dispensed. Cassettes empty. Moving to safehouse.",
+     "icon": "banknote",
+     "alert": false
+    }
+   ],
+   "say": "Mules were instructed to stand in front of specific cash machines on street corners at exact predetermined times."
+  },
+  {
+   "type": "photo",
+   "image": "security camera surveillance",
+   "caption": "Surveillance footage of unmanned cash machines dispensing paper currency",
+   "label": "THE JACKPOT DISPENSE",
+   "mode": "exhibit",
+   "say": "Without inserting a plastic card or entering a personal identification number, the machine shutter would open, and bundles of banknotes would spill out into waiting bags."
+  },
+  {
+   "type": "statement",
+   "text": "The money mules never *touched the terminal. They just held the !bags open.",
+   "icon": "shopping-cart",
+   "say": "The syndicate executed the payout command directly from internal banking management switches, turning high-tech network infiltration into physical street theft."
+  },
+  {
+   "type": "bars",
+   "title": "SECURITY IMPACT & FINANCIAL DAMAGE",
+   "kicker": "DOCUMENTED AUDIT",
+   "items": [
+    {
+     "label": "Total Carbanak Bank Theft ($M)",
+     "value": 900,
+     "highlight": true
+    },
+    {
+     "label": "Single Firm Online Platform Loss ($M)",
+     "value": 10,
+     "highlight": false
+    },
+    {
+     "label": "Single Bank ATM Jackpot Loss ($M)",
+     "value": 7.3,
+     "highlight": false
+    }
+   ],
+   "prefix": "$",
+   "suffix": "M",
+   "source": "Kaspersky Lab",
+   "say": "Kaspersky tracked total losses across banking networks exceeding nine hundred million dollars, solidifying Carbanak as the most devastating financial cyber heist ever recorded."
+  },
+  {
+   "type": "statement",
+   "text": "If you follow real cyber heists like this, subscribe to *Breach right now.",
+   "icon": "shield",
+   "say": "If you follow real cyber investigations like this, subscribe to Breach. We track the mechanics of high-stakes hacks every single week."
+  },
+  {
+   "type": "chapter",
+   "n": 5,
+   "title": "The Fake Company",
+   "say": "As law enforcement closed in, the syndicate disguised its operations behind the veneer of a legitimate technology business."
+  },
+  {
+   "type": "photo",
+   "image": "modern office building",
+   "caption": "Corporate shell operations used to conceal cybercrime syndicates",
+   "label": "COMBI SECURITY",
+   "mode": "full",
+   "say": "The criminal network operated partly out of a corporate front called Combi Security, recruiting technical talent under the pretense of standard penetration testing."
+  },
+  {
+   "type": "list",
+   "title": "EVOLVING SYNDICATE IDENTITIES",
+   "items": [
+    "FIN7 (Financial Threat Actor 7)",
+    "Carbon Spider / ELBRUS",
+    "Sangria Tempest / GOLD NIAGARA",
+    "ITG14 & Cobalt Strike Operators"
+   ],
+   "icons": [
+    "skull",
+    "bug",
+    "target",
+    "terminal"
+   ],
+   "say": "Security firms tracked the expanding group under aliases including FIN7, Carbon Spider, ELBRUS, Sangria Tempest, and GOLD NIAGARA, often deploying tools like the Bateleur backdoor."
+  },
+  {
+   "type": "headline",
+   "outlet": "PRESS RELEASE",
+   "date": "MID-2015",
+   "text": "FIN7 expands operations beyond banking infrastructure into hospitality, dining, and retail sectors",
+   "sub": "Point-of-sale systems targeted across major hotel and restaurant franchises",
+   "say": "By mid-twenty fifteen, researchers at FireEye and Proofpoint documented the group branching out beyond banks, targeting point-of-sale systems across retail, hospitality, and dining franchises."
+  },
+  {
+   "type": "list",
+   "title": "MAJOR CORPORATE BREACHES ATTRIBUTED TO FIN7",
+   "items": [
+    "Red Robin, Chili's, and Arby's",
+    "Burgerville and Omni Hotels",
+    "Saks Fifth Avenue",
+    "Hudson's Bay Company"
+   ],
+   "icons": [
+    "store",
+    "building-2",
+    "shopping-cart",
+    "tag"
+   ],
+   "say": "By late twenty eighteen, they had breached retail and restaurant chains including Red Robin, Chili's, Arby's, Burgerville, Omni Hotels, Saks Fifth Avenue, and Hudson's Bay Company."
+  },
+  {
+   "type": "headline",
+   "outlet": "DEPARTMENT OF JUSTICE",
+   "date": "AUGUST 2018",
+   "text": "Federal indictment unsealed against three key members of the FIN7 cybercrime syndicate",
+   "sub": "Over one hundred American commercial entities compromised",
+   "say": "The United States Department of Justice indicted three FIN7 members, confirming breaches against more than one hundred American corporations."
+  },
+  {
+   "type": "number",
+   "prefix": "> ",
+   "value": 100,
+   "suffix": " Firms",
+   "label": "U.S. companies breached by charged syndicate members",
+   "kicker": "DOJ INDICTMENT",
+   "negative": true,
+   "icon": "building-2",
+   "source": "U.S. Department of Justice",
+   "say": "Over one hundred American businesses saw their networks compromised, showing how the syndicate shifted tactics as financial institutions hardened their transaction switches."
+  },
+  {
+   "type": "phone",
+   "title": "FBI THREAT WARNINGS",
+   "date": "2020 – 2022",
+   "kicker": "PHYSICAL INTRUSION ALERTS",
+   "items": [
+    {
+     "title": "MARCH 2020 ALERT",
+     "body": "Mailed BadUSB packages disguised as Best Buy gift cards.",
+     "icon": "mail",
+     "alert": true
+    },
+    {
+     "title": "JANUARY 2022 ALERT",
+     "body": "Fake parcels impersonating Amazon and HHS sent to defense entities.",
+     "icon": "shield-alert",
+     "alert": true
+    }
+   ],
+   "say": "The Federal Bureau of Investigation warned in twenty twenty that the group was mailing BadUSB devices posing as Best Buy gift cards, expanding by twenty twenty-two to fake Amazon and health agency parcels sent to defense entities."
+  },
+  {
+   "type": "statement",
+   "text": "They expanded into *ransomware, linking with !Ryuk and !ALPHV operations.",
+   "icon": "bomb",
+   "say": "By late twenty twenty, threat researchers linked the group to Ryuk ransomware, and they eventually integrated the Rust-based ALPHV BlackCat strain into Ransomware-as-a-Service schemes."
+  },
+  {
+   "type": "headline",
+   "outlet": "COURT RECORD",
+   "date": "FEBRUARY 2023",
+   "text": "FIN7 named in the Irish High Court regarding the Munster Technological University ransomware compromise",
+   "sub": "Operations target academic infrastructure",
+   "say": "In February twenty twenty-three, FIN7 was officially named in the Irish High Court over an attack on Munster Technological University in Ireland."
+  },
+  {
+   "type": "statement",
+   "text": "The syndicate seemed untouchable. Until a single *operational mistake opened the door.",
+   "icon": "eye",
+   "say": "For years, the syndicate moved freely between front companies and foreign safe havens. But in late twenty twenty, someone inside made a fatal operational error."
+  },
+  {
+   "type": "chapter",
+   "n": 6,
+   "title": "The Fall and the Arrests",
+   "say": "The turning point arrived when security researchers turned the hackers' own infrastructure against them."
+  },
+  {
+   "type": "headline",
+   "outlet": "INVESTIGATIVE DOSSIER",
+   "date": "26 OCTOBER 2020",
+   "text": "PRODAFT penetrates internal syndicate servers following critical threat actor OPSEC breakdown",
+   "sub": "Internal tactical manuals, deployment tools, and structure exposed",
+   "say": "On October twenty-sixth, twenty twenty, Swiss cybersecurity firm PRODAFT published internal operational files and structural manuals after capitalizing on an operational security failure by the actors."
+  },
+  {
+   "type": "photo",
+   "image": "Alicante Spain harbor",
+   "caption": "Alicante, Spain, where European law enforcement arrested the syndicate leader",
+   "label": "POLICE INTERCEPTION",
+   "mode": "full",
+   "say": "International law enforcement moved swiftly. Earlier, in March twenty eighteen, the Spanish National Police and Europol had arrested the unnamed Carbanak mastermind in Alicante, Spain."
+  },
+  {
+   "type": "map",
+   "title": "KEY ARREST AND LEGAL VENUES",
+   "kicker": "COORDINATED CRACKDOWN",
+   "pins": [
+    {
+     "lat": 38.3452,
+     "lon": -0.481,
+     "label": "Alicante (Mastermind Arrest)"
+    },
+    {
+     "lat": 38.9072,
+     "lon": -77.0369,
+     "label": "U.S. Federal Court (Sentencing)"
+    },
+    {
+     "lat": 51.8985,
+     "lon": -8.4756,
+     "label": "Irish High Court (MTU Suit)"
+    }
+   ],
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "highlight": [
+    "Spain",
+    "United States of America",
+    "Ireland"
+   ],
+   "focus": [
+    -0.48,
+    38.35
+   ],
+   "zoom": 3,
+   "say": "Federal prosecutors in the United States methodically assembled cases against the leadership structure, taking high-ranking managers off the board."
+  },
+  {
+   "type": "number",
+   "prefix": "",
+   "value": 10,
+   "suffix": " Years",
+   "label": "Federal prison sentence for FIN7 leader Fedir Hladyr",
+   "kicker": "U.S. DISTRICT COURT",
+   "negative": true,
+   "icon": "gavel",
+   "source": "U.S. Federal Court, April 2021",
+   "say": "In April twenty twenty-one, high-level FIN7 manager Fedir Hladyr was sentenced in American federal court to ten years in prison."
+  },
+  {
+   "type": "number",
+   "prefix": "",
+   "value": 7,
+   "suffix": " Years",
+   "label": "Prison sentence for FIN7 operative Andrii Kolpakov",
+   "kicker": "U.S. DISTRICT COURT",
+   "negative": true,
+   "icon": "gavel",
+   "source": "U.S. Federal Court, 2021",
+   "say": "His co-conspirator Andrii Kolpakov pleaded guilty and received a seven-year prison sentence."
+  },
+  {
+   "type": "cash",
+   "value": "$2,500,000",
+   "label": "Restitution ordered against Andrii Kolpakov",
+   "kicker": "COURT-ORDERED RESTITUTION",
+   "mode": "grow",
+   "source": "U.S. Federal Court, 2021",
+   "say": "The court ordered Kolpakov to pay two point five million dollars in direct restitution."
+  },
+  {
+   "type": "photo",
+   "image": "handcuffs on table",
+   "caption": "Syndicate leadership dismantled through coordinated international enforcement",
+   "label": "JUSTICE DELIVERED",
+   "mode": "exhibit",
+   "say": "The indictments broke the syndicate's core command. But the legacy of their jackpotting tactics transformed global terminal security forever."
+  },
+  {
+   "type": "chapter",
+   "n": 7,
+   "title": "Hardening the Machine",
+   "say": "The Carbanak campaign forced banks to completely rethink how physical cash machines communicate with central servers."
+  },
+  {
+   "type": "statement",
+   "text": "Physical explosives remain a threat, but *software encryption became mandatory.",
+   "icon": "shield",
+   "say": "Physical attacks never stopped entirely. In Germany, the Federal Criminal Police Office reported a sixty percent success rate for explosive attacks against cash machines in twenty twenty-four, despite banks spending over three hundred million euros on defenses."
+  },
+  {
+   "type": "number",
+   "prefix": "",
+   "value": 250000000,
+   "suffix": "",
+   "label": "Card transactions protected daily by Atalla HSM products",
+   "kicker": "CRYPTOGRAPHIC HARDENING",
+   "negative": false,
+   "icon": "lock",
+   "source": "Industry security audit, 2013",
+   "say": "To stop remote manipulation, banks expanded hardware security modules invented by pioneers like Mohamed Atalla, which protected two hundred and fifty million transactions daily."
+  },
+  {
+   "type": "list",
+   "title": "CORE DEFENSIVE UPGRADES",
+   "items": [
+    "Full hard disk encryption inside terminals",
+    "Strict network segmentation from office subnets",
+    "Mandatory Hardware Security Modules (HSMs)",
+    "Deprecation of magnetic stripe fallback"
+   ],
+   "icons": [
+    "lock",
+    "server",
+    "shield",
+    "credit-card"
+   ],
+   "say": "Financial institutions locked down internal networks, deploying full-disk encryption and segmenting automated teller switches entirely away from corporate office subnets."
+  },
+  {
+   "type": "statement",
+   "text": "For consumers, protection starts with *smart chips and !skimmer awareness.",
+   "icon": "credit-card",
+   "say": "For everyday consumers, defending personal accounts against terminal tampering comes down to a few essential habits."
+  },
+  {
+   "type": "list",
+   "title": "HOW TO PROTECT YOURSELF AT AN ATM",
+   "items": [
+    "Insist on EMV Smart Cards over magnetic stripes",
+    "Inspect card slots for overlay skimming hardware",
+    "Use built-in mirrors to check behind you",
+    "Observe marked privacy floor boundaries"
+   ],
+   "icons": [
+    "check",
+    "search",
+    "eye",
+    "user"
+   ],
+   "say": "Always insist on EMV chip transactions rather than magnetic stripes, check the card slot for physical skimmers, and check convex mirrors above the screen to spot shoulder surfers."
+  },
+  {
+   "type": "headline",
+   "outlet": "BANK REGULATION",
+   "date": "CONSUMER DIRECTIVE",
+   "text": "Indian regulatory mandate requires banks to refund accounts within seven working days after terminal dispense failures",
+   "sub": "Late penalty fees enforced against financial institutions",
+   "say": "If a transaction fails, act immediately. In India, regulations force banks to return funds within seven working days if an automated teller debits an account without dispensing currency."
+  },
+  {
+   "type": "statement",
+   "text": "Carbanak proved you do not need !dynamite to empty a bank vault.",
+   "icon": "terminal",
+   "say": "The Carbanak campaign proved that a criminal syndicate no longer needs dynamite or safe-cracking tools to walk away with nine hundred million dollars."
+  },
+  {
+   "type": "outro",
+   "text": "When you treat a bank vault like an ordinary desktop PC, all it takes is one click.",
+   "next": "Up next: How North Korean hackers infiltrated the central bank of Bangladesh."
+  }
+ ],
+ "title": "How Hackers Made ATMs Spit Out $900M",
+ "thumbnail": {
+  "text": "THE *GHOST WITHDRAWAL",
+  "big": "$900M",
+  "tag": "CYBER HEIST",
+  "icon": "banknote",
+  "image": "automated teller machine"
+ },
+ "thumbnail_b": {
+  "text": "ZERO *CARDS INSERTED",
+  "big": "$900M",
+  "tag": "BANK EXPLOIT",
+  "icon": "shield-alert",
+  "image": "server room"
+ },
+ "factcheck": [
+  "Scene 0: Fixed minor text phrasing from 'began spit out' to 'began to spit out'.",
+  "Scene 39: Corrected voiceover in 'say' to reflect that mid-2015 focused on retail, hospitality, and dining chains rather than SEC spear-phishing (which occurred in March 2017).",
+  "Scene 43: Updated phone card title and date to '2020 – 2022' and delineated the March 2020 Best Buy USB alert from the January 2022 Amazon/HHS alert, synchronizing both the visual labels and the voiceover with the factual timeline."
+ ],
+ "topic": "How hackers made ATMs spit out $1 billion",
+ "sources": [
+  "Wikipedia: Carbanak",
+  "Wikipedia: ATM",
+  "Wikipedia: FIN7"
+ ],
+ "kind": "long",
+ "channel": "cyber",
+ "cfg": {
+  "voice": "am_onyx",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-09T19:00:00Z"
+}
