@@ -1,0 +1,9 @@
+node_modules/
+models/
+jobs/
+video/public/jobs/
+video/public/music/
+.venv/
+*.mp4
+out/
+__pycache__/
