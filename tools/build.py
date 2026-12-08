@@ -41,7 +41,17 @@ def main():
     scenes, chapters, credits, at = [], [], [], 0
     for i, s in enumerate(plan["scenes"]):
         s = dict(s)
-        s["type"] = s.get("type") or s.get("kind") or ("fact" if short else "statement")
+        if not s.get("type"):  # infer from the fields when the writer forgot it
+            s["type"] = s.get("kind") or ("number" if "num" in s or "value" in s and not short else "rank" if "rank" in s
+                                          else "end" if short and i == len(plan["scenes"]) - 1 else "fact" if short else "statement")
+            if short and "num" in s:
+                s["type"] = "number"
+        for k in ("num", "value", "rank"):
+            if k in s and isinstance(s[k], str) and s["type"] in ("number",) and k != "value":
+                try:
+                    s[k] = float(s[k].replace(",", "").replace("$", "").replace("%", ""))
+                except ValueError:
+                    pass
         q = s.pop("image", None)
         if q:
             dst = os.path.join(pub, f"img{i:03d}.jpg")
