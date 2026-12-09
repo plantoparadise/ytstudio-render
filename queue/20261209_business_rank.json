@@ -1,0 +1,89 @@
+{
+ "title": "Top 5 Largest Corporate Mergers in History",
+ "description": "Counting down the biggest corporate takeovers and mergers in history by transaction value.",
+ "hashtags": [
+  "#shorts",
+  "#business",
+  "#finance"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "!250 billion dollars, *but buyouts get wilder",
+   "icon": "crown",
+   "say": "Mega deals peaked at two hundred fifty billion dollars, but the biggest buyouts will shock you."
+  },
+  {
+   "type": "rank",
+   "rank": 5,
+   "title": "Citicorp & Travelers Group",
+   "value": "$70B",
+   "icon": "landmark",
+   "say": "At number five, Citicorp merged with Travelers Group in 1998 for seventy billion dollars."
+  },
+  {
+   "type": "rank",
+   "rank": 4,
+   "title": "Exxon & Mobil",
+   "value": "$77.2B",
+   "icon": "flame",
+   "say": "At number four, Exxon merged with Mobil in 1998 for seventy-seven point two billion dollars."
+  },
+  {
+   "type": "fact",
+   "text": "*AT&T appeared six times* totaling !334.4 billion",
+   "icon": "building-2",
+   "say": "AT and T dominated these lists six times, tallying three hundred thirty-four point four billion dollars."
+  },
+  {
+   "type": "rank",
+   "rank": 3,
+   "title": "Pfizer & Warner-Lambert",
+   "value": "$90B",
+   "icon": "globe",
+   "say": "At number three, Pfizer acquired Warner-Lambert in 1999 for ninety billion dollars."
+  },
+  {
+   "type": "rank",
+   "rank": 2,
+   "title": "Vodafone & Mannesmann",
+   "value": "$183B",
+   "icon": "briefcase",
+   "say": "At number two, Vodafone Airtouch acquired Mannesmann in 1999 for one hundred eighty-three billion dollars."
+  },
+  {
+   "type": "number",
+   "num": 250,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "SpaceX acquires xAI (2026)",
+   "icon": "rocket",
+   "say": "The all-time biggest acquisition is SpaceX taking over xAI in 2026 for two hundred fifty billion dollars."
+  },
+  {
+   "type": "end",
+   "text": "*Every record eventually falls*",
+   "icon": "trending-up",
+   "say": "Records never last long in finance, especially when..."
+  }
+ ],
+ "factcheck": [
+  "Replaced RFS Holdings & ABN Amro (2007) at rank 5 with Citicorp & Travelers Group ($70B, 1998) as 2000s table entries were not in the source text.",
+  "Replaced Gaz de France & Suez (2007) at rank 4 with Exxon & Mobil ($77.2B, 1998) as 2000s table entries were not in the source text.",
+  "Removed 'over' from AT&T scene voiceover to match the exact source statement ($334.4 billion).",
+  "Replaced AOL & Time Warner (2000) at rank 3 with Pfizer & Warner-Lambert ($90B, 1999) to rely strictly on supported table entries.",
+  "Updated Vodafone voiceover to use full purchaser name 'Vodafone Airtouch' per source table."
+ ],
+ "sources": [
+  "Wikipedia: List of largest mergers and acquisitions"
+ ],
+ "topic": "largest corporate mergers and acquisitions in history by deal value",
+ "kind": "short",
+ "short_kind": "rank",
+ "channel": "business",
+ "cfg": {
+  "voice": "bm_george",
+  "speed": 0.98
+ },
+ "publishAt": "2026-12-09T14:00:00Z"
+}
