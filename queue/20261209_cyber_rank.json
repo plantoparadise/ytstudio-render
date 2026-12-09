@@ -1,0 +1,95 @@
+{
+ "title": "Top 5 Largest Data Breaches in History",
+ "description": "Counting down the biggest data breaches ever recorded by number of leaked records.",
+ "hashtags": [
+  "#shorts",
+  "#databreach",
+  "#cybersecurity"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "*26 *billion records exposed in one breach!",
+   "icon": "shield-alert",
+   "image": "cyber security server",
+   "say": "Twenty-six billion records were leaked in a single breach, but other massive data breaches preceded it."
+  },
+  {
+   "type": "rank",
+   "rank": 4,
+   "title": "First American",
+   "value": "885 Million",
+   "icon": "database",
+   "negative": true,
+   "say": "At number four, First American Corporation exposed eight hundred eighty-five million records in twenty nineteen."
+  },
+  {
+   "type": "number",
+   "num": "1,000,000,000",
+   "prefix": "",
+   "suffix": "",
+   "label": "Shanghai Police Database (2022)",
+   "negative": true,
+   "say": "At number three, the Shanghai Police database leak exposed one billion records due to an unsecured database."
+  },
+  {
+   "type": "rank",
+   "rank": 2,
+   "title": "2019 Identity Leak",
+   "value": "2.7 Billion",
+   "icon": "globe",
+   "negative": true,
+   "image": "server room database",
+   "say": "At number two, a collection of two point seven billion identity records was posted for sale in twenty nineteen."
+  },
+  {
+   "type": "rank",
+   "rank": 1,
+   "title": "National Public Data",
+   "value": "2.9 Billion+",
+   "icon": "users",
+   "negative": true,
+   "say": "At number one, National Public Data suffered a breach exposing over two point nine billion records in twenty twenty-four."
+  },
+  {
+   "type": "fact",
+   "text": "!Over *26 *billion records in one database!",
+   "icon": "skull",
+   "say": "The mother of all breaches uncovered in January twenty twenty-four topped them all, including records from Twitter, Canva, and Adobe."
+  },
+  {
+   "type": "number",
+   "num": "26,000,000,000",
+   "prefix": ">",
+   "suffix": "",
+   "label": "Mother of All Breaches (2024)",
+   "negative": true,
+   "image": "hacker computer screen",
+   "say": "That single database contained over twenty-six billion records, and no organization immediately claimed responsibility."
+  },
+  {
+   "type": "end",
+   "text": "*No *one claimed responsibility.",
+   "icon": "alarm-clock",
+   "say": "No organization immediately claimed responsibility for the breach."
+  }
+ ],
+ "factcheck": [
+  "Replaced unsupported 'Verifications.io' breach with First American Corporation breach (885,000,000 records, 2019).",
+  "Replaced unsupported 'Yahoo 3 Billion' hack with Shanghai Police database breach (1,000,000,000 records, 2022).",
+  "Replaced unsupported 'WhatsApp 3.58 Billion' claim with 2019 identity collection leak (2.7 billion records) and National Public Data breach (2.9 billion+ records).",
+  "Adjusted narration text to reflect facts explicitly documented in the provided source text."
+ ],
+ "sources": [
+  "Wikipedia: List of data breaches"
+ ],
+ "topic": "largest data breaches in history by records leaked",
+ "kind": "short",
+ "short_kind": "rank",
+ "channel": "cyber",
+ "cfg": {
+  "voice": "am_onyx",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-09T16:00:00Z"
+}
