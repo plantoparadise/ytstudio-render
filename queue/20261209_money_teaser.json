@@ -1,0 +1,79 @@
+{
+ "title": "How Cash Payers Subsidize Credit Card Rewards",
+ "description": "Credit card cash back isn't free money. Discover how cash buyers secretly subsidize card rewards.",
+ "hashtags": [
+  "#shorts",
+  "#personalfinance",
+  "#economics"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Cash payers lose *!$1,282 a year* to rewards!",
+   "icon": "banknote",
+   "say": "Every year, the average cash payer transfers twelve hundred eighty two dollars to credit card users through hidden price markups."
+  },
+  {
+   "type": "fact",
+   "text": "Merchants pay *hidden swipe fees* on credit cards.",
+   "icon": "credit-card",
+   "image": "credit card reader",
+   "say": "Every time a customer swipes a payment card, merchants pay commission rates between point five and four percent."
+  },
+  {
+   "type": "fact",
+   "text": "Stores *raise prices* on all customers.",
+   "icon": "shopping-cart",
+   "say": "To offset processing fees, retailers raise baseline shelf prices for everyone, including cash buyers."
+  },
+  {
+   "type": "number",
+   "num": 1282,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Annual cash-to-card transfer",
+   "negative": true,
+   "icon": "trending-down",
+   "say": "That creates an annual monetary transfer of twelve hundred eighty two dollars from the average cash payer to credit card holders."
+  },
+  {
+   "type": "rank",
+   "rank": "1970",
+   "title": "Mass Card Drops",
+   "value": "100M Cards",
+   "icon": "shield-alert",
+   "image": "vintage mail truck",
+   "negative": true,
+   "say": "Before U.S. federal law outlawed unsolicited credit card drops in nineteen seventy, banks mailed roughly one hundred million live cards to the public."
+  },
+  {
+   "type": "end",
+   "text": "The hidden system forces *higher prices*.",
+   "icon": "lock",
+   "say": "This opaque system forces cash and low-income buyers to routinely subsidize the rewards enjoyed by premium credit card holders."
+  }
+ ],
+ "factcheck": [
+  "Adjusted Scene 1 text and narration to accurately represent the $1,282 figure as an annual transfer from average cash payers to credit card users.",
+  "Updated Scene 2 narration to specify merchant fees of 0.5% to 4.0% directly from Section 3 of the source text.",
+  "Refined Scene 3 to accurately mirror the source text regarding baseline shelf price increases across all buyers.",
+  "Corrected Scene 5 narration to explicitly cite the 100 million live card drops prior to the 1970 federal law ban.",
+  "Completed Scene 6 narration using exact phrasing from the source document premise on cross-subsidization."
+ ],
+ "teaser": true,
+ "sources": [
+  "Wikipedia: Loyalty program",
+  "Wikipedia: Interchange fee",
+  "Wikipedia: Credit card",
+  "Wikipedia: Cross subsidization"
+ ],
+ "topic": "How Credit Card Rewards Cost Cash Payers $1,282 a Year",
+ "kind": "short",
+ "short_kind": "teaser",
+ "channel": "money",
+ "cfg": {
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-09T23:00:00Z"
+}
