@@ -1,0 +1,1001 @@
+{
+ "packages": [
+  {
+   "title": "Who Really Pays For Your Credit Card Rewards?",
+   "thumbnail": {
+    "text": "The *Hidden Tax",
+    "big": "$1,282",
+    "tag": "WHO PAYS?",
+    "icon": "credit-card",
+    "image": "credit card payment terminal"
+   }
+  },
+  {
+   "title": "How Credit Card Rewards Cost Cash Payers $1,282 a Year",
+   "thumbnail": {
+    "text": "The Cash *Trap",
+    "big": "$1,282",
+    "tag": "WEALTH TRANSFER",
+    "icon": "banknote",
+    "image": "cash register money"
+   }
+  },
+  {
+   "title": "The 2% Swipe Fee Scam That Inflates Every Price You Pay",
+   "thumbnail": {
+    "text": "The 2% *Cut",
+    "big": "$48B",
+    "tag": "INTERCHANGE",
+    "icon": "receipt",
+    "image": "supermarket checkout"
+   }
+  },
+  {
+   "title": "Why Free Credit Card Cash Back Is Not Free (The Math)",
+   "thumbnail": {
+    "text": "Nothing Is *Free",
+    "big": "2%",
+    "tag": "THE MATH",
+    "icon": "scale",
+    "image": "credit cards"
+   }
+  },
+  {
+   "title": "How Banks Extracted $30B in Swipe Fees (The Rewards Math)",
+   "thumbnail": {
+    "text": "Reverse *Robin Hood",
+    "big": "$30B+",
+    "tag": "BANK SECRET",
+    "icon": "landmark",
+    "image": "bank vault door"
+   }
+  }
+ ],
+ "pick": 1,
+ "backup": 0,
+ "description": "Who really pays for your credit card cash back, airline miles, and travel points? While cardholders enjoy 1% to 5% returns on purchases, that money is extracted through interchange swipe fees that secretly inflate retail prices for everyone.\n\nThis video breaks down the financial mechanics of card processing fees, the legal rulings that enabled them, and how cash buyers unknowingly transfer over $1,200 annually to premium cardholders. This is not financial advice.",
+ "tags": [
+  "credit card rewards",
+  "interchange fees",
+  "swipe fees",
+  "how credit cards work",
+  "personal finance",
+  "cash back explained",
+  "banking system",
+  "credit card processing",
+  "financial documentary",
+  "visa mastercard interchange",
+  "economics explained",
+  "money explained"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Every time you earn *cash *back, someone else !pays.",
+   "sub": "The hidden financial transfer behind credit card rewards",
+   "image": "credit card payment terminal",
+   "say": "Every time you tap a premium card for two percent cash back, that money does not come from your bank's generosity."
+  },
+  {
+   "type": "number",
+   "value": 1282,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Annual wealth transfer from average cash payer to card payer",
+   "kicker": "FEDERAL RESERVE DATA",
+   "negative": false,
+   "icon": "dollar-sign",
+   "source": "Federal Reserve Public Policy Study",
+   "say": "According to central bank researchers, credit card reward programs engineer an annual transfer of one thousand two hundred and eighty-two dollars from the average cash payer to the average credit card user."
+  },
+  {
+   "type": "phone",
+   "title": "CARD REWARDS",
+   "kicker": "NOTIFICATION",
+   "date": "Today",
+   "items": [
+    {
+     "title": "Cash Back Deposited",
+     "body": "+$45.20 added to your statement balance.",
+     "icon": "dollar-sign",
+     "alert": false
+    },
+    {
+     "title": "Retail Price Adjustment",
+     "body": "Shelf prices increased 2.0% across all items.",
+     "icon": "receipt",
+     "alert": true
+    }
+   ],
+   "say": "You see a reward deposit in your mobile app. But you never see the invisible tollbooth behind every checkout counter in America."
+  },
+  {
+   "type": "statement",
+   "text": "Rewards are funded by an *opaque *machine that inflates everyday shelf prices.",
+   "icon": "trending-up",
+   "say": "By the end of this video, you will understand exactly who pays for your airline miles, the legal loopholes that built this multi-billion dollar machine, and why cash buyers are footing your bill."
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "title": "The Invisible Tollbooth"
+  },
+  {
+   "type": "bars",
+   "title": "US Cards in Circulation",
+   "kicker": "MARKET SCALE (2020)",
+   "prefix": "",
+   "suffix": "M",
+   "items": [
+    {
+     "label": "US Adults With Cards",
+     "value": 187,
+     "highlight": true
+    },
+    {
+     "label": "Cards in Circulation",
+     "value": 1090,
+     "highlight": false
+    }
+   ],
+   "source": "Industry Data 2020",
+   "say": "In the United States alone, over one billion credit cards circulate across the economy. As of 2020, seventy-two point five percent of American adults carry at least one card in their wallet."
+  },
+  {
+   "type": "statement",
+   "text": "Card issuers collect over *$30 *billion in annual swipe fees.",
+   "icon": "landmark",
+   "source": "Payment Industry Reports",
+   "say": "To understand where reward money originates, you have to follow what happens in the split second between tapping your card and walking out the store."
+  },
+  {
+   "type": "flow",
+   "title": "The Anatomy of a $100 Purchase",
+   "kicker": "MERCHANT PROCESSING BREAKDOWN",
+   "nodes": [
+    {
+     "icon": "shopping-cart",
+     "label": "Shopper Pays",
+     "sub": "$100.00"
+    },
+    {
+     "icon": "tag",
+     "label": "Swipe Fees",
+     "sub": "$2.00 retained"
+    },
+    {
+     "icon": "store",
+     "label": "Retailer Receives",
+     "sub": "$98.00 net"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Payment processed",
+     "negative": false
+    },
+    {
+     "label": "Merchant fee deducted",
+     "negative": true
+    }
+   ],
+   "focus": 1,
+   "say": "Take a standard one hundred dollar purchase at a local retailer. The shopper pays one hundred dollars, but the merchant receives only ninety-eight dollars."
+  },
+  {
+   "type": "bars",
+   "title": "Where Does the $2.00 Fee Go?",
+   "kicker": "FEE ALLOCATION ON A $100 TRANSACTION",
+   "prefix": "$",
+   "suffix": "",
+   "items": [
+    {
+     "label": "Card Issuing Bank",
+     "value": 1.75,
+     "highlight": true
+    },
+    {
+     "label": "Network (Visa/Mastercard)",
+     "value": 0.18,
+     "highlight": false
+    },
+    {
+     "label": "Payment Processor",
+     "value": 0.07,
+     "highlight": false
+    }
+   ],
+   "source": "Payment Processing Cost Structure",
+   "say": "Two dollars vanishes into payment processing. Roughly seven cents goes to the merchant processor, eighteen cents to card networks like Visa or MasterCard, and one dollar and seventy-five cents goes directly to the cardholder's issuing bank."
+  },
+  {
+   "type": "number",
+   "value": 179,
+   "prefix": "",
+   "suffix": " bps",
+   "label": "Average US interchange rate (1.79%)",
+   "kicker": "SWIPE FEE BENCHMARK",
+   "negative": false,
+   "icon": "percent",
+   "source": "Industry Average",
+   "say": "That one dollar and seventy-five cents is the interchange fee. The average United States interchange rate sits at one point seven nine percent, or one hundred and seventy-nine basis points."
+  },
+  {
+   "type": "bars",
+   "title": "Merchant Discount Rate Range",
+   "kicker": "TRANSACTION COMMISSION COSTS",
+   "prefix": "",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Minimum Rate",
+     "value": 0.5,
+     "highlight": false
+    },
+    {
+     "label": "Average US Fee",
+     "value": 2.0,
+     "highlight": true
+    },
+    {
+     "label": "Premium Tier Maximum",
+     "value": 4.0,
+     "highlight": false
+    }
+   ],
+   "source": "Payment Card Studies",
+   "say": "Depending on the card and retailer category, merchant discount rates typically range between zero point five percent and four point zero percent per transaction."
+  },
+  {
+   "type": "statement",
+   "text": "Interchange represents *70% *to *90% of all processing fees paid by merchants.",
+   "icon": "receipt",
+   "say": "Between seventy and ninety percent of all credit card processing fees paid by small businesses are strictly composed of interchange fees."
+  },
+  {
+   "type": "number",
+   "value": 25,
+   "prefix": "",
+   "suffix": "%",
+   "label": "Share of total issuer revenue from interchange fees",
+   "kicker": "BANK REVENUE MIX",
+   "negative": false,
+   "icon": "chart-pie",
+   "source": "Bank Financial Disclosures",
+   "say": "For a typical credit card issuing bank, interchange fees generate approximately twenty-five percent of their total credit card revenue."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "INTEREST PAYERS",
+    "title": "Revolvers",
+    "points": [
+     "Carry balances month to month",
+     "Pay over 22% average interest",
+     "Generate interest and penalty revenue"
+    ]
+   },
+   "right": {
+    "kicker": "REWARD HARVESTERS",
+    "title": "Transactors",
+    "points": [
+     "Pay statement in full every month",
+     "Pay zero interest charges",
+     "Profits generated solely via interchange"
+    ]
+   },
+   "say": "Banks divide cardholders into two groups: revolvers, who carry debt, and transactors, who pay their balances in full every month. If you pay in full, the bank earns zero dollars in interest from you."
+  },
+  {
+   "type": "statement",
+   "text": "Interchange allows banks to monetize customers who *never pay interest.",
+   "icon": "coins",
+   "say": "Without swipe fees, transactors would be unprofitable account holders. Interchange converts every transaction you make into a private tax on the merchant."
+  },
+  {
+   "type": "photo",
+   "image": "vintage credit card",
+   "caption": "Early retail charge systems emerged across America in the early 20th century.",
+   "mode": "full",
+   "say": "To understand how this private tax became legally entrenched, we have to trace the origins of modern revolving credit."
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "title": "The Fresno Drop and the Usury Loophole"
+  },
+  {
+   "type": "timeline",
+   "title": "The Evolution of Plastic",
+   "events": [
+    {
+     "year": "1914",
+     "text": "Western Union issues first charge card"
+    },
+    {
+     "year": "1928",
+     "text": "Farrington develops the Charga-Plate"
+    },
+    {
+     "year": "1950",
+     "text": "Diners Club founded by McNamara & Schneider"
+    },
+    {
+     "year": "1958",
+     "text": "Bank of America launches BankAmericard"
+    }
+   ],
+   "say": "Charge tokens date back to Western Union in nineteen fourteen and the Charga-Plate in nineteen twenty-eight. In nineteen fifty, Frank McNamara and Ralph Schneider launched Diners Club as the first general-purpose charge card."
+  },
+  {
+   "type": "map",
+   "title": "The 1958 Fresno Drop",
+   "kicker": "BIRTH OF MODERN CREDIT",
+   "pins": [
+    {
+     "lat": 36.7468,
+     "lon": -119.7726,
+     "label": "Fresno, California"
+    }
+   ],
+   "arcs": [],
+   "highlight": [
+    "United States of America"
+   ],
+   "focus": [
+    -119.77,
+    36.75
+   ],
+   "zoom": 3,
+   "say": "The real turning point happened in nineteen fifty-eight in Fresno, California. Bank of America mailed sixty thousand unsolicited BankAmericards directly to Fresno residents."
+  },
+  {
+   "type": "statement",
+   "text": "Over *100 *million unsolicited live cards were mailed to the American public.",
+   "icon": "mail",
+   "say": "That drop proved the revolving credit model worked. Soon, banks across the country began mass-mailing live, activated credit cards to unsuspecting households."
+  },
+  {
+   "type": "quote",
+   "text": "Cards were mailed off to unemployable people, drunks, narcotics addicts and to compulsive debtors",
+   "author": "Life magazine"
+  },
+  {
+   "type": "quote",
+   "text": "giving sugar to diabetics.",
+   "author": "Betty Furness, Special Assistant to President Lyndon B. Johnson"
+  },
+  {
+   "type": "headline",
+   "outlet": "FEDERAL REGULATION",
+   "date": "1970",
+   "text": "Unsolicited Credit Card Mass Mailings Officially Banned Under Federal Law",
+   "sub": "Congress intervenes after widespread financial defaults and fraud"
+  },
+  {
+   "type": "timeline",
+   "title": "Corporate Consolidation",
+   "events": [
+    {
+     "year": "1966",
+     "text": "Master Charge formed by banking coalition"
+    },
+    {
+     "year": "1969",
+     "text": "Citibank merges Everything Card into Master Charge"
+    },
+    {
+     "year": "1973",
+     "text": "Dee Hock computerizes Visa transaction network"
+    },
+    {
+     "year": "1976",
+     "text": "BankAmericard licensees unify as Visa"
+    }
+   ],
+   "say": "Congress outlawed unsolicited mass-mail drops in nineteen seventy. Meanwhile, the payment rails modernized. Under Chief Executive Officer Dee Hock, Visa computerized transactions in nineteen seventy-three, laying the digital infrastructure."
+  },
+  {
+   "type": "map",
+   "title": "The Regulatory Haven",
+   "kicker": "THE MARQUETTE SHIFT (1978)",
+   "pins": [
+    {
+     "lat": 44.2998,
+     "lon": -99.4388,
+     "label": "South Dakota"
+    },
+    {
+     "lat": 39.3185,
+     "lon": -75.5071,
+     "label": "Delaware"
+    }
+   ],
+   "arcs": [],
+   "highlight": [
+    "United States of America"
+   ],
+   "focus": [
+    -88.0,
+    42.0
+   ],
+   "zoom": 3,
+   "say": "Then came the legal catalyst. In nineteen seventy-eight, the Supreme Court decided Marquette National Bank v. First of Omaha Service Corp."
+  },
+  {
+   "type": "statement",
+   "text": "Nationally chartered banks are governed only by the *usury *laws of their home state.",
+   "icon": "gavel",
+   "say": "The court ruled that national banks were governed solely by the interest rate caps of the state where they were chartered. Card issuers immediately relocated their headquarters to South Dakota and Delaware."
+  },
+  {
+   "type": "headline",
+   "outlet": "SUPREME COURT DECISION",
+   "date": "1996",
+   "text": "Smiley v. Citibank Extends State Usury Preemption From Interest to Bank Fees",
+   "sub": "Lenders granted authority to set national fee structures without state caps"
+  },
+  {
+   "type": "statement",
+   "text": "Interchange was engineered to *bypass usury and Truth-in-Lending statutory limits.",
+   "icon": "shield-alert",
+   "source": "Prof. Adam Levitin, Georgetown Law",
+   "say": "Legal scholar Adam Levitin from Georgetown University Law Center documented that interchange fees were engineered specifically to circumvent state usury limits and Truth-in-Lending rules."
+  },
+  {
+   "type": "cash",
+   "value": "$30.7B",
+   "label": "Interchange collected by Visa & MasterCard in 2005",
+   "kicker": "85% INCREASE OVER 2001",
+   "mode": "grow"
+  },
+  {
+   "type": "bars",
+   "title": "MasterCard Assessment Rates",
+   "kicker": "FIXED VOLUME FEES",
+   "prefix": "",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Standard Volume",
+     "value": 0.11,
+     "highlight": false
+    },
+    {
+     "label": "Transactions Over $1,000",
+     "value": 0.13,
+     "highlight": true
+    }
+   ],
+   "source": "Payment Network Fee Schedule",
+   "say": "By two thousand five, Visa and MasterCard were hauling in thirty point seven billion dollars annually in interchange fees, an eighty-five percent increase over two thousand one."
+  },
+  {
+   "type": "statement",
+   "text": "Card networks competed for banks by offering *higher *interchange *revenues.",
+   "icon": "trending-up",
+   "say": "Card networks did not compete to lower prices for consumers. They competed to convince banks to issue their cards by offering them higher interchange revenue."
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "title": "The Merchant Trap"
+  },
+  {
+   "type": "quote",
+   "text": "The structure \"allows us to have a more sophisticated way to break up our credit card portfolio,\"",
+   "author": "Joshua Peirez, MasterCard spokesman (March 2007)"
+  },
+  {
+   "type": "quote",
+   "text": "They are pricing each tier at the absolute most they can so they can maximize their income.",
+   "author": "Mallory Duncan, General Counsel, National Retail Federation (March 2007)"
+  },
+  {
+   "type": "statement",
+   "text": "If you enjoy deep dives into financial plumbing, hit *subscribe for real numbers.",
+   "icon": "heart-crack",
+   "say": "If you want to understand how the global money system works without the promotional fluff, subscribe to the channel."
+  },
+  {
+   "type": "headline",
+   "outlet": "CONGRESSIONAL RECORD",
+   "date": "July 19, 2007",
+   "text": "House Judiciary Committee Holds First Antitrust Hearing on Card Interchange Fees",
+   "sub": "Panel scrutinizes escalating costs imposed on retail merchants"
+  },
+  {
+   "type": "quote",
+   "text": "While I come into the hearing with an open mind, I do believe the burden of the proof lies with the credit card companies to reassure Congress that increasing interchange fees are not harming merchants and ultimately consumers.",
+   "author": "Representative John Conyers, Chairman of the House Judiciary Committee task force (July 19, 2007)"
+  },
+  {
+   "type": "list",
+   "title": "Traditional Card Network Rules",
+   "items": [
+    "Merchants cannot surcharge credit purchases",
+    "Must accept all cards of that brand",
+    "Cannot steer shoppers to cheaper payment methods"
+   ],
+   "icons": [
+    "ban",
+    "check",
+    "circle-alert"
+   ],
+   "say": "For decades, network contracts prohibited merchants from adding surcharges to credit card purchases or offering cash discounts. If a retailer accepted Visa, they had to accept all cards at the exact same shelf price."
+  },
+  {
+   "type": "statement",
+   "text": "Retailers could not add fees at checkout, so they *raised *shelf *prices *globally.",
+   "icon": "store",
+   "say": "Because merchants could not bill the swipe fee only to card users, they were forced to build swipe costs into the baseline retail prices of milk, bread, and gasoline."
+  },
+  {
+   "type": "number",
+   "value": 48000000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Total US credit card interchange fees collected in 2008",
+   "kicker": "RECORD EXTRACTION",
+   "negative": false,
+   "icon": "landmark",
+   "source": "Payment Industry Annual Data",
+   "say": "In two thousand eight, total interchange fees collected by credit card companies in the United States reached forty-eight billion dollars."
+  },
+  {
+   "type": "number",
+   "value": 427,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Average interchange fee cost borne per US family in 2008",
+   "kicker": "HOUSEHOLD IMPACT",
+   "negative": true,
+   "icon": "users",
+   "source": "Retail Industry Data",
+   "say": "That forty-eight billion dollar total represented an average cost of four hundred and twenty-seven dollars for every single American family that year."
+  },
+  {
+   "type": "timeline",
+   "title": "The Merchant Backlash",
+   "events": [
+    {
+     "year": "October 2010",
+     "text": "Dodd-Frank Durbin Amendment limits debit fees"
+    },
+    {
+     "year": "October 2010",
+     "text": "DOJ antitrust settlement permits cash discounts"
+    },
+    {
+     "year": "December 2013",
+     "text": "Federal court approves $5.7B merchant settlement"
+    },
+    {
+     "year": "December 2013",
+     "text": "Judge Gleeson approves $7.25B antitrust settlement"
+    }
+   ],
+   "say": "Retailers eventually fought back in federal court. In December twenty thirteen, a United States federal judge approved a five point seven billion dollar settlement involving Visa, MasterCard, and retailers."
+  },
+  {
+   "type": "statement",
+   "text": "Judge John Gleeson approved a *$7.25 *billion antitrust settlement in 2013.",
+   "icon": "gavel",
+   "source": "Payment Card Interchange Fee Antitrust Litigation",
+   "say": "District Court Judge John Gleeson approved an historic class-action settlement valued at seven point two five billion dollars in the landmark payment card interchange fee antitrust litigation."
+  },
+  {
+   "type": "photo",
+   "image": "supermarket checkout",
+   "caption": "Litigation forced payment networks to permit cash discounts at retail checkouts.",
+   "mode": "exhibit",
+   "say": "The settlement forced networks to drop restrictions preventing retailers from steering customers toward cheaper payment methods. But the underlying engine of credit card rewards remained intact."
+  },
+  {
+   "type": "chapter",
+   "n": 4,
+   "title": "The Reverse Robin Hood Effect"
+  },
+  {
+   "type": "quote",
+   "text": "bribes.",
+   "author": "The Forte Consultancy Group"
+  },
+  {
+   "type": "statement",
+   "text": "To fund rewards, banks charge merchants higher rates on *premium *tier *cards.",
+   "icon": "credit-card",
+   "say": "When a card promises three percent cash back on dining or double points on travel, the issuing bank charges the restaurant a higher interchange rate to pay for it."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "CASH PAYER (LOW-INCOME)",
+    "title": "The Subsidizer",
+    "points": [
+     "Pays inflated shelf prices",
+     "Earns zero cash back or miles",
+     "Net annual loss: -$1,282"
+    ]
+   },
+   "right": {
+    "kicker": "PREMIUM CARDHOLDER",
+    "title": "The Beneficiary",
+    "points": [
+     "Pays identical shelf prices",
+     "Recoups 1% to 5% in rewards",
+     "Net annual gain: +$1,282"
+    ]
+   },
+   "say": "Because retail prices remain identical at the shelf, cash customers pay for the processing costs of cards they do not own, while recouping zero percent."
+  },
+  {
+   "type": "number",
+   "value": 1282,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Annual net transfer from cash payers to cardholders",
+   "kicker": "SYSTEMIC CROSS-SUBSIDY",
+   "negative": true,
+   "icon": "trending-down",
+   "source": "Federal Reserve Public Policy Study",
+   "say": "The Federal Reserve's public policy study confirmed this dynamic: reward structures produce an average annual wealth transfer of one thousand two hundred and eighty-two dollars from cash payers to card payers."
+  },
+  {
+   "type": "statement",
+   "text": "Finnish economist Osmo Soininvaara documented significant *economic *welfare *losses from cross-subsidies.",
+   "icon": "scale",
+   "source": "Osmo Soininvaara Economic Studies",
+   "say": "Finnish parliamentarian and political economics writer Osmo Soininvaara highlighted that these cross-subsidies distort retail markets and generate broad economic welfare losses."
+  },
+  {
+   "type": "bars",
+   "title": "Small Business Card Adoption",
+   "kicker": "COMMERCIAL PENETRATION EXPANSION",
+   "prefix": "",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Small Businesses (1998)",
+     "value": 37,
+     "highlight": false
+    },
+    {
+     "label": "Small Businesses (2009)",
+     "value": 64,
+     "highlight": true
+    }
+   ],
+   "source": "Federal Reserve Survey of Small Business Finances",
+   "say": "Small businesses also felt the pinch. Between nineteen ninety-eight and two thousand nine, the share of small businesses using credit cards surged from thirty-seven percent to sixty-four percent."
+  },
+  {
+   "type": "bars",
+   "title": "Prepaid vs Standard Debit",
+   "kicker": "US DEBIT CARD BREAKDOWN (2018)",
+   "prefix": "",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Prepaid Debit Share",
+     "value": 71.7,
+     "highlight": true
+    },
+    {
+     "label": "Standard Bank Debit",
+     "value": 28.3,
+     "highlight": false
+    }
+   ],
+   "source": "Payment Industry Statistics 2018",
+   "say": "Lower-income consumers relying on prepaid cards suffered the heaviest toll. In twenty eighteen, prepaid cards made up seventy-one point seven percent of all debit cards in circulation."
+  },
+  {
+   "type": "quote",
+   "text": "an expensive way to spend your own money",
+   "author": "Financial Consumer Agency of Canada"
+  },
+  {
+   "type": "chapter",
+   "n": 5,
+   "title": "The Interest Engine"
+  },
+  {
+   "type": "statement",
+   "text": "Interchange is only one half of the machine. The other half is *debt.",
+   "icon": "flame",
+   "say": "Swipe fees fund the initial cash back. But the real corporate jackpot comes when transactors trip and fall into debt."
+  },
+  {
+   "type": "number",
+   "value": 22,
+   "prefix": "Over ",
+   "suffix": "%",
+   "label": "Average interest rate on US credit card balances carrying interest",
+   "kicker": "2026 BENCHMARK",
+   "negative": true,
+   "icon": "trending-up",
+   "source": "Federal Reserve Interest Rate Reports 2026",
+   "say": "By twenty twenty-six, the average interest rate on credit card balances accruing interest climbed to over twenty-two percent."
+  },
+  {
+   "type": "number",
+   "value": 40,
+   "prefix": "",
+   "suffix": "%",
+   "label": "Consumers choosing suboptimal card agreements",
+   "kicker": "BEHAVIORAL FRICTION",
+   "negative": true,
+   "icon": "user-x",
+   "source": "Consumer Financial Research",
+   "say": "Studies show that forty percent of consumers choose suboptimal credit card agreements, costing them hundreds of dollars in avoidable interest."
+  },
+  {
+   "type": "bars",
+   "title": "Penalty APR vs Standard APR",
+   "kicker": "UNIVERSAL DEFAULT CLAUSES",
+   "prefix": "",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Average 2026 APR",
+     "value": 22,
+     "highlight": false
+    },
+    {
+     "label": "Penalty Rate Floor",
+     "value": 20,
+     "highlight": false
+    },
+    {
+     "label": "Penalty Rate Ceiling",
+     "value": 40,
+     "highlight": true
+    }
+   ],
+   "source": "Industry Disclosures",
+   "say": "When cardholders miss payments, penalty interest rates between twenty and forty percent can trigger under universal default terms."
+  },
+  {
+   "type": "headline",
+   "outlet": "BANKING DISCLOSURE",
+   "date": "February 2011",
+   "text": "First Premier Bank Discontinues Its 79.9% APR Subprime Credit Card",
+   "sub": "Lender halts extreme rate product following persistent default rates"
+  },
+  {
+   "type": "statement",
+   "text": "Consumers spend more and feel less *pain *of *payment when tapping plastic.",
+   "icon": "shopping-cart",
+   "say": "Psychological studies confirm that consumers experience significantly less pain of payment when using cards instead of paper currency. That psychological detachment correlates with increased spending and higher purchases of unhealthy foods."
+  },
+  {
+   "type": "statement",
+   "text": "The 2% reward you harvest is a lure to encourage *higher *spending *volume.",
+   "icon": "lightbulb",
+   "say": "The two percent reward you harvest is an intentional incentive engineered to keep you swiping, spending more, and risking expensive finance charges."
+  },
+  {
+   "type": "chapter",
+   "n": 6,
+   "title": "The Global Caps and the Extreme Exploits"
+  },
+  {
+   "type": "map",
+   "title": "International Rate Interventions",
+   "kicker": "AUSTRALIA & EUROPE",
+   "pins": [
+    {
+     "lat": -25.2744,
+     "lon": 133.7751,
+     "label": "Australia (2003 Cap)"
+    },
+    {
+     "lat": 50.8503,
+     "lon": 4.3517,
+     "label": "Brussels, European Union (2015)"
+    }
+   ],
+   "arcs": [],
+   "highlight": [
+    "Australia",
+    "United Kingdom"
+   ],
+   "focus": [
+    30.0,
+    20.0
+   ],
+   "zoom": 2,
+   "say": "Other countries recognized this cross-subsidization machine and moved aggressively to dismantle it."
+  },
+  {
+   "type": "bars",
+   "title": "Australia Interchange Mandate",
+   "kicker": "RESERVE BANK OF AUSTRALIA (2003)",
+   "prefix": "",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Pre-2003 Level",
+     "value": 0.95,
+     "highlight": true
+    },
+    {
+     "label": "Mandated Cap",
+     "value": 0.5,
+     "highlight": false
+    }
+   ],
+   "source": "Reserve Bank of Australia",
+   "say": "In two thousand three, the Reserve Bank of Australia forced banks to slash credit card interchange fees from roughly zero point nine five percent down to approximately zero point five percent."
+  },
+  {
+   "type": "headline",
+   "outlet": "ANTITRUST RULING",
+   "date": "January 4, 2007",
+   "text": "Polish Competition Watchdog Fines 20 Banks for Setting Interchange Rates",
+   "sub": "PLN 164 million penalty imposed for illegal multilateral price agreements"
+  },
+  {
+   "type": "quote",
+   "text": "The present level of interchange fees in many of the schemes we have examined does not seem justified.",
+   "author": "Neelie Kroes, European Competition Commissioner (January 2007)"
+  },
+  {
+   "type": "bars",
+   "title": "European Union Swipe Fee Caps",
+   "kicker": "REGULATION (EU) 2015/751",
+   "prefix": "",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Consumer Debit Cards",
+     "value": 0.2,
+     "highlight": false
+    },
+    {
+     "label": "Consumer Credit Cards",
+     "value": 0.3,
+     "highlight": true
+    }
+   ],
+   "source": "Regulation (EU) 2015/751",
+   "say": "In June twenty fifteen, the European Union implemented Regulation twenty fifteen seven fifty-one, capping interchange fees at zero point three percent for consumer credit cards and zero point two percent for debit cards."
+  },
+  {
+   "type": "statement",
+   "text": "When swipe fees are capped at *0.3%, lavish credit card rewards vanish.",
+   "icon": "shield",
+   "say": "When interchange fees are capped at zero point three percent, lucrative credit card cash-back programs become mathematically impossible for banks to maintain."
+  },
+  {
+   "type": "map",
+   "title": "The Tokyo Cash-Back Scheme",
+   "kicker": "CRIMINAL EXPLOITATION (OCTOBER 2010)",
+   "pins": [
+    {
+     "lat": 35.6762,
+     "lon": 139.6503,
+     "label": "Tokyo, Japan"
+    }
+   ],
+   "arcs": [],
+   "highlight": [
+    "Japan"
+   ],
+   "focus": [
+    139.65,
+    35.68
+   ],
+   "zoom": 3,
+   "say": "Cash-back systems can even be twisted into outright predatory lending. Consider what happened in Japan in late twenty ten."
+  },
+  {
+   "type": "flow",
+   "title": "The 300% Cash-Back Loan Ring",
+   "kicker": "THE HIDEKI FUKUBA SCHEME",
+   "nodes": [
+    {
+     "icon": "shopping-cart",
+     "label": "Toy Marble Sold",
+     "sub": "Charged ¥100,000"
+    },
+    {
+     "icon": "banknote",
+     "label": "Instant Cash-Back",
+     "sub": "¥80,000 wired"
+    },
+    {
+     "icon": "skull",
+     "label": "Pseudo-Loan APR",
+     "sub": "300% effective interest"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Buyer charged on card",
+     "negative": false
+    },
+    {
+     "label": "Card company collects later",
+     "negative": true
+    }
+   ],
+   "focus": 1,
+   "say": "An operator named Hideki Fukuba exploited a Japanese cash-back law. Storefronts sold single glass marbles or erasers for one hundred thousand yen on credit cards, accompanied by an instant eighty thousand yen cash-back wire to the buyer."
+  },
+  {
+   "type": "statement",
+   "text": "Hideki Fukuba was charged with *40 *million *yen in tax evasion.",
+   "icon": "file-warning",
+   "source": "Japanese Police Reports, October 2010",
+   "say": "The buyer received immediate cash, while the card network had to collect the full balance a month later. It functioned as an underground loan-sharking ring charging three hundred percent annual interest."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "FRAUD LOSSES (2006)",
+    "title": "Global Card Fraud",
+    "points": [
+     "7 cents per $100 transacted",
+     "Over £500 million in UK (2004)",
+     "$50 US consumer liability cap"
+    ]
+   },
+   "right": {
+    "kicker": "SECURITY DOCTRINE",
+    "title": "Manageable Levels",
+    "points": [
+     "Industry standard target",
+     "Goal: reduce, not eliminate",
+     "Treated as an operating expense"
+    ]
+   },
+   "say": "Security breaches and fraud are simply absorbed into this ecosystem. Industry guidelines do not aim to eliminate card fraud, but to reduce it to manageable levels, which stood at seven cents per one hundred dollars in two thousand six."
+  },
+  {
+   "type": "statement",
+   "text": "Your rewards are not funded by banks. They are a *private *tax on retail.",
+   "icon": "tag",
+   "say": "The entire architecture relies on keeping the consumer focused on the points they receive, rather than the hidden price increases they pay everywhere else."
+  },
+  {
+   "type": "outro",
+   "text": "Rewards are funded by an invisible swipe tax paid by every consumer.",
+   "next": "How Banks Really Make Money From High-Yield Savings Accounts"
+  }
+ ],
+ "title": "How Credit Card Rewards Cost Cash Payers $1,282 a Year",
+ "thumbnail": {
+  "text": "The Cash *Trap",
+  "big": "$1,282",
+  "tag": "WEALTH TRANSFER",
+  "icon": "banknote",
+  "image": "cash register money"
+ },
+ "thumbnail_b": {
+  "text": "The *Hidden Tax",
+  "big": "$1,282",
+  "tag": "WHO PAYS?",
+  "icon": "credit-card",
+  "image": "credit card payment terminal"
+ },
+ "factcheck": [
+  "Scene 17: Fixed typo 'McNamara Schneider' to 'McNamara & Schneider' to accurately reference Frank McNamara & Ralph Schneider.",
+  "Scene 32: Updated quote text to include full exact phrase 'The structure \"allows us to...\"' matching the fact sheet direct quotes."
+ ],
+ "topic": "Who Really Pays For Your Credit Card Rewards?",
+ "sources": [
+  "Wikipedia: Loyalty program",
+  "Wikipedia: Interchange fee",
+  "Wikipedia: Credit card",
+  "Wikipedia: Cross subsidization"
+ ],
+ "kind": "long",
+ "channel": "money",
+ "cfg": {
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-09T15:00:00Z"
+}
