@@ -1,0 +1,112 @@
+{
+ "title": "Top 5 Largest US Bank Failures in History",
+ "description": "Counting down the biggest U.S. bank collapses by total assets, from Continental Illinois to Washington Mutual.",
+ "hashtags": [
+  "#shorts",
+  "#banking",
+  "#finance"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "*$307 Billion in assets at failure",
+   "icon": "trending-down",
+   "say": "Over ninety major U S banks have failed, yet one had three hundred seven billion dollars in assets."
+  },
+  {
+   "type": "rank",
+   "rank": 5,
+   "title": "Continental Illinois",
+   "value": "$40.0B",
+   "icon": "landmark",
+   "image": "Continental Illinois bank building",
+   "negative": true,
+   "say": "Number five. Continental Illinois failed in nineteen eighty four with forty point zero billion dollars."
+  },
+  {
+   "type": "rank",
+   "rank": 4,
+   "title": "Signature Bank",
+   "value": "2023",
+   "icon": "building-2",
+   "negative": true,
+   "say": "Number four. Signature Bank collapsed in twenty twenty three."
+  },
+  {
+   "type": "number",
+   "num": 118,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Signature Bank Assets",
+   "negative": true,
+   "say": "It held one hundred eighteen billion dollars in assets."
+  },
+  {
+   "type": "rank",
+   "rank": 3,
+   "title": "Silicon Valley Bank",
+   "value": "$209B",
+   "icon": "shield-alert",
+   "negative": true,
+   "say": "Number three. Silicon Valley Bank failed with two hundred nine billion dollars."
+  },
+  {
+   "type": "rank",
+   "rank": 2,
+   "title": "First Republic Bank",
+   "value": "$229B",
+   "icon": "receipt",
+   "negative": true,
+   "say": "Number two. First Republic Bank fell with two hundred twenty nine billion dollars."
+  },
+  {
+   "type": "fact",
+   "text": "3 of top 4 failed in *2023",
+   "icon": "alarm-clock",
+   "say": "Three of the top four bank crashes occurred in twenty twenty three."
+  },
+  {
+   "type": "rank",
+   "rank": 1,
+   "title": "Washington Mutual",
+   "value": "2008",
+   "icon": "skull",
+   "image": "Washington Mutual bank branch",
+   "negative": true,
+   "say": "Number one. Washington Mutual failed in twenty zero eight."
+  },
+  {
+   "type": "number",
+   "num": 307,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Washington Mutual Assets",
+   "negative": true,
+   "say": "It held a record three hundred seven billion dollars in assets."
+  },
+  {
+   "type": "end",
+   "text": "Over 90 major banks failed",
+   "icon": "search",
+   "say": "Over ninety billion-dollar banks have failed in the U S since the nineteen seventies."
+  }
+ ],
+ "factcheck": [
+  "Clarified hook text and spoken line from 'lost' to assets held at failure, matching the FDIC source metric.",
+  "Updated Signature Bank number scene spoken line from 'wiped out' to 'held' to reflect asset size at failure directly from source.",
+  "Streamlined Washington Mutual rank narration to refer strictly to its failure year (2008) listed in the source table.",
+  "Replaced unsupported ending speculation with supported source fact about over 90 billion-dollar banks failing since the 1970s."
+ ],
+ "sources": [
+  "Wikipedia: List of largest bank failures in the United States"
+ ],
+ "topic": "largest bank failures in US history by total assets",
+ "kind": "short",
+ "short_kind": "rank",
+ "channel": "money",
+ "cfg": {
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-09T13:00:00Z"
+}
