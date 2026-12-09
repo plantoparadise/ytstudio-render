@@ -1,0 +1,89 @@
+{
+ "title": "How Juul Lost $38 Billion in 4 Years",
+ "description": "Juul was the fastest-growing startup in America before a historic 96% collapse. Here is how it began to crumble.",
+ "hashtags": [
+  "#shorts",
+  "#business",
+  "#casefiles"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Juul was worth *38 *billion, but lost *96.5% of its !value",
+   "icon": "trending-down",
+   "say": "Juul was valued at thirty-eight billion dollars, but lost over ninety-six percent of its value in under four years."
+  },
+  {
+   "type": "number",
+   "num": 38,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Peak Valuation",
+   "negative": false,
+   "icon": "dollar-sign",
+   "image": "Altria headquarters Richmond",
+   "say": "In late twenty eighteen, tobacco giant Altria bought a thirty-five percent stake, valuing Juul at thirty-eight billion dollars."
+  },
+  {
+   "type": "fact",
+   "text": "Controlled *72% of the !U.S. !market",
+   "icon": "chart-pie",
+   "say": "They controlled seventy-two percent of the U.S. vape market and handed out two billion dollars in cash bonuses to staff."
+  },
+  {
+   "type": "rank",
+   "rank": 1,
+   "title": "Valuation Plunge",
+   "value": "$450M",
+   "icon": "trending-down",
+   "negative": true,
+   "image": "Juul e-cigarette device",
+   "say": "Then came the reckoning. Within four years, Altria slashed Juul's valuation down to just four hundred fifty million dollars."
+  },
+  {
+   "type": "fact",
+   "text": "Ads placed on !Nick !Jr and !math !sites",
+   "icon": "search",
+   "say": "State investigations uncovered that Juul bought ad placements on Nickelodeon, Nick Junior, and youth gaming sites."
+  },
+  {
+   "type": "number",
+   "num": 3,
+   "prefix": "$",
+   "suffix": "B+",
+   "label": "Litigation Payouts",
+   "negative": true,
+   "icon": "gavel",
+   "say": "Over three billion dollars in settlements drained the company, alongside an F-D-A order pulling its products from the market."
+  },
+  {
+   "type": "end",
+   "text": "Full story on *Case *Files",
+   "icon": "file-text",
+   "say": "The real reason behind their historic downfall is in our full documentary, explaining how..."
+  }
+ ],
+ "factcheck": [
+  "Scene 0: Corrected text and narration from 'lost everything' to losing 96.5% of its value to match the documented decline from $38B to $450M.",
+  "Scene 1: Replaced the unsupported claim 'making Juul America's hottest startup' with supported details from the Altria acquisition (35% stake for $12.8B valuing Juul at $38B).",
+  "Scene 2: Specified 'U.S. market' on screen and in narration to accurately reflect the 72% market share metric.",
+  "Scene 4: Removed unsupported descriptors ('secretly', 'middle school') and aligned narration with the source's finding of ads placed on Nickelodeon, Nick Jr., and youth gaming portals.",
+  "Scene 5: Fixed the chronological inaccuracy claiming settlements were followed by the FDA ban (the FDA order occurred in June 2022, prior to the major late-2022 and 2023 settlements)."
+ ],
+ "teaser": true,
+ "sources": [
+  "Wikipedia: Juul",
+  "Wikipedia: Altria",
+  "Wikipedia: James Monsees",
+  "Wikipedia: Regulation of electronic cigarettes"
+ ],
+ "topic": "How Juul Lost $38 Billion in 4 Years",
+ "kind": "short",
+ "short_kind": "teaser",
+ "channel": "business",
+ "cfg": {
+  "voice": "bm_george",
+  "speed": 0.98
+ },
+ "publishAt": "2026-12-10T00:00:00Z"
+}
