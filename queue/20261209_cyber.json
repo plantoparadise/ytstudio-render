@@ -1,0 +1,957 @@
+{
+ "packages": [
+  {
+   "title": "How a Teen Hacked GTA 6 With a Fire Stick in 2022",
+   "thumbnail": {
+    "text": "Hacked *GTA 6 With A Stick",
+    "big": "$3.79B",
+    "tag": "SECURITY BREACH",
+    "icon": "tv",
+    "image": "server room"
+   }
+  },
+  {
+   "title": "The $3.79B GTA 6 Hack: How Lapsus$ Stole Rockstar's Code",
+   "thumbnail": {
+    "text": "Stole *Rockstar Code",
+    "big": "90 VIDEOS",
+    "tag": "CYBER HEIST",
+    "icon": "terminal",
+    "image": "laptop"
+   }
+  },
+  {
+   "title": "How Lapsus$ Breached Tech Giants Using Amazon Fire TV",
+   "thumbnail": {
+    "text": "Bypassed !Billion Dollar Security",
+    "big": "50 TB",
+    "tag": "EXPLOIT",
+    "icon": "shield-alert",
+    "image": "server room"
+   }
+  },
+  {
+   "title": "The Teenager Who Leaked GTA 6 From a Hotel Room",
+   "thumbnail": {
+    "text": "Leaked *GTA 6 Early",
+    "big": "7 YEARS",
+    "tag": "LAW ENFORCEMENT",
+    "icon": "gavel",
+    "image": "courtroom"
+   }
+  },
+  {
+   "title": "Inside the Lapsus$ Heist: How Social Engineering Hit Rockstar",
+   "thumbnail": {
+    "text": "Social !Engineering Attack",
+    "big": "300K",
+    "tag": "BREACH",
+    "icon": "key",
+    "image": "laptop"
+   }
+  }
+ ],
+ "pick": 0,
+ "backup": 1,
+ "description": "In September 2022, an international extortion gang known as Lapsus$ compromised Rockstar Games and leaked 90 internal development videos of Grand Theft Auto VI. Operating from a hotel room in Oxford with an Amazon Fire Stick, a sixteen-year-old hacker managed to breach one of the most guarded media properties in modern history.\n\nThis breakdown covers how Lapsus$ weaponized MFA fatigue, social engineering, and compromised support accounts to breach Nvidia, Microsoft, Okta, and Rockstar, the financial fallout of the leaks, and the structural defenses needed to stop credential abuse.",
+ "tags": [
+  "GTA 6",
+  "Rockstar Games",
+  "Lapsus$",
+  "Arion Kurtaj",
+  "Cybersecurity",
+  "Data Breach",
+  "Social Engineering",
+  "MFA Fatigue",
+  "GTA VI Leak",
+  "Cybercrime",
+  "Tech Breach",
+  "Amazon Fire Stick",
+  "Uber Hack",
+  "Nvidia Hack"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "September 18, 2022: *GTA VI Leaked Online",
+   "sub": "Ninety stolen development clips hit the internet",
+   "image": "server room",
+   "say": "On September 18, 2022, ninety internal development videos of Grand Theft Auto VI were posted to an online forum."
+  },
+  {
+   "type": "number",
+   "value": 3790000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Day-One Launch Revenue of GTA VI",
+   "kicker": "Targeting the Biggest Entertainment Product in History",
+   "negative": false,
+   "decimals": 2,
+   "icon": "dollar-sign",
+   "source": "Rockstar Games Revenue Metrics",
+   "say": "The target was a flagship project that would eventually generate 3.79 billion dollars on its first day of release."
+  },
+  {
+   "type": "phone",
+   "title": "Extortion Broadcast",
+   "kicker": "Public Telegram Leak Channel",
+   "date": "Sept 18, 2022",
+   "items": [
+    {
+     "title": "teapotuberhacker",
+     "body": "Released 90 internal video clips of GTA VI pre-build.",
+     "icon": "file-warning",
+     "alert": true
+    },
+    {
+     "title": "Lapsus$ Channel",
+     "body": "Posting proof of network penetration and exfiltrated source code.",
+     "icon": "shield-alert",
+     "alert": true
+    }
+   ],
+   "say": "The perpetrator was a sixteen-year-old operating under judicial restrictions, using a basic streaming device hooked up to a hotel television."
+  },
+  {
+   "type": "statement",
+   "text": "A *teenager breached enterprise networks using cheap streaming hardware.",
+   "icon": "tv",
+   "say": "By the end of this script, you will see how basic access abuse and social engineering allowed a teenage gang to breach global media giants."
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "title": "The Global Rampage of Lapsus$"
+  },
+  {
+   "type": "timeline",
+   "title": "Early Lapsus$ Intrusion Spree",
+   "events": [
+    {
+     "year": "Dec 2021",
+     "text": "Brazil Health Ministry hit with data deletion."
+    },
+    {
+     "year": "Jan 2022",
+     "text": "Okta support engineer account breached."
+    },
+    {
+     "year": "Feb 2022",
+     "text": "Nvidia employee credentials stolen."
+    },
+    {
+     "year": "Mar 2022",
+     "text": "Samsung and Microsoft source code exfiltrated."
+    }
+   ],
+   "say": "Before targeting gaming studios, the cybercrime group Lapsus$ spent months dismantling corporate infrastructure around the globe."
+  },
+  {
+   "type": "map",
+   "title": "First Major Lapsus$ Target",
+   "kicker": "Federal Government Infrastructure",
+   "pins": [
+    {
+     "lat": -15.793889,
+     "lon": -47.882778,
+     "label": "Brasília, Brazil"
+    }
+   ],
+   "highlight": [
+    "Brazil"
+   ],
+   "focus": [
+    -47.882778,
+    -15.793889
+   ],
+   "zoom": 3,
+   "say": "On December 10, 2021, at one in the morning, Lapsus$ executed a massive attack against Brazil's Ministry of Health."
+  },
+  {
+   "type": "number",
+   "value": 50,
+   "prefix": "",
+   "suffix": " TB",
+   "label": "Internal Data Exfiltrated and Wiped",
+   "kicker": "Brazil Ministry of Health Breach",
+   "negative": true,
+   "decimals": 0,
+   "icon": "database",
+   "source": "Court Records",
+   "say": "The attackers exfiltrated and wiped 50 terabytes of sensitive internal data from government systems."
+  },
+  {
+   "type": "quote",
+   "text": "Contact us if you want your data back",
+   "author": "Lapsus$ Extortion Note Left on Brazil Ministry of Health Site",
+   "say": "They left a blunt note on the defaced government portal reading, Contact us if you want your data back."
+  },
+  {
+   "type": "headline",
+   "outlet": "COURT RECORD",
+   "date": "January 2022",
+   "text": "Identity Platform Compromised via Third-Party Remote Access",
+   "sub": "Support engineer credentials used to gain unauthorized entry",
+   "say": "In January 2022, the group expanded into enterprise identity management by targeting Okta."
+  },
+  {
+   "type": "flow",
+   "title": "Okta Remote Desktop Access Vector",
+   "kicker": "Supply Chain Entry Point",
+   "nodes": [
+    {
+     "icon": "user-x",
+     "label": "Lapsus$ Attacker",
+     "sub": "Credential Abuse"
+    },
+    {
+     "icon": "laptop",
+     "label": "Sitel Engineer",
+     "sub": "Compromised Account"
+    },
+    {
+     "icon": "server",
+     "label": "Okta Network",
+     "sub": "RDP Connection"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Stolen Credentials",
+     "negative": true
+    },
+    {
+     "label": "Remote Desktop Access",
+     "negative": true
+    }
+   ],
+   "focus": 1,
+   "say": "They did not breach Okta directly. They compromised a Remote Desktop Protocol account belonging to a third-party support engineer at Sitel."
+  },
+  {
+   "type": "photo",
+   "image": "server room",
+   "caption": "Enterprise Datacenter Networks Compromised via Vendor Accounts",
+   "label": "INFRASTRUCTURE BREACH",
+   "mode": "full",
+   "say": "Through that single vendor connection, the group gained administrative visibility into high-value corporate tenants."
+  },
+  {
+   "type": "number",
+   "value": 71000,
+   "prefix": "",
+   "suffix": "",
+   "label": "Nvidia Employee Credentials Leaked",
+   "kicker": "February 23, 2022 Breach",
+   "negative": true,
+   "decimals": 0,
+   "icon": "skull",
+   "source": "Incident Report",
+   "say": "By February 23, 2022, Lapsus$ hit hardware giant Nvidia, stealing one terabyte of data and leaking 71,000 employee credentials."
+  },
+  {
+   "type": "bars",
+   "title": "Corporate Exfiltration Volume (Early 2022)",
+   "kicker": "Data Stolen by Lapsus$",
+   "items": [
+    {
+     "label": "Samsung Source Code",
+     "value": 195,
+     "highlight": true
+    },
+    {
+     "label": "Microsoft Bing Code",
+     "value": 37,
+     "highlight": false
+    }
+   ],
+   "prefix": "",
+   "suffix": " GB",
+   "say": "In March, they dumped a 195-gigabyte torrent containing Samsung source code, followed by 37 gigabytes of Microsoft internal files."
+  },
+  {
+   "type": "number",
+   "value": 300000,
+   "prefix": "",
+   "suffix": "",
+   "label": "Mercado Libre User Accounts Accessed",
+   "kicker": "March 8, 2022 Confirmation",
+   "negative": true,
+   "decimals": 0,
+   "icon": "users",
+   "source": "Corporate Disclosure",
+   "say": "Ecommerce provider Mercado Libre confirmed 300,000 customer accounts had been accessed in the same wave."
+  },
+  {
+   "type": "photo",
+   "image": "Federal Bureau of Investigation",
+   "caption": "FBI Headquarters, Washington D.C.",
+   "label": "LAW ENFORCEMENT ACTION",
+   "mode": "exhibit",
+   "say": "On March 21, 2022, the Federal Bureau of Investigation published an urgent call for information regarding the gang."
+  },
+  {
+   "type": "map",
+   "title": "Lapsus$ Operational Hub",
+   "kicker": "City of London Police Investigation",
+   "pins": [
+    {
+     "lat": 51.752,
+     "lon": -1.2577,
+     "label": "Oxford, UK"
+    },
+    {
+     "lat": 51.5074,
+     "lon": -0.1278,
+     "label": "London, UK"
+    }
+   ],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "focus": [
+    -1.2577,
+    51.752
+   ],
+   "zoom": 3,
+   "say": "Investigators traced the activity to digital footprints centered in Oxford, England."
+  },
+  {
+   "type": "headline",
+   "outlet": "PRESS RELEASE",
+   "date": "March 24, 2022",
+   "text": "City of London Police Arrest Seven Suspects Tied to Lapsus$",
+   "sub": "Suspects aged sixteen to twenty-one detained",
+   "say": "On March 24, City of London Police arrested seven individuals aged sixteen to twenty-one, including sixteen-year-old Arion Kurtaj."
+  },
+  {
+   "type": "statement",
+   "text": "Police raids paused the gang temporarily, but *access was not cut.",
+   "icon": "lock",
+   "say": "Kurtaj was released under strict bail conditions, but that was not the real problem."
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "title": "The Hotel Room Breach"
+  },
+  {
+   "type": "photo",
+   "image": "Oxford",
+   "caption": "Oxford, England - Location of Kurtaj's Hotel Isolation",
+   "label": "SUSPECT LOCATION",
+   "mode": "full",
+   "say": "Following his arrest, Kurtaj was placed under protective bail inside a hotel in Oxford."
+  },
+  {
+   "type": "list",
+   "title": "Kurtaj Hardware Setup",
+   "items": [
+    "Amazon Fire TV Stick",
+    "Hotel Television",
+    "Smartphone Device",
+    "Wireless Keyboard"
+   ],
+   "icons": [
+    "tv",
+    "monitor",
+    "smartphone",
+    "code"
+   ],
+   "say": "Police had confiscated his high-powered computer setup. He was banned from accessing internet-connected devices."
+  },
+  {
+   "type": "photo",
+   "image": "television",
+   "caption": "Standard Amazon Fire Stick Setup Connected to Hotel TV",
+   "label": "PERIPHERAL SETUP",
+   "mode": "exhibit",
+   "say": "Using an Amazon Fire TV Stick plugged into the hotel television, paired with a smartphone and remote inputs, he regained network access."
+  },
+  {
+   "type": "timeline",
+   "title": "September 2022 Penetration Sequence",
+   "events": [
+    {
+     "year": "Sept 15",
+     "text": "Uber security breach announced."
+    },
+    {
+     "year": "Sept 16",
+     "text": "Attacker targets internal communications."
+    },
+    {
+     "year": "Sept 18",
+     "text": "Rockstar Games early footage posted online."
+    }
+   ],
+   "say": "In mid-September 2022, he launched a new series of high-profile corporate intrusions."
+  },
+  {
+   "type": "headline",
+   "outlet": "PRESS RELEASE",
+   "date": "September 15, 2022",
+   "text": "Uber Reports Network Compromise Driven by Authentication Abuse",
+   "sub": "Contractor account targeted with persistent login requests",
+   "say": "On September 15, Uber announced a security breach attributed to the same threat group."
+  },
+  {
+   "type": "phone",
+   "title": "Authentication Push Spam",
+   "kicker": "MFA Fatigue Attack Vector",
+   "date": "Sept 15, 2022",
+   "items": [
+    {
+     "title": "Security Prompt",
+     "body": "Approve login request from unknown IP address?",
+     "icon": "shield-alert",
+     "alert": true
+    },
+    {
+     "title": "Security Prompt",
+     "body": "Approve login request from unknown IP address?",
+     "icon": "shield-alert",
+     "alert": true
+    },
+    {
+     "title": "Security Prompt",
+     "body": "Approve login request from unknown IP address?",
+     "icon": "shield-alert",
+     "alert": true
+    }
+   ],
+   "say": "They bombarded an employee with continuous login verification requests until the prompt was finally approved."
+  },
+  {
+   "type": "statement",
+   "text": "Three days after Uber, the target became *Rockstar Games.",
+   "icon": "gamepad-2",
+   "say": "Three days later, Kurtaj turned his attention to Rockstar Games."
+  },
+  {
+   "type": "terminal",
+   "title": "GTAForums Submission Log",
+   "lines": [
+    "User authenticated: teapotuberhacker",
+    "Uploading payload archive: gta6_development_build.zip",
+    "!Status: 90 MP4 video files published to public forum thread",
+    "Exfiltration confirmation: 50 minutes of internal footage confirmed"
+   ],
+   "say": "Operating under the online handle teapotuberhacker, he posted 90 stolen clips of Grand Theft Auto VI to GTAForums."
+  },
+  {
+   "type": "number",
+   "value": 50,
+   "prefix": "~",
+   "suffix": " Minutes",
+   "label": "Total Unreleased GTA VI Gameplay Leaked",
+   "kicker": "September 18, 2022 Incident",
+   "negative": true,
+   "decimals": 0,
+   "icon": "film",
+   "source": "Forum Exfiltration Metrics",
+   "say": "The leak contained nearly fifty minutes of confidential early development footage, confirming the game's setting and mechanics."
+  },
+  {
+   "type": "photo",
+   "image": "video game",
+   "caption": "Early Development Build Data Leaked Across Public Media Channels",
+   "label": "INTELLECTUAL PROPERTY BREACH",
+   "mode": "full",
+   "say": "It became one of the most high-profile unauthorized disclosures in the history of the interactive entertainment industry."
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "title": "The Access Exploitation Playbook"
+  },
+  {
+   "type": "flow",
+   "title": "Lapsus$ Exploitation Vector",
+   "kicker": "Core Penetration Mechanics",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "SIM Swapping",
+     "sub": "Hijack Mobile Line"
+    },
+    {
+     "icon": "user",
+     "label": "MFA Fatigue",
+     "sub": "Spam Approval Prompts"
+    },
+    {
+     "icon": "key",
+     "label": "RDP Hijacking",
+     "sub": "Vendor Access Abuse"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Bypass Telecom Controls",
+     "negative": true
+    },
+    {
+     "label": "Gain Internal Access",
+     "negative": true
+    }
+   ],
+   "focus": 1,
+   "say": "Lapsus$ did not rely on complex malware payloads. Their strategy focused on aggressive credential acquisition and social engineering."
+  },
+  {
+   "type": "list",
+   "title": "Primary Credential Theft Tactics",
+   "items": [
+    "Targeted SIM swapping of corporate phone lines",
+    "Bribing contractors and internal corporate staff",
+    "Purchasing compromised credentials from dark web markets",
+    "Leveraging unmonitored vendor support channels"
+   ],
+   "icons": [
+    "phone",
+    "dollar-sign",
+    "shopping-cart",
+    "server"
+   ],
+   "say": "They compromised mobile phone numbers via SIM swapping, bribed corporate insiders, and bought stolen employee credentials online."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "Standard Exploitation",
+    "title": "Zero-Day Payloads",
+    "points": [
+     "Requires custom code",
+     "Targets software bugs",
+     "High development cost",
+     "Silent execution"
+    ]
+   },
+   "right": {
+    "kicker": "Lapsus$ Methodology",
+    "title": "Social Engineering",
+    "points": [
+     "Bypasses technical defenses",
+     "Targets human operators",
+     "Low resource cost",
+     "Aggressive push fatigue"
+    ]
+   },
+   "say": "Instead of spending months writing complex code, they repeatedly pushed authentication alerts until tired workers clicked approve."
+  },
+  {
+   "type": "number",
+   "value": 50000,
+   "prefix": "~",
+   "suffix": " Subscribers",
+   "label": "Lapsus$ Extortion Telegram Reach",
+   "kicker": "March 2022 Channel Metrics",
+   "negative": false,
+   "decimals": 0,
+   "icon": "users",
+   "source": "Telegram Metrics",
+   "say": "Their public Telegram channel grew to nearly 50,000 subscribers by March 2022, serving as a public megaphone for corporate extortion."
+  },
+  {
+   "type": "statement",
+   "text": "They ran public *polls to let followers choose which corporate victim to leak next.",
+   "icon": "pie-chart",
+   "say": "They held public polls on Telegram, letting users vote on which victim company's source code should be published next."
+  },
+  {
+   "type": "statement",
+   "text": "If this analysis is helpful, *subscribe to Breach for deep-dive breakdowns.",
+   "icon": "shield",
+   "say": "If you want to understand how real-world network breaches actually happen, hit the subscribe button right now."
+  },
+  {
+   "type": "chapter",
+   "n": 4,
+   "title": "The Secondary Dumps & Legal Fallout"
+  },
+  {
+   "type": "map",
+   "title": "International Operation Dark Cloud",
+   "kicker": "Brazilian Federal Police Crackdown",
+   "pins": [
+    {
+     "lat": -12.2667,
+     "lon": -38.9667,
+     "label": "Feira de Santana, Brazil"
+    }
+   ],
+   "highlight": [
+    "Brazil"
+   ],
+   "focus": [
+    -38.9667,
+    -12.2667
+   ],
+   "zoom": 3,
+   "say": "In October 2022, Brazilian Federal Police launched Operation Dark Cloud, arresting key Lapsus$ members in Feira de Santana."
+  },
+  {
+   "type": "timeline",
+   "title": "Continued Leaks & Escalation",
+   "events": [
+    {
+     "year": "Aug 2023",
+     "text": "Kurtaj trial concludes in UK court."
+    },
+    {
+     "year": "Dec 25, 2023",
+     "text": "Stolen GTA V source code dumped online."
+    },
+    {
+     "year": "Aug 2025",
+     "text": "Lapsus$, Scattered Spider, ShinyHunters form collective."
+    }
+   ],
+   "say": "Even after key arrests, exfiltrated files continued to surface across criminal channels."
+  },
+  {
+   "type": "terminal",
+   "title": "Christmas Day Data Dump",
+   "lines": [
+    "Timestamp: 2023-12-25 00:00:01",
+    "Exfiltrated file list verified:",
+    "!Grand Theft Auto V complete source code repository",
+    "!Grand Theft Auto VI internal Python scripts",
+    "!Unreleased Bully sequel early assets"
+   ],
+   "say": "On Christmas Day 2023, hackers released the complete source code for Grand Theft Auto V, alongside internal Python code for GTA VI."
+  },
+  {
+   "type": "list",
+   "title": "Christmas 2023 Leaked Repositories",
+   "items": [
+    "Full GTA V source code archive",
+    "GTA VI internal Python helper scripts",
+    "Unreleased Bully sequel project files"
+   ],
+   "icons": [
+    "code",
+    "file-text",
+    "folder"
+   ],
+   "say": "The dump also contained legacy development assets for an unreleased sequel to Bully."
+  },
+  {
+   "type": "headline",
+   "outlet": "COURT RECORD",
+   "date": "June 2026",
+   "text": "Scattered Spider and Lapsus$ Operatives Sentenced in London",
+   "sub": "Thalha Jubair and Owen Flowers receive prison terms",
+   "say": "In June 2026, UK courts sentenced associates Thalha Jubair and Owen Flowers to five and a half years in prison for joint network attacks."
+  },
+  {
+   "type": "photo",
+   "image": "courtroom",
+   "caption": "Woolwich Crown Court, London",
+   "label": "JUDICIAL PROCEEDINGS",
+   "mode": "full",
+   "say": "On November 16, 2026, Arion Kurtaj appeared at Woolwich Crown Court in London."
+  },
+  {
+   "type": "list",
+   "title": "Kurtaj Conviction Offenses",
+   "items": [
+    "Computer Misuse Act violations",
+    "Extortion and blackmail charges",
+    "Unlawful possession of a mobile phone in prison"
+   ],
+   "icons": [
+    "gavel",
+    "shield-alert",
+    "smartphone"
+   ],
+   "say": "He pleaded guilty to computer misuse offenses and illicitly possessing a mobile phone while detained in prison."
+  },
+  {
+   "type": "number",
+   "value": 7,
+   "prefix": "",
+   "suffix": " Years",
+   "label": "Sentence Handed Down at Woolwich Crown Court",
+   "kicker": "November 23, 2026 Trial Ruling",
+   "negative": true,
+   "decimals": 0,
+   "icon": "gavel",
+   "source": "Court Record",
+   "say": "On November 23, 2026, the judge sentenced Kurtaj to seven years imprisonment."
+  },
+  {
+   "type": "statement",
+   "text": "He was *released on licence the same day due to time already served.",
+   "icon": "unlock",
+   "say": "Because of time already spent held in a secure psychiatric facility and prison, he was released on licence the very day he was sentenced."
+  },
+  {
+   "type": "quote",
+   "text": "Don't let this happen again.",
+   "author": "Presiding Judge to Arion Kurtaj at Woolwich Crown Court",
+   "say": "At sentencing, the presiding judge gave him a strict warning: Don't let this happen again."
+  },
+  {
+   "type": "chapter",
+   "n": 5,
+   "title": "The Record-Breaking Launch"
+  },
+  {
+   "type": "timeline",
+   "title": "GTA VI Release Milestones",
+   "events": [
+    {
+     "year": "Feb 2022",
+     "text": "Rockstar confirms development."
+    },
+    {
+     "year": "Dec 2023",
+     "text": "Official Trailer 1 released."
+    },
+    {
+     "year": "Nov 19, 2026",
+     "text": "Global launch on PS5 and Xbox Series X/S."
+    }
+   ],
+   "say": "Despite the severe security breaches, anticipation for the title broke all industry standards."
+  },
+  {
+   "type": "number",
+   "value": 32500000,
+   "prefix": "",
+   "suffix": "",
+   "label": "Total Pre-Orders Sold Before Release",
+   "kicker": "Most Pre-Ordered Game in History",
+   "negative": false,
+   "decimals": 0,
+   "icon": "shopping-cart",
+   "source": "Sales Tracking",
+   "say": "Players placed 32.5 million pre-orders ahead of launch, making it the most pre-ordered title in gaming history."
+  },
+  {
+   "type": "cash",
+   "value": "$2.36B",
+   "label": "Digital Pre-Order Revenue (24.58M Digital Units)",
+   "kicker": "Sensor Tower Tracking Data",
+   "mode": "grow",
+   "say": "Digital pre-orders alone accounted for 2.36 billion dollars in gross consumer spending."
+  },
+  {
+   "type": "photo",
+   "image": "movie theater",
+   "caption": "Worldwide Midnight Retail Releases for Grand Theft Auto VI",
+   "label": "GLOBAL RELEASE",
+   "mode": "full",
+   "say": "When the game officially launched on November 19, 2026, at a price of 79 dollars and 99 cents, retail records fell instantly."
+  },
+  {
+   "type": "number",
+   "value": 3790000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Day-One Gross Retail Revenue",
+   "kicker": "November 19, 2026 Release Metrics",
+   "negative": false,
+   "decimals": 2,
+   "icon": "trophy",
+   "source": "Take-Two Interactive Disclosure",
+   "say": "The title generated 3.79 billion dollars on day one, marking the largest opening launch in entertainment history."
+  },
+  {
+   "type": "bars",
+   "title": "US ISP Internet Traffic Increase (Nov 19, 2026)",
+   "kicker": "Impact on Telecommunications Infrastructure",
+   "items": [
+    {
+     "label": "Average Daily Load",
+     "value": 100,
+     "highlight": false
+    },
+    {
+     "label": "Launch Day Surge",
+     "value": 131,
+     "highlight": true
+    }
+   ],
+   "prefix": "",
+   "suffix": "%",
+   "say": "Internet service provider Comcast reported a 31 percent increase over average daily internet traffic during the launch window."
+  },
+  {
+   "type": "map",
+   "title": "The New Zealand Time Zone Strategy",
+   "kicker": "Console Location Manipulation",
+   "pins": [
+    {
+     "lat": -40.9006,
+     "lon": 174.886,
+     "label": "Wellington, New Zealand"
+    }
+   ],
+   "highlight": [
+    "New Zealand"
+   ],
+   "focus": [
+    174.886,
+    -40.9006
+   ],
+   "zoom": 3,
+   "say": "To gain access hours early on November 18, an estimated two million Xbox players changed their regional settings to New Zealand."
+  },
+  {
+   "type": "quote",
+   "text": "one perk of seeing the sun first",
+   "author": "Tourism New Zealand Instagram Post",
+   "say": "Tourism New Zealand joined the trend on social media, describing early game access as one perk of seeing the sun first."
+  },
+  {
+   "type": "quote",
+   "text": "most technically and artistically impressive game world ever made",
+   "author": "Sam White, GQ Review",
+   "say": "Critics praised the technical execution, with Sam White of GQ calling it the most technically and artistically impressive game world ever made."
+  },
+  {
+   "type": "quote",
+   "text": "implied expansiveness",
+   "author": "Academic Emma Fraser",
+   "say": "Academic Emma Fraser highlighted the game's implied expansiveness in its spatial design."
+  },
+  {
+   "type": "quote",
+   "text": "a Boschian landscape of hierarchy enforced by money and technology",
+   "author": "Joseph Bernstein, The New York Times",
+   "say": "Writing for The New York Times, Joseph Bernstein described the setting as a Boschian landscape of hierarchy enforced by money and technology."
+  },
+  {
+   "type": "chapter",
+   "n": 6,
+   "title": "Defensive Controls & Lessons"
+  },
+  {
+   "type": "list",
+   "title": "Essential System Defense Controls",
+   "items": [
+    "Mitigate MFA fatigue with context-matching rules",
+    "Audit and isolate third-party remote desktop access",
+    "Secure cellular accounts with carrier PIN locks",
+    "Eliminate unauthorized modified streaming hardware"
+   ],
+   "icons": [
+    "shield-alert",
+    "server",
+    "smartphone",
+    "tv"
+   ],
+   "say": "The intrusions executed by Lapsus$ highlight critical security vulnerabilities that modern networks must address."
+  },
+  {
+   "type": "statement",
+   "text": "Rate-limiting login prompts prevents *MFA fatigue attacks.",
+   "icon": "shield-check",
+   "say": "Organizations must harden multi-factor authentication against push spam by requiring context matching and strict rate limits."
+  },
+  {
+   "type": "flow",
+   "title": "Vendor Access Isolation",
+   "kicker": "Zero Trust Access Control",
+   "nodes": [
+    {
+     "icon": "building-2",
+     "label": "Third-Party Vendor",
+     "sub": "Support Partner"
+    },
+    {
+     "icon": "lock",
+     "label": "Strict Access Gateway",
+     "sub": "Least Privilege Audit"
+    },
+    {
+     "icon": "database",
+     "label": "Internal Network",
+     "sub": "Segmented Assets"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Audited Gateway",
+     "negative": false
+    },
+    {
+     "label": "Restricted Access",
+     "negative": false
+    }
+   ],
+   "focus": 1,
+   "say": "Third-party Remote Desktop access given to customer support vendors must be strictly audited and isolated."
+  },
+  {
+   "type": "number",
+   "value": 50,
+   "prefix": "",
+   "suffix": "%",
+   "label": "UK Copyright Infringement Tied to Modified Devices",
+   "kicker": "2025 Sky UK Security Report",
+   "negative": true,
+   "decimals": 0,
+   "icon": "tv",
+   "source": "Sky UK Report",
+   "say": "Sky UK Chief Operating Officer Nick Herm noted that modified streaming devices accounted for 50 percent of UK copyright infringement in 2025."
+  },
+  {
+   "type": "statement",
+   "text": "Modified streaming sticks frequently carry *pre-installed malware payload installers.",
+   "icon": "bug",
+   "say": "Modified TV sticks, often called dodgy sticks, expose user home networks to malware and identity theft."
+  },
+  {
+   "type": "quote",
+   "text": "Fire TV aims to be the cure for what ails TV set-top boxes.",
+   "author": "Dave Smith, ReadWrite Review",
+   "say": "Tech reviewer Dave Smith once noted that Fire TV aims to be the cure for what ails TV set-top boxes."
+  },
+  {
+   "type": "statement",
+   "text": "In 2022, default consumer hardware became a tool for *corporate network intrusions.",
+   "icon": "tv",
+   "say": "In September 2022, simple streaming hardware became the staging ground for a multi-billion dollar media breach."
+  },
+  {
+   "type": "outro",
+   "text": "Social engineering and weak authentication can bypass traditional security perimeters.",
+   "next": "How Scattered Spider Infiltrated Las Vegas Casinos"
+  }
+ ],
+ "title": "How a Teen Hacked GTA 6 With a Fire Stick in 2022",
+ "thumbnail": {
+  "text": "Hacked *GTA 6 With A Stick",
+  "big": "$3.79B",
+  "tag": "SECURITY BREACH",
+  "icon": "tv",
+  "image": "server room"
+ },
+ "thumbnail_b": {
+  "text": "Stole *Rockstar Code",
+  "big": "90 VIDEOS",
+  "tag": "CYBER HEIST",
+  "icon": "terminal",
+  "image": "laptop"
+ },
+ "factcheck": [
+  "Scene 21: Corrected duplicated word 'Hardware Hardware Setup' in title to 'Kurtaj Hardware Setup'."
+ ],
+ "topic": "How a Teen Hacked GTA 6 With an Amazon Fire Stick",
+ "sources": [
+  "Wikipedia: Grand Theft Auto VI",
+  "Wikipedia: Lapsus$",
+  "Wikipedia: Amazon Fire TV"
+ ],
+ "kind": "long",
+ "channel": "cyber",
+ "cfg": {
+  "voice": "am_onyx",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-09T19:00:00Z"
+}
