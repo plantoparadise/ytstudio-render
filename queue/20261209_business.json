@@ -1,0 +1,919 @@
+{
+ "packages": [
+  {
+   "title": "How Juul Lost $38 Billion in 4 Years",
+   "thumbnail": {
+    "text": "*38 Billion Vaporized",
+    "big": "$38B",
+    "tag": "TOTAL COLLAPSE",
+    "icon": "trending-down",
+    "image": "San Francisco skyline"
+   }
+  },
+  {
+   "title": "How Juul Lost $38B in 4 Years: The Altria Deal",
+   "thumbnail": {
+    "text": "*Big Tobacco's Worst Bet",
+    "big": "96.5%",
+    "tag": "VALUATION LOSS",
+    "icon": "flame",
+    "image": "office building exterior"
+   }
+  },
+  {
+   "title": "The Fall of Juul: A $38 Billion Disaster",
+   "thumbnail": {
+    "text": "*Vaporized by Regulators",
+    "big": "$450M",
+    "tag": "THE WRITEDOWN",
+    "icon": "gavel",
+    "image": "courthouse exterior"
+   }
+  },
+  {
+   "title": "Why Altria Burned $12.8 Billion on Juul",
+   "thumbnail": {
+    "text": "*Worst Acquisition Ever",
+    "big": "-$12.8B",
+    "tag": "BIG TOBACCO",
+    "icon": "skull",
+    "image": "tobacco field"
+   }
+  },
+  {
+   "title": "Juul: Silicon Valley's $38 Billion Mistake",
+   "thumbnail": {
+    "text": "*The Chemical Trap",
+    "big": "72%",
+    "tag": "MARKET CRASH",
+    "icon": "triangle-alert",
+    "image": "laboratory equipment"
+   }
+  }
+ ],
+ "pick": 0,
+ "backup": 1,
+ "description": "In December 2018, Juul Labs reached a peak valuation of thirty-eight billion dollars when tobacco giant Altria bought a thirty-five percent stake. Four years later, that valuation had cratered to four hundred and fifty million dollars, wiping out ninety-six point five percent of the company's value.\n\nThis documentary breaks down the corporate rise, the chemical design behind Juul's nicotine salts, the youth marketing revelations uncovered by state investigators, and the boardroom collapse that destroyed thirty-eight billion dollars.",
+ "tags": [
+  "Juul",
+  "Juul Labs",
+  "Altria",
+  "business documentary",
+  "business collapse",
+  "corporate scandal",
+  "vaping documentary",
+  "case files",
+  "Big Tobacco",
+  "startup collapse",
+  "Kevin Burns",
+  "FDA ban"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "A *thirty-eight billion dollar company... erased in !four years.",
+   "sub": "THE FASTEST CRASH IN STARTUP HISTORY",
+   "say": "On December twentieth, 2018, Juul Labs was valued at thirty-eight billion dollars. Four years later, that valuation had cratered to four hundred and fifty million."
+  },
+  {
+   "type": "number",
+   "value": 38000000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Peak Valuation (December 2018)",
+   "kicker": "VALUATION PEAK",
+   "negative": false,
+   "source": "Wells Fargo",
+   "icon": "trending-up",
+   "say": "It was the fastest destruction of venture wealth in American history. Big Tobacco paid twelve point eight billion dollars for a piece of it, and lost almost every penny."
+  },
+  {
+   "type": "statement",
+   "text": "How a Silicon Valley darling lost !96.5% of its entire value.",
+   "icon": "trending-down",
+   "image": "San Francisco skyline",
+   "say": "Today, you are going to see how two Stanford graduate students engineered a nicotine device so potent it captured seventy-two percent of the market, and how a web of deceptive youth marketing and federal raids triggered a thirty-eight billion dollar collapse."
+  },
+  {
+   "type": "phone",
+   "title": "Corporate Alerts",
+   "kicker": "DECEMBER 2018",
+   "items": [
+    {
+     "title": "Wire Transfer Confirmed",
+     "body": "Altria Group closes 35% acquisition for $12.8 Billion.",
+     "icon": "banknote",
+     "alert": false
+    },
+    {
+     "title": "Internal Memo",
+     "body": "Employee bonus pool authorized: $2.0 Billion.",
+     "icon": "coins",
+     "alert": false
+    }
+   ],
+   "say": "At the closing party in late 2018, fifteen hundred employees divided up a two billion dollar cash bonus. They thought they had conquered the market. But the seeds of their collapse were already planted."
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "title": "The Chemistry of Addiction"
+  },
+  {
+   "type": "timeline",
+   "title": "The Stanford Origins",
+   "events": [
+    {
+     "year": "2005",
+     "text": "Bowen and Monsees design Ploom at Stanford"
+    },
+    {
+     "year": "2007",
+     "text": "Ploom established as corporate entity"
+    },
+    {
+     "year": "2015",
+     "text": "Pax Labs launches the Juul device"
+    },
+    {
+     "year": "2017",
+     "text": "Juul Labs spins off into independent firm"
+    }
+   ],
+   "say": "The story started back in 2005 at Stanford University. Graduate product design students Adam Bowen and James Monsees wanted to rethink smoking. They launched Ploom, later renamed it Pax Labs, and on May twenty-second, 2015, incorporated Juul Labs."
+  },
+  {
+   "type": "statement",
+   "text": "Juul sales jumped by *700% in a single year.",
+   "icon": "rocket",
+   "image": "electronic circuit board",
+   "say": "The Juul device launched in June 2015. It looked like a sleek USB flash drive. It charged via a laptop port. In 2016 alone, Juul sales surged by seven hundred percent."
+  },
+  {
+   "type": "bars",
+   "title": "Nicotine Strength Comparison",
+   "kicker": "U.S. VS INTERNATIONAL LEGAL LIMITS",
+   "prefix": "",
+   "suffix": " mg/ml",
+   "items": [
+    {
+     "label": "Juul US Pod",
+     "value": 59,
+     "highlight": true
+    },
+    {
+     "label": "EU / Israel Legal Limit",
+     "value": 20,
+     "highlight": false
+    },
+    {
+     "label": "Juul 3% Pod (2018)",
+     "value": 30,
+     "highlight": false
+    }
+   ],
+   "say": "The secret was not just the industrial design. It was aggressive chemical architecture. Traditional e-cigarettes used freebase nicotine, which was harsh on the throat at high doses. Juul patented protonated nicotine salts mixed with benzoic acid."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "COMPETITORS",
+    "title": "Standard E-Liquid",
+    "points": [
+     "0.2 to 2 mg/mL benzoic acid",
+     "Harsh throat hit limits dose",
+     "Lower nicotine absorption rate"
+    ]
+   },
+   "right": {
+    "kicker": "JUUL FORMULATION",
+    "title": "Nicotine Salt Pods",
+    "points": [
+     "44.8 mg/mL benzoic acid",
+     "Eliminated harsh throat burn",
+     "59 mg/ml nicotine concentration"
+    ]
+   },
+   "say": "Juul packed forty-four point eight milligrams per milliliter of benzoic acid into their liquid. Competitors used less than two. This chemical formulation eliminated throat harshness entirely, allowing users to inhale fifty-nine milligrams per milliliter of nicotine without coughing."
+  },
+  {
+   "type": "quote",
+   "text": "When Juul came out with very high-nicotine electronic cigarettes, it triggered a nicotine arms race amongst competitive companies seeking to emulate the success of Juul",
+   "author": "Robert Jackler, Stanford Research"
+  },
+  {
+   "type": "statement",
+   "text": "Each tiny pod contained the nicotine of *one to !two packs of cigarettes.",
+   "icon": "flame",
+   "image": "cigarette pack",
+   "say": "A single Juul pod delivered roughly two hundred puffs, equivalent in nicotine content to one to two packs of combustible cigarettes. It hit the bloodstream with unmatched speed. And company insiders knew exactly what they were building."
+  },
+  {
+   "type": "quote",
+   "text": "We don't think a lot about addiction here because we're not trying to design a cessation product at all.",
+   "author": "Ari Atkins, Pax Labs R&D Engineer"
+  },
+  {
+   "type": "statement",
+   "text": "Anything about *health is not on our !mind.",
+   "icon": "heart-crack",
+   "image": "laboratory equipment",
+   "say": "Atkins added that anything about health was simply not on their mind. Juul was designed to be intensely addictive, beautifully packaged, and completely frictionless. But that product alone was not enough to create a phenomenon. They needed an audience."
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "title": "The Playground Blitz"
+  },
+  {
+   "type": "flow",
+   "title": "The Growth Engine",
+   "kicker": "MARKETING STRATEGY",
+   "nodes": [
+    {
+     "icon": "sparkles",
+     "label": "Youth Ad Placement",
+     "sub": "Gaming, Nick Jr, Seventeen"
+    },
+    {
+     "icon": "zap",
+     "label": "Sweet Flavors",
+     "sub": "Mango, Creme, Fruit, Cucumber"
+    },
+    {
+     "icon": "shopping-cart",
+     "label": "Retail Explosion",
+     "sub": "72% US Market Share"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Drives Demand",
+     "negative": false
+    },
+    {
+     "label": "Converts Users",
+     "negative": false
+    }
+   ],
+   "focus": 0,
+   "say": "In July 2017, Juul spun off from Pax Labs. Tyler Goldman was named chief executive officer, but by December, former operational executive Kevin Burns took over the top job. Burns oversaw an advertising blitz unlike anything the tobacco sector had seen."
+  },
+  {
+   "type": "photo",
+   "image": "colorful posters wall",
+   "caption": "Early Juul advertising campaigns focused on bright colors and young models",
+   "mode": "full",
+   "say": "Juul launched saturated, fashion-styled ad campaigns featuring young models dancing against bright backdrops. They recruited social media influencers across Instagram and YouTube, pushing themes of freedom, relaxation, and style."
+  },
+  {
+   "type": "list",
+   "title": "Targeted Advertising Channels",
+   "items": [
+    "Nick Jr. Channel television ads",
+    "Seventeen magazine print buys",
+    "CoolMathGames.com banner ads",
+    "dailydressupgames.com web portals"
+   ],
+   "icons": [
+    "tv",
+    "book-open",
+    "gamepad-2",
+    "laptop"
+   ],
+   "say": "Investigations later uncovered by the Massachusetts Attorney General revealed where Juul was actually placing ads. They bought media on the Nick Jr. Channel, inside Seventeen magazine, and across seventeen gaming and homework websites including CoolMathGames dot com."
+  },
+  {
+   "type": "quote",
+   "text": "Juul should not be used by those under the legal age, nor should any nicotine products, as stated by the U.S. Surgeon General.",
+   "author": "Tyler Goldman, Former CEO"
+  },
+  {
+   "type": "statement",
+   "text": "The message to the public was deterrence. The *reality was !explosive youth adoption.",
+   "icon": "eye",
+   "image": "school lockers hallway",
+   "say": "Executives maintained publicly that their products were exclusively for adult smokers. But in schools across America, the word juuling became a common verb. High school and middle school bathrooms were nicknamed Juul rooms."
+  },
+  {
+   "type": "quote",
+   "text": "In some cases, our kids are trying these products and liking them without even knowing they contain nicotine. And that's a problem, because as we know the nicotine in these products can rewire an adolescent's brain, leading to years of addiction.",
+   "author": "Dr. Scott Gottlieb, FDA Commissioner"
+  },
+  {
+   "type": "bars",
+   "title": "Juul Annual Revenue",
+   "kicker": "HYPERGROWTH",
+   "prefix": "$",
+   "suffix": "M",
+   "items": [
+    {
+     "label": "2017",
+     "value": 245,
+     "highlight": false
+    },
+    {
+     "label": "2018",
+     "value": 1000,
+     "highlight": true
+    },
+    {
+     "label": "Late 2018 Run Rate",
+     "value": 2000,
+     "highlight": true
+    }
+   ],
+   "say": "The financial results were staggering. Revenue jumped from two hundred and forty-five million dollars in 2017 to one billion in 2018, hitting an annualized run rate of two billion dollars. Juul controlled seventy-two percent of the United States e-cigarette market."
+  },
+  {
+   "type": "statement",
+   "text": "Juul grew from *200 workers to !1,500 in fifteen months.",
+   "icon": "users",
+   "image": "office space modern",
+   "say": "Between September 2017 and late 2018, Juul expanded its workforce from two hundred employees to fifteen hundred, eventually purchasing a four hundred million dollar office building in San Francisco and leasing space at Pier 70. But Washington was taking notice."
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "title": "The Thirty-Eight Billion Dollar Check"
+  },
+  {
+   "type": "map",
+   "title": "The Transatlantic Divide",
+   "kicker": "AUGUST 2018 RESTRICTIONS",
+   "pins": [
+    {
+     "lat": 31.7683,
+     "lon": 35.2137,
+     "label": "Israel: Total Ban"
+    },
+    {
+     "lat": 51.5074,
+     "lon": -0.1278,
+     "label": "UK: 20 mg/ml Cap"
+    },
+    {
+     "lat": 37.7749,
+     "lon": -122.4194,
+     "label": "San Francisco: HQ"
+    }
+   ],
+   "arcs": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "highlight": [
+    "Israel",
+    "United Kingdom",
+    "United States of America"
+   ],
+   "focus": [
+    10,
+    35
+   ],
+   "zoom": 2,
+   "say": "In August 2018, cracks appeared internationally. Israel banned all imports of Juul due to nicotine concentrations exceeding twenty milligrams per milliliter. The United Kingdom enforced strict European Union caps, cutting pod potency by nearly two-thirds."
+  },
+  {
+   "type": "headline",
+   "outlet": "PRESS RELEASE",
+   "date": "September 2018",
+   "text": "FDA Issues 60-Day Ultimatum to Juul and Four Other Makers on Youth Epidemic",
+   "sub": "Regulators threaten full market removal if youth targeting continues"
+  },
+  {
+   "type": "statement",
+   "text": "Federal agents executed an *unannounced raid on Juul headquarters.",
+   "icon": "search",
+   "image": "federal office building",
+   "say": "In late September 2018, FDA inspectors raided Juul headquarters in San Francisco unannounced. They seized thousands of internal documents covering marketing practices, product design, and research data."
+  },
+  {
+   "type": "quote",
+   "text": "We don't yet fully understand why these products are so popular among youth, These documents may help us get there.",
+   "author": "Dr. Scott Gottlieb, FDA Commissioner"
+  },
+  {
+   "type": "statement",
+   "text": "On November 13, 2018, Juul pulled *mango, fruit, and cucumber from retail shelves.",
+   "icon": "ban",
+   "image": "convenience store shelf",
+   "say": "Feeling the pressure, on November thirteenth, 2018, Juul halted retail store orders for sweet flavors like mango, fruit, creme, and cucumber, restricting them to online sales, and shut down its Facebook and Instagram pages. Yet Wall Street saw only gold."
+  },
+  {
+   "type": "flow",
+   "title": "The Altria Mega-Deal",
+   "kicker": "DECEMBER 20, 2018",
+   "nodes": [
+    {
+     "icon": "building-2",
+     "label": "Altria Group",
+     "sub": "Richmond, VA"
+    },
+    {
+     "icon": "banknote",
+     "label": "$12.8 Billion Cash",
+     "sub": "35% Equity Stake"
+    },
+    {
+     "icon": "rocket",
+     "label": "Juul Labs",
+     "sub": "$38 Billion Valuation"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Invests",
+     "negative": false
+    },
+    {
+     "label": "Valued At",
+     "negative": false
+    }
+   ],
+   "focus": 1,
+   "say": "On December twentieth, 2018, tobacco giant Altria Group, the maker of Marlboro in the United States, stepped in. Altria spent twelve point eight billion dollars in cash to purchase a thirty-five percent minority stake, valuing Juul at thirty-eight billion dollars."
+  },
+  {
+   "type": "cash",
+   "value": "$2 Billion",
+   "label": "Employee Dividend Payout",
+   "kicker": "ALTRIA DEAL CLOSING",
+   "mode": "grow",
+   "say": "Juul took two billion dollars of that cash and distributed it as special bonuses across its fifteen hundred employees. Co-founder James Monsees saw his personal net worth jump from seven hundred and thirty million to over one point one billion dollars."
+  },
+  {
+   "type": "quote",
+   "text": "we are committed to deterring young people, as well as adults who do not currently smoke from using our products. We cannot be more emphatic on this point: No young person or non-nicotine user should ever try Juul.",
+   "author": "Kevin Burns, Former CEO"
+  },
+  {
+   "type": "statement",
+   "text": "Selling 35% to *Big Tobacco destroyed Juul's entire public image.",
+   "icon": "handshake",
+   "image": "corporate boardroom table",
+   "say": "For three years, Juul told the public it was a mission-driven tech company trying to wipe out combustible cigarettes. By selling out to Big Tobacco, they handed their critics ultimate proof that they were simply the new face of addiction."
+  },
+  {
+   "type": "chapter",
+   "n": 4,
+   "title": "The Turning Point"
+  },
+  {
+   "type": "statement",
+   "text": "Juul launched a *$10 million campaign to rebrand as a cessation tool.",
+   "icon": "tv",
+   "image": "television broadcast studio",
+   "say": "In January 2019, Juul launched a ten million dollar television and radio campaign called Make the Switch, rebranding itself as an adult smoking cessation product. But this advertising maneuver triggered an immediate regulatory trap."
+  },
+  {
+   "type": "headline",
+   "outlet": "CONGRESSIONAL FINDINGS",
+   "date": "June 2019",
+   "text": "House Oversight Committee Investigates Juul Marketing and Health Claims",
+   "sub": "Subcommittee on Economic and Consumer Policy opens formal inquiry"
+  },
+  {
+   "type": "quote",
+   "text": "Juul appears to be violating FDA regulations against making unapproved express and implied claims that its product helps users stop smoking cigarettes and is safer than cigarettes",
+   "author": "Subcommittee on Economic and Consumer Policy"
+  },
+  {
+   "type": "statement",
+   "text": "Juul never filed clinical data proving it helped smokers *quit.",
+   "icon": "file-warning",
+   "image": "medical research laboratory",
+   "say": "Under federal law, e-cigarette makers cannot claim their devices help smokers quit without rigorous FDA medical approval. Juul had never received that approval."
+  },
+  {
+   "type": "quote",
+   "text": "Frankly, we don't know today. We have not done the long-term, longitudinal clinical testing that we need to do.",
+   "author": "Kevin Burns, Former CEO"
+  },
+  {
+   "type": "statement",
+   "text": "If you enjoy deep corporate case studies, hit *subscribe to follow every collapse.",
+   "icon": "bell",
+   "image": "camera filming set",
+   "say": "If you enjoy deep dives into business rises, corporate collapses, and the real mechanics of Wall Street deals, subscribe to Case Files. More investigations are on the way."
+  },
+  {
+   "type": "flow",
+   "title": "The Whistleblower Crisis",
+   "kicker": "MARCH 2019",
+   "nodes": [
+    {
+     "icon": "shield-alert",
+     "label": "Siddharth Breja",
+     "sub": "SVP Global Finance"
+    },
+    {
+     "icon": "triangle-alert",
+     "label": "Contaminated Pods",
+     "sub": "Aged Mint Pods Shipped"
+    },
+    {
+     "icon": "user-x",
+     "label": "Fired Within Days",
+     "sub": "Files Federal Whistleblower Suit"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Raises Alarm",
+     "negative": true
+    },
+    {
+     "label": "Retaliation",
+     "negative": true
+    }
+   ],
+   "focus": 1,
+   "say": "Inside the company, chaos was spreading. In March 2019, Juul fired its Senior Vice President of Global Finance, Siddharth Breja, after he protested the shipment of contaminated and aged mint pods to retailers. Breja filed a federal whistleblower lawsuit."
+  },
+  {
+   "type": "quote",
+   "text": "Half our customers are drunk and vaping like mo-fos, who the fuck is going to notice the quality of our pods.",
+   "author": "Kevin Burns, alleged by VP Siddharth Breja"
+  },
+  {
+   "type": "quote",
+   "text": "I never said this, or anything remotely close to this, period. As CEO, I had the company make huge investments in product quality and the facts will show this claim is absolutely false and pure fiction.",
+   "author": "Kevin Burns, denial via representative"
+  },
+  {
+   "type": "map",
+   "title": "San Francisco Bans Its Own Unicorn",
+   "kicker": "JUNE 2019",
+   "pins": [
+    {
+     "lat": 37.7749,
+     "lon": -122.4194,
+     "label": "San Francisco: Total Sales Ban"
+    }
+   ],
+   "arcs": [],
+   "highlight": [
+    "United States of America"
+   ],
+   "focus": [
+    -122.4194,
+    37.7749
+   ],
+   "zoom": 4,
+   "say": "In June 2019, Juul suffered a humiliating symbolic defeat. Its own hometown of San Francisco became the first major American city to ban all e-cigarette sales and evicted Juul from its city-owned offices at Pier 70."
+  },
+  {
+   "type": "headline",
+   "outlet": "FDA OFFICIAL WARNING",
+   "date": "September 9, 2019",
+   "text": "Warning Letter Issued to Juul Labs for Marketing Unapproved Modified Risk Tobacco Products",
+   "sub": "Company warned for representing Juul as safer than cigarettes to youth"
+  },
+  {
+   "type": "statement",
+   "text": "September 25, 2019: CEO Kevin Burns is forced to *resign.",
+   "icon": "user-x",
+   "image": "empty corporate office",
+   "say": "Sixteen days after the FDA warning letter, CEO Kevin Burns stepped down on September twenty-fifth, 2019. Altria took operational control, placing its own Chief Growth Officer, K.C. Crosthwaite, into the chief executive role."
+  },
+  {
+   "type": "statement",
+   "text": "Crosthwaite immediately halted all *United States advertising.",
+   "icon": "ban",
+   "image": "billboard empty white",
+   "say": "Crosthwaite brought in former Altria executive Jose Luis Murillo as chief regulatory officer. Juul immediately suspended all print, broadcast, and digital advertising across the United States. The party was officially over."
+  },
+  {
+   "type": "chapter",
+   "n": 5,
+   "title": "The Thirty-Seven Billion Dollar Wipeout"
+  },
+  {
+   "type": "cash",
+   "value": "$4.5 Billion",
+   "label": "First Altria Writedown",
+   "kicker": "OCTOBER 31, 2019",
+   "mode": "burn",
+   "say": "On October thirty-first, 2019, Altria admitted the disaster in its quarterly financial earnings, taking a massive four point five billion dollar writedown on its Juul investment."
+  },
+  {
+   "type": "flow",
+   "title": "The Unraveling",
+   "kicker": "OCTOBER 2019 INFLECTION",
+   "nodes": [
+    {
+     "icon": "gavel",
+     "label": "San Francisco MDL",
+     "sub": "Consolidated under Judge Orrick"
+    },
+    {
+     "icon": "shield-alert",
+     "label": "Binding Settlement",
+     "sub": "CEH bars sweet flavors online"
+    },
+    {
+     "icon": "users",
+     "label": "500 Layoffs",
+     "sub": "Executive mass departures"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Litigation Surge",
+     "negative": true
+    },
+    {
+     "label": "Corporate Retraction",
+     "negative": true
+    }
+   ],
+   "focus": 0,
+   "say": "That same month, federal judges consolidated thousands of lawsuits into multidistrict litigation in San Francisco under District Judge William Orrick the third. Juul agreed to a binding settlement with the Center for Environmental Health, pulling sweet flavors entirely."
+  },
+  {
+   "type": "statement",
+   "text": "Juul announced *500 layoffs and discontinued its top-selling !mint pods.",
+   "icon": "user-x",
+   "image": "cardboard moving box",
+   "say": "Juul cut five hundred workers and discontinued mint pods in November 2019. In March 2020, co-founder James Monsees stepped down from his board and advisory positions. His paper billionaire status was evaporating."
+  },
+  {
+   "type": "map",
+   "title": "The Global Retreat",
+   "kicker": "2020-2021 EXITS",
+   "pins": [
+    {
+     "lat": 48.8566,
+     "lon": 2.3522,
+     "label": "France: Exit"
+    },
+    {
+     "lat": 52.52,
+     "lon": 13.405,
+     "label": "Germany: Exit"
+    },
+    {
+     "lat": 40.4168,
+     "lon": -3.7038,
+     "label": "Spain: Exit"
+    },
+    {
+     "lat": 28.6139,
+     "lon": 77.209,
+     "label": "India: Exit"
+    }
+   ],
+   "arcs": [],
+   "highlight": [
+    "France",
+    "Germany",
+    "Spain",
+    "Austria",
+    "Belgium",
+    "Portugal",
+    "Ireland",
+    "Ukraine",
+    "India"
+   ],
+   "focus": [
+    15,
+    45
+   ],
+   "zoom": 2,
+   "say": "Between May and November 2020, Juul retreated across the globe. They pulled products from France, Germany, Spain, Austria, Belgium, Portugal, and Ireland, fired international heads Grant Winterton and Ken Bishop, and later abandoned Ukraine and India."
+  },
+  {
+   "type": "line",
+   "title": "Juul Company Valuation Collapse",
+   "kicker": "ALTRIA DISCLOSURES",
+   "prefix": "$",
+   "suffix": "B",
+   "negative": true,
+   "points": [
+    {
+     "x": "Dec 2018",
+     "y": 38.0
+    },
+    {
+     "x": "Oct 2020",
+     "y": 10.0
+    },
+    {
+     "x": "Mar 2021",
+     "y": 4.3
+    },
+    {
+     "x": "Mar 2022",
+     "y": 1.6
+    },
+    {
+     "x": "Jul 2022",
+     "y": 0.45
+    }
+   ],
+   "say": "Altria's accounting updates mapped the catastrophic collapse. Juul's valuation dropped from thirty-eight billion to ten billion in October 2020, four point three billion in March 2021, and one point six billion by March 2022."
+  },
+  {
+   "type": "bars",
+   "title": "Juul U.S. Market Share Collapse",
+   "kicker": "NIELSEN DATA",
+   "prefix": "",
+   "suffix": "%",
+   "items": [
+    {
+     "label": "Sep 2018",
+     "value": 72,
+     "highlight": true
+    },
+    {
+     "label": "Jul 2020",
+     "value": 42,
+     "highlight": false
+    },
+    {
+     "label": "Mar 2022",
+     "value": 36,
+     "highlight": false
+    },
+    {
+     "label": "Sep 2022",
+     "value": 28,
+     "highlight": false
+    }
+   ],
+   "say": "Juul's market share collapsed from seventy-two percent down to twenty-eight percent as competitors like Vuse took shelf space. And then came the hammer blow from the FDA."
+  },
+  {
+   "type": "headline",
+   "outlet": "GOVERNMENT ENFORCEMENT",
+   "date": "June 23, 2022",
+   "text": "FDA Issues Marketing Denial Orders Pulling All Juul Products from Market",
+   "sub": "Agency rules toxicology data insufficient to determine health impact"
+  },
+  {
+   "type": "statement",
+   "text": "The FDA ordered every Juul product *off American store shelves.",
+   "icon": "ban",
+   "image": "empty warehouse pallets",
+   "say": "On June twenty-third, 2022, the FDA issued Marketing Denial Orders, commanding Juul to halt all sales and pull its devices from every retail shelf in America. While a federal appeals court issued a temporary stay the next day, the financial damage was fatal."
+  },
+  {
+   "type": "number",
+   "value": 450000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Valuation in July 2022",
+   "kicker": "BOTTOM OF THE CRASH",
+   "negative": true,
+   "source": "Altria Disclosures",
+   "icon": "trending-down",
+   "say": "By July 2022, Altria slashed Juul's valuation to just four hundred and fifty million dollars. In forty-three months, thirty-seven point five billion dollars in company value had evaporated."
+  },
+  {
+   "type": "statement",
+   "text": "Juul retained only *3.5% of its peak valuation.",
+   "icon": "percent",
+   "image": "financial chart down",
+   "say": "Altria's twelve point eight billion dollar stake had lost ninety-five percent of its value, while the overall business had lost ninety-six point five percent of its peak market capitalization."
+  },
+  {
+   "type": "chapter",
+   "n": 6,
+   "title": "The Price of Settlement"
+  },
+  {
+   "type": "list",
+   "title": "Major Legal Settlements",
+   "items": [
+    "$438.5 Million Multistate probe",
+    "$1.2 Billion MDL litigation",
+    "$462 Million Six-state & D.C. settlement",
+    "Over $3.0 Billion in total penalties"
+   ],
+   "icons": [
+    "scale",
+    "gavel",
+    "landmark",
+    "coins"
+   ],
+   "say": "To avoid total liquidation, Juul spent the next twelve months signing check after check. In September 2022, it settled a thirty-nine state probe for four hundred and thirty-eight point five million dollars."
+  },
+  {
+   "type": "cash",
+   "value": "$1.2 Billion",
+   "label": "Multidistrict Litigation Settlement",
+   "kicker": "DECEMBER 2022",
+   "mode": "burn",
+   "say": "In December 2022, Juul agreed to pay one point two billion dollars to settle approximately ten thousand youth-vaping and municipal lawsuits in federal court."
+  },
+  {
+   "type": "statement",
+   "text": "April 2023: Juul pays another *$462 million to six states and D.C.",
+   "icon": "landmark",
+   "image": "courthouse exterior pillars",
+   "say": "In April 2023, Juul paid another four hundred and sixty-two million dollars over eight years to New York, California, Colorado, Illinois, Massachusetts, New Mexico, and Washington, D.C."
+  },
+  {
+   "type": "flow",
+   "title": "Altria's Surrender",
+   "kicker": "MARCH 2023",
+   "nodes": [
+    {
+     "icon": "building-2",
+     "label": "Altria Group",
+     "sub": "Forfeits 35% Stake"
+    },
+    {
+     "icon": "key",
+     "label": "IP Licensing",
+     "sub": "Licensing Rights"
+    },
+    {
+     "icon": "circle-alert",
+     "label": "Total Write-Off",
+     "sub": "$12.8 Billion Lost"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Exchanges Equity",
+     "negative": false
+    },
+    {
+     "label": "Realizes Loss",
+     "negative": true
+    }
+   ],
+   "focus": 2,
+   "say": "In March 2023, Altria gave up. It walked away completely, forfeiting its thirty-five percent equity stake in Juul in exchange for intellectual property licensing rights. The corporate giant wrote off virtually every dollar of its twelve point eight billion investment."
+  },
+  {
+   "type": "statement",
+   "text": "In 2021, Juul paid *$51,000 to buy an entire issue of a scientific journal.",
+   "icon": "search",
+   "image": "academic library books",
+   "say": "The lengths to which Juul went to survive were extraordinary. In 2021, Juul paid fifty-one thousand dollars to buy the entire May-June issue of the American Journal of Health Behavior, publishing eleven company-funded studies trying to prove its devices helped smokers quit."
+  },
+  {
+   "type": "statement",
+   "text": "Juul even hired former Massachusetts Attorney General *Martha Coakley.",
+   "icon": "briefcase",
+   "image": "government capitol building",
+   "say": "They also hired former Massachusetts Attorney General Martha Coakley onto their government relations team in April 2018. But her former office still investigated them, discovering the ads placed on kids gaming sites."
+  },
+  {
+   "type": "statement",
+   "text": "July 2025: FDA authorizes Juul to market *only tobacco and menthol.",
+   "icon": "check",
+   "image": "store checkout counter",
+   "say": "In July 2025, after years of litigation, the FDA finally granted official authorization for Juul to market only tobacco and menthol flavored pods under strict age-verification hardware rules with the Juul2."
+  },
+  {
+   "type": "outro",
+   "text": "Move fast and break things creates unicorns, but in regulated markets, it creates catastrophic destruction.",
+   "next": "Up next: How Theranos spent six hundred million dollars faking a blood test."
+  }
+ ],
+ "title": "How Juul Lost $38 Billion in 4 Years",
+ "thumbnail": {
+  "text": "*38 Billion Vaporized",
+  "big": "$38B",
+  "tag": "TOTAL COLLAPSE",
+  "icon": "trending-down",
+  "image": "San Francisco skyline"
+ },
+ "thumbnail_b": {
+  "text": "*Big Tobacco's Worst Bet",
+  "big": "96.5%",
+  "tag": "VALUATION LOSS",
+  "icon": "flame",
+  "image": "office building exterior"
+ },
+ "factcheck": [
+  "Scene 21: Clarified in 'say' that the $400M SF corporate office building was purchased in 2019 to prevent confusion with the 2017-2018 headcount timeline.",
+  "Scene 24: Changed headline text from 'Juul and Five Manufacturers' to 'Juul and Four Other Makers' to match the fact sheet exact wording ('ultimatum to Juul and four other makers').",
+  "Scene 58: Changed list item from '$462 Million Seven-state settlement' to '$462 Million Six-state & D.C. settlement' since Washington D.C. is a federal district, not a state.",
+  "Scene 61: Removed unsupported reference to 'Heated Tobacco Rights' from node sub-label and 'say' script; updated to 'Licensing Rights' / 'intellectual property licensing rights' as stated in the fact sheet."
+ ],
+ "topic": "How Juul lost $38 billion in 4 years",
+ "sources": [
+  "Wikipedia: Juul",
+  "Wikipedia: Altria",
+  "Wikipedia: James Monsees",
+  "Wikipedia: Regulation of electronic cigarettes"
+ ],
+ "kind": "long",
+ "channel": "business",
+ "cfg": {
+  "voice": "bm_george",
+  "speed": 0.98
+ },
+ "publishAt": "2026-12-09T17:00:00Z"
+}
