@@ -1,0 +1,87 @@
+{
+ "title": "How $620M Disappeared Without Anyone Noticing",
+ "description": "How North Korean hackers stole $620M from Axie Infinity's Ronin Network in complete silence.",
+ "hashtags": [
+  "#shorts",
+  "#cybersecurity",
+  "#crypto"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "!620 MILLION stolen without *anyone noticing",
+   "icon": "shield-alert",
+   "image": "cryptocurrency ethereum",
+   "say": "A gaming developer lost six hundred twenty million dollars, but nobody at the company noticed for six full days."
+  },
+  {
+   "type": "number",
+   "num": "620000000",
+   "prefix": "$",
+   "suffix": "",
+   "label": "Stolen Crypto Value",
+   "negative": true,
+   "icon": "dollar-sign",
+   "say": "In March 2022, state-sponsored hackers executed two massive transactions against the Ronin Network."
+  },
+  {
+   "type": "fact",
+   "text": "Hackers drained *173600 Ether and 25.5M USDC",
+   "icon": "database",
+   "image": "north korea military",
+   "say": "They drained one hundred seventy-three thousand six hundred Ether and twenty-five point five million USDC in absolute silence."
+  },
+  {
+   "type": "rank",
+   "rank": "1",
+   "title": "Largest Breach at Time",
+   "value": "$620M",
+   "negative": true,
+   "icon": "skull",
+   "say": "At the time, it was the largest cryptocurrency breach in history."
+  },
+  {
+   "type": "number",
+   "num": "6",
+   "prefix": "",
+   "suffix": " Days",
+   "label": "Undetected Time",
+   "negative": true,
+   "icon": "alarm-clock",
+   "say": "For six full days, Sky Mavis operated without realizing the funds had been transferred out of their network."
+  },
+  {
+   "type": "fact",
+   "text": "A *fake job offer started it all",
+   "icon": "briefcase",
+   "say": "State-sponsored hackers targeted personnel using spear-phishing tactics and fake job offers."
+  },
+  {
+   "type": "end",
+   "text": "Watch the !full story now",
+   "icon": "file-text",
+   "say": "Explore how a fake job offer compromised an entire network."
+  }
+ ],
+ "factcheck": [
+  "Scene 3: Corrected stolen crypto amounts in visual text and audio to reflect exact source figures ('173,600 Ether and 25.5 million USDC') rather than generic 'Ethereum' and 'millions in USDC'.",
+  "Scene 4: Clarified rank title to 'Largest Breach at Time' and updated narration to reflect 'at the time', because the source timeline notes a larger breach ($6.36B Binance) occurred in 2026. Removed unsupported claim 'while the vault was completely empty'.",
+  "Scene 5: Replaced unsupported detail 'until panicked reports finally forced a realization' with source-verified text stating Sky Mavis operated for six full days without realizing the funds were transferred.",
+  "Scene 6 & 7: Refined narration to strictly match source facts regarding state-sponsored spear-phishing and the fake job offer campaign."
+ ],
+ "teaser": true,
+ "sources": [
+  "Wikipedia: Axie Infinity",
+  "Wikipedia: Lazarus Group",
+  "Wikipedia: Axie Infinity"
+ ],
+ "topic": "How a Fake Job Offer Stole $620M From a Game in 6 Days",
+ "kind": "short",
+ "short_kind": "teaser",
+ "channel": "cyber",
+ "cfg": {
+  "voice": "am_onyx",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-11T01:30:00Z"
+}
