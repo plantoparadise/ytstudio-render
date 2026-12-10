@@ -1,0 +1,804 @@
+{
+ "packages": [
+  {
+   "title": "How Quibi Burned $1.35 Billion in 7 Months (The Math)",
+   "thumbnail": {
+    "text": "*Zero to !Ashes",
+    "big": "$1.35B",
+    "tag": "7 MONTHS",
+    "icon": "flame",
+    "image": "money burning"
+   }
+  },
+  {
+   "title": "Inside Quibi's $1.75 Billion Streaming Disaster",
+   "thumbnail": {
+    "text": "Hollywood's *Worst !Bet",
+    "big": "$1.75B",
+    "tag": "COLLAPSE",
+    "icon": "trending-down",
+    "image": "Hollywood sign"
+   }
+  },
+  {
+   "title": "Why Quibi Died in Just 198 Days",
+   "thumbnail": {
+    "text": "10-Minute *Egos !Crushed",
+    "big": "198 DAYS",
+    "tag": "SHUTDOWN",
+    "icon": "skull",
+    "image": "smartphone screen"
+   }
+  },
+  {
+   "title": "The $1.75B Tech Bet That Crashed on Day One",
+   "thumbnail": {
+    "text": "*Nobody Watched !This",
+    "big": "500K",
+    "tag": "FAILED APP",
+    "icon": "user-x",
+    "image": "empty movie theater"
+   }
+  },
+  {
+   "title": "How Hollywood Lost $1.35 Billion on Quibi",
+   "thumbnail": {
+    "text": "The *Mobile !Billionaires",
+    "big": "-$1.35B",
+    "tag": "LOST CAPITAL",
+    "icon": "dollar-sign",
+    "image": "bank vault"
+   }
+  }
+ ],
+ "pick": 0,
+ "backup": 1,
+ "description": "How did Quibi burn $1.35 billion in just seven months? In 2018, Hollywood titan Jeffrey Katzenberg and Silicon Valley executive Meg Whitman raised $1.75 billion to build a mobile-only streaming service for episodes under ten minutes. Six months after launch, the company collapsed.\n\nFrom high-stakes boardrooms with Disney, WarnerMedia, and Goldman Sachs to brutal app store crashes and an activist hedge fund lawsuit, this is the complete autopsy of Quibi's rapid rise and historic fall.",
+ "tags": [
+  "quibi",
+  "jeffrey katzenberg",
+  "meg whitman",
+  "streaming wars",
+  "business documentary",
+  "startup failure",
+  "case files",
+  "quibi documentary",
+  "hollywood",
+  "silicon valley",
+  "roku",
+  "tech collapse"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "1.35 *Billion !Burned",
+   "sub": "In Seven Months",
+   "image": "bank vault",
+   "say": "In seven months, an American streaming startup vaporized one point three five billion dollars of investor capital."
+  },
+  {
+   "type": "number",
+   "value": 1750000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Total Capital Raised",
+   "kicker": "QUIBI HOLDINGS",
+   "icon": "dollar-sign",
+   "source": "Company Filings",
+   "say": "They raised one point seven five billion dollars from the most powerful studios in Hollywood and the biggest banks on Wall Street."
+  },
+  {
+   "type": "phone",
+   "title": "App Store Rank",
+   "kicker": "EARLY MAY 2020",
+   "items": [
+    {
+     "title": "Top Free Apps",
+     "body": "Quibi falls to Rank #125",
+     "icon": "trending-down",
+     "alert": true
+    },
+    {
+     "title": "Daily Active Users",
+     "body": "Pacing at only 2M year-one users",
+     "icon": "user-x",
+     "alert": true
+    }
+   ],
+   "say": "They promised to reinvent television for your phone. Instead, they built an app that collapsed into irrelevance within thirty days."
+  },
+  {
+   "type": "statement",
+   "text": "How Hollywood's *biggest *gamble became an !unmitigated !disaster.",
+   "icon": "flame",
+   "say": "This is the autopsy of Quibi, and the true cost of an unviable concept."
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "title": "The Hollywood Machine"
+  },
+  {
+   "type": "photo",
+   "image": "Hollywood sign",
+   "caption": "Los Angeles, California",
+   "label": "August 2018",
+   "mode": "full",
+   "say": "In August 2018, Jeffrey Katzenberg set out to conquer digital media from Los Angeles, California."
+  },
+  {
+   "type": "statement",
+   "text": "Jeffrey Katzenberg: *Disney *Chairman (1984–1994), DreamWorks *Co-Founder.",
+   "icon": "clapperboard",
+   "say": "Katzenberg was entertainment royalty. He had run Walt Disney Studios from 1984 to 1994 before co-founding DreamWorks SKG."
+  },
+  {
+   "type": "statement",
+   "text": "Meg Whitman: *CEO of eBay (1998–2008), *Hewlett-Packard (2011–2018).",
+   "icon": "briefcase",
+   "say": "To run his new venture, initially named NewTV, Katzenberg recruited Meg Whitman as CEO and first employee."
+  },
+  {
+   "type": "photo",
+   "image": "Silicon Valley office",
+   "caption": "Executive Leadership",
+   "label": "The Partnership",
+   "mode": "exhibit",
+   "say": "Whitman had guided eBay through a decade of growth and later led Hewlett-Packard. On paper, it was Hollywood power paired with Silicon Valley pedigree."
+  },
+  {
+   "type": "timeline",
+   "title": "Building NewTV",
+   "events": [
+    {
+     "year": "Aug 2018",
+     "text": "Katzenberg founds NewTV in Los Angeles"
+    },
+    {
+     "year": "Aug 2018",
+     "text": "Meg Whitman joins as first employee"
+    },
+    {
+     "year": "Oct 2018",
+     "text": "Platform officially renamed Quibi"
+    }
+   ],
+   "say": "In October 2018, they rebranded NewTV to Quibi, short for quick bites."
+  },
+  {
+   "type": "statement",
+   "text": "Short-form content: *premium *episodes under !10 !minutes.",
+   "icon": "smartphone",
+   "say": "The concept was straightforward: premium, Hollywood-budget shows delivered strictly in episodes of ten minutes or less."
+  },
+  {
+   "type": "list",
+   "title": "Founding Studio Investors",
+   "items": [
+    "The Walt Disney Company",
+    "21st Century Fox & NBCUniversal",
+    "Sony Pictures & WarnerMedia",
+    "Viacom & Lionsgate Studios"
+   ],
+   "icons": [
+    "film",
+    "tv",
+    "clapperboard",
+    "building-2"
+   ],
+   "say": "Katzenberg did not pitch venture capital firms. He went directly to legacy entertainment conglomerates."
+  },
+  {
+   "type": "cash",
+   "value": "$1B",
+   "label": "Initial Round Closed",
+   "kicker": "2018 CAPITAL RAISE",
+   "mode": "grow",
+   "say": "In 2018, Quibi raised an initial one billion dollars."
+  },
+  {
+   "type": "list",
+   "title": "Global Backers & Banks",
+   "items": [
+    "Goldman Sachs & JPMorgan Chase",
+    "Alibaba Group & Liberty Global",
+    "ITV, RTL Group & BBC Studios",
+    "MGM, eOne & Madrone Capital"
+   ],
+   "icons": [
+    "landmark",
+    "globe",
+    "tv",
+    "building-2"
+   ],
+   "say": "The investor list read like a global directory of finance and media: Goldman Sachs, JPMorgan Chase, Alibaba Group, and BBC Studios."
+  },
+  {
+   "type": "number",
+   "value": 150000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "First-Year Ad Inventory",
+   "kicker": "PRE-SOLD BY LATE 2019",
+   "icon": "tag",
+   "source": "Quibi Announcements",
+   "say": "By late 2019, Quibi announced it had sold out its entire first-year advertising inventory, booking one hundred fifty million dollars."
+  },
+  {
+   "type": "statement",
+   "text": "Over *one *billion *dollars committed to content !before launch.",
+   "icon": "coins",
+   "say": "Before a single consumer had downloaded the app, Quibi had already committed over one billion dollars to commission original shows. But their business model carried a fatal blind spot."
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "title": "The Two-Billion-Dollar Blueprint"
+  },
+  {
+   "type": "bars",
+   "title": "Quibi Production Scope",
+   "kicker": "FIRST YEAR PRODUCTION",
+   "items": [
+    {
+     "label": "Original Shows",
+     "value": 175,
+     "highlight": false
+    },
+    {
+     "label": "Total Episodes",
+     "value": 8500,
+     "highlight": true
+    }
+   ],
+   "prefix": "",
+   "suffix": "",
+   "say": "Quibi spent aggressively to build a library of eighty-five hundred short-form episodes across more than one hundred seventy-five shows."
+  },
+  {
+   "type": "flow",
+   "title": "Turnstyle Technology",
+   "kicker": "DYNAMIC ASPECT RATIOS",
+   "nodes": [
+    {
+     "icon": "smartphone",
+     "label": "Horizontal",
+     "sub": "16:9 Cinema View"
+    },
+    {
+     "icon": "cpu",
+     "label": "Turnstyle",
+     "sub": "Seamless Reframe"
+    },
+    {
+     "icon": "smartphone",
+     "label": "Vertical",
+     "sub": "9:16 Full Screen"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Sensor Shift",
+     "negative": false
+    },
+    {
+     "label": "Dynamic Crop",
+     "negative": false
+    }
+   ],
+   "focus": 1,
+   "say": "Their signature technical feature was Turnstyle, which allowed users to rotate their phones dynamically between widescreen horizontal and vertical frames."
+  },
+  {
+   "type": "photo",
+   "image": "Las Vegas Convention Center",
+   "caption": "CES Presentation",
+   "label": "Early 2020",
+   "mode": "full",
+   "say": "In early 2020, Katzenberg and Whitman presented their platform and technology at CES, projecting absolute confidence."
+  },
+  {
+   "type": "map",
+   "title": "Canadian Distribution Alliance",
+   "kicker": "TELECOM PARTNERSHIP",
+   "pins": [
+    {
+     "lat": 43.6532,
+     "lon": -79.3832,
+     "label": "Toronto"
+    }
+   ],
+   "arcs": [],
+   "highlight": [
+    "Canada"
+   ],
+   "focus": [
+    -79.3832,
+    43.6532
+   ],
+   "zoom": 3,
+   "say": "In March 2020, they partnered with Canadian telecommunications giant BCE, bringing CTV News and TSN content to the platform with Bell Mobility as marketing partner."
+  },
+  {
+   "type": "headline",
+   "outlet": "COURT RECORD",
+   "date": "March 9, 2020",
+   "text": "Quibi preemptively sues interactive video developer Eko in California federal court.",
+   "sub": "Quibi Holdings, LLC v. Interlude US, Inc."
+  },
+  {
+   "type": "statement",
+   "text": "March 10, 2020: Eko countersues, claiming *Katzenberg *stole *proprietary *tech.",
+   "icon": "scale",
+   "say": "The next day, Israeli developer Eko countersued, alleging Katzenberg and Quibi stole the very technology powering Turnstyle."
+  },
+  {
+   "type": "statement",
+   "text": "Activist hedge fund *Elliott *Management funds the lawsuit against Quibi.",
+   "icon": "shield-alert",
+   "say": "On May 3, activist hedge fund Elliott Management agreed to fund Eko's lawsuit in exchange for equity, giving Quibi a well-funded legal adversary."
+  },
+  {
+   "type": "cash",
+   "value": "$750M",
+   "label": "Second Capital Injection",
+   "kicker": "JANUARY TO MID-JUNE 2020",
+   "mode": "grow",
+   "say": "Even as legal threats mounted, Quibi closed another seven hundred fifty million dollars in funding between January and mid-June 2020, bringing total capital to one point seven five billion dollars."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "THE PROMISE",
+    "title": "On-The-Go Viewing",
+    "points": [
+     "10-minute commute episodes",
+     "Mobile-locked ecosystem",
+     "No screenshots or sharing"
+    ]
+   },
+   "right": {
+    "kicker": "THE REALITY",
+    "title": "April 2020 Reality",
+    "points": [
+     "Global pandemic lockdowns",
+     "Zero transit commutes",
+     "Audience locked at home"
+    ]
+   },
+   "say": "The entire product was engineered for morning subway rides and coffee breaks. But weeks before launch, the world stopped moving."
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "title": "Launch Day in a Locked-Down World"
+  },
+  {
+   "type": "map",
+   "title": "Quibi Launch Footprint",
+   "kicker": "APRIL 6, 2020",
+   "pins": [
+    {
+     "lat": 38.8951,
+     "lon": -77.0364,
+     "label": "United States"
+    },
+    {
+     "lat": 45.4215,
+     "lon": -75.6972,
+     "label": "Canada"
+    },
+    {
+     "lat": 51.5074,
+     "lon": -0.1278,
+     "label": "United Kingdom"
+    },
+    {
+     "lat": 53.3498,
+     "lon": -6.2603,
+     "label": "Ireland"
+    },
+    {
+     "lat": 52.52,
+     "lon": 13.405,
+     "label": "Germany"
+    },
+    {
+     "lat": -35.2809,
+     "lon": 149.13,
+     "label": "Australia"
+    }
+   ],
+   "arcs": [],
+   "highlight": [
+    "United States of America",
+    "Canada",
+    "United Kingdom",
+    "Ireland",
+    "Germany",
+    "Australia"
+   ],
+   "focus": [
+    -20,
+    30
+   ],
+   "zoom": 1,
+   "say": "On April 6, 2020, Quibi officially launched in the United States and Canada, alongside ad-free versions in the United Kingdom, Ireland, Australia, and Germany."
+  },
+  {
+   "type": "headline",
+   "outlet": "NEWS REPORT",
+   "date": "April 6, 2020",
+   "text": "Quibi reaches 300,000 launch day downloads and hits No. 3 on App Store.",
+   "sub": "Reported by TechCrunch"
+  },
+  {
+   "type": "number",
+   "value": 1700000,
+   "prefix": "",
+   "suffix": "",
+   "label": "First-Week Downloads",
+   "kicker": "ANNOUNCED APRIL 14, 2020",
+   "icon": "smartphone",
+   "source": "Quibi",
+   "say": "On April 14, Quibi announced one point seven million downloads in its debut week. Katzenberg claimed early momentum was building."
+  },
+  {
+   "type": "photo",
+   "image": "empty subway car",
+   "caption": "Commuting Disrupted",
+   "label": "April 2020",
+   "mode": "full",
+   "say": "Yet consumers were quarantined in living rooms with giant televisions. Quibi did not support TV streaming, casting, or social screenshot sharing."
+  },
+  {
+   "type": "phone",
+   "title": "Google Play Ranking",
+   "kicker": "APRIL 16, 2020",
+   "items": [
+    {
+     "title": "Google Play Store",
+     "body": "Ranked #11 Most Downloaded App",
+     "icon": "trending-down",
+     "alert": false
+    },
+    {
+     "title": "Apple App Store",
+     "body": "Drops out of Top 50 Free iPhone Apps",
+     "icon": "triangle-alert",
+     "alert": true
+    }
+   ],
+   "say": "By April 16, it was eleventh on Google Play, and within seven days of release, it fell out of the top fifty free iPhone apps in the United States."
+  },
+  {
+   "type": "statement",
+   "text": "Early May 2020: Quibi tumbles to *125th in the App Store.",
+   "icon": "trending-down",
+   "say": "By early May, analytics firm Sensor Tower showed Quibi tumbling to one hundred twenty-fifth in the App Store."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "SENSOR TOWER DATA",
+    "title": "May 2020 External",
+    "points": [
+     "2.9 million total customer installs",
+     "Severe ranking decline",
+     "Steep drop in engagement"
+    ]
+   },
+   "right": {
+    "kicker": "QUIBI INTERNAL CLAIM",
+    "title": "May 2020 Official",
+    "points": [
+     "3.5 million total installs",
+     "1.3 million active users",
+     "Figures disputed publicly"
+    ]
+   },
+   "say": "Sensor Tower reported two point nine million installs. Quibi pushed back, claiming three point five million installs and one point three million active users."
+  },
+  {
+   "type": "quote",
+   "text": "I attribute everything that has gone wrong to coronavirus.",
+   "author": "Jeffrey Katzenberg"
+  },
+  {
+   "type": "statement",
+   "text": "The performance was !'not !close to what we wanted.'",
+   "icon": "heart-crack",
+   "say": "Katzenberg admitted the performance was not close to what they wanted, blaming the pandemic entirely. But viewers were not just stuck at home, they simply did not want the product."
+  },
+  {
+   "type": "chapter",
+   "n": 4,
+   "title": "The Lawsuit and the Freefall"
+  },
+  {
+   "type": "bars",
+   "title": "Year-One Subscriber Projections",
+   "kicker": "JUNE 2020 PACING TRAJECTORY",
+   "items": [
+    {
+     "label": "Original Target",
+     "value": 7400000,
+     "highlight": false
+    },
+    {
+     "label": "Actual Trajectory",
+     "value": 2000000,
+     "highlight": true
+    }
+   ],
+   "prefix": "",
+   "suffix": " subs",
+   "say": "By early June 2020, internal pacing revealed Quibi was on track for just two million subscribers in year one, far below their target of seven point four million."
+  },
+  {
+   "type": "statement",
+   "text": "Early June 2020: Quibi implements *voluntary *executive *pay *cuts.",
+   "icon": "wallet",
+   "say": "To preserve capital, Quibi implemented voluntary executive pay cuts as leadership searched for solutions."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "SENSOR TOWER",
+    "title": "Conversion Estimate",
+    "points": [
+     "8% trial-to-paid conversion",
+     "Massive user churn",
+     "Quibi disputed accuracy"
+    ]
+   },
+   "right": {
+    "kicker": "ANTENNA",
+    "title": "Conversion Estimate",
+    "points": [
+     "27% trial-to-paid conversion",
+     "90-day trial drop-off",
+     "Quibi disputed accuracy"
+    ]
+   },
+   "say": "In July, external analytics showed dismal conversions. Sensor Tower estimated eight percent of trial users converted to paying subscribers, while Antenna reported twenty-seven percent. Quibi insisted both were wrong."
+  },
+  {
+   "type": "headline",
+   "outlet": "PRESS RELEASE",
+   "date": "July 2020",
+   "text": "Quibi receives 10 Primetime Emmy Award nominations across multiple short-form series.",
+   "sub": "Television Academy"
+  },
+  {
+   "type": "statement",
+   "text": "September 20, 2020: Quibi's *#FreeRayshawn wins !two !Emmy !Awards.",
+   "icon": "trophy",
+   "say": "The critical reception was bizarrely mixed. Despite becoming an industry punchline, Quibi earned ten Emmy nominations, and on September 20, its series FreeRayshawn won two Emmys."
+  },
+  {
+   "type": "map",
+   "title": "Discount Restructuring",
+   "kicker": "EARLY AUGUST 2020",
+   "pins": [
+    {
+     "lat": -35.2809,
+     "lon": 149.13,
+     "label": "Australia"
+    },
+    {
+     "lat": -41.2865,
+     "lon": 174.7762,
+     "label": "New Zealand"
+    }
+   ],
+   "arcs": [],
+   "highlight": [
+    "Australia",
+    "New Zealand"
+   ],
+   "focus": [
+    150,
+    -30
+   ],
+   "zoom": 3,
+   "say": "In early August, Quibi expanded to New Zealand and introduced a free ad-supported tier in both Australia and New Zealand, cutting prices to stop user churn."
+  },
+  {
+   "type": "statement",
+   "text": "If you are enjoying this breakdown, *subscribe to *Case *Files for weekly deep dives.",
+   "icon": "tv",
+   "say": "If you study business failures and strategic miscalculations, subscribe to Case Files for weekly investigations."
+  },
+  {
+   "type": "cash",
+   "value": "$200M",
+   "label": "Remaining Cash Balance",
+   "kicker": "SEPTEMBER 2020",
+   "mode": "burn",
+   "say": "By September 2020, reports from The Wall Street Journal and Recode revealed Quibi had only two hundred million dollars left in its bank accounts."
+  },
+  {
+   "type": "statement",
+   "text": "Seeking a buyer at a *$500 *million *valuation.",
+   "icon": "tag",
+   "say": "Katzenberg quietly shopped the company to suitors at a five hundred million dollar valuation, less than a third of the capital it had raised."
+  },
+  {
+   "type": "statement",
+   "text": "October 2020: Quibi launches on *Apple *TV, *Amazon *Fire, and *Google *TV.",
+   "icon": "tv",
+   "say": "In October, Quibi finally launched on television platforms like Apple TV, Amazon Fire TV, and Google TV. But the pivot came months too late."
+  },
+  {
+   "type": "chapter",
+   "n": 5,
+   "title": "The Fire Sale and the Trolls Call"
+  },
+  {
+   "type": "number",
+   "value": 500000,
+   "prefix": "~",
+   "suffix": "",
+   "label": "Active Subscribers",
+   "kicker": "OCTOBER 2020 AT SHUTDOWN",
+   "icon": "users",
+   "source": "Company Estimates",
+   "say": "By October 2020, Quibi had approximately five hundred thousand subscribers, burning massive operating cash to entertain a ghost town."
+  },
+  {
+   "type": "headline",
+   "outlet": "NEWS REPORT",
+   "date": "October 21, 2020",
+   "text": "The Wall Street Journal breaks news that Quibi will shut down operations.",
+   "sub": "Confirmed by Jeffrey Katzenberg and Meg Whitman"
+  },
+  {
+   "type": "statement",
+   "text": "October 22, 2020: Official shutdown date set for *on *or *around *December *1.",
+   "icon": "calendar",
+   "say": "On October 22, the company confirmed it would permanently cease operations on or around December 1."
+  },
+  {
+   "type": "photo",
+   "image": "video conference call",
+   "caption": "All-Hands Meeting",
+   "label": "October 2020",
+   "mode": "full",
+   "say": "During the final all-hands video call announcing the shutdown, Katzenberg attempted to comfort weeping employees by telling them to listen to the song Get Back Up Again from the movie Trolls."
+  },
+  {
+   "type": "quote",
+   "text": "There was no question that keeping us going was not going to have a different outcome, it was just going to spend a whole lot more money without any value to show for it. So, out of respect for these people that put up this extraordinary amount of capital to do it, that's irresponsible and we both felt we shouldn't do it.",
+   "author": "Jeffrey Katzenberg to Deadline Hollywood"
+  },
+  {
+   "type": "cash",
+   "value": "$600M",
+   "label": "Returned to Backers",
+   "kicker": "KATZENBERG STATEMENT",
+   "mode": "burn",
+   "say": "Katzenberg stated Quibi returned six hundred million dollars to its original investors before shuttering."
+  },
+  {
+   "type": "number",
+   "value": 1350000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Net Capital Lost",
+   "kicker": "SEVEN MONTHS OF OPERATIONS",
+   "negative": true,
+   "icon": "flame",
+   "source": "Financial Disclosures",
+   "say": "The net loss was staggering: one point three five billion dollars lost in seven months."
+  },
+  {
+   "type": "statement",
+   "text": "December 2020: Quibi officially *ceases *operations.",
+   "icon": "ban",
+   "say": "In December 2020, Quibi went dark."
+  },
+  {
+   "type": "statement",
+   "text": "The IP Trap: Creators retained *copyrights *after several years.",
+   "icon": "file-warning",
+   "say": "Worse, Quibi did not even own the permanent rights to its shows. Under Katzenberg's contracts, content rights reverted to creators after a few years."
+  },
+  {
+   "type": "number",
+   "value": 100000000,
+   "prefix": "<$",
+   "suffix": "",
+   "label": "Library Acquisition Price",
+   "kicker": "JANUARY 8, 2021",
+   "icon": "tag",
+   "source": "Roku, Inc.",
+   "say": "On January 8, 2021, Roku acquired Quibi's entire seventy-five program library for less than one hundred million dollars."
+  },
+  {
+   "type": "timeline",
+   "title": "The Roku Rebrand",
+   "events": [
+    {
+     "year": "Dec 2020",
+     "text": "Quibi officially ceases operations"
+    },
+    {
+     "year": "Jan 2021",
+     "text": "Roku acquires catalog under $100M"
+    },
+    {
+     "year": "May 2021",
+     "text": "Catalog relaunches as Roku Originals"
+    }
+   ],
+   "say": "On May 20, 2021, Roku relaunched thirty of those former Quibi programs on The Roku Channel, rebranded simply as Roku Originals."
+  },
+  {
+   "type": "quote",
+   "text": "Whitman's repetitive failures due to her inability to take responsibility for mistakes, an inability to support subordinates, a focus on shifting blame, and a lack of subject matter expertise.",
+   "author": "Tech Critic Rob Enderle"
+  },
+  {
+   "type": "statement",
+   "text": "Tech critic Rob Enderle cited Meg Whitman's *lack *of *industry *expertise.",
+   "icon": "user-x",
+   "say": "Critics and industry analysts noted Whitman had no prior experience in the entertainment industry, relying on outdated distribution models."
+  },
+  {
+   "type": "list",
+   "title": "Anatomy of a $1.75B Collapse",
+   "items": [
+    "Unviable mobile-locked concept",
+    "Pandemic destroyed commuter habits",
+    "Disastrous trial conversion rates",
+    "Failed to secure long-term IP"
+   ],
+   "icons": [
+    "smartphone",
+    "globe",
+    "user-x",
+    "file-warning"
+   ],
+   "say": "Quibi was not killed by the pandemic alone. It failed because it spent billions building a service designed around executive assumptions rather than real consumer behavior."
+  },
+  {
+   "type": "outro",
+   "text": "Capital cannot force a product that audiences never asked for.",
+   "next": "Up next: The collapse of MoviePass and the math behind unlimited tickets."
+  }
+ ],
+ "title": "How Quibi Burned $1.35 Billion in 7 Months (The Math)",
+ "thumbnail": {
+  "text": "*Zero to !Ashes",
+  "big": "$1.35B",
+  "tag": "7 MONTHS",
+  "icon": "flame",
+  "image": "money burning"
+ },
+ "thumbnail_b": {
+  "text": "Hollywood's *Worst !Bet",
+  "big": "$1.75B",
+  "tag": "COLLAPSE",
+  "icon": "trending-down",
+  "image": "Hollywood sign"
+ },
+ "factcheck": [
+  "Converted Scene 33 line chart to a statement scene because intermediate App Store rank data points (Apr 13: #48, Apr 20: #85) were not explicitly provided in the fact sheet.",
+  "Updated date in Scene 41 headline from 'July 28, 2020' to 'July 2020' to match the fact sheet precisely.",
+  "Updated source in Scene 58 from 'Roku SEC Filing' to 'Roku, Inc.' to reflect the exact entity mentioned in the fact sheet."
+ ],
+ "topic": "How Quibi Burned $1.75 Billion in 6 Months",
+ "sources": [
+  "Wikipedia: Quibi",
+  "Wikipedia: Jeffrey Katzenberg",
+  "Wikipedia: Meg Whitman"
+ ],
+ "kind": "long",
+ "channel": "business",
+ "cfg": {
+  "voice": "bm_george",
+  "speed": 0.98
+ },
+ "publishAt": "2026-12-10T17:00:00Z"
+}
