@@ -1,0 +1,79 @@
+{
+ "title": "How a 1% Fee Silently Takes 28% of Your 401(k)",
+ "description": "A 1% annual fee sounds tiny, but compound math reveals how it takes over a quarter of your retirement nest egg.",
+ "hashtags": [
+  "#shorts",
+  "#finance",
+  "#investing"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "A 1% fee *takes !28% of savings",
+   "icon": "trending-down",
+   "say": "A tiny one percent fee sounds harmless, but it can silently take twenty-eight percent of your retirement money."
+  },
+  {
+   "type": "number",
+   "num": 9.9,
+   "prefix": "$",
+   "suffix": "T",
+   "label": "401(k) Assets",
+   "negative": false,
+   "image": "United States Capitol",
+   "icon": "landmark",
+   "say": "U.S. 401(k) assets are estimated to reach nearly ten trillion dollars by early 2026, yet few realize how deductions erode balances."
+  },
+  {
+   "type": "fact",
+   "text": "*Fees compound *against your balance *every year.",
+   "icon": "percent",
+   "say": "Every dollar deducted by fund managers is a dollar that can never generate compound growth for you again."
+  },
+  {
+   "type": "rank",
+   "rank": 1,
+   "title": "Supreme Court Ruling",
+   "value": "2015",
+   "icon": "gavel",
+   "image": "Supreme Court Washington",
+   "say": "In 2015, the Supreme Court ruled in Tibble versus Edison that plan administrators have an ongoing duty against excessive fees."
+  },
+  {
+   "type": "number",
+   "num": 49,
+   "prefix": "",
+   "suffix": "%",
+   "label": "No Savings (55-66)",
+   "negative": true,
+   "icon": "user-x",
+   "say": "With forty-nine percent of Americans aged fifty-five to sixty-six having no personal retirement savings, compounding fee erosion widens the gap."
+  },
+  {
+   "type": "end",
+   "text": "The full math *reveals *all.",
+   "icon": "brain",
+   "say": "The real reason this fee causes so much destruction is in the full story, starting with the fact that..."
+  }
+ ],
+ "factcheck": [
+  "Scene 1: Changed 'steals' and 'confiscates' to 'takes' to align with the source's exact wording ('Takes 28% of Your Money').",
+  "Scene 2: Clarified the $9.9T figure represents estimated assets by the first quarter of 2026 rather than present holdings.",
+  "Scene 5: Specified 'Americans aged fifty-five to sixty-six' in narration to accurately match the 2017 Census statistic."
+ ],
+ "teaser": true,
+ "sources": [
+  "Wikipedia: 401(k)",
+  "Wikipedia: Expense ratio",
+  "Wikipedia: Compound interest"
+ ],
+ "topic": "How 1% 401(k) Fees Take 28% Over 30 Years (The Math)",
+ "kind": "short",
+ "short_kind": "teaser",
+ "channel": "money",
+ "cfg": {
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-10T23:00:00Z"
+}
