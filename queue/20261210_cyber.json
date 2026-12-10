@@ -1,0 +1,913 @@
+{
+ "packages": [
+  {
+   "title": "How a Fake Job Offer Stole $620M From a Game in 6 Days",
+   "thumbnail": {
+    "text": "The *$620M* Job",
+    "big": "$620M",
+    "tag": "!HIRED",
+    "icon": "briefcase",
+    "image": "server room"
+   }
+  },
+  {
+   "title": "How North Korea Stole $620M With One Fake PDF",
+   "thumbnail": {
+    "text": "One !Fake *PDF*",
+    "big": "$620M",
+    "tag": "!EXPLOIT",
+    "icon": "file-warning",
+    "image": "laptop desk"
+   }
+  },
+  {
+   "title": "Axie Infinity: How a $620M Crypto Scam Disappeared in 2022",
+   "thumbnail": {
+    "text": "!Drained *In* Secret",
+    "big": "6 DAYS",
+    "tag": "!GONE",
+    "icon": "shield-alert",
+    "image": "cryptocurrency chart"
+   }
+  },
+  {
+   "title": "The $620 Million Fake Job Scam That Drained Axie Infinity",
+   "thumbnail": {
+    "text": "*Fake* Offer !Letter",
+    "big": "$620M",
+    "tag": "!STOLEN",
+    "icon": "user-x",
+    "image": "office building"
+   }
+  },
+  {
+   "title": "How Lazarus Group Stole $620 Million From Sky Mavis",
+   "thumbnail": {
+    "text": "State *Sponsored* !Heist",
+    "big": "$620M",
+    "tag": "!LAZARUS",
+    "icon": "skull",
+    "image": "world map matrix"
+   }
+  }
+ ],
+ "pick": 0,
+ "backup": 1,
+ "description": "How a fake job offer stole $620 million from Axie Infinity and Sky Mavis in six days. A deep dive into the Ronin Network breach, Lazarus Group spear-phishing tactics, and the collapse of the play-to-earn crypto economy.\n\nWe examine how North Korean military intelligence targeted blockchain game developers, how the Ronin bridge was drained across two transactions, and how viewers can protect themselves against social engineering and malicious file attachments.",
+ "tags": [
+  "Axie Infinity",
+  "Sky Mavis",
+  "Ronin Network",
+  "Lazarus Group",
+  "Crypto Hack",
+  "Job Offer Scam",
+  "Cybersecurity Documentaries",
+  "Breach",
+  "Play to Earn",
+  "APT38",
+  "North Korea Hackers",
+  "Spear Phishing",
+  "Crypto Scam",
+  "Crypto Heist"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "On March twenty-third, 2022, a single file opened on an employee laptop drained six hundred and twenty million dollars from a video game network.",
+   "text": "!620 MILLION STOLEN"
+  },
+  {
+   "type": "number",
+   "say": "It took six full days before anyone inside the company noticed the money was missing.",
+   "value": 6,
+   "suffix": " Days",
+   "label": "Time Before Breach Was Detected",
+   "kicker": "SILENT DRAIN",
+   "negative": true,
+   "icon": "hourglass"
+  },
+  {
+   "type": "statement",
+   "say": "By the time the alarm sounded, one hundred and seventy-three thousand Ether and twenty-five million USDC were gone.",
+   "text": "*173,600 Ether and !25.5M USDC wiped in two transactions.",
+   "icon": "shield-alert"
+  },
+  {
+   "type": "phone",
+   "say": "When a user attempted to withdraw funds six days later, Sky Mavis finally discovered that the vault had been drained.",
+   "title": "Ronin Wallet",
+   "kicker": "SYSTEM ALERT",
+   "items": [
+    {
+     "title": "Network Vault",
+     "body": "Balance: 0 ETH",
+     "icon": "wallet",
+     "alert": true
+    },
+    {
+     "title": "Withdrawal Status",
+     "body": "Transaction Failed - Vault Empty",
+     "icon": "alert-triangle",
+     "alert": true
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "say": "The federal government would later identify the culprit not as a rogue teenager, but as a state-funded military intelligence network.",
+   "outlet": "PRESS RELEASE",
+   "text": "FBI attributes $620M Ronin breach to North Korean state-sponsored actors.",
+   "sub": "Official Department of Justice Statement"
+  },
+  {
+   "type": "chapter",
+   "say": "Chapter One: The Six-Day Silence.",
+   "n": 1,
+   "title": "The Six-Day Silence"
+  },
+  {
+   "type": "photo",
+   "say": "In Ho Chi Minh City, Vietnam, software company Sky Mavis had built one of the largest viral successes in crypto history: Axie Infinity.",
+   "image": "Ho Chi Minh City",
+   "caption": "Sky Mavis Head Office Location",
+   "label": "Vietnam",
+   "mode": "full"
+  },
+  {
+   "type": "flow",
+   "say": "The game operated on its own custom blockchain sidechain called the Ronin Network, designed to connect players directly to game tokens.",
+   "title": "Ronin Ecosystem Architecture",
+   "kicker": "NETWORK FLOW",
+   "nodes": [
+    {
+     "icon": "gamepad-2",
+     "label": "Axie Game",
+     "sub": "Player Activity"
+    },
+    {
+     "icon": "cpu",
+     "label": "Ronin Sidechain",
+     "sub": "Fast Transactions"
+    },
+    {
+     "icon": "landmark",
+     "label": "Ethereum Vault",
+     "sub": "Underlying Capital"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Token Minting",
+     "negative": false
+    },
+    {
+     "label": "Asset Bridge",
+     "negative": false
+    }
+   ],
+   "focus": 1
+  },
+  {
+   "type": "cash",
+   "say": "By March 2022, hundreds of millions of dollars sat inside the Ronin bridge, securing in-game assets for millions of users worldwide.",
+   "value": "$620M",
+   "label": "Total Value Held in Bridge Vault",
+   "kicker": "TARGET CAPITAL",
+   "mode": "grow"
+  },
+  {
+   "type": "terminal",
+   "say": "On March twenty-third, state-sponsored hackers triggered authorization sequences that authorized two massive withdrawals from the reserve.",
+   "title": "UNAUTHORIZED TRANSACTION",
+   "lines": [
+    "INITIATING BRIDGE WITHDRAWAL...",
+    "AUTHORIZATION KEY 1: APPROVED",
+    "AUTHORIZATION KEY 2: APPROVED",
+    "!TRANSFER: 173,600 ETH TO EXTERNAL ADDRESS",
+    "!TRANSFER: 25,500,000 USDC TO EXTERNAL ADDRESS"
+   ]
+  },
+  {
+   "type": "statement",
+   "say": "Neither automated monitoring nor human operators flagged the removal of six hundred and twenty million dollars.",
+   "text": "*Zero internal alerts triggered during the !six-day window.",
+   "icon": "bell-off"
+  },
+  {
+   "type": "timeline",
+   "say": "The breach occurred on March twenty-third, but internal teams only recognized the deficit six days later on March twenty-ninth when a user attempted to cash out.",
+   "title": "Discovery Timeline",
+   "events": [
+    {
+     "year": "March 23",
+     "text": "Hackers drain $620M in funds"
+    },
+    {
+     "year": "March 24-28",
+     "text": "Network operates without detection"
+    },
+    {
+     "year": "March 29",
+     "text": "Sky Mavis identifies missing funds"
+    }
+   ]
+  },
+  {
+   "type": "line",
+   "say": "The moment news broke, panic hit the ecosystem, sending token values spiraling down ninety-four percent.",
+   "title": "In-Game Token Value Collapse",
+   "kicker": "POST-BREACH CRASH",
+   "points": [
+    {
+     "x": "Peak",
+     "y": 100
+    },
+    {
+     "x": "Feb 2022",
+     "y": 15
+    },
+    {
+     "x": "Mar 23",
+     "y": 12
+    },
+    {
+     "x": "Apr 3",
+     "y": 6
+    }
+   ],
+   "prefix": "",
+   "suffix": "%",
+   "negative": true
+  },
+  {
+   "type": "statement",
+   "say": "To understand how attackers took six hundred and twenty million dollars without triggering an alarm, we have to look at who was playing.",
+   "text": "*A precarious economy built on !cheap overseas labor.",
+   "icon": "users"
+  },
+  {
+   "type": "chapter",
+   "say": "Chapter Two: The Digital Sweatshop.",
+   "n": 2,
+   "title": "The Digital Sweatshop"
+  },
+  {
+   "type": "map",
+   "say": "By 2022, forty percent of all Axie Infinity players were concentrated in a single nation: the Philippines.",
+   "title": "Global Player Concentration",
+   "kicker": "STATISTA DATA 2022",
+   "pins": [
+    {
+     "lat": 12.8797,
+     "lon": 121.774,
+     "label": "The Philippines (40%)"
+    }
+   ],
+   "arcs": [],
+   "highlight": [
+    "Philippines"
+   ],
+   "focus": [
+    121.774,
+    12.8797
+   ],
+   "zoom": 3
+  },
+  {
+   "type": "bars",
+   "say": "During COVID-19 lockdowns, thousands of families turned to the game to earn basic income as local employment dried up.",
+   "title": "Axie Infinity Daily Active Players",
+   "kicker": "METRIC PEAK TO FALL",
+   "items": [
+    {
+     "label": "2021 Peak",
+     "value": 2700000,
+     "highlight": false
+    },
+    {
+     "label": "April 2023",
+     "value": 250000,
+     "highlight": true
+    }
+   ],
+   "prefix": "",
+   "suffix": ""
+  },
+  {
+   "type": "number",
+   "say": "In early 2020, starting entry costs for a single player reached four hundred dollars.",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Initial Capital Needed to Play",
+   "kicker": "ENTRY BARRIER",
+   "negative": true,
+   "icon": "dollar-sign"
+  },
+  {
+   "type": "compare",
+   "say": "Low-income players who could not afford entry fees joined scholarship guilds, renting assets from wealthy managers in exchange for heavy commission cuts.",
+   "left": {
+    "kicker": "SPONSORS / GUILDS",
+    "title": "Asset Owners",
+    "points": [
+     "Provide entry capital",
+     "Control account keys",
+     "Take heavy profits"
+    ]
+   },
+   "right": {
+    "kicker": "SCHOLARS",
+    "title": "Low-Income Players",
+    "points": [
+     "Perform daily grinding",
+     "Earn fraction of tokens",
+     "Up to 75% commission loss"
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "say": "Academic researchers warned that the economic engine functioned like a pyramid scheme reliant on cheap labor from developing nations.",
+   "text": "a pyramid scheme that relies on cheap labor from countries like the Philippines to fuel its growth.",
+   "author": "Wikipedia / Critics Summary"
+  },
+  {
+   "type": "list",
+   "say": "The entire system required a constant stream of new cash inflows to survive.",
+   "title": "Economic Fragility Factors",
+   "items": [
+    "High initial financial barriers",
+    "Dependency on new player capital",
+    "Excess supply of rewarded tokens",
+    "Rapid inflation of in-game currency"
+   ],
+   "icons": [
+    "triangle-alert",
+    "trending-down",
+    "coins",
+    "flame"
+   ]
+  },
+  {
+   "type": "cash",
+   "say": "A single plot of virtual land inside the game sold for two point three million dollars in late 2021.",
+   "value": "$2.3M",
+   "label": "Record Virtual Land Sale (Nov 2021)",
+   "kicker": "SPECULATIVE PEAK",
+   "mode": "grow"
+  },
+  {
+   "type": "line",
+   "say": "By February 2022, the in-game token Smooth Love Potion had crashed over ninety-nine percent from its high.",
+   "title": "Smooth Love Potion (SLP) Token Price",
+   "kicker": "PEAK TO FEB 2022 CRASH",
+   "points": [
+    {
+     "x": "Peak 2021",
+     "y": 100
+    },
+    {
+     "x": "Late 2021",
+     "y": 40
+    },
+    {
+     "x": "Jan 2022",
+     "y": 10
+    },
+    {
+     "x": "Feb 2022",
+     "y": 1
+    }
+   ],
+   "prefix": "%",
+   "suffix": "",
+   "negative": true
+  },
+  {
+   "type": "statement",
+   "say": "As domestic player earnings dropped below minimum wage, foreign hackers were already quietly inside the network infrastructure.",
+   "text": "*The economic collapse matched an !invisible digital intrusion.",
+   "icon": "shield-alert"
+  },
+  {
+   "type": "chapter",
+   "say": "Chapter Three: The Fake Job Offer.",
+   "n": 3,
+   "title": "The Fake Job Offer"
+  },
+  {
+   "type": "photo",
+   "say": "The breach did not begin with complex line-by-line code exploits. It began on social media.",
+   "image": "social media phone",
+   "caption": "Professional Network Target Profile",
+   "label": "LinkedIn / Social Networks",
+   "mode": "exhibit"
+  },
+  {
+   "type": "flow",
+   "say": "State hackers built fully fabricated recruiter profiles across LinkedIn and Twitter, claiming to represent prestigious international firms.",
+   "title": "Spear-Phishing Attack Chain",
+   "kicker": "SOCIAL ENGINEERING",
+   "nodes": [
+    {
+     "icon": "user",
+     "label": "Fake Recruiter",
+     "sub": "Polished Profile"
+    },
+    {
+     "icon": "mail",
+     "label": "Direct Message",
+     "sub": "Lucrative Offer"
+    },
+    {
+     "icon": "file-text",
+     "label": "Malicious PDF",
+     "sub": "Payload Embedded"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Contact",
+     "negative": false
+    },
+    {
+     "label": "Delivery",
+     "negative": true
+    }
+   ],
+   "focus": 0
+  },
+  {
+   "type": "phone",
+   "say": "They targeted infrastructure personnel at Sky Mavis, engaging in professional conversation to establish trust.",
+   "title": "Recruitment Chat",
+   "kicker": "INBOX NOTIFICATION",
+   "items": [
+    {
+     "title": "Job Offer",
+     "body": "Compensation package evaluation attached.",
+     "icon": "briefcase",
+     "alert": false
+    },
+    {
+     "title": "File Downloaded",
+     "body": "Compensation_Package.pdf",
+     "icon": "file-warning",
+     "alert": true
+    }
+   ]
+  },
+  {
+   "type": "terminal",
+   "say": "When the recipient downloaded and opened the fake job offer PDF, spyware executed in the background.",
+   "title": "MALICIOUS PAYLOAD EXECUTION",
+   "lines": [
+    "OPENING ATTACHMENT: OFFER_LETTER.PDF...",
+    "EXECUTING BACKGROUND PROCESS...",
+    "!INJECTING BACKDOOR TO SYSTEM MEMORY...",
+    "!EXFILTRATING LOCAL AUTHENTICATION KEYS...",
+    "ACCESS LEVEL: ELEVATED ADMIN"
+   ]
+  },
+  {
+   "type": "statement",
+   "say": "The spyware gave hackers access to backend authorization credentials and network infrastructure.",
+   "text": "*A single fraudulent PDF granted access to !authorization flows.",
+   "icon": "key"
+  },
+  {
+   "type": "list",
+   "say": "By targeting key personnel, attackers compromised the network's backend authorization flow.",
+   "title": "Infiltration Attack Vector",
+   "items": [
+    "Spear-phishing via social media personas",
+    "Targeting infrastructure personnel",
+    "Malicious executable PDF offer letter",
+    "Exfiltration of backend authorization flows"
+   ],
+   "icons": [
+    "user-x",
+    "users",
+    "file-warning",
+    "key"
+   ]
+  },
+  {
+   "type": "flow",
+   "say": "Once inside, the attackers used compromised credentials to forge valid withdrawal requests.",
+   "title": "Network Infrastructure Intrusion",
+   "kicker": "AUTHORIZATION FLOW",
+   "nodes": [
+    {
+     "icon": "user-check",
+     "label": "Spear-Phishing",
+     "sub": "Fake Job Offer PDF"
+    },
+    {
+     "icon": "key",
+     "label": "Authorization Flow",
+     "sub": "Credentials Stolen"
+    },
+    {
+     "icon": "unlock",
+     "label": "Bridge Vault",
+     "sub": "Funds Exfiltrated"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Infiltration",
+     "negative": true
+    },
+    {
+     "label": "Authorization",
+     "negative": true
+    }
+   ],
+   "focus": 1
+  },
+  {
+   "type": "statement",
+   "say": "The hackers compromised backend authorization protocols, allowing them to initiate transactions without detection.",
+   "text": "*Backend authorization flaws allowed unauthorized !withdrawals.",
+   "icon": "unlock"
+  },
+  {
+   "type": "number",
+   "say": "In total, the hackers drained six hundred and twenty million dollars across two clean, authorized transactions.",
+   "value": 620000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Total Capital Drained",
+   "kicker": "HEIST COMPLETE",
+   "negative": true,
+   "icon": "dollar-sign"
+  },
+  {
+   "type": "statement",
+   "say": "If you are enjoying this breakdown, hit subscribe to help us expose more cyber crime operations.",
+   "text": "*Subscribe to Breach for weekly cyber investigation stories.",
+   "icon": "tv"
+  },
+  {
+   "type": "statement",
+   "say": "And while the hack itself was executed cleanly, the unit behind it left behind a long historical paper trail.",
+   "text": "*The identity of the attackers pointed directly to !Pyongyang.",
+   "icon": "globe"
+  },
+  {
+   "type": "chapter",
+   "say": "Chapter Four: The Army Behind the Keyboard.",
+   "n": 4,
+   "title": "The Army Behind the Keyboard"
+  },
+  {
+   "type": "headline",
+   "say": "On April fourteenth, 2022, the Federal Bureau of Investigation formally attributed the Ronin breach to Lazarus Group.",
+   "outlet": "PRESS RELEASE",
+   "text": "FBI attributes Ronin Network theft to Lazarus Group and APT38.",
+   "sub": "Federal Bureau of Investigation Statement"
+  },
+  {
+   "type": "quote",
+   "say": "The Bureau confirmed that cyber actors operating directly for North Korea executed the entire intrusion.",
+   "text": "Through our investigations we were able to confirm the Lazarus Group and APT38, cyber actors associated with [North Korea], are responsible for the theft",
+   "author": "Federal Bureau of Investigation (April 14, 2022)"
+  },
+  {
+   "type": "map",
+   "say": "Lazarus operates as part of the Reconnaissance General Bureau, North Korea's primary military intelligence agency.",
+   "title": "State Intelligence Structure",
+   "kicker": "COMMAND HUB",
+   "pins": [
+    {
+     "lat": 39.0392,
+     "lon": 125.7625,
+     "label": "Pyongyang, North Korea"
+    },
+    {
+     "lat": 41.8057,
+     "lon": 123.4315,
+     "label": "Shenyang Training Hub"
+    }
+   ],
+   "arcs": [
+    [
+     0,
+     1
+    ]
+   ],
+   "highlight": [
+    "North Korea",
+    "China"
+   ],
+   "focus": [
+    125.7625,
+    39.0392
+   ],
+   "zoom": 3
+  },
+  {
+   "type": "list",
+   "say": "Selected at a young age, elite students pass through six years of rigorous technical warfare training at specialized state universities.",
+   "title": "State Cyber Academies",
+   "items": [
+    "Moranbong University",
+    "Mirim College",
+    "Kim Chaek University of Technology",
+    "Kim Il Sung University"
+   ],
+   "icons": [
+    "building-2",
+    "building-2",
+    "building-2",
+    "building-2"
+   ]
+  },
+  {
+   "type": "bars",
+   "say": "U.S. Army reports estimate two specialized financial units inside Lazarus field over three thousand operative members combined.",
+   "title": "Estimated Operative Personnel",
+   "kicker": "2020 U.S. ARMY REPORT",
+   "items": [
+    {
+     "label": "BlueNorOff (APT38)",
+     "value": 1700,
+     "highlight": true
+    },
+    {
+     "label": "AndAriel",
+     "value": 1600,
+     "highlight": false
+    }
+   ],
+   "prefix": "",
+   "suffix": " Members"
+  },
+  {
+   "type": "timeline",
+   "say": "Over a decade, these units progressed from wiper attacks and banking heists to targeting cryptocurrency operations.",
+   "title": "Lazarus Operational Escalation",
+   "events": [
+    {
+     "year": "2013",
+     "text": "DarkSeoul bank and media wiper attack"
+    },
+    {
+     "year": "2014",
+     "text": "Sony Pictures corporate breach"
+    },
+    {
+     "year": "2016",
+     "text": "Bangladesh Bank $81M SWIFT heist"
+    },
+    {
+     "year": "2017",
+     "text": "WannaCry global ransomware epidemic"
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "say": "In February 2016, Lazarus attempted to steal nearly one billion dollars from Bangladesh Bank, successfully getting away with eighty-one million.",
+   "value": 81000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Stolen from Bangladesh Bank",
+   "kicker": "SWIFT SYSTEM HEIST",
+   "negative": true,
+   "icon": "landmark"
+  },
+  {
+   "type": "photo",
+   "say": "The famous 2017 WannaCry global attack was only halted when twenty-two-year-old researcher Marcus Hutchins discovered a hardcoded domain in the code.",
+   "image": "computer monitor code",
+   "caption": "Marcus Hutchins Kill-Switch Discovery",
+   "label": "May 12, 2017",
+   "mode": "exhibit"
+  },
+  {
+   "type": "statement",
+   "say": "Hutchins registered that single domain name for just a few dollars, neutering a weapon that had infected two hundred thousand computers.",
+   "text": "*A $300 domain registration shut down a global malware weapon.",
+   "icon": "shield-check"
+  },
+  {
+   "type": "quote",
+   "say": "Intelligence agencies noted that state-sponsored hackers had pivoted aggressively toward digital asset theft to fund state operations.",
+   "text": "This late-2017 campaign is a continuation of North Korea's interest in cryptocurrency, which we now know encompasses a broad range of activities including mining, ransomware, and outright theft ...",
+   "author": "Recorded Future (2018 Report)"
+  },
+  {
+   "type": "cash",
+   "say": "Between January 2017 and October 2018 alone, state actors stole five hundred and seventy-one million dollars across fourteen exchange hacks.",
+   "value": "$571M",
+   "label": "Early Crypto Exchange Losses",
+   "kicker": "GROUP-IB REPORT",
+   "mode": "burn"
+  },
+  {
+   "type": "statement",
+   "say": "The six hundred and twenty million dollar Ronin heist was not an isolated win, but part of a multi-year cyber campaign.",
+   "text": "*Ronin was just one piece of a !multi-billion dollar stealing campaign.",
+   "icon": "target"
+  },
+  {
+   "type": "chapter",
+   "say": "Chapter Five: The Aftermath & Collapse.",
+   "n": 5,
+   "title": "The Aftermath & Collapse"
+  },
+  {
+   "type": "photo",
+   "say": "When Sky Mavis finally realized what happened on March twenty-ninth, 2022, they immediately halted the Ronin bridge.",
+   "image": "server rack lights",
+   "caption": "Ronin Bridge Vault Freeze",
+   "label": "March 29, 2022",
+   "mode": "full"
+  },
+  {
+   "type": "headline",
+   "say": "The United States Department of the Treasury officially added the attacker's Ethereum wallet address to its sanctions list.",
+   "outlet": "GOVERNMENT SANCTION RECORD",
+   "text": "OFAC sanctions primary Ethereum address linked to Lazarus Ronin theft.",
+   "sub": "U.S. Department of the Treasury"
+  },
+  {
+   "type": "flow",
+   "say": "The hackers attempted to launder stolen funds using automated privacy mixing protocols like Tornado Cash.",
+   "title": "Laundering Route",
+   "kicker": "FUNDS DISPERSAL",
+   "nodes": [
+    {
+     "icon": "wallet",
+     "label": "Sanctioned Address",
+     "sub": "173,600 ETH"
+    },
+    {
+     "icon": "flame",
+     "label": "Privacy Mixer",
+     "sub": "Tornado Cash"
+    },
+    {
+     "icon": "building-2",
+     "label": "Off-Ramps",
+     "sub": "Overseas Accounts"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Split Funds",
+     "negative": true
+    },
+    {
+     "label": "Obfuscate",
+     "negative": true
+    }
+   ],
+   "focus": 1
+  },
+  {
+   "type": "number",
+   "say": "Despite extensive laundering attempts, international law enforcement managed to seize over thirty million dollars of the stolen assets.",
+   "value": 30000000,
+   "prefix": ">$",
+   "suffix": "",
+   "label": "Stolen Funds Seized by Police",
+   "kicker": "GLOBAL RECOVERY",
+   "negative": false,
+   "icon": "shield-check"
+  },
+  {
+   "type": "statement",
+   "say": "Sky Mavis raised emergency venture funding and committed to fully reimbursing affected players for lost funds.",
+   "text": "*Sky Mavis raised external funds to cover !user losses.",
+   "icon": "handshake"
+  },
+  {
+   "type": "bars",
+   "say": "However, player confidence had completely broken. Daily active users plummeted from two point seven million to two hundred and fifty thousand.",
+   "title": "Daily Active Players Drop",
+   "kicker": "REUTERS REPORT APRIL 2023",
+   "items": [
+    {
+     "label": "Peak (2021)",
+     "value": 2700000,
+     "highlight": false
+    },
+    {
+     "label": "Post-Hack (2023)",
+     "value": 250000,
+     "highlight": true
+    }
+   ],
+   "prefix": "",
+   "suffix": " Players"
+  },
+  {
+   "type": "statement",
+   "say": "Sky Mavis quietly stripped all references to play-to-earn from its website and official marketing materials.",
+   "text": "*Marketing language shifted away from !play-to-earn claims.",
+   "icon": "file-text"
+  },
+  {
+   "type": "timeline",
+   "say": "The tactics used against Ronin continued to target other major cryptocurrency infrastructure projects across the globe.",
+   "title": "Subsequent Cyber Intrusions",
+   "events": [
+    {
+     "year": "June 2022",
+     "text": "Harmony Horizon bridge $100M exploit"
+    },
+    {
+     "year": "June 2023",
+     "text": "Atomic Wallet $100M+ hack"
+    },
+    {
+     "year": "Sept 2023",
+     "text": "Stake.com $41M breach"
+    },
+    {
+     "year": "Feb 2025",
+     "text": "Bybit exchange $1.5B hack"
+    }
+   ]
+  },
+  {
+   "type": "cash",
+   "say": "By October 2026, a breach at Binance resulted in six point three six billion dollars stolen, marking the largest cyber theft recorded in history.",
+   "value": "$6.36B",
+   "label": "Largest Recorded Crypto Breach (Binance)",
+   "kicker": "TRM LABS / FBI REPORT",
+   "mode": "burn"
+  },
+  {
+   "type": "list",
+   "say": "To protect yourself from social engineering attacks, always follow core digital safety rules.",
+   "title": "Personal Defense Protocols",
+   "items": [
+    "Never open attachments from recruiters",
+    "Verify professional offers on main site",
+    "Store high-value assets in cold storage",
+    "Separate daily browsing from wallet keys"
+   ],
+   "icons": [
+    "shield-alert",
+    "check",
+    "lock",
+    "laptop"
+   ]
+  },
+  {
+   "type": "statement",
+   "say": "The collapse of Ronin proved that high-tech bridges can easily fall to the oldest trick in the book.",
+   "text": "*Complex networks fall when human trust is !exploited.",
+   "icon": "brain"
+  },
+  {
+   "type": "outro",
+   "say": "A six hundred million dollar heist did not require breaching a vault; it only required one person opening a PDF. Watch our deep dive on the SWIFT bank heist next.",
+   "text": "*Security fails at the human layer.",
+   "next": "The $81M Bangladesh Bank SWIFT Heist"
+  }
+ ],
+ "title": "How a Fake Job Offer Stole $620M From a Game in 6 Days",
+ "thumbnail": {
+  "text": "The *$620M* Job",
+  "big": "$620M",
+  "tag": "!HIRED",
+  "icon": "briefcase",
+  "image": "server room"
+ },
+ "thumbnail_b": {
+  "text": "One !Fake *PDF*",
+  "big": "$620M",
+  "tag": "!EXPLOIT",
+  "icon": "file-warning",
+  "image": "laptop desk"
+ },
+ "factcheck": [
+  "Scene 3: Updated narration and UI items to align strictly with fact sheet (discovery occurred when a user attempted to withdraw/cash out 6 days later).",
+  "Scene 12: Fixed line chart suffix to '%' and removed '$' prefix so it accurately reflects percentage crash.",
+  "Scene 27: Changed narration from 'senior engineer' to 'infrastructure personnel' as specified in the fact sheet.",
+  "Scene 30: Removed unverified 5-of-9 validator node count claims not present in fact sheet; updated list items to focus on spear-phishing and authorization compromises.",
+  "Scene 31: Replaced unverified 5/9 node structure flow with fact-sheet supported spear-phishing and credential compromise flow.",
+  "Scene 32: Replaced unverified Axie DAO 5th key reference with supported backend authorization protocol compromise details.",
+  "Scene 33: Adjusted narration to remove 5 signatures claim, keeping exact stolen total ($620M) and 2 transactions.",
+  "Scene 45: Adjusted narration from 'less than fifteen dollars' to 'just a few dollars' to match fact sheet wording."
+ ],
+ "topic": "How a Fake Job Offer Stole $600M From a Game",
+ "sources": [
+  "Wikipedia: Axie Infinity",
+  "Wikipedia: Lazarus Group",
+  "Wikipedia: Axie Infinity"
+ ],
+ "kind": "long",
+ "channel": "cyber",
+ "cfg": {
+  "voice": "am_onyx",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-10T19:00:00Z"
+}
