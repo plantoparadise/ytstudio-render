@@ -1,0 +1,93 @@
+{
+ "title": "Top 5 Biggest Trading Losses in History",
+ "description": "Counting down the five most catastrophic trading losses in financial history.",
+ "hashtags": [
+  "#shorts",
+  "#tradinglosses",
+  "#wallstreet"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "*Trading losses reached !35 billion dollars",
+   "icon": "trending-down",
+   "say": "Trading losses can reach massive sums, with the largest listed loss reaching thirty-five billion dollars."
+  },
+  {
+   "type": "rank",
+   "rank": 5,
+   "title": "Tsingshan Holding Group",
+   "value": "$7B",
+   "icon": "flame",
+   "say": "At number five, Tsingshan Holding Group lost seven billion dollars on short positions on nickel in twenty twenty-two."
+  },
+  {
+   "type": "rank",
+   "rank": 4,
+   "title": "JPMorgan Chase",
+   "value": "$9B",
+   "icon": "landmark",
+   "image": "JPMorgan Chase tower",
+   "say": "Number four is JPMorgan Chase, losing nine billion dollars on credit default swaps in twenty twelve."
+  },
+  {
+   "type": "fact",
+   "text": "*Howie Hubler lost !9 billion for Morgan Stanley",
+   "icon": "bomb",
+   "image": "Morgan Stanley headquarters",
+   "say": "At number three, Howie Hubler was associated with Morgan Stanley losing nine billion dollars on credit default swaps in twenty-oh-eight."
+  },
+  {
+   "type": "rank",
+   "rank": 2,
+   "title": "Archegos Capital Management",
+   "value": "$10B",
+   "icon": "chart-line",
+   "say": "Number two: Bill Hwang and Archegos Capital Management lost ten billion dollars in twenty twenty-one."
+  },
+  {
+   "type": "rank",
+   "rank": 1,
+   "title": "Situational Awareness",
+   "value": "$35B",
+   "icon": "brain",
+   "say": "At number one, Situational Awareness lost thirty-five billion dollars on leveraged trading of AI-related stocks."
+  },
+  {
+   "type": "number",
+   "num": 35000000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Lost on AI stocks",
+   "negative": true,
+   "say": "Thirty-five billion dollars was lost in twenty twenty-six from leveraged trading of AI-related stocks."
+  },
+  {
+   "type": "end",
+   "text": "*Some losses are !never reported",
+   "icon": "alarm-clock",
+   "say": "Because of secretive fund managers, some notable trading losses are never reported to the public."
+  }
+ ],
+ "factcheck": [
+  "Changed hook text and voiceover to avoid unsupported claim 'in cash' and rephrased to match trading loss data.",
+  "Adjusted Tsingshan voiceover to match the exact wording 'short positions on nickel'.",
+  "Adjusted Morgan Stanley voiceover to accurately state the credit default swaps loss associated with Howie Hubler.",
+  "Removed unsupported claim that Archegos 'collapsed' in scene 5.",
+  "Removed unsupported claim 'in history' in scene 6.",
+  "Removed unsupported editorializing 'proving that even massive firms can collapse' in scene 7 and replaced with source-supported details.",
+  "Replaced unsupported 'Wall Street never learns' claim in scene 8 with the source-supported fact that some notable losses are never reported due to fund secrecy."
+ ],
+ "sources": [
+  "Wikipedia: List of trading losses"
+ ],
+ "topic": "largest trading losses in financial history",
+ "kind": "short",
+ "short_kind": "rank",
+ "channel": "money",
+ "cfg": {
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-10T13:00:00Z"
+}
