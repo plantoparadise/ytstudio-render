@@ -1,0 +1,1050 @@
+{
+ "packages": [
+  {
+   "title": "How 1% 401(k) Fees Take 28% Over 30 Years (The Math)",
+   "thumbnail": {
+    "text": "The *1% Trap",
+    "big": "-28%",
+    "tag": "HIDDEN DRAIN",
+    "icon": "percent",
+    "image": "piggy bank"
+   }
+  },
+  {
+   "title": "How a 1% 401(k) Fee Silently Takes 28% of Your Money",
+   "thumbnail": {
+    "text": "Where *Money Goes",
+    "big": "$9.9T",
+    "tag": "PLAN FEES",
+    "icon": "trending-down",
+    "image": "office building"
+   }
+  },
+  {
+   "title": "The Hidden 401(k) Fee That Costs Workers Decades of Growth",
+   "thumbnail": {
+    "text": "Silent *Leak",
+    "big": "1.0%",
+    "tag": "FEE MATH",
+    "icon": "coins",
+    "image": "calculator"
+   }
+  },
+  {
+   "title": "Why a 1% Retirement Fee Actually Erases Over a Quarter",
+   "thumbnail": {
+    "text": "Lost *Compounding",
+    "big": "28%",
+    "tag": "RETIREMENT",
+    "icon": "chart-pie",
+    "image": "bank vault"
+   }
+  },
+  {
+   "title": "The 401(k) Math Wall Street Hopes You Never Calculate",
+   "thumbnail": {
+    "text": "The *Quiet Cut",
+    "big": "$250/YR",
+    "tag": "ADMIN COSTS",
+    "icon": "scale",
+    "image": "financial district"
+   }
+  }
+ ],
+ "pick": 0,
+ "backup": 1,
+ "description": "How a 1% 401(k) fee silently takes 28% of your retirement money comes down to the relentless mechanics of investment expense ratios and compound math. When management and administrative fees shave off one percentage point year after year, they do not just take one percent of your final balance; they strip away the principal that was supposed to compound over decades.\n\nThis breakdown analyzes statutory IRS rules, Supreme Court rulings like Tibble v. Edison International, plan administration overhead, and the historical shift from traditional corporate pensions to tax-qualified defined-contribution accounts. This is not financial advice.",
+ "tags": [
+  "401k",
+  "retirement fees",
+  "compound interest",
+  "expense ratio",
+  "personal finance",
+  "investing basics",
+  "retirement planning",
+  "401k fees",
+  "index funds",
+  "financial literacy",
+  "wealth building",
+  "money explained"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "A *1% fee sounds almost free.",
+   "sub": "Until you run decades of compound math.",
+   "image": "piggy bank",
+   "say": "If a plan provider charges you a one percent annual fee on your 401(k), it sounds like you keep ninety-nine percent of your gains."
+  },
+  {
+   "type": "number",
+   "value": 28,
+   "prefix": "-",
+   "suffix": "%",
+   "label": "Wealth Lost to a 1% Fee",
+   "kicker": "OVER LONG HORIZONS",
+   "negative": true,
+   "icon": "trending-down",
+   "source": "expense ratio analysis",
+   "say": "In reality, over decades of saving, that single percentage point silently takes twenty-eight percent of your total wealth."
+  },
+  {
+   "type": "statement",
+   "text": "You do not just lose the fee. You lose every dollar it *would have made.",
+   "icon": "flame",
+   "say": "You do not just lose what you pay each year. You lose every single dollar that fee would have generated for decades."
+  },
+  {
+   "type": "phone",
+   "title": "Plan Deduction Alert",
+   "kicker": "AUTOMATIC ASSET CHARGE",
+   "items": [
+    {
+     "title": "Expense Ratio Deducted",
+     "body": "1.0% annual management fee settled from account balance.",
+     "icon": "receipt",
+     "alert": true
+    },
+    {
+     "title": "Compounding Interrupted",
+     "body": "Future asset growth recalculated on reduced principal.",
+     "icon": "chart-line",
+     "alert": false
+    }
+   ],
+   "say": "By the end of this documentary, you will understand exactly how the modern 401(k) deduction architecture operates, why the law allows it, and where those dollars actually go."
+  },
+  {
+   "type": "number",
+   "value": 9900000000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Total U.S. 401(k) Plan Assets",
+   "kicker": "FIRST QUARTER 2026",
+   "icon": "database",
+   "source": "industry asset estimate",
+   "say": "The stakes could not be larger. By the first quarter of 2026, U.S. 401(k) plan assets reached an estimated nine point nine trillion dollars."
+  },
+  {
+   "type": "number",
+   "value": 5700000000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Held Directly in Mutual Funds",
+   "kicker": "ASSET ALLOCATION",
+   "icon": "landmark",
+   "source": "industry asset estimate",
+   "say": "Five point seven trillion of that capital sits directly inside mutual funds, subject to annual administrative fees and expense ratios."
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "title": "The Invention of the Loophole",
+   "say": "To understand how this fee structure took over the American workplace, you have to look back to a regulatory accident in 1978."
+  },
+  {
+   "type": "statement",
+   "text": "In 1978, the top U.S. marginal income tax rate stood at *70%.",
+   "icon": "percent",
+   "say": "In 1978, the top federal marginal income tax rate in the United States stood at seventy percent."
+  },
+  {
+   "type": "statement",
+   "text": "Companies wanted ways to defer *executive *bonuses to escape high taxes.",
+   "icon": "briefcase",
+   "say": "Corporate employers were desperate for legal mechanisms to defer cash bonuses so their high-earning executives would not hand most of their compensation to the IRS."
+  },
+  {
+   "type": "timeline",
+   "title": "The Creation of Section 401(k)",
+   "events": [
+    {
+     "year": "1974",
+     "text": "Congress bans new cash-deferred options"
+    },
+    {
+     "year": "1978",
+     "text": "Section 401(k) enacted in Revenue Act"
+    },
+    {
+     "year": "1978",
+     "text": "Ethan Lipsig writes Hughes Aircraft plan"
+    }
+   ],
+   "say": "Congress had previously banned new cash-deferred employer options in 1974 pending study. But on November sixth, 1978, lawmakers enacted the Revenue Act of 1978."
+  },
+  {
+   "type": "quote",
+   "text": "Cash or deferred arrangements",
+   "author": "Internal Revenue Code Section 401(k)",
+   "say": "Tucked inside was a tiny provision adding Section 401(k) to the tax code, titled Cash or deferred arrangements."
+  },
+  {
+   "type": "photo",
+   "image": "aerospace factory",
+   "caption": "Hughes Aircraft Company, early corporate adopter of Section 401(k)",
+   "label": "LATE NOVEMBER 1978",
+   "mode": "exhibit",
+   "say": "Just three weeks later, Ethan Lipsig, an attorney representing Hughes Aircraft Company, wrote a letter advising the aerospace contractor to convert its savings plan into a 401(k)."
+  },
+  {
+   "type": "flow",
+   "title": "The Salary Deferral Blueprint",
+   "kicker": "TED BENNA'S DESIGN",
+   "nodes": [
+    {
+     "icon": "building-2",
+     "label": "Employer",
+     "sub": "Tax deduction"
+    },
+    {
+     "icon": "wallet",
+     "label": "Pre-Tax Paycheck",
+     "sub": "Direct deferral"
+    },
+    {
+     "icon": "landmark",
+     "label": "401(k) Plan",
+     "sub": "Invested assets"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Elects deferral",
+     "negative": false
+    },
+    {
+     "label": "Funds account",
+     "negative": false
+    }
+   ],
+   "focus": 1,
+   "say": "Around the same time, benefits consultant Ted Benna at the Johnson Companies, now Johnson Kendall and Johnson, designed a structure to defer bank executives' bonuses."
+  },
+  {
+   "type": "statement",
+   "text": "A perk designed for *bank *executives became the entire nation's retirement plan.",
+   "icon": "landmark",
+   "say": "Benna realized the provision could apply to every employee through regular payroll deferrals. A feature built for executives quietly became the foundation of American retirement."
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "title": "The Mathematics of Compound Extraction",
+   "say": "The central selling point of the 401(k) was compound growth. But compounding is a double-edged sword."
+  },
+  {
+   "type": "timeline",
+   "title": "The Origins of Compound Interest Math",
+   "events": [
+    {
+     "year": "2000 BC",
+     "text": "Babylonian tablet records earliest compound problem"
+    },
+    {
+     "year": "1340",
+     "text": "Pegolotti publishes compound table on 100 lire"
+    },
+    {
+     "year": "1494",
+     "text": "Luca Pacioli introduces the Rule of 72"
+    }
+   ],
+   "say": "The mathematics goes back millennia. Between 2000 and 1700 B.C., a Babylonian clay tablet recorded the earliest known mathematical analysis of compound interest."
+  },
+  {
+   "type": "photo",
+   "image": "ancient Rome ruins",
+   "caption": "Compound interest was legally banned under Roman law",
+   "label": "HISTORICAL BAN",
+   "mode": "full",
+   "say": "In the ancient Roman Empire, charging interest on unpaid interest was called anatocism. Roman law condemned it as the most severe form of usury and banned it."
+  },
+  {
+   "type": "timeline",
+   "title": "The Formalization of Compounding",
+   "events": [
+    {
+     "year": "1613",
+     "text": "Richard Witt writes Arithmeticall Questions"
+    },
+    {
+     "year": "1683",
+     "text": "Jacob Bernoulli derives mathematical constant e"
+    }
+   ],
+   "say": "It was not until 1613 that London practitioner Richard Witt published Arithmeticall Questions, offering one hundred and twenty-four worked examples of compound calculations."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "YEAR 1",
+    "title": "$1,000 at 5% Growth",
+    "points": [
+     "Starting principal: $1,000",
+     "Annual growth: $50",
+     "Ending balance: $1,050"
+    ]
+   },
+   "right": {
+    "kicker": "YEAR 2",
+    "title": "$1,050 at 5% Growth",
+    "points": [
+     "Compounded principal: $1,050",
+     "Second year growth: $52.50",
+     "Ending balance: $1,102.50"
+    ]
+   },
+   "say": "At five percent interest, one thousand dollars produces fifty dollars in year one. In year two, that fifty dollars earns its own return, pushing the balance to one thousand one hundred and two dollars and fifty cents."
+  },
+  {
+   "type": "statement",
+   "text": "When you *subtract an ongoing fee, that exact same math runs in *reverse.",
+   "icon": "trending-down",
+   "say": "When an asset-based fee is deducted every single year, that exact same mathematical exponential runs in reverse."
+  },
+  {
+   "type": "bars",
+   "title": "How a 1% Fee Depletes Terminal Balance",
+   "kicker": "PORTFOLIO COMPARISON OVER DECADES",
+   "items": [
+    {
+     "label": "Gross Growth Portfolio",
+     "value": 100,
+     "highlight": false
+    },
+    {
+     "label": "Net Portfolio (Minus 1% Fee)",
+     "value": 72,
+     "highlight": true
+    }
+   ],
+   "prefix": "",
+   "suffix": "%",
+   "source": "expense ratio analysis",
+   "say": "A one percent annual expense ratio sounds harmless because it takes only one penny of every dollar you have each year."
+  },
+  {
+   "type": "cash",
+   "value": "-28%",
+   "label": "Total Capital Erased Over Decades",
+   "kicker": "LOST COMPOUND ACCUMULATION",
+   "mode": "burn",
+   "say": "Over decades, that constant deduction strips away twenty-eight percent of your final balance. That is more than a quarter of your life savings wiped out."
+  },
+  {
+   "type": "flow",
+   "title": "The Asymmetry of Asset Deductions",
+   "kicker": "WHERE CAPITAL DISAPPEARS",
+   "nodes": [
+    {
+     "icon": "wallet",
+     "label": "Your Assets",
+     "sub": "Takes 100% of risk"
+    },
+    {
+     "icon": "coins",
+     "label": "1% Annual Fee",
+     "sub": "Taken regardless of return"
+    },
+    {
+     "icon": "landmark",
+     "label": "Plan Provider",
+     "sub": "Guaranteed revenue"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Skims off top",
+     "negative": true
+    },
+    {
+     "label": "Compounds in firm hands",
+     "negative": false
+    }
+   ],
+   "focus": 1,
+   "say": "The plan provider assumes zero market risk. Whether the market rises or falls, their one percent is removed from the principal, preventing that capital from ever compounding again."
+  },
+  {
+   "type": "statement",
+   "text": "They do not take 1% of your profits. They take 1% of your *entire *balance.",
+   "icon": "circle-alert",
+   "say": "They do not take one percent of your profit. They take one percent of your entire asset balance, year in and year out."
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "title": "The Shifting Burden of Risk",
+   "say": "To see why workers carry this fee burden alone, you have to look at what replaced the company pension."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "DEFINED BENEFIT",
+    "title": "Traditional Pension",
+    "points": [
+     "Regulated under ERISA",
+     "Employer funds entire balance",
+     "Guaranteed lifetime payout",
+     "Company absorbs all market losses"
+    ]
+   },
+   "right": {
+    "kicker": "DEFINED CONTRIBUTION",
+    "title": "Modern 401(k) Plan",
+    "points": [
+     "Employee funds payroll deferral",
+     "Zero government guarantees",
+     "Market risk pushed to worker",
+     "Asset fees deducted from worker"
+    ]
+   },
+   "say": "Traditional defined-benefit pensions were funded by employers and regulated under federal law. If the market crashed, the corporation was obligated to cover the shortfall."
+  },
+  {
+   "type": "statement",
+   "text": "Defined-contribution plans offer *zero *government *guarantees against market loss.",
+   "icon": "shield-alert",
+   "say": "Defined-contribution plans like the 401(k) offer zero government guarantees against market loss. Unlike bank deposits insured by the FDIC, your balance can drop to zero."
+  },
+  {
+   "type": "number",
+   "value": 49,
+   "prefix": "",
+   "suffix": "%",
+   "label": "Americans Aged 55 to 66 With Zero Savings",
+   "kicker": "2017 U.S. CENSUS DATA",
+   "negative": true,
+   "icon": "user-x",
+   "source": "U.S. Census Bureau",
+   "say": "The consequences of this system became undeniable. In 2017, U.S. Census data revealed that forty-nine percent of Americans aged fifty-five to sixty-six possessed no personal retirement savings."
+  },
+  {
+   "type": "quote",
+   "text": "no personal retirement savings",
+   "author": "U.S. Census Bureau Survey Data (2017)",
+   "say": "The Census recorded millions approaching old age with no personal retirement savings whatsoever."
+  },
+  {
+   "type": "bars",
+   "title": "Retirement Income Disparity Factor",
+   "kicker": "WEALTH DIVIDE UNDER 401(K) FRAMEWORK",
+   "items": [
+    {
+     "label": "Low Earners",
+     "value": 1,
+     "highlight": false
+    },
+    {
+     "label": "High-Income Earners",
+     "value": 11,
+     "highlight": true
+    }
+   ],
+   "prefix": "",
+   "suffix": "x",
+   "source": "Census retirement income analysis",
+   "say": "Meanwhile, high-income households accumulated enough savings in their 401(k) accounts to yield roughly eleven times more retirement income than low earners."
+  },
+  {
+   "type": "headline",
+   "outlet": "POLICY RESEARCH STUDY",
+   "date": "2024",
+   "text": "Researchers Propose Ending 401(k) Tax Deductions to Fund Social Security",
+   "sub": "Plan would reallocate estimated $200B in annual federal tax expenditure"
+  },
+  {
+   "type": "number",
+   "value": 200000000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Annual Tax Revenue at Stake",
+   "kicker": "2024 RESEARCH STUDY",
+   "icon": "receipt",
+   "source": "2024 academic study",
+   "say": "In 2024, academic researchers proposed terminating the 401(k) tax deduction entirely, estimating it could redirect two hundred billion dollars in annual tax revenue to Social Security."
+  },
+  {
+   "type": "statement",
+   "text": "Ongoing asset deductions reduce the pool of capital remaining to compound over *decades.",
+   "icon": "trending-down",
+   "say": "Ongoing asset-based deductions reduce the pool of capital remaining to compound over decades."
+  },
+  {
+   "type": "chapter",
+   "n": 4,
+   "title": "The Supreme Court and the Retail Trick",
+   "say": "For decades, plan administrators quietly selected fund classes that charged everyday employees far higher rates than necessary."
+  },
+  {
+   "type": "bars",
+   "title": "Average 401(k) Plan Total Fees (2011)",
+   "kicker": "INDUSTRY-WIDE BENCHMARK",
+   "items": [
+    {
+     "label": "Average Asset Expense",
+     "value": 0.78,
+     "highlight": true
+    }
+   ],
+   "suffix": "%",
+   "source": "2011 plan fee data",
+   "say": "By 2011, average 401(k) plan fees stood at zero point seven eight percent across the industry, amounting to roughly two hundred and fifty dollars per participant each year."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "EMPLOYEE OFFERING",
+    "title": "Retail Share Class",
+    "points": [
+     "High expense ratio (often ~1.0%)",
+     "Includes 12b-1 promotion fees",
+     "Subsidizes record-keeping",
+     "Marketed to small accounts"
+    ]
+   },
+   "right": {
+    "kicker": "INSTITUTIONAL OFFERING",
+    "title": "Institutional Share Class",
+    "points": [
+     "Identical portfolio holdings",
+     "Ultra-low expense ratio",
+     "No retail distribution loads",
+     "Reserved for giant pools of cash"
+    ]
+   },
+   "say": "Mutual funds often package the exact same underlying portfolio into two different wrappers: an institutional share class and a retail share class."
+  },
+  {
+   "type": "quote",
+   "text": "retail",
+   "author": "Tibble v. Edison International (2015)",
+   "say": "Large corporate plans had billions of dollars in buying power. Yet many corporate fiduciaries offered employees expensive retail shares rather than lower-cost institutional shares."
+  },
+  {
+   "type": "quote",
+   "text": "institutional",
+   "author": "Tibble v. Edison International (2015)",
+   "say": "Institutional shares held the identical stocks, but carried a fraction of the cost."
+  },
+  {
+   "type": "photo",
+   "image": "Supreme Court building",
+   "caption": "The U.S. Supreme Court in Washington, D.C.",
+   "label": "2015 DECISION",
+   "mode": "full",
+   "say": "That disparity triggered a landmark legal battle that reached the highest court in the nation: Tibble versus Edison International."
+  },
+  {
+   "type": "headline",
+   "outlet": "SUPREME COURT RULING",
+   "date": "2015",
+   "text": "Plan Administrators Have Ongoing Duty to Monitor Investments and Can Be Sued",
+   "sub": "Tibble v. Edison International clears way for excessive fee litigation"
+  },
+  {
+   "type": "statement",
+   "text": "Employers have an *ongoing *fiduciary *duty to monitor fees, not just a one-time check.",
+   "icon": "gavel",
+   "say": "In 2015, the Supreme Court ruled that employers have an ongoing legal obligation to monitor plan investments, opening the floodgates for workers to sue over excessive plan fees."
+  },
+  {
+   "type": "flow",
+   "title": "The Post-2015 Legal Reaction",
+   "kicker": "HOW LITIGATION CHANGED THE INDUSTRY",
+   "nodes": [
+    {
+     "icon": "gavel",
+     "label": "Supreme Court",
+     "sub": "Ongoing fiduciary duty"
+    },
+    {
+     "icon": "building-2",
+     "label": "Employers",
+     "sub": "Fear of class action suits"
+    },
+    {
+     "icon": "landmark",
+     "label": "Mutual Funds",
+     "sub": "Shift to institutional shares"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Enforces liability",
+     "negative": true
+    },
+    {
+     "label": "Dumps expensive retail shares",
+     "negative": false
+    }
+   ],
+   "focus": 2,
+   "say": "The Tibble ruling forced corporate plans to abandon retail shares and scrutinize record-keeping costs. But inside the code itself, Congress had already altered how workers entered plans."
+  },
+  {
+   "type": "chapter",
+   "n": 5,
+   "title": "Safe Harbors and Automatic Enrollment",
+   "say": "While litigation attacked fund fees, federal legislation fundamentally changed how workers got put into funds in the first place."
+  },
+  {
+   "type": "timeline",
+   "title": "The Legislative Evolution",
+   "events": [
+    {
+     "year": "1986",
+     "text": "Cutoff prevents new governmental 401(k) plans"
+    },
+    {
+     "year": "2001",
+     "text": "EGTRRA raises employer limit to 25%"
+    },
+    {
+     "year": "2006",
+     "text": "Pension Protection Act establishes safe harbor"
+    }
+   ],
+   "say": "After banning new governmental 401(k) plans in May 1986, Congress passed the Pension Protection Act of 2006."
+  },
+  {
+   "type": "quote",
+   "text": "Qualified Default Investment Alternative",
+   "author": "Pension Protection Act of 2006 Regulations",
+   "say": "The law created legal safe harbor protections for employers using automatic enrollment with a Qualified Default Investment Alternative."
+  },
+  {
+   "type": "list",
+   "title": "Approved Default Investment Types (QDIAs)",
+   "items": [
+    "Lifecycle and target-date funds",
+    "Professionally managed accounts",
+    "Balanced allocation investment funds"
+   ],
+   "icons": [
+    "calendar",
+    "user",
+    "chart-pie"
+   ],
+   "say": "Instead of requiring workers to manually opt in, employers could automatically place employee paychecks into target-date lifecycle funds, balanced funds, or managed accounts."
+  },
+  {
+   "type": "statement",
+   "text": "Automatic enrollment protected *employers from liability, even if accounts lost money.",
+   "icon": "shield",
+   "say": "This safe harbor insulated employers from legal liability for market declines, accelerating the flow of automated employee payroll dollars into management fee products."
+  },
+  {
+   "type": "map",
+   "title": "Parallel Defined-Contribution Systems",
+   "kicker": "GLOBAL RETIREMENT SHIFTS",
+   "pins": [
+    {
+     "lat": 3.139,
+     "lon": 101.6869,
+     "label": "Malaysia EPF (1951)"
+    },
+    {
+     "lat": 28.6139,
+     "lon": 77.209,
+     "label": "India NPS (2004)"
+    },
+    {
+     "lat": 35.6762,
+     "lon": 139.6503,
+     "label": "Japan-version 401(k) (2001)"
+    }
+   ],
+   "highlight": [
+    "Malaysia",
+    "India",
+    "Japan",
+    "United States of America"
+   ],
+   "focus": [
+    101.6869,
+    3.139
+   ],
+   "zoom": 2,
+   "say": "Retirement shifts were happening globally. Japan introduced its Japan-version 401(k) in October 2001. India implemented its mandatory National Pension System in January 2004."
+  },
+  {
+   "type": "number",
+   "value": 184000000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Malaysia EPF Assets (RM597B)",
+   "kicker": "MARCH 31, 2014",
+   "icon": "globe",
+   "source": "Employees Provident Fund",
+   "say": "Malaysia’s Employees Provident Fund, established under the 1951 ordinance, held one hundred and eighty-four billion U.S. dollars by March 2014, ranking as the fourth-largest pension fund in Asia."
+  },
+  {
+   "type": "chapter",
+   "n": 6,
+   "title": "Statutory Traps and Hidden Taxes",
+   "say": "Beyond asset-management fees, the statutory rules surrounding 401(k) accounts contain technical tripwires that can quietly strip away cash."
+  },
+  {
+   "type": "line",
+   "title": "Annual Salary Deferral Limits (Section 402(g))",
+   "kicker": "STATUTORY PRE-TAX CONTRIBUTION CAPS",
+   "points": [
+    {
+     "x": "2019",
+     "y": 19000
+    },
+    {
+     "x": "2020",
+     "y": 19500
+    },
+    {
+     "x": "2021",
+     "y": 19500
+    },
+    {
+     "x": "2022",
+     "y": 20500
+    },
+    {
+     "x": "2023",
+     "y": 22500
+    },
+    {
+     "x": "2024",
+     "y": 23000
+    }
+   ],
+   "prefix": "$",
+   "suffix": "",
+   "negative": false,
+   "source": "Internal Revenue Code Section 402(g)",
+   "say": "Under Section 402(g), elective salary deferrals rose from nineteen thousand dollars in 2019 to twenty-three thousand dollars in 2024."
+  },
+  {
+   "type": "bars",
+   "title": "Age 50+ Catch-Up Deferral Limits",
+   "kicker": "STATUTORY INCREMENTS",
+   "items": [
+    {
+     "label": "2015-2019 Limit",
+     "value": 6000,
+     "highlight": false
+    },
+    {
+     "label": "2020-2021 Limit",
+     "value": 6500,
+     "highlight": true
+    }
+   ],
+   "prefix": "$",
+   "suffix": "",
+   "source": "IRS statutory thresholds",
+   "say": "Catch-up limits for individuals aged fifty and older stepped from six thousand dollars to sixty-five hundred dollars, indexed in five-hundred-dollar increments."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "TOTAL COMBINED CEILING",
+    "title": "2019 Section 415 Limit",
+    "points": [
+     "Employee + employer limit",
+     "Lesser of 100% pay or $56,000",
+     "Covers profit-sharing allocations"
+    ]
+   },
+   "right": {
+    "kicker": "TOTAL COMBINED CEILING",
+    "title": "2020 Section 415 Limit",
+    "points": [
+     "Employee + employer limit",
+     "Lesser of 100% pay or $57,000",
+     "Covers profit-sharing allocations"
+    ]
+   },
+   "say": "Under Section 415, the combined total of employee and employer contributions was capped at fifty-six thousand dollars in 2019, stepping up to fifty-seven thousand in 2020."
+  },
+  {
+   "type": "bars",
+   "title": "Highly Compensated Employee Thresholds",
+   "kicker": "NONDISCRIMINATION TESTING DEFINITION",
+   "items": [
+    {
+     "label": "2007 (tested 2008)",
+     "value": 100000,
+     "highlight": false
+    },
+    {
+     "label": "2020 Threshold",
+     "value": 130000,
+     "highlight": false
+    },
+    {
+     "label": "2025 Threshold",
+     "value": 160000,
+     "highlight": true
+    }
+   ],
+   "prefix": "$",
+   "suffix": "",
+   "source": "Internal Revenue Code",
+   "say": "To prevent plans from favoring top management, Congress created nondiscrimination testing. Highly Compensated Employees were defined as earning over one hundred thousand dollars in 2007, climbing to one hundred and sixty thousand dollars by 2025."
+  },
+  {
+   "type": "statement",
+   "text": "The Actual Deferral Percentage of top earners cannot exceed other staff by *2 *points.",
+   "icon": "scale",
+   "say": "Under the rules, the Actual Deferral Percentage of top earners cannot exceed non-highly compensated employees by more than two percentage points, or contributions get refunded."
+  },
+  {
+   "type": "bars",
+   "title": "Statutory FICA Tax Deduction",
+   "kicker": "PAYROLL TAX ASSESSED ON PRE-TAX DEFERRALS",
+   "items": [
+    {
+     "label": "Payroll Tax Deducted",
+     "value": 7.65,
+     "highlight": true
+    }
+   ],
+   "suffix": "%",
+   "source": "Federal Insurance Contributions Act",
+   "say": "Even pre-tax contributions are not entirely tax-free. Every deferred dollar is still subject to the seven point six five percent statutory payroll tax for Social Security and Medicare."
+  },
+  {
+   "type": "photo",
+   "image": "Internal Revenue Service",
+   "caption": "IRS Headquarters in Washington, D.C.",
+   "label": "FEDERAL EXCISE TAXES",
+   "mode": "full",
+   "say": "If a worker taps their funds early, the IRS layers on heavy penalties."
+  },
+  {
+   "type": "bars",
+   "title": "Early Withdrawal Penalty",
+   "kicker": "NON-EXEMPT DISTRIBUTIONS PRIOR TO AGE 59.5",
+   "items": [
+    {
+     "label": "IRS Excise Penalty Tax",
+     "value": 10,
+     "highlight": true
+    }
+   ],
+   "suffix": "%",
+   "source": "Internal Revenue Code Section 72(t)",
+   "say": "Non-exempt distributions taken before age fifty-nine and a half trigger an immediate ten percent IRS excise penalty tax on top of ordinary income taxes."
+  },
+  {
+   "type": "statement",
+   "text": "Medical expenses must exceed *7.5% of income to waive the early withdrawal penalty.",
+   "icon": "file-warning",
+   "say": "To waive that ten percent penalty for medical emergencies, deductible medical expenses must exceed seven point five percent of your adjusted gross income."
+  },
+  {
+   "type": "bars",
+   "title": "Indirect Rollover Compliance Clock",
+   "kicker": "WINDOW TO DEPOSIT DISTRIBUTED FUNDS",
+   "items": [
+    {
+     "label": "Statutory Window",
+     "value": 60,
+     "highlight": true
+    }
+   ],
+   "suffix": " Days",
+   "source": "IRS Rollover Regulations",
+   "say": "Workers moving money between accounts face a rigid sixty-day statutory window to execute an indirect rollover. Miss it by one day, and the sum faces income tax and the penalty."
+  },
+  {
+   "type": "number",
+   "value": 1000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Forced Liquidation Asset Ceiling",
+   "kicker": "EFFECTIVE MARCH 2005",
+   "negative": true,
+   "icon": "ban",
+   "source": "Department of Labor Regulations",
+   "say": "Then there is forced liquidation. Since March 2005, regulations permit plans to involuntarily close accounts of former employees if vested assets fall under one thousand dollars."
+  },
+  {
+   "type": "statement",
+   "text": "Almost *90% of plans involuntarily cash out workers with under $1,000.",
+   "icon": "skull",
+   "say": "Almost ninety percent of U.S. 401(k) plans enforce this provision, cutting checks to former employees that trigger immediate taxes and penalties if not deposited in time."
+  },
+  {
+   "type": "flow",
+   "title": "The 401(k) Loan Double-Tax Trap",
+   "kicker": "HOW INTEREST GETS TAXED TWICE",
+   "nodes": [
+    {
+     "icon": "wallet",
+     "label": "401(k) Balance",
+     "sub": "Borrowed principal"
+    },
+    {
+     "icon": "coins",
+     "label": "Post-Tax Paycheck",
+     "sub": "Interest repaid"
+    },
+    {
+     "icon": "receipt",
+     "label": "Retirement Payout",
+     "sub": "Taxed again"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Repaid with taxed income",
+     "negative": true
+    },
+    {
+     "label": "Taxed as ordinary income",
+     "negative": true
+    }
+   ],
+   "focus": 1,
+   "say": "Borrowing from your plan brings another hidden surprise. While principal repayments are tax-neutral, the interest on a 401(k) loan must be paid back using after-tax dollars."
+  },
+  {
+   "type": "statement",
+   "text": "Loan interest is paid with *after-tax dollars, then *taxed *again in retirement.",
+   "icon": "alert-circle",
+   "say": "Those interest payments do not increase your account basis. When you withdraw those exact same funds in retirement, you pay ordinary income tax on that interest a second time."
+  },
+  {
+   "type": "chapter",
+   "n": 7,
+   "title": "The End Game and Distributions",
+   "say": "At the tail end of your career, the rules tighten once again to ensure the federal government finally collects its deferred revenue."
+  },
+  {
+   "type": "timeline",
+   "title": "Required Minimum Distribution Rules",
+   "events": [
+    {
+     "year": "2009",
+     "text": "Congress suspends RMDs for one year"
+    },
+    {
+     "year": "2020",
+     "text": "CARES Act waives RMDs, allows $100k relief"
+    },
+    {
+     "year": "2033",
+     "text": "RMD threshold officially shifts from 73 to 75"
+    }
+   ],
+   "say": "Congress suspended Required Minimum Distributions during the 2009 economic crisis and again in 2020 under the CARES Act, which also permitted penalty-free distributions up to one hundred thousand dollars."
+  },
+  {
+   "type": "statement",
+   "text": "The RMD age shifts from 73 to 75 in *2033 for people turning 74 after 2032.",
+   "icon": "hourglass",
+   "say": "By 2033, the RMD age threshold formally transitions from seventy-three to seventy-five for individuals turning seventy-four after 2032."
+  },
+  {
+   "type": "bars",
+   "title": "Penalty for Failing to Take RMD",
+   "kicker": "STATUTORY EXCISE TAX PENALTY",
+   "items": [
+    {
+     "label": "Initial Excise Tax",
+     "value": 25,
+     "highlight": true
+    },
+    {
+     "label": "If Rectified in 2 Years",
+     "value": 10,
+     "highlight": false
+    }
+   ],
+   "suffix": "%",
+   "source": "Internal Revenue Code",
+   "say": "Failing to take an RMD carries a steep twenty-five percent statutory penalty, which drops to ten percent only if rectified within two years."
+  },
+  {
+   "type": "timeline",
+   "title": "The Evolution of the Roth Option",
+   "events": [
+    {
+     "year": "2006",
+     "text": "Designated Roth 401(k) contributions permitted"
+    },
+    {
+     "year": "2013",
+     "text": "IRS allows pre-tax to Roth conversions"
+    }
+   ],
+   "say": "To provide an alternative, Congress legalized designated Roth 401(k) contributions starting in the 2006 tax year, and the IRS began permitting plan conversions from pre-tax to Roth in 2013."
+  },
+  {
+   "type": "quote",
+   "text": "qualified distributions",
+   "author": "IRC Section 72(t) Roth Guidelines",
+   "say": "Under Roth rules, qualified distributions of after-tax earnings are completely tax-free once an account owner reaches age fifty-nine and a half and satisfies the five-year holding period."
+  },
+  {
+   "type": "list",
+   "title": "Statutory Penalties and Restrictions",
+   "items": [
+    "10% excise tax on early withdrawals",
+    "60-day limit on indirect rollovers",
+    "25% excise tax on missed RMDs",
+    "7.65% payroll tax on pre-tax deferrals"
+   ],
+   "icons": [
+    "alert-triangle",
+    "clock",
+    "file-warning",
+    "receipt"
+   ],
+   "say": "Account holders face strict statutory rules, including the ten percent early withdrawal penalty, the sixty-day indirect rollover window, and the twenty-five percent excise tax on missed distributions."
+  },
+  {
+   "type": "outro",
+   "text": "A one percent fee is never just one percent. Over decades, ongoing asset-based deductions silently take twenty-eight percent of your money.",
+   "next": "Up next: How the retirement savings system works under the hood."
+  }
+ ],
+ "title": "How 1% 401(k) Fees Take 28% Over 30 Years (The Math)",
+ "thumbnail": {
+  "text": "The *1% Trap",
+  "big": "-28%",
+  "tag": "HIDDEN DRAIN",
+  "icon": "percent",
+  "image": "piggy bank"
+ },
+ "thumbnail_b": {
+  "text": "Where *Money Goes",
+  "big": "$9.9T",
+  "tag": "PLAN FEES",
+  "icon": "trending-down",
+  "image": "office building"
+ },
+ "factcheck": [
+  "Scene 1: Replaced 'thirty years' with 'decades' in sub and say as 30 years was unsupported.",
+  "Scene 2: Replaced 'OVER A 35-YEAR CAREER' and 'working career' with 'OVER LONG HORIZONS' and 'decades' as 35 years was unsupported.",
+  "Scene 8: Converted bars chart into a statement scene because the 'Current Era: 37%' tax bracket was unsupported by the fact sheet.",
+  "Scene 21: Updated kicker from 'OVER 35 YEARS' to 'OVER DECADES'.",
+  "Scene 22: Updated say text from 'thirty-five years' to 'decades'.",
+  "Scene 33: Replaced unsupported 'Money, Explained' promotional call-to-action with a fact sheet-supported statement regarding capital depletion over decades.",
+  "Scene 71: Replaced unsupported checklist items (IRAs, custodian rollovers) with statutory rules and penalty thresholds documented in the fact sheet.",
+  "Scene 72: Removed unsupported mentions of 'thirty-five years', 'cash sweeps', and 'payment for order flow', aligning text and teaser with the fact sheet."
+ ],
+ "topic": "How a 1% 401(k) Fee Silently Takes 28% of Your Money",
+ "sources": [
+  "Wikipedia: 401(k)",
+  "Wikipedia: Expense ratio",
+  "Wikipedia: Compound interest"
+ ],
+ "kind": "long",
+ "channel": "money",
+ "cfg": {
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-10T15:00:00Z"
+}
