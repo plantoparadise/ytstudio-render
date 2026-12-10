@@ -1,0 +1,112 @@
+{
+ "title": "Largest Corporate Bankruptcies in US History",
+ "description": "A breakdown of major corporate bankruptcies and filings in US history, led by Lehman Brothers.",
+ "hashtags": [
+  "#shorts",
+  "#bankruptcy",
+  "#finance"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "*Over $639B in assets in one bankruptcy!",
+   "icon": "shield-alert",
+   "say": "One firm filed with over six hundred thirty-nine billion dollars in assets, while business filings hit twenty-four thousand seven hundred thirty-seven."
+  },
+  {
+   "type": "rank",
+   "rank": 5,
+   "title": "Chapter 12 Filings",
+   "value": "315",
+   "icon": "briefcase",
+   "image": "farm equipment harvest",
+   "say": "At number five, Chapter twelve had three hundred fifteen filings in 2025 for family farmers and fishermen."
+  },
+  {
+   "type": "fact",
+   "text": "*Reorganization brings more equity, less debt!",
+   "icon": "file-text",
+   "say": "In a corporate bankruptcy, a company typically emerges with more equity and less debt."
+  },
+  {
+   "type": "rank",
+   "rank": 4,
+   "title": "Chapter 11 Filings",
+   "value": "9,201",
+   "icon": "building-2",
+   "image": "modern office skyscraper",
+   "say": "Number four: Chapter eleven recorded nine thousand two hundred one filings in 2025."
+  },
+  {
+   "type": "rank",
+   "rank": 3,
+   "title": "2025 Business Cases",
+   "value": "24,737",
+   "icon": "factory",
+   "image": "industrial factory warehouse",
+   "say": "Number three: in 2025, total U.S. business bankruptcy filings reached twenty-four thousand seven hundred thirty-seven."
+  },
+  {
+   "type": "fact",
+   "text": "*Divisional mergers separate liabilities!",
+   "icon": "scale",
+   "say": "Texas law allows a company to create a separate company to take over liabilities."
+  },
+  {
+   "type": "rank",
+   "rank": 2,
+   "title": "Texas Divisional Mergers",
+   "value": "J&J",
+   "icon": "shield",
+   "image": "courtroom scales justice",
+   "say": "Number two: Johnson and Johnson performed a Texas divisional merger for talc liabilities."
+  },
+  {
+   "type": "rank",
+   "rank": 1,
+   "title": "Lehman Brothers Holdings",
+   "value": ">$639B",
+   "icon": "landmark",
+   "image": "financial wall street",
+   "say": "Number one: Lehman Brothers filed September fifteenth, two thousand eight, with more than six hundred thirty-nine billion in assets."
+  },
+  {
+   "type": "number",
+   "num": 639000000000,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Largest Asset Bankruptcy",
+   "negative": true,
+   "icon": "trending-down",
+   "say": "This was the largest bankruptcy in United States history."
+  },
+  {
+   "type": "end",
+   "text": "*Which bankruptcy case surprised you?",
+   "icon": "skull",
+   "say": "Which bankruptcy case surprised you the most?"
+  }
+ ],
+ "factcheck": [
+  "Corrected hook text and narration from claiming 639 billion was 'lost' to specifying Lehman Brothers filed with over $639 billion in assets.",
+  "Specified that the 315 Chapter 12 filings occurred in 2025 and apply to family farmers and fishermen.",
+  "Corrected Chapter 11 fact to align with text stating corporate debtors emerge with more equity and less debt rather than claiming direct debt-to-equity conversion.",
+  "Removed 'Corporate' from Chapter 11 rank title and narration since individual filings exist under Chapter 11 and the 9,201 total represents all Chapter 11 filings in 2025.",
+  "Clarified that the 24,737 business filings were for the year ending December 31, 2025.",
+  "Updated Lehman Brothers rank value and narration to specify 'more than $639 billion' in assets as stated in the source.",
+  "Adjusted number scene narration from 'largest corporate bankruptcy' to 'largest bankruptcy in United States history' to strictly follow the text.",
+  "Fixed truncated sentence in ending scene narration."
+ ],
+ "sources": [
+  "Wikipedia: Bankruptcy in the United States"
+ ],
+ "topic": "largest corporate bankruptcies in US history by total assets",
+ "kind": "short",
+ "short_kind": "rank",
+ "channel": "business",
+ "cfg": {
+  "voice": "bm_george",
+  "speed": 0.98
+ },
+ "publishAt": "2026-12-10T14:00:00Z"
+}
