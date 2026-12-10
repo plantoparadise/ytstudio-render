@@ -1,0 +1,87 @@
+{
+ "title": "How Quibi Burned $1.35 Billion in 7 Months",
+ "description": "Quibi raised $1.75 billion to disrupt Hollywood and collapsed almost instantly. Here is the math behind the meltdown.",
+ "hashtags": [
+  "#shorts",
+  "#businessfailure",
+  "#techhistory"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "!$1.35 Billion *burned* in seven months",
+   "icon": "flame",
+   "say": "Hollywood raised nearly two billion dollars to reinvent television, but lost one point three five billion in just seven months."
+  },
+  {
+   "type": "number",
+   "num": 1750000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Total Capital Raised",
+   "negative": false,
+   "icon": "landmark",
+   "image": "Walt Disney Studios",
+   "say": "Quibi gathered one point seven five billion dollars from Disney, WarnerMedia, and tech giants, betting on ten-minute mobile shows."
+  },
+  {
+   "type": "fact",
+   "text": "*Spent* over !$1 Billion on content",
+   "icon": "banknote",
+   "say": "They spent over a billion dollars commissioning eighty-five hundred episodes across more than one hundred seventy-five shows."
+  },
+  {
+   "type": "rank",
+   "rank": "125th",
+   "title": "App Store Rank",
+   "value": "May 2020",
+   "negative": true,
+   "icon": "trending-down",
+   "image": "Meg Whitman",
+   "say": "Downloads cratered from number three on launch day down to one hundred twenty-fifth within a month."
+  },
+  {
+   "type": "number",
+   "num": 500000,
+   "prefix": "",
+   "suffix": "",
+   "label": "Subscribers At Shutdown",
+   "negative": true,
+   "icon": "user-x",
+   "say": "Instead of their projected seven point four million total, they collapsed to roughly five hundred thousand subscribers at shutdown."
+  },
+  {
+   "type": "fact",
+   "text": "Roku *bought* catalog under !$100M",
+   "icon": "receipt",
+   "say": "Roku acquired their entire seventy-five program library for less than one hundred million dollars."
+  },
+  {
+   "type": "end",
+   "text": "The *real reason* inside",
+   "icon": "search",
+   "say": "Leadership blamed the pandemic, but the real reason is in the full story, where..."
+  }
+ ],
+ "factcheck": [
+  "Scene 2: Changed image from 'Walt Disney Studios Burbank' to 'Walt Disney Studios' to match exact entity names in the source.",
+  "Scene 3: Replaced unsupported claim 'before anyone had even seen a single minute' with the source-verified detail 'across more than one hundred seventy-five shows'.",
+  "Scene 5: Updated 'say' from 'projected seven point four million users' and 'active subscribers' to 'projected seven point four million total' and 'subscribers at shutdown' to strictly reflect source terminology.",
+  "Scene 6: Removed idiomatic 'for pennies on the dollar' and added specific catalog detail 'seventy-five program library for less than one hundred million dollars' from the source."
+ ],
+ "teaser": true,
+ "sources": [
+  "Wikipedia: Quibi",
+  "Wikipedia: Jeffrey Katzenberg",
+  "Wikipedia: Meg Whitman"
+ ],
+ "topic": "How Quibi Burned $1.35 Billion in 7 Months (The Math)",
+ "kind": "short",
+ "short_kind": "teaser",
+ "channel": "business",
+ "cfg": {
+  "voice": "bm_george",
+  "speed": 0.98
+ },
+ "publishAt": "2026-12-11T00:00:00Z"
+}
