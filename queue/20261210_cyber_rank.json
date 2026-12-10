@@ -1,0 +1,106 @@
+{
+ "title": "Top 5 Biggest Crypto Heists in History",
+ "description": "Counting down the largest cryptocurrency thefts and hacks in history, from PolyNetwork to Binance.",
+ "hashtags": [
+  "#shorts",
+  "#crypto",
+  "#cybersecurity"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "!6.3 BILLION stolen from exchange!",
+   "icon": "shield-alert",
+   "say": "Six point three billion dollars in digital currency vanished from Binance in a single theft."
+  },
+  {
+   "type": "rank",
+   "rank": 5,
+   "title": "PolyNetwork Exploited",
+   "value": "$611M",
+   "icon": "database",
+   "image": "blockchain data servers",
+   "negative": true,
+   "say": "Number five. PolyNetwork suffered a six hundred eleven million dollar theft in August twenty-twenty-one."
+  },
+  {
+   "type": "rank",
+   "rank": 4,
+   "title": "Ronin Network Hack",
+   "value": "$625M",
+   "icon": "globe",
+   "image": "computer network servers",
+   "negative": true,
+   "say": "Number four. In March twenty-twenty-two, the Ronin Network was hit for six hundred twenty-five million dollars."
+  },
+  {
+   "type": "number",
+   "num": 625000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "Stolen Crypto",
+   "negative": true,
+   "say": "Hacked nodes were discovered after six hundred twenty-five million in ether and USDC was stolen."
+  },
+  {
+   "type": "rank",
+   "rank": 3,
+   "title": "Bybit Ether Heist",
+   "value": "$1.5B",
+   "icon": "landmark",
+   "image": "cryptocurrency exchange platform",
+   "negative": true,
+   "say": "Number three. Bybit lost one point five billion dollars in ether in February twenty-twenty-five."
+  },
+  {
+   "type": "fact",
+   "text": "!LAZARUS GROUP hit Bybit exchange",
+   "icon": "bug",
+   "say": "Blockchain analysis linked the attack to the Lazarus Group, which exploited security features to move the funds."
+  },
+  {
+   "type": "rank",
+   "rank": 2,
+   "title": "Africrypt Founders Abscond",
+   "value": "$3.6B",
+   "icon": "user-x",
+   "image": "bitcoin digital gold",
+   "negative": true,
+   "say": "Number two. Africrypt's founders vanished in June twenty-twenty-one with three point six billion in bitcoin."
+  },
+  {
+   "type": "rank",
+   "rank": 1,
+   "title": "Binance Record Loss",
+   "value": "$6.3B",
+   "icon": "bomb",
+   "image": "binance cryptocurrency exchange",
+   "negative": true,
+   "say": "Number one. On October twenty-ninth, twenty-twenty-six, hackers looted six point three billion from Binance."
+  },
+  {
+   "type": "end",
+   "text": "!Are your crypto funds safe?",
+   "icon": "lock",
+   "say": "Major cryptocurrency thefts continue to challenge security across global exchanges."
+  }
+ ],
+ "factcheck": [
+  "Scene 1 (hook): Removed unsupported introductory claim 'Crypto promises safety' to strictly match source facts.",
+  "Scene 4 (number): Adjusted narration to explicitly reflect the source details regarding hacked nodes on Ronin Network.",
+  "Scene 6 (fact): Refined narration to align directly with text attributing Bybit analysis to Lazarus Group exploiting security features.",
+  "Scene 9 (end): Updated ending narration to stay strictly grounded in documented exchange thefts."
+ ],
+ "sources": [
+  "Wikipedia: Cryptocurrency and crime"
+ ],
+ "topic": "biggest cryptocurrency heists in history",
+ "kind": "short",
+ "short_kind": "rank",
+ "channel": "cyber",
+ "cfg": {
+  "voice": "am_onyx",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-10T16:00:00Z"
+}
