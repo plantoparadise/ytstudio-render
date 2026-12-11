@@ -1,0 +1,911 @@
+{
+ "packages": [
+  {
+   "title": "How Wirecard Faked $2B That Never Existed",
+   "thumbnail": {
+    "text": "*Phantom Billions",
+    "big": "€1.9B",
+    "tag": "FRAUD",
+    "icon": "landmark",
+    "image": "Munich stock exchange"
+   }
+  },
+  {
+   "title": "How Wirecard Faked $2B in 72 Hours (The Setup)",
+   "thumbnail": {
+    "text": "The *Ghost Money",
+    "big": "€24B",
+    "tag": "COLLAPSE",
+    "icon": "flame",
+    "image": "financial district Frankfurt"
+   }
+  },
+  {
+   "title": "Wirecard: The 24-Billion-Dollar German Tech Lie",
+   "thumbnail": {
+    "text": "Zero *Cash",
+    "big": "€0",
+    "tag": "EXPOSED",
+    "icon": "shield-alert",
+    "image": "bank vault interior"
+   }
+  },
+  {
+   "title": "How Wirecard Faked $2 Billion (And Tricked Regulators)",
+   "thumbnail": {
+    "text": "State *Complicity",
+    "big": "270 DAYS",
+    "tag": "SCANDAL",
+    "icon": "scale",
+    "image": "German court room"
+   }
+  },
+  {
+   "title": "The Russian Spy Inside Wirecard's Boardroom",
+   "thumbnail": {
+    "text": "The *Fugitive",
+    "big": "WANTED",
+    "tag": "MANHUNT",
+    "icon": "user-x",
+    "image": "Moscow Kremlin red square"
+   }
+  }
+ ],
+ "pick": 0,
+ "backup": 1,
+ "description": "How did German fintech giant Wirecard fake nearly two billion euros in corporate cash that never existed? Inside the rise and catastrophic collapse of Europe's largest post-war financial scandal.\n\nFrom offshore trustee accounts in Singapore and the Philippines to Russian espionage ties and regulatory warfare against journalists, this documentary breaks down how Markus Braun and Jan Marsalek built a 24-billion-euro phantom empire.",
+ "tags": [
+  "wirecard",
+  "wirecard scandal",
+  "markus braun",
+  "jan marsalek",
+  "financial fraud",
+  "fintech collapse",
+  "documentary",
+  "business documentary",
+  "forensic accounting",
+  "bafin",
+  "ernst and young",
+  "short selling",
+  "money men"
+ ],
+ "scenes": [
+  {
+   "type": "number",
+   "prefix": "€",
+   "value": 1900000000,
+   "label": "Phantom cash balance",
+   "kicker": "MISSING ASSETS",
+   "negative": true,
+   "icon": "circle-alert",
+   "say": "On June eighteenth, twenty-twenty, auditors dropped a bomb that vaporized the company's valuation, revealing one point nine billion euros was missing."
+  },
+  {
+   "type": "statement",
+   "text": "The money did !not exist and never had.",
+   "icon": "ban",
+   "say": "It was not sitting in offshore accounts. It had not been wired to rogue employees. The money had simply never existed in the first place."
+  },
+  {
+   "type": "phone",
+   "title": "EMERGENCY NOTIFICATION",
+   "kicker": "TRADING DESK",
+   "date": "18 June 2020",
+   "items": [
+    {
+     "title": "Auditor Refusal",
+     "body": "EY refuses to sign off on 2019 annual financial accounts",
+     "icon": "file-warning",
+     "alert": true
+    },
+    {
+     "title": "Asset Verification",
+     "body": "Trustee accounts in the Philippines cannot be confirmed",
+     "icon": "wifi-off",
+     "alert": true
+    },
+    {
+     "title": "Market Crash",
+     "body": "Wirecard stock plunges 72 percent over two days",
+     "icon": "trending-down",
+     "alert": true
+    }
+   ],
+   "say": "Wirecard was a twenty-four billion euro digital champion listed on the DAX. Yet it was all a hollow shell."
+  },
+  {
+   "type": "hook",
+   "text": "How did a digital titan fake *two *billion *euros?",
+   "sub": "THE ANATOMY OF GERMANY'S BIGGEST POST-WAR FRAUD",
+   "image": "Munich stock exchange",
+   "say": "This is the forensic anatomy of how Wirecard fabricated two billion euros, weaponized state regulators against critics, and ran a global intelligence operation inside a public boardroom."
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "title": "The Backdoor Empire"
+  },
+  {
+   "type": "timeline",
+   "title": "THE FOUNDATION",
+   "events": [
+    {
+     "year": "1999",
+     "text": "Wirecard founded for online payments"
+    },
+    {
+     "year": "2002",
+     "text": "Markus Braun arrives as CEO"
+    },
+    {
+     "year": "2005",
+     "text": "Reverse merger with InfoGenie"
+    },
+    {
+     "year": "2006",
+     "text": "XCOM Bank acquisition and TecDAX"
+    }
+   ],
+   "say": "The story began in nineteen ninety-nine. Wirecard started not as a pristine banking powerhouse, but as an obscure payment processor for the online fringes."
+  },
+  {
+   "type": "quote",
+   "author": "Der Spiegel",
+   "text": "...consisted primarily of porno and gambling sites",
+   "say": "German magazine Der Spiegel later pointed out that the company's early clientele consisted primarily of porno and gambling sites."
+  },
+  {
+   "type": "photo",
+   "image": "server room",
+   "caption": "Early Internet payment gateways",
+   "label": "ORIGINS",
+   "mode": "full",
+   "say": "Wirecard handled technical payment processing primarily for online adult and gambling websites that traditional processors avoided."
+  },
+  {
+   "type": "statement",
+   "text": "Markus Braun took control with a *vision for digital scale.",
+   "image": "office tower glass facade",
+   "say": "In two thousand two, former KPMG consultant Markus Braun injected capital and took the reins as chief executive and chief technology officer."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "CONVENTIONAL IPO",
+    "title": "Traditional Route",
+    "points": [
+     "Strict regulatory filings",
+     "Detailed prospectus review",
+     "Full accounting audits"
+    ]
+   },
+   "right": {
+    "kicker": "WIRECARD'S MOVE",
+    "title": "The Reverse Merger",
+    "points": [
+     "Acquired InfoGenie AG",
+     "Defunct telephone hotline",
+     "Bypassed standard IPO scrutiny"
+    ]
+   },
+   "say": "To list on the stock market, Braun bypassed the intense regulatory scrutiny of a traditional IPO. Instead, Wirecard executed a reverse merger with InfoGenie AG."
+  },
+  {
+   "type": "headline",
+   "outlet": "PRESS RELEASE",
+   "date": "1 January 2005",
+   "text": "Merged entity achieves Prime Standard market listing under Wire Card name",
+   "sub": "Reverse takeover of Neuer Markt listed telephone advisory company completed",
+   "say": "InfoGenie was a penny-stock telephone advice provider. On January first, two thousand five, the combined entity emerged directly onto the Prime Standard."
+  },
+  {
+   "type": "flow",
+   "title": "THE HYBRID MACHINE",
+   "kicker": "CORPORATE STRUCTURE",
+   "nodes": [
+    {
+     "icon": "building-2",
+     "label": "Wirecard AG",
+     "sub": "Tech holding company"
+    },
+    {
+     "icon": "landmark",
+     "label": "Wirecard Bank",
+     "sub": "Regulated banking unit"
+    },
+    {
+     "icon": "globe",
+     "label": "Third Parties",
+     "sub": "Offshore payment processors"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Acquired XCOM Bank"
+    },
+    {
+     "label": "Offshore routing"
+    }
+   ],
+   "focus": 1,
+   "say": "In two thousand six, Wirecard bought XCOM Bank AG. Now they held a real banking license alongside tech operations, shielding their core business from banking watchdogs."
+  },
+  {
+   "type": "photo",
+   "image": "Vienna Hofburg palace",
+   "caption": "Vienna, Austria",
+   "label": "EXECUTIVE DUO",
+   "mode": "exhibit",
+   "say": "Around Braun gathered a tight inner circle. On February first, twenty-ten, Jan Marsalek was appointed Chief Operating Officer."
+  },
+  {
+   "type": "statement",
+   "text": "Braun handled public markets. Marsalek handled the !shadows.",
+   "icon": "users",
+   "say": "While Braun projected the image of a tech visionary, Marsalek took charge of high-risk international business and third-party relationships."
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "title": "The Phantom Machine"
+  },
+  {
+   "type": "statement",
+   "text": "Wirecard reported *US$125 *billion in annual processing volume.",
+   "icon": "trending-up",
+   "say": "Between twenty-fourteen and twenty-eighteen, Wirecard reported explosive expansion, expanding to Australia, South Africa, and assuming payment processing for major airlines."
+  },
+  {
+   "type": "quote",
+   "author": "Markus Braun",
+   "text": "We will drive the digitization of payment processes using internet technology on a global level, and we will make Wirecard a global leader in this sector.",
+   "say": "Braun repeatedly framed Wirecard as Europe's ultimate answer to Silicon Valley. By twenty-eighteen, processing volume hit one hundred twenty-five billion dollars."
+  },
+  {
+   "type": "map",
+   "title": "THE THIRD-PARTY ACQUIRER NETWORK",
+   "kicker": "OFFSHORE TRAIL",
+   "pins": [
+    {
+     "lat": 48.1375,
+     "lon": 11.5755,
+     "label": "Munich HQ"
+    },
+    {
+     "lat": 1.3521,
+     "lon": 103.8198,
+     "label": "Singapore Operations"
+    },
+    {
+     "lat": 25.2048,
+     "lon": 55.2708,
+     "label": "Dubai Entity"
+    },
+    {
+     "lat": 14.5995,
+     "lon": 120.9842,
+     "label": "Manila Trustees"
+    }
+   ],
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "highlight": [
+    "Germany",
+    "Singapore",
+    "United Arab Emirates",
+    "Philippines"
+   ],
+   "focus": [
+    55.0,
+    20.0
+   ],
+   "zoom": 2,
+   "say": "Wirecard claimed that in territories where it lacked local licenses, it partnered with local Third-Party Acquirers to process high-risk merchants."
+  },
+  {
+   "type": "flow",
+   "title": "THE THIRD-PARTY ILLUSION",
+   "kicker": "FABRICATED REVENUE",
+   "nodes": [
+    {
+     "icon": "credit-card",
+     "label": "Phantom Merchants",
+     "sub": "High-risk transactions"
+    },
+    {
+     "icon": "briefcase",
+     "label": "Third-Party Acquirer",
+     "sub": "Citadelle & partners"
+    },
+    {
+     "icon": "landmark",
+     "label": "Trustee Bank Account",
+     "sub": "Unverified cash"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Reported volume"
+    },
+    {
+     "label": "Opaque escrow"
+    }
+   ],
+   "focus": 2,
+   "say": "Under this system, third parties supposedly held merchant revenues in escrow bank accounts before wiring profits back to Munich. In reality, the entire system was fabricated."
+  },
+  {
+   "type": "statement",
+   "text": "Three opaque third-party acquirers generated *nearly *all company profit.",
+   "icon": "database",
+   "say": "By twenty-nineteen, half of Wirecard's global revenue and almost all its reported operating profit flowed through just three opaque third-party processors."
+  },
+  {
+   "type": "number",
+   "prefix": "€",
+   "value": 340000000,
+   "label": "Acquisition price",
+   "kicker": "INDIAN PAYMENT GROUP",
+   "negative": false,
+   "icon": "coins",
+   "source": "Corporate Filings",
+   "say": "To mask organic deficits, Wirecard bought overseas businesses at inflated valuations. In October twenty-fifteen, Wirecard agreed to acquire an Indian payments group for three hundred forty million euros."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "LOCAL FOUNDER VALUATION",
+    "title": "Actual Asset Value",
+    "points": [
+     "Founders valued assets at €46 million",
+     "Basic technology infrastructure",
+     "Modest regional market share"
+    ]
+   },
+   "right": {
+    "kicker": "WIRECARD TRANSACTION",
+    "title": "Inflated Purchase",
+    "points": [
+     "Wirecard paid €340 million",
+     "Over €175 million missing from sellers",
+     "Concealed corporate cash leaks"
+    ]
+   },
+   "say": "The sellers valued their assets at only forty-six million euros. Media investigations later revealed over one hundred seventy-five million euros never reached the sellers."
+  },
+  {
+   "type": "cash",
+   "value": "€37M",
+   "label": "Forged round-trip transactions",
+   "kicker": "SINGAPORE OPERATION",
+   "mode": "grow",
+   "say": "In Singapore, internal accounting head Edo Kurniawan orchestrated round-tripping schemes, moving thirty-seven million euros between entities to pad the books."
+  },
+  {
+   "type": "timeline",
+   "title": "THE SHORT SELLERS' WARNINGS",
+   "events": [
+    {
+     "year": "Apr 2015",
+     "text": "FT Alphaville begins questioning accounting"
+    },
+    {
+     "year": "Feb 2016",
+     "text": "Zatarra Report alleges money laundering"
+    },
+    {
+     "year": "Sep 2018",
+     "text": "Wirecard enters DAX replacing Commerzbank"
+    }
+   ],
+   "say": "Critical voices grew louder. In April twenty-fifteen, the Financial Times began questioning Wirecard's balance sheet through FT Alphaville."
+  },
+  {
+   "type": "number",
+   "value": 101,
+   "label": "Pages in investigative dossier",
+   "kicker": "THE ZATARRA REPORT",
+   "negative": false,
+   "icon": "file-text",
+   "source": "Zatarra Research",
+   "say": "In February twenty-sixteen, short sellers Fraser Perring and Matthew Earl published a one-hundred-one page report detailing fraud and money laundering."
+  },
+  {
+   "type": "photo",
+   "image": "Frankfurt am Main skyline",
+   "caption": "Frankfurt financial center",
+   "label": "STOCK EXCHANGE",
+   "mode": "full",
+   "say": "The market ignored the warnings. In September twenty-eighteen, Wirecard officially replaced Commerzbank in Germany's DAX index."
+  },
+  {
+   "type": "number",
+   "prefix": "€",
+   "value": 24000000000,
+   "label": "Peak market capitalization",
+   "kicker": "GERMAN TECH CHAMPION",
+   "negative": false,
+   "icon": "trophy",
+   "source": "Deutsche Börse",
+   "say": "Wirecard's market capitalization peaked at twenty-four billion euros. But the house of cards was wobbling."
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "title": "The Cover-Up and the Spies"
+  },
+  {
+   "type": "headline",
+   "outlet": "PRESS STATEMENT",
+   "date": "30 January 2019",
+   "text": "Wirecard strongly rejects Financial Times allegations regarding Singapore accounting",
+   "sub": "Company threatens legal action for defamatory reporting",
+   "say": "On January thirtieth, twenty-nineteen, the Financial Times exposed forged contracts and round-tripping in Singapore. Wirecard launched a counterattack."
+  },
+  {
+   "type": "quote",
+   "author": "Wirecard AG",
+   "text": "...false, inaccurate, misleading and defamatory",
+   "say": "Wirecard publicly called the report false, inaccurate, misleading, and defamatory."
+  },
+  {
+   "type": "flow",
+   "title": "COVERT RETALIATION",
+   "kicker": "OFFENSIVE OPERATIONS",
+   "nodes": [
+    {
+     "icon": "building-2",
+     "label": "Wirecard AG",
+     "sub": "COO Jan Marsalek"
+    },
+    {
+     "icon": "shield-alert",
+     "label": "Intelligence Ops",
+     "sub": "Rami El Obeidi & Azari"
+    },
+    {
+     "icon": "skull",
+     "label": "Dark Basin",
+     "sub": "BellTroX phishing network"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Funded contracts"
+    },
+    {
+     "label": "Phishing & sting ops"
+    }
+   ],
+   "focus": 1,
+   "say": "Behind the scenes, Jan Marsalek mobilized private operatives. Wirecard hired former Libyan foreign intelligence chief Rami El Obeidi to conduct sting operations on short sellers."
+  },
+  {
+   "type": "quote",
+   "author": "Citizen Lab Report",
+   "text": "...targeted almost daily for months, and continued to receive messages for years",
+   "say": "A mercenary hacking group named BellTroX targeted journalists and researchers. Citizen Lab reported targets were attacked almost daily for months."
+  },
+  {
+   "type": "photo",
+   "image": "federal financial supervisory authority",
+   "caption": "BaFin headquarters in Germany",
+   "label": "THE REGULATOR",
+   "mode": "full",
+   "say": "Rather than probing Wirecard, German financial watchdog BaFin stepped in to target short sellers and journalists."
+  },
+  {
+   "type": "timeline",
+   "title": "STATE DEFENSE OF WIRECARD",
+   "events": [
+    {
+     "year": "Feb 2019",
+     "text": "Munich prosecutors target Dan McCrum"
+    },
+    {
+     "year": "Feb 2019",
+     "text": "BaFin enacts 2-month short-selling ban"
+    },
+    {
+     "year": "Apr 2019",
+     "text": "SoftBank injects 900 million euros"
+    }
+   ],
+   "say": "In February twenty-nineteen, BaFin banned short selling on Wirecard stock and Munich prosecutors launched a criminal investigation into FT reporter Dan McCrum."
+  },
+  {
+   "type": "statement",
+   "text": "The accounting watchdog had *fifteen *staff and a *six *million euro budget.",
+   "icon": "shield",
+   "say": "BaFin supervised only the small banking unit, while the accounting watchdog FREP operated with just fifteen staff and a six million euro budget."
+  },
+  {
+   "type": "cash",
+   "value": "€900M",
+   "label": "Convertible bond investment",
+   "kicker": "SOFTBANK INJECTION",
+   "mode": "grow",
+   "say": "In April twenty-nineteen, SoftBank injected nine hundred million euros into Wirecard, providing a boost that temporarily quieted skeptics."
+  },
+  {
+   "type": "statement",
+   "text": "If you enjoy forensic business investigations, *subscribe to Case Files.",
+   "icon": "film",
+   "say": "If you enjoy deep dives into financial scandals and corporate forensics, hit subscribe. We expose the mechanics behind the world's most complex business collapses."
+  },
+  {
+   "type": "photo",
+   "image": "Singapore downtown financial district",
+   "caption": "Singapore financial district",
+   "label": "WHISTLEBLOWER",
+   "mode": "exhibit",
+   "say": "The dam broke from within Singapore. Wirecard senior legal counsel Pav Gill stepped forward as the whistleblower who leaked internal files to the press."
+  },
+  {
+   "type": "headline",
+   "outlet": "INVESTIGATIVE LEAK",
+   "date": "15 October 2019",
+   "text": "Internal spreadsheets detail accounting anomalies across Asian operations",
+   "sub": "Leaked documents contradict public financial filings",
+   "say": "In October twenty-nineteen, the FT published internal spreadsheets detailing accounting anomalies across Asian operations."
+  },
+  {
+   "type": "chapter",
+   "n": 4,
+   "title": "The 72-Hour Freefall"
+  },
+  {
+   "type": "photo",
+   "image": "KPMG office building",
+   "caption": "KPMG independent audit team",
+   "label": "SPECIAL AUDIT",
+   "mode": "full",
+   "say": "To clear its name, Wirecard appointed KPMG to conduct an independent audit of its disputed third-party revenues."
+  },
+  {
+   "type": "statement",
+   "text": "KPMG report triggers *26% single-day stock drop.",
+   "icon": "trending-down",
+   "say": "On April twenty-eighth, twenty-twenty, KPMG released its report, stating it received insufficient documentation to verify accounts. Stock dropped twenty-six percent."
+  },
+  {
+   "type": "statement",
+   "text": "KPMG was given !insufficient !documentation and stonewalled on bank records.",
+   "icon": "file-warning",
+   "say": "KPMG reported it could not verify the majority of Wirecard's reported profits due to a lack of cooperation and missing documentation."
+  },
+  {
+   "type": "flow",
+   "title": "THE TRUSTEE TRICK",
+   "kicker": "ESCROW CONFIRMATIONS",
+   "nodes": [
+    {
+     "icon": "building-2",
+     "label": "Citadelle Services",
+     "sub": "Shanmugaratnam"
+    },
+    {
+     "icon": "mail",
+     "label": "Forged Letters",
+     "sub": "Fake escrow balance"
+    },
+    {
+     "icon": "landmark",
+     "label": "Philippine Banks",
+     "sub": "Holding accounts denied"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Certified €1.1B"
+    },
+    {
+     "label": "Accounts non-existent"
+    }
+   ],
+   "focus": 1,
+   "say": "For years, auditor EY had accepted confirmation letters from Citadelle Corporate Services in Singapore, claiming it held over one billion euros for Wirecard."
+  },
+  {
+   "type": "quote",
+   "author": "Ernst & Young",
+   "text": "...attempted to deceive the auditor",
+   "say": "When EY attempted to verify trustee accounts in the Philippines directly, third parties attempted to deceive the auditor with false confirmations."
+  },
+  {
+   "type": "statement",
+   "text": "Wirecard stock plunged *72% over two trading days.",
+   "icon": "trending-down",
+   "say": "On June eighteenth, twenty-twenty, EY officially refused to sign off on the twenty-nineteen accounts, sending Wirecard stock plunging seventy-two percent over two days."
+  },
+  {
+   "type": "photo",
+   "image": "police car emergency lights",
+   "caption": "Police arrival in Aschheim",
+   "label": "THE ARREST",
+   "mode": "full",
+   "say": "On June twenty-second, Markus Braun turned himself in to Munich police on suspicion of accounting fraud and market manipulation."
+  },
+  {
+   "type": "headline",
+   "outlet": "CORPORATE ADMISSION",
+   "date": "22 June 2020",
+   "text": "Wirecard admits missing 1.9 billion euros likely does not exist",
+   "sub": "Previous financial statements rescinded",
+   "say": "That same day, Wirecard publicly admitted that the missing one point nine billion euros likely does not exist."
+  },
+  {
+   "type": "cash",
+   "value": "€155M",
+   "label": "Emergency Braun share sale",
+   "kicker": "MARGIN CALL",
+   "mode": "burn",
+   "say": "Braun had pledged Wirecard stock for a one hundred fifty million euro Deutsche Bank loan. As shares collapsed, he sold down his stake, netting one hundred fifty-five million euros."
+  },
+  {
+   "type": "statement",
+   "text": "Wirecard was three point two *billion *euros in debt.",
+   "icon": "chart-down",
+   "say": "On June twenty-fifth, twenty-twenty, Wirecard AG filed for insolvency due to over-indebtedness, owing three point two billion euros."
+  },
+  {
+   "type": "quote",
+   "author": "Felix Hufeld",
+   "text": "...complete disaster",
+   "say": "BaFin president Felix Hufeld publicly called the regulatory failure a complete disaster."
+  },
+  {
+   "type": "chapter",
+   "n": 5,
+   "title": "Shadow Games and Reckoning"
+  },
+  {
+   "type": "photo",
+   "image": "private jet runway tarmac",
+   "caption": "Minsk flight route",
+   "label": "THE ESCAPE",
+   "mode": "exhibit",
+   "say": "While Braun was taken into custody, Jan Marsalek executed a midnight escape."
+  },
+  {
+   "type": "map",
+   "title": "MARSALEK'S FLIGHT PATH",
+   "kicker": "JUNE 2020 FUGITIVE ROUTE",
+   "pins": [
+    {
+     "lat": 48.1375,
+     "lon": 11.5755,
+     "label": "Munich Departure"
+    },
+    {
+     "lat": 53.9045,
+     "lon": 27.5615,
+     "label": "Minsk Flight"
+    },
+    {
+     "lat": 55.7558,
+     "lon": 37.6173,
+     "label": "Moscow Sanctuary"
+    }
+   ],
+   "arcs": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "highlight": [
+    "Germany",
+    "Belarus",
+    "Russia"
+   ],
+   "focus": [
+    30.0,
+    52.0
+   ],
+   "zoom": 3,
+   "say": "Marsalek fled via Belarus to Russia, where he settled under the protection of Russian intelligence services."
+  },
+  {
+   "type": "statement",
+   "text": "Russian intelligence gave Marsalek the passport of an Orthodox *priest.",
+   "icon": "key",
+   "say": "In Russia, intelligence issued him a real passport under the identity of Konstantin Bajazow, an Orthodox priest who physically resembled him."
+  },
+  {
+   "type": "flow",
+   "title": "THE UK ESPIONAGE NETWORK",
+   "kicker": "COVERT FUNDING",
+   "nodes": [
+    {
+     "icon": "user-x",
+     "label": "Jan Marsalek",
+     "sub": "Moscow handler"
+    },
+    {
+     "icon": "smartphone",
+     "label": "70,000 Telegrams",
+     "sub": "Encrypted commands"
+    },
+    {
+     "icon": "users",
+     "label": "Bulgarian Ring",
+     "sub": "Orlin Roussev group"
+    }
+   ],
+   "edges": [
+    {
+     "label": "£204,000 funded"
+    },
+    {
+     "label": "Surveillance ops"
+    }
+   ],
+   "focus": 2,
+   "say": "British court files revealed Marsalek paid two hundred four thousand pounds to fund a UK-based Bulgarian spy ring led by Orlin Roussev, exchanging seventy thousand Telegram messages."
+  },
+  {
+   "type": "photo",
+   "image": "Stadelheim prison Munich",
+   "caption": "Stadelheim Prison, Munich",
+   "label": "THE TRIAL",
+   "mode": "full",
+   "say": "Back in Munich, Markus Braun was moved to Stadelheim Prison. In March twenty-twenty-two, prosecutors officially charged Braun, Stephan von Erffa, and Oliver Bellenhaus."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "DEFENSE ARGUMENT",
+    "title": "Braun's Narrative",
+    "points": [
+     "Claims he was unaware of fraud",
+     "Blames Marsalek and Bellenhaus",
+     "Denies commercial gang fraud"
+    ]
+   },
+   "right": {
+    "kicker": "PROSECUTION CASE",
+    "title": "Commercial Gang Fraud",
+    "points": [
+     "Bellenhaus confessed to fabricated books",
+     "Braun orchestrated phantom revenues",
+     "Faces up to fifteen years in prison"
+    ]
+   },
+   "say": "Former Dubai manager Oliver Bellenhaus admitted guilt and turned key prosecution witness, testifying that third-party accounts were fabricated."
+  },
+  {
+   "type": "list",
+   "title": "GLOBAL CRIMINAL SENTENCES",
+   "items": [
+    "Aviram Azari sentenced to 80 months in US prison",
+    "Shanmugaratnam sentenced to 10 years in Singapore",
+    "James Henry O'Sullivan sentenced to 6.5 years",
+    "James Wardhana sentenced to 21 months"
+   ],
+   "icons": [
+    "gavel",
+    "gavel",
+    "gavel",
+    "gavel"
+   ],
+   "say": "Courts issued sentences worldwide. Hacker recruiter Aviram Azari received eighty months in US federal prison, while Singapore judges handed down multi-year sentences to accomplices."
+  },
+  {
+   "type": "number",
+   "prefix": "€",
+   "value": 140000000,
+   "label": "Civil damages ordered",
+   "kicker": "MUNICH COURT RULING",
+   "negative": true,
+   "icon": "scale",
+   "source": "Munich Regional Court",
+   "say": "In September twenty-twenty-four, a Munich court ordered Braun and two executives to pay one hundred forty million euros in civil damages to the insolvency administrator."
+  },
+  {
+   "type": "photo",
+   "image": "Santander bank headquarters",
+   "caption": "Santander Group asset acquisition",
+   "label": "THE CARVEOUT",
+   "mode": "exhibit",
+   "say": "Wirecard was dismantled. Banco Santander bought core assets for one hundred million euros."
+  },
+  {
+   "type": "number",
+   "value": 730,
+   "label": "Employees laid off",
+   "kicker": "ASCHHEIM HEADQUARTERS",
+   "negative": true,
+   "icon": "user-x",
+   "source": "Insolvency Administrator",
+   "say": "The insolvency administrator cut contracts for seven hundred thirty staff and the remaining executive board."
+  },
+  {
+   "type": "statement",
+   "text": "Germany severed ties with watchdog FREP and replaced BaFin leadership.",
+   "icon": "shield",
+   "say": "Germany severed ties with audit watchdog FREP, forced out top BaFin leadership, and restructured financial supervision."
+  },
+  {
+   "type": "timeline",
+   "title": "THE FINAL PROCEEDINGS",
+   "events": [
+    {
+     "year": "Dec 2022",
+     "text": "Munich trial begins against Braun"
+    },
+    {
+     "year": "Jul 2026",
+     "text": "Trial surpasses 270 hearing days"
+    },
+    {
+     "year": "Oct 2026",
+     "text": "Closing arguments scheduled"
+    }
+   ],
+   "say": "By July twenty-twenty-six, Braun's criminal trial surpassed two hundred seventy hearing days in Munich, with closing arguments scheduled for October twenty-twenty-six."
+  },
+  {
+   "type": "outro",
+   "text": "When regulators protect companies from scrutiny, fraud becomes a national institution.",
+   "next": "Up next: How Wirecard Faked $2 Billion That Never Existed"
+  }
+ ],
+ "title": "How Wirecard Faked $2B That Never Existed",
+ "thumbnail": {
+  "text": "*Phantom Billions",
+  "big": "€1.9B",
+  "tag": "FRAUD",
+  "icon": "landmark",
+  "image": "Munich stock exchange"
+ },
+ "thumbnail_b": {
+  "text": "The *Ghost Money",
+  "big": "€24B",
+  "tag": "COLLAPSE",
+  "icon": "flame",
+  "image": "financial district Frankfurt"
+ },
+ "factcheck": [
+  "Scene 0: Replaced unbacked 'seventy-two hours' reference with supported audit revelation timeline.",
+  "Scene 2: Removed unbacked claim 'trusted by central banks' and corrected stock crash item to match fact sheet ('72% over two days').",
+  "Scene 12: Removed unbacked 'charming Austrian' description of Jan Marsalek.",
+  "Scene 13: Removed unbacked 'black turtlenecks' visual reference.",
+  "Scene 15: Converted unsupported 'bars' chart (unbacked 2014 & 2016 volumes) into a supported 'statement' scene.",
+  "Scene 26: Removed unbacked comparison 'worth more than Deutsche Bank' from narration.",
+  "Scene 41: Converted unsupported 'bars' chart (unbacked 132/98 stock figures) into a 'statement' scene highlighting the supported 26% single-day stock crash.",
+  "Scene 43: Removed unbacked specific Philippine bank names ('BDO & BPI') from flowchart node.",
+  "Scene 45: Converted unsupported 'line' chart (unbacked daily price points) into a 'statement' scene highlighting the supported 72% stock plunge over two days.",
+  "Scene 54: Corrected 'dead priest' to 'Orthodox priest' as specified in fact sheet."
+ ],
+ "topic": "How Wirecard Faked $2 Billion That Never Existed",
+ "sources": [
+  "Wikipedia: Wirecard scandal",
+  "Wikipedia: Wirecard",
+  "Wikipedia: Jan Marsalek",
+  "Wikipedia: Markus Braun"
+ ],
+ "kind": "long",
+ "channel": "business",
+ "cfg": {
+  "voice": "bm_george",
+  "speed": 0.98
+ },
+ "publishAt": "2026-12-11T17:00:00Z"
+}
