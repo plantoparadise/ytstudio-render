@@ -6,6 +6,7 @@ import { DurCtx } from './dur';
 import { Short, shortLength, ShortProps } from './Short';
 import { Stage } from './stage';
 import { Story, storyLength, StoryProps } from './Story';
+import { ToyStory, toyLength, ToyProps } from './toy/Toy';
 import { THEMES, Theme, hexA, fMono } from './theme';
 
 export type DocProps = { channel: string; scenes: SceneData[]; music?: string; musicVolume?: number };
@@ -106,6 +107,9 @@ export const Root: React.FC = () => (
     <Composition id="Story" component={Story} width={1080} height={1920} fps={30} durationInFrames={300}
       defaultProps={{ channel: 'business', cast: {}, beats: [{ say: 'test', dur: 60, set: 'office' }] } as StoryProps}
       calculateMetadata={({ props }) => ({ durationInFrames: storyLength(props.beats) })} />
+    <Composition id="ToyStory" component={ToyStory} width={1080} height={1920} fps={30} durationInFrames={300}
+      defaultProps={{ channel: 'money', cast: {}, beats: [{ say: 'test', dur: 60, set: 'city', cam: { from: [0, 3, 12], look: [0, 1.5, 0] } }] } as ToyProps}
+      calculateMetadata={({ props }) => ({ durationInFrames: toyLength(props.beats) })} />
     <Still id="Thumb" component={Thumb} width={1280} height={720} defaultProps={{ channel: 'business', text: 'The bank that *vanished*', big: '$40B', tag: 'IN 72 HOURS' }} />
   </>
 );
