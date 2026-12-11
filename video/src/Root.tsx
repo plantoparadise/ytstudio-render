@@ -9,6 +9,7 @@ import { Story, storyLength, StoryProps } from './Story';
 import { ToyStory, toyLength, ToyProps } from './toy/Toy';
 import { WhatIf, whatIfLength, WhatIfProps } from './toy/WhatIf';
 import { Explainer, explainerLength, ExplainerProps } from './toy/Explainer';
+import { Scene3D, scene3dLength, Scene3DProps } from './scene3d/Scene3D';
 import { THEMES, Theme, hexA, fMono } from './theme';
 
 export type DocProps = { channel: string; scenes: SceneData[]; music?: string; musicVolume?: number };
@@ -118,6 +119,9 @@ export const Root: React.FC = () => (
     <Composition id="Explainer" component={Explainer} width={1080} height={1920} fps={30} durationInFrames={300}
       defaultProps={{ channel: 'money', beats: [{ say: 'test', dur: 60, scene: 'room' }] } as ExplainerProps}
       calculateMetadata={({ props }) => ({ durationInFrames: explainerLength(props.beats) })} />
+    <Composition id="Scene3D" component={Scene3D} width={1080} height={1920} fps={30} durationInFrames={300}
+      defaultProps={{ timings: { words: [], times: [], duration: 10, segments: [], hussBeats: [] } } as Scene3DProps}
+      calculateMetadata={({ props }) => ({ durationInFrames: scene3dLength(props) })} />
     <Still id="Thumb" component={Thumb} width={1280} height={720} defaultProps={{ channel: 'business', text: 'The bank that *vanished*', big: '$40B', tag: 'IN 72 HOURS' }} />
   </>
 );

@@ -1,0 +1,23 @@
+{
+  "kind": "scene3d",
+  "channel": "money",
+  "scene": "huss_hoops",
+  "title": "Everybody partied. I hussed. 🏀 #roblox #huss",
+  "description": "Everyone in this town went to the party... except me. Huss huss huss.",
+  "hashtags": ["#roblox", "#huss", "#motivation", "#shorts"],
+  "segments": [
+    {"say": "In this town, everyone is going to the party."},
+    {"say": "Except me."},
+    {"huss": "double"},
+    {"say": "Friday? My neighbor threw a pool party."},
+    {"say": "But not me."},
+    {"huss": "double"},
+    {"say": "Saturday? Even grandma went clubbing."},
+    {"say": "Day by day."},
+    {"huss": "single"},
+    {"say": "Then came the town tournament. Everybody laughed at me."},
+    {"huss": "double"},
+    {"say": "While you were out partying..."},
+    {"huss": "single"}
+  ]
+}

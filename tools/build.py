@@ -56,9 +56,32 @@ def story(channel, job, plan):
     print("done:", job)
 
 
+def scene3d(channel, job, plan):
+    """Roblox-style R6 short: Edge-TTS voice + huss clips, scene module from video/src/scene3d/library."""
+    import shutil
+    jid = os.path.basename(job)
+    pub = os.path.join(ROOT, "video", "public", "jobs", jid); os.makedirs(pub, exist_ok=True)
+    segs = os.path.join(job, "segments.json")
+    json.dump(plan["segments"], open(segs, "w", encoding="utf-8"))
+    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "edge_voice.py"), segs, pub,
+                    plan.get("voice", "en-US-AndrewNeural"), plan.get("rate", "+4%")], check=True)
+    shutil.copy(os.path.join(ROOT, "video", "src", "scene3d", "library", plan["scene"] + ".js"),
+                os.path.join(ROOT, "video", "src", "scene3d", "job.js"))
+    tm = json.load(open(os.path.join(pub, "timings.json"), encoding="utf-8"))
+    pp = os.path.join(job, "props.json")
+    json.dump({"timings": tm, "audio": f"jobs/{jid}/vo.mp3", "tail": plan.get("tail", 0.8)}, open(pp, "w", encoding="utf-8"))
+    npx("render", "Scene3D", os.path.join(job, "video.mp4"), f"--props={pp}", "--gl=swangle", "--concurrency=2")
+    desc = plan.get("description", "").strip() + "\n\n" + " ".join(plan.get("hashtags", ["#shorts"]))
+    json.dump({"title": plan["title"][:100], "description": desc[:4900], "tags": plan.get("tags", [])[:15], "categoryId": "24", "duration": tm["duration"]},
+              open(os.path.join(job, "meta.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    print("done:", job)
+
+
 def main():
     channel, job = sys.argv[1], os.path.abspath(sys.argv[2])
     plan = json.load(open(os.path.join(job, "plan.json"), encoding="utf-8"))
+    if plan.get("kind") == "scene3d":
+        return scene3d(channel, job, plan)
     if plan.get("kind") in ("story", "toy", "whatif", "explainer"):
         return story(channel, job, plan)
     ch = plan["cfg"]  # voice, speed (sent by the brain repo)
