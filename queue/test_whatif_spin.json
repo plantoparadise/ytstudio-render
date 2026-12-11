@@ -1,0 +1,199 @@
+{
+ "kind": "whatif",
+ "channel": "money",
+ "cfg": {
+  "voice": "am_michael",
+  "speed": 1.08
+ },
+ "title": "What if Earth stopped spinning for one second? #shorts",
+ "description": "The ground at the equator moves at about 1,670 km/h. Here's what one second of stopping would do.",
+ "hashtags": [
+  "#shorts",
+  "#whatif",
+  "#earth",
+  "#science"
+ ],
+ "beats": [
+  {
+   "say": "What if Earth stopped spinning... for just one second?",
+   "kind": "earth",
+   "spin": 0.25,
+   "rot0": 0,
+   "cam": {
+    "from": [
+     0,
+     0.3,
+     14
+    ],
+    "to": [
+     0,
+     0.2,
+     11.5
+    ],
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "fov": 35
+   },
+   "head": "WHAT IF...?",
+   "headAt": 0
+  },
+  {
+   "say": "Right now, the ground at the equator is moving at over sixteen hundred kilometers an hour.",
+   "kind": "earth",
+   "spin": 0.25,
+   "rot0": 0.6,
+   "cam": {
+    "from": [
+     3.0,
+     0.4,
+     6.0
+    ],
+    "to": [
+     2.5,
+     0.3,
+     4.9
+    ],
+    "look": [
+     0.5,
+     0,
+     0
+    ],
+    "fov": 35
+   },
+   "head": "1,670 KM/H",
+   "headAt": 1.6
+  },
+  {
+   "say": "So if it suddenly stopped...",
+   "kind": "earth",
+   "spin": 0.6,
+   "rot0": 1.2,
+   "stopAt": 1.0,
+   "shake": 0.6,
+   "shakeAt": 1.0,
+   "cam": {
+    "from": [
+     0,
+     0.2,
+     10.5
+    ],
+    "to": [
+     0,
+     0.2,
+     9.6
+    ],
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "fov": 35
+   },
+   "sfx": [
+    {
+     "n": "boom",
+     "at": 1.0,
+     "v": 0.25
+    }
+   ]
+  },
+  {
+   "say": "everything not bolted down would keep flying east.",
+   "kind": "ground",
+   "fling": 0.9,
+   "shake": 0.8,
+   "shakeAt": 0.9,
+   "cam": {
+    "from": [
+     -1,
+     2.2,
+     14
+    ],
+    "to": [
+     3,
+     2.6,
+     13
+    ],
+    "look": [
+     -1,
+     2.0,
+     0
+    ],
+    "lookTo": [
+     5,
+     2.6,
+     0
+    ]
+   },
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": 0.9,
+     "v": 0.25
+    }
+   ]
+  },
+  {
+   "say": "Then the oceans would crash over every city.",
+   "kind": "ground",
+   "wave": 0.0,
+   "time": "dusk",
+   "shake": 1.2,
+   "shakeAt": 2.2,
+   "cam": {
+    "from": [
+     0,
+     6,
+     26
+    ],
+    "to": [
+     0,
+     6.5,
+     23
+    ],
+    "look": [
+     0,
+     4,
+     0
+    ]
+   },
+   "sfx": [
+    {
+     "n": "boom",
+     "at": 1.6,
+     "v": 0.2
+    }
+   ]
+  },
+  {
+   "say": "All of that... from one second.",
+   "kind": "earth",
+   "spin": 0,
+   "rot0": 1.8,
+   "moon": true,
+   "cam": {
+    "from": [
+     0,
+     0.1,
+     9
+    ],
+    "to": [
+     0,
+     0.3,
+     16
+    ],
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "fov": 35
+   },
+   "head": "1 SECOND.",
+   "headAt": 1.2
+  }
+ ]
+}

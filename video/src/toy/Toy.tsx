@@ -31,19 +31,19 @@ export const toyLength = (b: Beat[]) => Math.max(1, b.reduce((a, s) => a + s.dur
 
 // ---------- caches ----------
 const geoC = new Map<string, THREE.BufferGeometry>();
-const rbox = (w: number, h: number, d: number, r = 0.06) => {
+export const rbox = (w: number, h: number, d: number, r = 0.06) => {
   const k = `${w}|${h}|${d}|${r}`;
   if (!geoC.has(k)) geoC.set(k, new RoundedBoxGeometry(w, h, d, 3, Math.min(r, w / 2.01, h / 2.01, d / 2.01)));
   return geoC.get(k)!;
 };
 const matC = new Map<string, THREE.Material>();
-const mat = (c: string, rough = 0.55, metal = 0, em?: string, emI = 1) => {
+export const mat = (c: string, rough = 0.55, metal = 0, em?: string, emI = 1) => {
   const k = `${c}|${rough}|${metal}|${em}|${emI}`;
   if (!matC.has(k)) matC.set(k, new THREE.MeshStandardMaterial({ color: c, roughness: rough, metalness: metal, emissive: em ?? '#000', emissiveIntensity: em ? emI : 0 }));
   return matC.get(k)!;
 };
 
-const Block: React.FC<{ s: [number, number, number]; p?: [number, number, number]; r?: [number, number, number]; c: string; rough?: number; metal?: number; em?: string; emI?: number; rad?: number; shadow?: boolean }> =
+export const Block: React.FC<{ s: [number, number, number]; p?: [number, number, number]; r?: [number, number, number]; c: string; rough?: number; metal?: number; em?: string; emI?: number; rad?: number; shadow?: boolean }> =
   ({ s, p = [0, 0, 0], r = [0, 0, 0], c, rough, metal, em, emI, rad, shadow = true }) =>
     <mesh geometry={rbox(s[0], s[1], s[2], rad ?? 0.06)} material={mat(c, rough, metal, em, emI)} position={p} rotation={r} castShadow={shadow} receiveShadow />;
 
@@ -134,7 +134,7 @@ const Hair: React.FC<{ look: Look }> = ({ look }) => {
   return <><Block s={[0.74, 0.18, 0.72]} p={[0, 0.38, -0.02]} c={c} rad={0.08} /><Block s={[0.74, 0.3, 0.14]} p={[0, 0.2, -0.32]} c={c} /></>;
 };
 
-const Person: React.FC<{ a: Actor; look: Look; f: number; fps: number; dur: number }> = ({ a, look, f, fps, dur }) => {
+export const Person: React.FC<{ a: Actor; look: Look; f: number; fps: number; dur: number }> = ({ a, look, f, fps, dur }) => {
   const sec = f / fps;
   if (a.hideAt !== undefined && sec >= a.hideAt) return null;
   const mv = a.to ? ease(clamp01((sec - (a.moveAt ?? 0)) / Math.max(0.1, (a.moveEnd ?? dur / fps) - (a.moveAt ?? 0)))) : 0;
@@ -187,7 +187,7 @@ const Person: React.FC<{ a: Actor; look: Look; f: number; fps: number; dur: numb
 };
 
 // ---------- sky + sets ----------
-const Sky: React.FC<{ top: string; bottom: string }> = ({ top, bottom }) => {
+export const Sky: React.FC<{ top: string; bottom: string }> = ({ top, bottom }) => {
   const m = useMemo(() => new THREE.ShaderMaterial({
     side: THREE.BackSide, depthWrite: false,
     uniforms: { top: { value: new THREE.Color(top) }, bottom: { value: new THREE.Color(bottom) } },
@@ -197,13 +197,13 @@ const Sky: React.FC<{ top: string; bottom: string }> = ({ top, bottom }) => {
   return <mesh material={m}><sphereGeometry args={[300, 32, 16]} /></mesh>;
 };
 
-const TIMES = {
+export const TIMES = {
   day: { top: '#5aa8f0', bottom: '#cfe8ff', fog: '#cfe2f5', sun: '#fff1d6', sunI: 3.2, hemi: 0.75, lit: 0 },
   dusk: { top: '#3b3f8f', bottom: '#ff9e6b', fog: '#e9a27c', sun: '#ffb27a', sunI: 2.0, hemi: 0.7, lit: 0.7 },
   night: { top: '#070b1e', bottom: '#1e2a55', fog: '#141c3a', sun: '#8fa8ff', sunI: 0.6, hemi: 0.35, lit: 1 },
 };
 
-const Building: React.FC<{ x: number; z: number; w: number; h: number; d: number; c: string; lit: number; seed: number }> = ({ x, z, w, h, d, c, lit, seed }) => {
+export const Building: React.FC<{ x: number; z: number; w: number; h: number; d: number; c: string; lit: number; seed: number }> = ({ x, z, w, h, d, c, lit, seed }) => {
   const rows = Math.floor((h - 1) / 1.1), cols = Math.max(1, Math.floor((w - 0.4) / 0.9));
   return <group position={[x, 0, z]}>
     <Block s={[w, h, d]} p={[0, h / 2, 0]} c={c} rad={0.1} />
@@ -216,23 +216,23 @@ const Building: React.FC<{ x: number; z: number; w: number; h: number; d: number
   </group>;
 };
 
-const Tree: React.FC<{ x: number; z: number; s?: number }> = ({ x, z, s = 1 }) => <group position={[x, 0, z]} scale={s}>
+export const Tree: React.FC<{ x: number; z: number; s?: number }> = ({ x, z, s = 1 }) => <group position={[x, 0, z]} scale={s}>
   <Block s={[0.3, 1.2, 0.3]} p={[0, 0.6, 0]} c="#7a5234" /><Block s={[1.3, 1.1, 1.3]} p={[0, 1.65, 0]} c="#4fa356" rad={0.2} /><Block s={[0.9, 0.7, 0.9]} p={[0.1, 2.4, 0.05]} c="#5cb862" rad={0.2} /></group>;
 
-const Lamp: React.FC<{ x: number; z: number; lit: number }> = ({ x, z, lit }) => <group position={[x, 0, z]}>
+export const Lamp: React.FC<{ x: number; z: number; lit: number }> = ({ x, z, lit }) => <group position={[x, 0, z]}>
   <Block s={[0.14, 3.2, 0.14]} p={[0, 1.6, 0]} c="#2f3440" metal={0.4} /><Block s={[0.7, 0.12, 0.14]} p={[0.3, 3.2, 0]} c="#2f3440" />
   <Block s={[0.34, 0.18, 0.3]} p={[0.55, 3.08, 0]} c="#fff3c4" em="#ffd27a" emI={lit * 3} shadow={false} />
   {lit > 0.3 && <pointLight position={[0.55, 2.8, 0]} intensity={lit * 6} distance={7} color="#ffc977" />}
 </group>;
 
-const Car: React.FC<{ x: number; z: number; c: string; rot?: number }> = ({ x, z, c, rot = 0 }) => <group position={[x, 0, z]} rotation={[0, rot * D, 0]}>
+export const Car: React.FC<{ x: number; z: number; c: string; rot?: number }> = ({ x, z, c, rot = 0 }) => <group position={[x, 0, z]} rotation={[0, rot * D, 0]}>
   <Block s={[1.9, 0.6, 1.0]} p={[0, 0.55, 0]} c={c} rad={0.15} /><Block s={[1.1, 0.5, 0.92]} p={[-0.1, 1.05, 0]} c={c} rad={0.15} />
   <Block s={[1.0, 0.38, 0.94]} p={[-0.1, 1.06, 0]} c="#9cc9e6" rough={0.1} />
   {[-0.62, 0.62].map((wx) => [-0.5, 0.5].map((wz) => <mesh key={`${wx}${wz}`} position={[wx, 0.3, wz]} rotation={[Math.PI / 2, 0, 0]} castShadow material={mat('#1d1f24')}><cylinderGeometry args={[0.28, 0.28, 0.2, 16]} /></mesh>))}
   <Block s={[0.06, 0.16, 0.24]} p={[0.96, 0.62, 0.3]} c="#fffbe8" em="#fff2b0" emI={1.5} shadow={false} /><Block s={[0.06, 0.16, 0.24]} p={[0.96, 0.62, -0.3]} c="#fffbe8" em="#fff2b0" emI={1.5} shadow={false} />
 </group>;
 
-const City: React.FC<{ lit: number }> = ({ lit }) => <group>
+export const City: React.FC<{ lit: number }> = ({ lit }) => <group>
   <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow material={mat('#7d8a7a')}><planeGeometry args={[200, 200]} /></mesh>
   <Block s={[60, 0.1, 5]} p={[0, 0.05, 4.5]} c="#4a4e57" rad={0.02} />
   {Array.from({ length: 16 }).map((_, i) => <Block key={i} s={[1.4, 0.02, 0.18]} p={[-30 + i * 4, 0.11, 4.5]} c="#f3efe2" rad={0.01} shadow={false} />)}
@@ -258,7 +258,7 @@ const Bedroom: React.FC<{ lit: number }> = () => <group>
 const SETS: Record<string, React.FC<{ lit: number }>> = { city: City, bedroom: Bedroom };
 
 // ---------- camera ----------
-const CamRig: React.FC<{ cam: Cam; k: number; f: number; shake: number }> = ({ cam, k, f, shake }) => {
+export const CamRig: React.FC<{ cam: Cam; k: number; f: number; shake: number }> = ({ cam, k, f, shake }) => {
   const { camera } = useThree();
   const e = ease(k);
   const p = cam.to ? cam.from.map((v, i) => lerp(v, cam.to![i], e)) : cam.from;
@@ -312,7 +312,7 @@ const BeatView: React.FC<{ b: Beat; cast: Record<string, Look> }> = ({ b, cast }
 };
 
 // ---------- overlays ----------
-const Head: React.FC<{ text: string; color: string; at: number }> = ({ text, color, at }) => {
+export const Head: React.FC<{ text: string; color: string; at: number }> = ({ text, color, at }) => {
   const f = useCurrentFrame(); const { fps } = useVideoConfig();
   if (f < at * fps) return null;
   const p = spring({ frame: f - at * fps, fps, config: { damping: 9, stiffness: 200, mass: 0.6 } });
@@ -320,7 +320,7 @@ const Head: React.FC<{ text: string; color: string; at: number }> = ({ text, col
     fontFamily: fCap, fontSize: 170, color, WebkitTextStroke: '16px #14100c', paintOrder: 'stroke fill', textShadow: '0 12px 0 #14100c, 0 20px 40px rgba(0,0,0,0.5)', lineHeight: 1 }}>{text}</div>;
 };
 
-const Captions: React.FC<{ say: string; dur: number }> = ({ say, dur }) => {
+export const Captions: React.FC<{ say: string; dur: number }> = ({ say, dur }) => {
   const f = useCurrentFrame(); const { fps } = useVideoConfig();
   const words = say.split(/\s+/).filter(Boolean); if (!words.length) return null;
   const lead = 0.06 * fps, end = dur - 0.2 * fps;
@@ -337,7 +337,7 @@ const Captions: React.FC<{ say: string; dur: number }> = ({ say, dur }) => {
   </div>;
 };
 
-const useFonts = () => {
+export const useFonts = () => {
   const [h] = React.useState(() => delayRender('fonts'));
   React.useEffect(() => { document.fonts.load(`92px "${fCap}"`).then(() => document.fonts.ready).then(() => continueRender(h)); }, [h]);
 };

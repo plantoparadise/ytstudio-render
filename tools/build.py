@@ -44,8 +44,8 @@ def story(channel, job, plan):
     print(f"duration {at / FPS:.1f}s")
     pp = os.path.join(job, "props.json")
     json.dump({"channel": channel, "cast": plan.get("cast", {}), "beats": beats, "music": f"music/{channel}.wav"}, open(pp, "w", encoding="utf-8"))
-    if plan["kind"] == "toy":  # WebGL: software GL on the CI runner
-        npx("render", "ToyStory", os.path.join(job, "video.mp4"), f"--props={pp}", "--gl=swangle", "--concurrency=2")
+    if plan["kind"] in ("toy", "whatif"):  # WebGL: software GL on the CI runner
+        npx("render", "ToyStory" if plan["kind"] == "toy" else "WhatIf", os.path.join(job, "video.mp4"), f"--props={pp}", "--gl=swangle", "--concurrency=2")
     else:
         npx("render", "Story", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
     desc = plan.get("description", "").strip() + "\n\n" + " ".join(plan.get("hashtags", ["#shorts"]))
@@ -57,7 +57,7 @@ def story(channel, job, plan):
 def main():
     channel, job = sys.argv[1], os.path.abspath(sys.argv[2])
     plan = json.load(open(os.path.join(job, "plan.json"), encoding="utf-8"))
-    if plan.get("kind") in ("story", "toy"):
+    if plan.get("kind") in ("story", "toy", "whatif"):
         return story(channel, job, plan)
     ch = plan["cfg"]  # voice, speed (sent by the brain repo)
     jid = os.path.basename(job)
