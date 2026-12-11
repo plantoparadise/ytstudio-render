@@ -20,10 +20,14 @@ def kokoro():
     return _k
 
 
-def say(text, voice, speed, out):
+def say(text, voice, speed, out, lead=0.35, tail=0.25, trim=False):
     samples, sr = kokoro().create(text, voice=voice, speed=float(speed), lang="en-us")
+    if trim:  # cut Kokoro's own silence so beats hit fast
+        loud = np.where(np.abs(samples) > 0.02)[0]
+        if len(loud):
+            samples = samples[max(0, loud[0] - int(sr * 0.02)): loud[-1] + int(sr * 0.06)]
     pad = lambda s: np.zeros(int(sr * s), dtype=samples.dtype)
-    audio = np.concatenate([pad(0.35), samples, pad(0.25)])
+    audio = np.concatenate([pad(lead), samples, pad(tail)])
     sf.write(out, audio, sr)
     return len(audio) / sr
 

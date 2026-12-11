@@ -5,6 +5,7 @@ import { SCENES, SceneData } from './scenes';
 import { DurCtx } from './dur';
 import { Short, shortLength, ShortProps } from './Short';
 import { Stage } from './stage';
+import { Story, storyLength, StoryProps } from './Story';
 import { THEMES, Theme, hexA, fMono } from './theme';
 
 export type DocProps = { channel: string; scenes: SceneData[]; music?: string; musicVolume?: number };
@@ -102,6 +103,9 @@ export const Root: React.FC = () => (
     <Composition id="Short" component={Short} width={1080} height={1920} fps={30} durationInFrames={300}
       defaultProps={{ channel: 'money', scenes: [{ type: 'rank', dur: 150, rank: 5, title: 'Lehman Brothers', value: '$639B', icon: 'landmark', say: 'Number five. Lehman Brothers, six hundred thirty nine billion dollars.' }] } as ShortProps}
       calculateMetadata={({ props }) => ({ durationInFrames: shortLength(props.scenes) })} />
+    <Composition id="Story" component={Story} width={1080} height={1920} fps={30} durationInFrames={300}
+      defaultProps={{ channel: 'business', cast: {}, beats: [{ say: 'test', dur: 60, set: 'office' }] } as StoryProps}
+      calculateMetadata={({ props }) => ({ durationInFrames: storyLength(props.beats) })} />
     <Still id="Thumb" component={Thumb} width={1280} height={720} defaultProps={{ channel: 'business', text: 'The bank that *vanished*', big: '$40B', tag: 'IN 72 HOURS' }} />
   </>
 );

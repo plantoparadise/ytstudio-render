@@ -23,9 +23,39 @@ def ts(sec):
     return f"{sec // 60}:{sec % 60:02d}"
 
 
+def story(channel, job, plan):
+    """Cartoon story Short: voice each beat tight (no long pads), render the Story composition."""
+    jid = os.path.basename(job); ch = plan["cfg"]
+    pub = os.path.join(ROOT, "video", "public", "jobs", jid); os.makedirs(pub, exist_ok=True)
+    sfx = os.path.join(ROOT, "video", "public", "sfx")
+    if not os.path.exists(os.path.join(sfx, "whoosh.wav")):
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "sfx.py"), sfx], check=True)
+    music = os.path.join(ROOT, "video", "public", "music", f"{channel}.wav")
+    if not os.path.exists(music):
+        os.makedirs(os.path.dirname(music), exist_ok=True)
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "music.py"), channel, music], check=True)
+    beats, at = [], 0
+    for i, b in enumerate(plan["beats"]):
+        b = dict(b); wav = os.path.join(pub, f"{i:03d}.wav")
+        sec = voice.say(b["say"], ch["voice"], ch.get("speed", 1.15), wav, lead=0.04, tail=0.12, trim=True)
+        b["audio"] = f"jobs/{jid}/{i:03d}.wav"
+        b["dur"] = int((sec + float(b.pop("hold", 0))) * FPS) + 2
+        at += b["dur"]; beats.append(b)
+    print(f"duration {at / FPS:.1f}s")
+    pp = os.path.join(job, "props.json")
+    json.dump({"channel": channel, "cast": plan.get("cast", {}), "beats": beats, "music": f"music/{channel}.wav"}, open(pp, "w", encoding="utf-8"))
+    npx("render", "Story", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
+    desc = plan.get("description", "").strip() + "\n\n" + " ".join(plan.get("hashtags", ["#shorts"]))
+    json.dump({"title": plan["title"][:100], "description": desc[:4900], "tags": plan.get("tags", [])[:15], "categoryId": "27", "duration": at / FPS},
+              open(os.path.join(job, "meta.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    print("done:", job)
+
+
 def main():
     channel, job = sys.argv[1], os.path.abspath(sys.argv[2])
     plan = json.load(open(os.path.join(job, "plan.json"), encoding="utf-8"))
+    if plan.get("kind") == "story":
+        return story(channel, job, plan)
     ch = plan["cfg"]  # voice, speed (sent by the brain repo)
     jid = os.path.basename(job)
     short = plan.get("kind") == "short"
