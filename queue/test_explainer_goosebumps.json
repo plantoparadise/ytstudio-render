@@ -1,0 +1,118 @@
+{
+ "kind": "explainer",
+ "channel": "money",
+ "cfg": {
+  "voice": "am_michael",
+  "speed": 1.08
+ },
+ "title": "Why do we get goosebumps? #shorts",
+ "description": "Goosebumps are a leftover reflex from our furry ancestors.",
+ "hashtags": [
+  "#shorts",
+  "#why",
+  "#body",
+  "#science"
+ ],
+ "beats": [
+  {
+   "say": "Why do we get goosebumps?",
+   "scene": "room-cold",
+   "word": "WHY?",
+   "wordAt": 0,
+   "hero": {
+    "x": 420,
+    "y": 1560,
+    "s": 1.9,
+    "pose": "hug",
+    "face": "cold",
+    "shiver": true,
+    "bumps": 1
+   },
+   "cam": {
+    "z": 1.0,
+    "to": 1.06,
+    "y": 1100
+   }
+  },
+  {
+   "say": "Tiny muscles pull every hair on your skin straight up.",
+   "scene": "skin",
+   "t": 0.6,
+   "word": "PULL!",
+   "wordAt": 0.8,
+   "cam": {
+    "z": 1.0,
+    "to": 1.08,
+    "y": 1000
+   },
+   "sfx": [
+    {
+     "n": "pop",
+     "at": 0.8,
+     "v": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Cats still do it. Fur up, and they look twice as big.",
+   "scene": "cat",
+   "t": 0.9,
+   "word": "FLUFF!",
+   "wordAt": 1.0,
+   "cam": {
+    "z": 1.0,
+    "to": 1.05,
+    "y": 1050
+   },
+   "sfx": [
+    {
+     "n": "boom",
+     "at": 1.0,
+     "v": 0.15
+    }
+   ]
+  },
+  {
+   "say": "Our furry ancestors did the same. But we lost the fur, and kept the reflex.",
+   "scene": "studio",
+   "word": "OOPS.",
+   "wordAt": 2.6,
+   "hero": {
+    "x": 540,
+    "y": 1500,
+    "s": 2.0,
+    "pose": "look",
+    "then": "shrug",
+    "at": 2.4,
+    "face": "smile",
+    "thenFace": "happy",
+    "bumps": 0.8
+   },
+   "cam": {
+    "z": 1.0,
+    "to": 1.08,
+    "y": 1000
+   }
+  },
+  {
+   "say": "That's why a great song can give you chills.",
+   "scene": "music",
+   "word": "CHILLS!",
+   "wordAt": 1.0,
+   "hero": {
+    "x": 540,
+    "y": 1560,
+    "s": 1.9,
+    "pose": "sing",
+    "face": "sing",
+    "phones": true,
+    "bumps": 1
+   },
+   "cam": {
+    "z": 1.0,
+    "to": 1.06,
+    "y": 1100
+   }
+  }
+ ]
+}

@@ -8,6 +8,7 @@ import { Stage } from './stage';
 import { Story, storyLength, StoryProps } from './Story';
 import { ToyStory, toyLength, ToyProps } from './toy/Toy';
 import { WhatIf, whatIfLength, WhatIfProps } from './toy/WhatIf';
+import { Explainer, explainerLength, ExplainerProps } from './toy/Explainer';
 import { THEMES, Theme, hexA, fMono } from './theme';
 
 export type DocProps = { channel: string; scenes: SceneData[]; music?: string; musicVolume?: number };
@@ -114,6 +115,9 @@ export const Root: React.FC = () => (
     <Composition id="WhatIf" component={WhatIf} width={1080} height={1920} fps={30} durationInFrames={300}
       defaultProps={{ channel: 'money', beats: [{ say: 'test', dur: 60, kind: 'earth' }] } as WhatIfProps}
       calculateMetadata={({ props }) => ({ durationInFrames: whatIfLength(props.beats) })} />
+    <Composition id="Explainer" component={Explainer} width={1080} height={1920} fps={30} durationInFrames={300}
+      defaultProps={{ channel: 'money', beats: [{ say: 'test', dur: 60, scene: 'room' }] } as ExplainerProps}
+      calculateMetadata={({ props }) => ({ durationInFrames: explainerLength(props.beats) })} />
     <Still id="Thumb" component={Thumb} width={1280} height={720} defaultProps={{ channel: 'business', text: 'The bank that *vanished*', big: '$40B', tag: 'IN 72 HOURS' }} />
   </>
 );
