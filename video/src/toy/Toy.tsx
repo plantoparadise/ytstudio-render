@@ -6,6 +6,7 @@ import { ThreeCanvas } from '@remotion/three';
 import { useThree } from '@react-three/fiber';
 import { AbsoluteFill, Audio, Easing, Sequence, continueRender, delayRender, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { loadFont as luckiest } from '@remotion/google-fonts/LuckiestGuy';
+import { Suburb, Desk, Papers, Mansion, Notes } from './Suburb';
 
 const fCap = luckiest('normal', { weights: ['400'], subsets: ['latin'] }).fontFamily;
 const W = 1080, H = 1920;
@@ -15,15 +16,15 @@ const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
 const D = Math.PI / 180;
 
 // ---------- types ----------
-export type Look = { shirt?: string; pants?: string; skin?: string; hair?: 'short' | 'spiky' | 'long' | 'bald' | 'cap'; hairColor?: string; hood?: boolean; glasses?: boolean; shades?: boolean; tie?: string; hold?: 'phone' | 'briefcase' | 'cash' };
+export type Look = { shirt?: string; pants?: string; skin?: string; hair?: 'short' | 'spiky' | 'long' | 'bald' | 'cap'; hairColor?: string; hood?: boolean; glasses?: boolean; shades?: boolean; tie?: string; hold?: 'phone' | 'briefcase' | 'cash'; partyHat?: boolean; headband?: string };
 export type Actor = {
   id: string; x: number; z?: number; rot?: number; pose?: string; then?: string; at?: number; face?: string; thenFace?: string;
-  to?: [number, number]; moveAt?: number; moveEnd?: number; talk?: boolean; label?: string; labelTo?: string; labelAt?: number; labelColor?: string; labelToColor?: string; hideAt?: number; s?: number;
+  to?: [number, number]; moveAt?: number; moveEnd?: number; talk?: boolean; label?: string; labelTo?: string; labelAt?: number; labelColor?: string; labelToColor?: string; hideAt?: number; s?: number; bubble?: string; bubbleAt?: number; bubbleEnd?: number;
 };
 export type Cam = { from: [number, number, number]; to?: [number, number, number]; look: [number, number, number]; lookTo?: [number, number, number]; fov?: number };
 export type Beat = {
   say: string; audio?: string; dur: number; set: string; time?: 'day' | 'dusk' | 'night'; cam: Cam; shake?: number; shakeAt?: number;
-  actors?: Actor[]; crowd?: number; props?: { type: string; x?: number; z?: number; at?: number; text?: string; color?: string; rot?: number }[];
+  actors?: Actor[]; crowd?: number; crowdMode?: 'walk' | 'dance' | 'party' | 'old' | 'stand'; crowdArea?: [number, number, number, number]; caps?: 'single'; party?: number; props?: { type: string; x?: number; z?: number; at?: number; text?: string; color?: string; rot?: number }[];
   head?: string; headAt?: number; headColor?: string; sfx?: { n: string; at?: number; v?: number }[];
 };
 export type ToyProps = { channel: string; cast: Record<string, Look>; beats: Beat[]; music?: string; musicVolume?: number };
@@ -98,6 +99,18 @@ function faceTex(face: string, blink: boolean, open: boolean, glasses?: boolean,
   });
 }
 
+function bubbleTex(text: string) {
+  return canvasTex(`b|${text}`, 512, 256, (g) => {
+    let fs = 96; g.font = `900 ${fs}px Arial, sans-serif`; while (g.measureText(text).width > 400 && fs > 36) { fs -= 4; g.font = `900 ${fs}px Arial, sans-serif`; }
+    const w = Math.min(480, g.measureText(text).width + 80);
+    g.fillStyle = '#ffffff'; g.strokeStyle = '#1b1410'; g.lineWidth = 8;
+    g.beginPath(); g.roundRect((512 - w) / 2, 20, w, 150, 30); g.fill(); g.stroke();
+    g.beginPath(); g.moveTo(206, 166); g.lineTo(240, 230); g.lineTo(262, 166); g.closePath(); g.fill(); g.stroke();
+    g.fillStyle = '#ffffff'; g.fillRect(208, 160, 52, 10);
+    g.fillStyle = '#1b1410'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(text, 256, 98);
+  });
+}
+
 function labelTex(text: string, color: string) {
   return canvasTex(`l|${text}|${color}`, 512, 160, (g) => {
     let fs = 92; g.font = `${fs}px "${fCap}"`; while (g.measureText(text).width > 430 && fs > 40) { fs -= 4; g.font = `${fs}px "${fCap}"`; }
@@ -116,6 +129,8 @@ const POSES: Record<string, number[]> = {
   phone: [4, 6, 70, 10, 0, 0, 4, 14], wave: [4, 6, 0, 160, 0, 0, 0, 0], facepalm: [5, 6, 150, -10, 0, 0, 12, 14],
 };
 function pose(name: string, f: number): number[] {
+  if (name === 'type') { const q = Math.sin(f * 1.6) * 9; return [62 + q, 8, 62 - q, 8, 0, 0, 6, 10]; }
+  if (name === 'dance') { const q = Math.sin(f / 4); return [20 + 140 * Math.max(0, q), 40, 20 + 140 * Math.max(0, -q), 40, 10 * q, -10 * q, 0, 8 * q]; }
   if (name === 'walk' || name === 'run') {
     const r = name === 'run', s = Math.sin(f * (r ? 0.5 : 0.3)), A = r ? 60 : 32;
     return [-A * s, 6, A * s, 6, A * s, -A * s, r ? 14 : 3, 0];
@@ -176,11 +191,15 @@ export const Person: React.FC<{ a: Actor; look: Look; f: number; fps: number; du
         {look.tie && <Block s={[0.36, 0.12, 0.03]} p={[0, 0.74, 0.215]} c="#f4f1ea" />}
         {arm(1, aLf, aLo)}{arm(-1, aRf, aRo)}
         <group position={[0, 1.15, 0]} rotation={[tilt, Math.sin(f / 37 + a.x) * 0.06, 0]}>
-          <Block s={[0.72, 0.72, 0.68]} p={[0, 0, 0]} c={skin} rad={0.12} />
+          <Block s={[0.74, 0.72, 0.7]} p={[0, 0, 0]} c={skin} rad={0.24} />
           <mesh position={[0, -0.02, 0.345]}><planeGeometry args={[0.68, 0.68]} /><meshStandardMaterial map={faceTex(face, blink, open, look.glasses, look.shades)} transparent roughness={0.7} /></mesh>
           <Hair look={look} />
+          {look.headband && <Block s={[0.78, 0.13, 0.74]} p={[0, 0.2, 0]} c={look.headband} rad={0.05} />}
+          {look.partyHat && <mesh position={[0.1, 0.72, 0]} rotation={[0, 0, -0.2]} castShadow material={mat(['#ff4fa3', '#4fd1ff', '#ffd23f'][Math.abs(Math.round(a.x * 7)) % 3], 0.5)}><coneGeometry args={[0.2, 0.55, 16]} /></mesh>}
         </group>
       </group>
+      {a.bubble && sec >= (a.bubbleAt ?? 0) && sec < (a.bubbleEnd ?? 99) && (() => { const bp = spring({ frame: f - (a.bubbleAt ?? 0) * fps, fps, config: { damping: 9, stiffness: 200 } });
+        return <sprite position={[0.5, 3.0, 0]} scale={[1.7 * bp / s, 0.85 * bp / s, 1]}><spriteMaterial map={bubbleTex(a.bubble!)} transparent depthWrite={false} /></sprite>; })()}
       {lab && <sprite position={[0, 3.05, 0]} scale={[1.9 * lp / s, 0.6 * lp / s, 1]}><spriteMaterial map={labelTex(lab, labCol)} transparent depthWrite={false} /></sprite>}
     </group>
   );
@@ -287,26 +306,39 @@ const BeatView: React.FC<{ b: Beat; cast: Record<string, Look> }> = ({ b, cast }
   const f = useCurrentFrame(); const { fps } = useVideoConfig();
   const T = TIMES[b.time ?? 'day'];
   const Set = SETS[b.set] ?? City;
+  const ar = b.crowdArea;
   const crowd = useMemo(() => Array.from({ length: b.crowd ?? 0 }).map((_, i) => ({
-    x: (() => { const n = Math.max(1, b.crowd ?? 1); let v = -11 + (i + 0.5) * (22 / n) + (random(`cx${i}`) - 0.5) * 1.2; if (Math.abs(v) < 1.6) v += v < 0 ? -1.8 : 1.8; return v; })(), z: -1.7 + random(`cz${i}`) * 1.3, dir: random(`cd${i}`) < 0.5 ? 1 : -1,
+    x: ar ? ar[0] + random(`cx${i}`) * (ar[1] - ar[0]) : (() => { const n = Math.max(1, b.crowd ?? 1); let v = -11 + (i + 0.5) * (22 / n) + (random(`cx${i}`) - 0.5) * 1.2; if (Math.abs(v) < 1.6) v += v < 0 ? -1.8 : 1.8; return v; })(),
+    z: ar ? ar[2] + random(`cz${i}`) * (ar[3] - ar[2]) : -1.7 + random(`cz${i}`) * 1.3, dir: random(`cd${i}`) < 0.5 ? 1 : -1,
     look: { shirt: ['#e0483e', '#3e8be0', '#f2b134', '#5cb862', '#a06cd5', '#f07aa0', '#ffffff'][i % 7], pants: ['#2e3440', '#3b4a6b', '#5a4632'][i % 3],
-      skin: ['#f6c9a0', '#d9a066', '#8d5a3b', '#f2d2b6'][i % 4], hair: (['short', 'long', 'spiky', 'cap', 'bald'] as const)[i % 5], hairColor: ['#3a2618', '#111', '#c9862f', '#7a3b1e'][i % 4] } as Look,
+      skin: ['#f6c9a0', '#d9a066', '#8d5a3b', '#f2d2b6'][i % 4], hair: (['short', 'long', 'spiky', 'cap', 'bald'] as const)[i % 5],
+      hairColor: b.crowdMode === 'old' ? '#d8d8d8' : ['#3a2618', '#111', '#c9862f', '#7a3b1e'][i % 4], partyHat: b.crowdMode === 'party' || b.crowdMode === 'old' } as Look,
     label: ['$12,430', '$87', '$1.2M', '$540', '$3,900', '$71,000', '$9', '$260,000'][i % 8],
   })), [b.crowd]);
   const shake = b.shake ? Math.max(0, 1 - (f / fps - (b.shakeAt ?? 0)) / b.shake) * (f / fps >= (b.shakeAt ?? 0) ? 0.25 : 0) : 0;
   return (
     <ThreeCanvas width={W} height={H} shadows gl={{ antialias: true }} camera={{ fov: 40, near: 0.1, far: 800 }}
-      onCreated={({ gl, scene }) => { gl.toneMapping = THREE.ACESFilmicToneMapping; gl.toneMappingExposure = 1.05; gl.shadowMap.type = THREE.PCFSoftShadowMap; scene.fog = new THREE.Fog(T.fog, 18, 70); }}>
+      onCreated={({ gl, scene }) => { gl.toneMapping = THREE.ACESFilmicToneMapping; gl.toneMappingExposure = 1.05; gl.shadowMap.type = THREE.PCFSoftShadowMap; scene.fog = new THREE.Fog(T.fog, b.set === 'suburb' ? 40 : 18, b.set === 'suburb' ? 160 : 70); }}>
       <CamRig cam={b.cam} k={clamp01(f / b.dur)} f={f} shake={shake} />
       <Sky top={T.top} bottom={T.bottom} />
       <hemisphereLight args={[T.top, '#6b5a48', T.hemi]} />
       <ambientLight intensity={0.12} />
       <directionalLight position={[9, 12, 7]} intensity={T.sunI} color={T.sun} castShadow
-        shadow-mapSize-width={2048} shadow-mapSize-height={2048} shadow-camera-left={-14} shadow-camera-right={14} shadow-camera-top={14} shadow-camera-bottom={-14} shadow-bias={-0.0004} />
-      <Set lit={T.lit} />
-      {crowd.map((c, i) => <Person key={`c${i}`} a={{ id: `c${i}`, x: c.x, z: c.z, to: [c.x + c.dir * 4, c.z], label: (b.props ?? []).some((p) => p.type === 'labels') ? c.label : undefined }} look={c.look} f={f + i * 7} fps={fps} dur={b.dur} />)}
+        shadow-mapSize-width={2048} shadow-mapSize-height={2048} shadow-camera-left={-24} shadow-camera-right={24} shadow-camera-top={24} shadow-camera-bottom={-24} shadow-bias={-0.0004} />
+      {b.set === 'suburb' ? <Suburb lit={T.lit} party={b.party ?? 0} f={f} /> : <Set lit={T.lit} />}
+      {crowd.map((c, i) => <Person key={`c${i}`} a={{ id: `c${i}`, x: c.x, z: c.z, ...(b.crowdMode && b.crowdMode !== 'walk' ? { pose: b.crowdMode === 'stand' ? 'stand' : 'dance', rot: Math.atan2(-c.x, 8 - c.z) / D, face: b.crowdMode === 'stand' ? 'smile' : 'happy' } : { to: [c.x + c.dir * 4, c.z] as [number, number] }), label: (b.props ?? []).some((p) => p.type === 'labels') ? c.label : undefined }} look={c.look} f={f + i * 7} fps={fps} dur={b.dur} />)}
       {(b.actors ?? []).map((a, i) => <Person key={i} a={a} look={cast[a.id] ?? {}} f={f} fps={fps} dur={b.dur} />)}
-      {(b.props ?? []).map((p, i) => p.type === 'coins' ? <Coins key={i} x={p.x ?? 0} z={p.z ?? 0} f={f} at={p.at ?? 0} fps={fps} /> : null)}
+      {(b.props ?? []).map((p, i) => {
+        if (f / fps < (p.at ?? 0) && p.type !== 'papers') return null;
+        switch (p.type) {
+          case 'coins': return <Coins key={i} x={p.x ?? 0} z={p.z ?? 0} f={f} at={p.at ?? 0} fps={fps} />;
+          case 'desk': return <Desk key={i} x={p.x ?? 0} z={p.z ?? 0} rot={(p.rot ?? 0) * D} />;
+          case 'papers': return <Papers key={i} x={p.x ?? 0} z={p.z ?? 0} n={4 + (f / fps) * Number(p.text ?? 6)} />;
+          case 'mansion': return <Mansion key={i} x={p.x ?? 0} z={p.z ?? 0} rot={(p.rot ?? 0) * D} />;
+          case 'notes': return <Notes key={i} x={p.x ?? 0} z={p.z ?? 0} f={f} />;
+          default: return null;
+        }
+      })}
     </ThreeCanvas>
   );
 };
@@ -320,13 +352,15 @@ export const Head: React.FC<{ text: string; color: string; at: number }> = ({ te
     fontFamily: fCap, fontSize: 170, color, WebkitTextStroke: '16px #14100c', paintOrder: 'stroke fill', textShadow: '0 12px 0 #14100c, 0 20px 40px rgba(0,0,0,0.5)', lineHeight: 1 }}>{text}</div>;
 };
 
-export const Captions: React.FC<{ say: string; dur: number }> = ({ say, dur }) => {
+export const Captions: React.FC<{ say: string; dur: number; mode?: 'single' }> = ({ say, dur, mode }) => {
   const f = useCurrentFrame(); const { fps } = useVideoConfig();
   const words = say.split(/\s+/).filter(Boolean); if (!words.length) return null;
   const lead = 0.06 * fps, end = dur - 0.2 * fps;
   const wts = words.map((w) => w.replace(/[^\w$%]/g, '').length + 2.5); const tot = wts.reduce((a, b) => a + b, 0);
   let acc = 0; const st = wts.map((w) => { const s0 = lead + (acc / tot) * (end - lead); acc += w; return s0; });
   let cur = 0; for (let i = 0; i < words.length; i++) if (f >= st[i]) cur = i;
+  if (mode === 'single') return <div style={{ position: 'absolute', top: 1180, width: '100%', textAlign: 'center', fontFamily: 'Arial, Helvetica, sans-serif', fontWeight: 900, fontSize: 58,
+    color: '#fff', WebkitTextStroke: '9px #111', paintOrder: 'stroke fill', textTransform: 'lowercase' }}>{words[cur].replace(/[.,!?…]+$/, '')}</div>;
   const chunks: number[][] = []; let c: number[] = [];
   words.forEach((w, i) => { c.push(i); if (c.length === 3 || /[,.?!…]$/.test(w)) { chunks.push(c); c = []; } }); if (c.length) chunks.push(c);
   const ch = chunks.find((g) => g.includes(cur)) ?? chunks[0];
@@ -350,7 +384,7 @@ export const ToyStory: React.FC<ToyProps> = ({ beats, cast, music, musicVolume =
     {beats.map((b, i) => { const from = at; at += b.dur; return <Sequence key={i} from={from} durationInFrames={b.dur}>
       <BeatView b={b} cast={cast} />
       {b.head && <Head text={b.head} color={b.headColor ?? '#ffd23f'} at={b.headAt ?? 0} />}
-      <Captions say={b.say} dur={b.dur} />
+      <Captions say={b.say} dur={b.dur} mode={b.caps} />
       {b.audio && <Audio src={staticFile(b.audio)} />}
       {(b.sfx ?? []).map((s, j) => <Sequence key={j} from={Math.round((s.at ?? 0) * 30)}><Audio src={staticFile(`sfx/${s.n}.wav`)} volume={Math.min(0.3, s.v ?? 0.25)} /></Sequence>)}
     </Sequence>; })}

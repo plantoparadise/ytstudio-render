@@ -1,0 +1,502 @@
+{
+ "kind": "toy",
+ "channel": "money",
+ "cfg": {
+  "voice": "am_puck",
+  "speed": 1.08
+ },
+ "title": "In this town everybody goes out partying except me #shorts",
+ "description": "Everybody parties. I huss.",
+ "hashtags": [
+  "#shorts",
+  "#huss",
+  "#inthistown",
+  "#funny"
+ ],
+ "cast": {
+  "me": {
+   "shirt": "#2fb36a",
+   "pants": "#2e3440",
+   "hair": "spiky",
+   "hairColor": "#5a3a22",
+   "headband": "#ffd23f",
+   "skin": "#f2c79c"
+  },
+  "mom": {
+   "shirt": "#f07aa0",
+   "pants": "#3b4a6b",
+   "hair": "long",
+   "hairColor": "#7a3b1e",
+   "skin": "#f2c79c"
+  }
+ },
+ "beats": [
+  {
+   "say": "In this town, everybody goes out partying.",
+   "set": "suburb",
+   "time": "day",
+   "caps": "single",
+   "crowd": 16,
+   "crowdMode": "party",
+   "crowdArea": [
+    -3.5,
+    3.5,
+    -16,
+    3
+   ],
+   "cam": {
+    "from": [
+     0,
+     3.2,
+     15
+    ],
+    "to": [
+     0,
+     2.6,
+     10.5
+    ],
+    "look": [
+     0,
+     1.8,
+     -8
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "say": "Except me.",
+   "set": "suburb",
+   "time": "day",
+   "caps": "single",
+   "actors": [
+    {
+     "id": "me",
+     "x": 5.2,
+     "z": 2,
+     "rot": 0,
+     "pose": "stand",
+     "face": "neutral"
+    }
+   ],
+   "cam": {
+    "from": [
+     5.2,
+     2.3,
+     8.2
+    ],
+    "to": [
+     5.2,
+     2.3,
+     7.0
+    ],
+    "look": [
+     5.2,
+     2.0,
+     2
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "say": "Friday night? They party.",
+   "set": "suburb",
+   "time": "night",
+   "party": 1,
+   "caps": "single",
+   "crowd": 12,
+   "crowdMode": "party",
+   "crowdArea": [
+    -6,
+    -2,
+    -12,
+    4
+   ],
+   "props": [
+    {
+     "type": "notes",
+     "x": -7,
+     "z": -2
+    }
+   ],
+   "cam": {
+    "from": [
+     3,
+     3.4,
+     13
+    ],
+    "to": [
+     2,
+     3,
+     10
+    ],
+    "look": [
+     -5,
+     2,
+     -4
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "say": "Me? Huss. Huss. Huss.",
+   "set": "suburb",
+   "time": "night",
+   "caps": "single",
+   "actors": [
+    {
+     "id": "me",
+     "x": 6,
+     "z": 0.2,
+     "rot": 180,
+     "pose": "type",
+     "face": "neutral",
+     "bubble": "HUSS",
+     "bubbleAt": 0.5
+    }
+   ],
+   "props": [
+    {
+     "type": "desk",
+     "x": 6,
+     "z": -0.9
+    },
+    {
+     "type": "papers",
+     "x": 6.8,
+     "z": -0.9,
+     "text": "3"
+    }
+   ],
+   "cam": {
+    "from": [
+     6.3,
+     2.7,
+     -7.2
+    ],
+    "to": [
+     6.2,
+     2.6,
+     -6.2
+    ],
+    "look": [
+     6,
+     2.1,
+     0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "say": "Saturday? They party even harder.",
+   "set": "suburb",
+   "time": "night",
+   "party": 1,
+   "caps": "single",
+   "crowd": 22,
+   "crowdMode": "party",
+   "crowdArea": [
+    -7,
+    -1,
+    -14,
+    5
+   ],
+   "props": [
+    {
+     "type": "notes",
+     "x": -6,
+     "z": 0
+    }
+   ],
+   "shake": 2,
+   "cam": {
+    "from": [
+     0,
+     4,
+     15
+    ],
+    "to": [
+     -1,
+     3.4,
+     11
+    ],
+    "look": [
+     -4,
+     2,
+     -3
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "say": "Me? Huss huss huss huss.",
+   "set": "suburb",
+   "time": "night",
+   "caps": "single",
+   "actors": [
+    {
+     "id": "me",
+     "x": 6,
+     "z": 0.2,
+     "rot": 180,
+     "pose": "type",
+     "face": "smug",
+     "bubble": "HUSS HUSS",
+     "bubbleAt": 0.3
+    }
+   ],
+   "props": [
+    {
+     "type": "desk",
+     "x": 6,
+     "z": -0.9
+    },
+    {
+     "type": "papers",
+     "x": 6.8,
+     "z": -0.9,
+     "text": "9"
+    }
+   ],
+   "cam": {
+    "from": [
+     6.3,
+     2.7,
+     -7.2
+    ],
+    "to": [
+     6.2,
+     2.6,
+     -6.2
+    ],
+    "look": [
+     6,
+     2.1,
+     0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "say": "Mom said, go have fun!",
+   "set": "suburb",
+   "time": "night",
+   "caps": "single",
+   "actors": [
+    {
+     "id": "me",
+     "x": 6,
+     "z": 0.2,
+     "rot": 180,
+     "pose": "type",
+     "face": "neutral"
+    },
+    {
+     "id": "mom",
+     "x": 7.6,
+     "z": -0.6,
+     "rot": -110,
+     "pose": "point",
+     "face": "angry",
+     "talk": true,
+     "bubble": "GO HAVE FUN!",
+     "bubbleAt": 0.2
+    }
+   ],
+   "props": [
+    {
+     "type": "desk",
+     "x": 6,
+     "z": -0.9
+    },
+    {
+     "type": "papers",
+     "x": 6.8,
+     "z": -0.9,
+     "text": "0"
+    }
+   ],
+   "cam": {
+    "from": [
+     6.8,
+     2.8,
+     -7.6
+    ],
+    "to": [
+     6.8,
+     2.7,
+     -6.6
+    ],
+    "look": [
+     6.7,
+     2.2,
+     0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "say": "I said... huss.",
+   "set": "suburb",
+   "time": "night",
+   "caps": "single",
+   "hold": 0.4,
+   "actors": [
+    {
+     "id": "me",
+     "x": 6,
+     "z": 0.2,
+     "rot": 180,
+     "pose": "type",
+     "face": "smug",
+     "bubble": "huss",
+     "bubbleAt": 0.7
+    },
+    {
+     "id": "mom",
+     "x": 7.6,
+     "z": -0.6,
+     "rot": -110,
+     "pose": "stand",
+     "then": "facepalm",
+     "at": 1.0,
+     "face": "neutral",
+     "thenFace": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "desk",
+     "x": 6,
+     "z": -0.9
+    },
+    {
+     "type": "papers",
+     "x": 6.8,
+     "z": -0.9,
+     "text": "0"
+    }
+   ],
+   "cam": {
+    "from": [
+     6.8,
+     2.8,
+     -7.6
+    ],
+    "to": [
+     6.8,
+     2.7,
+     -6.6
+    ],
+    "look": [
+     6.7,
+     2.2,
+     0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "say": "Ten years later... they're still partying.",
+   "set": "suburb",
+   "time": "day",
+   "caps": "single",
+   "crowd": 16,
+   "crowdMode": "old",
+   "crowdArea": [
+    -3.5,
+    3.5,
+    -14,
+    3
+   ],
+   "cam": {
+    "from": [
+     0,
+     2.8,
+     12
+    ],
+    "to": [
+     0,
+     2.6,
+     9.5
+    ],
+    "look": [
+     0,
+     1.8,
+     -6
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "say": "At my house.",
+   "set": "suburb",
+   "time": "day",
+   "caps": "single",
+   "hold": 1.2,
+   "crowd": 16,
+   "crowdMode": "old",
+   "crowdArea": [
+    -6,
+    6,
+    15.8,
+    19
+   ],
+   "actors": [
+    {
+     "id": "me",
+     "x": 0,
+     "z": 14.3,
+     "rot": 0,
+     "pose": "cheer",
+     "face": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "mansion",
+     "x": 0,
+     "z": 9,
+     "rot": 0
+    },
+    {
+     "type": "coins",
+     "x": 0,
+     "z": 14.3,
+     "at": 0.4
+    }
+   ],
+   "head": "HUSS PAYS.",
+   "headAt": 0.6,
+   "cam": {
+    "from": [
+     0,
+     3,
+     23
+    ],
+    "to": [
+     0,
+     6,
+     34
+    ],
+    "look": [
+     0,
+     3,
+     12
+    ],
+    "lookTo": [
+     0,
+     4.5,
+     9
+    ],
+    "fov": 42
+   },
+   "sfx": [
+    {
+     "n": "ding",
+     "at": 0.4,
+     "v": 0.2
+    }
+   ]
+  }
+ ]
+}
