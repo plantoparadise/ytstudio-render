@@ -1,0 +1,24 @@
+{
+  "kind": "scene3d",
+  "channel": "money",
+  "scene": "huss_grandma",
+  "music": "phonk",
+  "title": "You laughed at my 80 year old grandma... 👵💪 #huss #roblox",
+  "description": "Every grandma in town went to bingo night. Not mine. Huss huss huss.",
+  "hashtags": ["#huss", "#roblox", "#grandma", "#shorts"],
+  "segments": [
+    {"say": "You laughed at my eighty year old grandma. Why are you scared of her on day sixty?"},
+    {"say": "Every grandma in town went to bingo night."},
+    {"say": "Not mine."},
+    {"huss": "double"},
+    {"say": "The gym bros laughed. Go home, granny."},
+    {"say": "Day thirty. She's bench pressing the bench."},
+    {"huss": "single"},
+    {"say": "Then came the town arm wrestling final. Her opponent? The biggest gym bro in town."},
+    {"say": "He said, I'll go easy on you."},
+    {"huss": "double"},
+    {"say": "He landed in the next town."},
+    {"say": "Subscribe... grandma's picking her next target."},
+    {"huss": "single"}
+  ]
+}

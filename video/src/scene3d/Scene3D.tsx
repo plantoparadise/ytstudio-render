@@ -103,7 +103,12 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
       <canvas ref={canvas} width={width} height={height} style={{ width, height }} />
       {captions && <Captions t={t} timings={timings} />}
       {audio && <Audio src={staticFile(audio)} />}
-      {music && <Audio src={staticFile(music)} volume={0.12} />}
+      {music && <Audio src={staticFile(music)} volume={(f) => {
+        const ts = f / fps;
+        const talk = timings.times.some(([a, b]) => ts >= a - 0.1 && ts <= b + 0.15);
+        const end = Math.min(1, Math.max(0, (durationInFrames / fps - ts) / 0.8));
+        return (talk ? 0.14 : 0.3) * end;
+      }} />}
     </AbsoluteFill>
   );
 };

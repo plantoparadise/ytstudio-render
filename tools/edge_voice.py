@@ -4,7 +4,7 @@ segments.json = [{"say": "In this town..."}, {"huss": "double"}, {"say": "..."},
 Writes out_dir/vo.mp3 and out_dir/timings.json:
   {words, times:[[t0,t1]], duration, segments:[{kind, text|clip, t0, t1, hits?}], hussBeats:[{t0,t1,kind,hits}]}
 """
-import asyncio, json, os, subprocess, sys, tempfile
+import asyncio, json, os, subprocess, sys, tempfile, time
 
 import edge_tts
 
@@ -48,7 +48,13 @@ def main():
     for i, s in enumerate(segs):
         if "say" in s:
             mp3, wav = os.path.join(tmp, f"{i}.mp3"), os.path.join(tmp, f"{i}.wav")
-            ws = asyncio.run(tts(s["say"], voice, rate, mp3))
+            for attempt in range(5):
+                try:
+                    ws = asyncio.run(tts(s["say"], voice, rate, mp3)); break
+                except Exception as e:  # Edge endpoint hiccups: retry
+                    print("edge retry", attempt + 1, type(e).__name__); time.sleep(3 * (attempt + 1))
+            else:
+                raise RuntimeError("edge-tts failed 5 times")
             to_wav(mp3, wav)
             d = dur(wav)
             # Edge pads ~0.1 s at both ends; keep it, it reads naturally between beats
