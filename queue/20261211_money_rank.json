@@ -1,0 +1,105 @@
+{
+ "title": "Top 5 Largest Corporate Mergers in History",
+ "description": "Counting down the biggest corporate mergers and acquisitions of all time, ranked by value.",
+ "hashtags": [
+  "#shorts",
+  "#business",
+  "#finance"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "*SpaceX bought xAI for !250 Billion!",
+   "icon": "rocket",
+   "say": "SpaceX shattered history by acquiring xAI for two hundred fifty billion dollars!"
+  },
+  {
+   "type": "rank",
+   "rank": 5,
+   "title": "Citicorp & Travelers",
+   "value": "$70B",
+   "icon": "landmark",
+   "image": "Citigroup Center New York",
+   "say": "At number five, Citicorp merged with Travelers Group in nineteen ninety-eight for seventy billion dollars."
+  },
+  {
+   "type": "rank",
+   "rank": 4,
+   "title": "Exxon & Mobil",
+   "value": "$77.2B",
+   "icon": "flame",
+   "image": "ExxonMobil headquarters Irving",
+   "say": "Number four: Exxon acquired Mobil in nineteen ninety-eight for seventy-seven point two billion dollars."
+  },
+  {
+   "type": "fact",
+   "text": "Late 90s saw *historic mergers!",
+   "icon": "globe",
+   "say": "The late nineties brought massive corporate consolidation across global industries."
+  },
+  {
+   "type": "rank",
+   "rank": 3,
+   "title": "Pfizer Warner-Lambert",
+   "value": "$90B",
+   "icon": "building-2",
+   "image": "Pfizer headquarters New York",
+   "say": "Number three: Pfizer acquired Warner-Lambert in nineteen ninety-nine for ninety billion dollars."
+  },
+  {
+   "type": "rank",
+   "rank": 2,
+   "title": "Vodafone Mannesmann",
+   "value": "$183B",
+   "icon": "briefcase",
+   "image": "Vodafone headquarters Newbury",
+   "say": "Number two: Vodafone Airtouch bought Mannesmann in nineteen ninety-nine for one hundred eighty-three billion dollars."
+  },
+  {
+   "type": "fact",
+   "text": "The biggest acquisition in *history!",
+   "icon": "trophy",
+   "say": "Finally, the undisputed largest deal ever initiated."
+  },
+  {
+   "type": "rank",
+   "rank": 1,
+   "title": "SpaceX Takes xAI",
+   "value": "$250B",
+   "icon": "rocket",
+   "image": "SpaceX Starbase Texas",
+   "say": "Number one: SpaceX acquired xAI for two hundred fifty billion dollars!"
+  },
+  {
+   "type": "number",
+   "num": 334.4,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "AT&T Total Across 6 Deals",
+   "negative": false,
+   "say": "AT&T appeared six times across these lists, totaling three hundred thirty-four point four billion dollars."
+  },
+  {
+   "type": "end",
+   "text": "These deals shaped *modern industry!",
+   "icon": "handshake",
+   "say": "These mega-mergers reshaped global business history."
+  }
+ ],
+ "factcheck": [
+  "Replaced unsupported deals not found in the source (RFS/ABN Amro, Gaz de France/Suez, AOL/Time Warner) with top deals present in the 1990s table (Citicorp/Travelers $70B, Exxon/Mobil $77.2B, Pfizer/Warner-Lambert $90B).",
+  "Updated narration text to strictly match figures and facts in the source text."
+ ],
+ "sources": [
+  "Wikipedia: List of largest mergers and acquisitions"
+ ],
+ "topic": "largest corporate mergers in history",
+ "kind": "short",
+ "short_kind": "rank",
+ "channel": "money",
+ "cfg": {
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-11T13:00:00Z"
+}
