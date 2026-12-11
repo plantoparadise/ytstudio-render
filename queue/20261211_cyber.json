@@ -1,0 +1,780 @@
+{
+ "packages": [
+  {
+   "title": "How a $10 Domain Stopped a Global Cyberattack",
+   "thumbnail": {
+    "text": "The *10 Dollar Hero",
+    "big": "$10",
+    "tag": "GLOBAL ATTACK",
+    "icon": "globe",
+    "image": "server room"
+   }
+  },
+  {
+   "title": "How 1 Lone Researcher Neutralized WannaCry in 2017",
+   "thumbnail": {
+    "text": "Stopping *WannaCry",
+    "big": "200K",
+    "tag": "VIRUS KILLED",
+    "icon": "shield-alert",
+    "image": "computer screen"
+   }
+  },
+  {
+   "title": "The Cyberattack That Shut Down Hospitals in 2017",
+   "thumbnail": {
+    "text": "Hospitals *Offline",
+    "big": "$8B",
+    "tag": "CYBER HEIST",
+    "icon": "siren",
+    "image": "hospital corridor"
+   }
+  },
+  {
+   "title": "How WannaCry Destroyed 300,000 Computers in 24 Hours",
+   "thumbnail": {
+    "text": "300,000 *Infected",
+    "big": "150",
+    "tag": "NATIONS HIT",
+    "icon": "bug",
+    "image": "laptop keyboard"
+   }
+  },
+  {
+   "title": "Why the FBI Arrested the Hero Who Stopped WannaCry",
+   "thumbnail": {
+    "text": "Hero *Arrested",
+    "big": "FBI",
+    "tag": "TWIST ENDING",
+    "icon": "gavel",
+    "image": "las vegas airport"
+   }
+  }
+ ],
+ "pick": 0,
+ "backup": 4,
+ "description": "On May 12, 2017, the WannaCry ransomware outbreak struck over 200,000 computers across 150 countries in hours. This video breaks down how a 22-year-old security researcher bought a ten-dollar domain name and accidentally stopped a global catastrophe.\n\nWe examine the NSA exploit leak, the devastation of the UK National Health Service, the mechanics of the kill switch, and the unexpected FBI arrest that followed.",
+ "tags": [
+  "WannaCry",
+  "Cybersecurity",
+  "MalwareTech",
+  "Marcus Hutchins",
+  "EternalBlue",
+  "NSA",
+  "Ransomware",
+  "Cybercrime",
+  "Documentary",
+  "True Crime",
+  "Tech History",
+  "Hacking"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "A *TEN-DOLLAR DOMAIN SAVED THE WORLD",
+   "sub": "May 12, 2017 // 15:03 UTC",
+   "image": "server room",
+   "say": "On May twelfth, 2017, a self-replicating digital weapon tore through three hundred thousand computers across one hundred and fifty countries, bringing emergency rooms and international shipping to a dead stop."
+  },
+  {
+   "type": "number",
+   "value": 200000,
+   "prefix": "",
+   "suffix": " Systems",
+   "label": "GLOBAL INFECTION COUNT",
+   "kicker": "WANNACRY OUTBREAK",
+   "negative": true,
+   "icon": "bug",
+   "source": "Europol",
+   "say": "In less than eight hours, more than two hundred thousand machines were encrypted, demanding hundreds of dollars in bitcoin."
+  },
+  {
+   "type": "statement",
+   "text": "One !unregistered web address stopped the entire disaster",
+   "icon": "key",
+   "say": "By the end of this breakdown, you will understand how a researcher sitting in a coastal bedroom accidentally neutered a multi-billion-dollar global attack using a ten-dollar domain name."
+  },
+  {
+   "type": "phone",
+   "title": "CRITICAL INFRASTRUCTURE ALERT",
+   "kicker": "MAY 12, 2017",
+   "date": "12 MAY 2017",
+   "items": [
+    {
+     "title": "NHS England",
+     "body": "Emergency rooms rerouting ambulances nationwide.",
+     "icon": "siren",
+     "alert": true
+    },
+    {
+     "title": "Telefónica Spain",
+     "body": "Corporate network locked by ransomware payload.",
+     "icon": "wifi-off",
+     "alert": true
+    }
+   ],
+   "say": "Hospitals were forced to cancel surgeries, car plants ground to a halt, and global shipping lines froze instantly."
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "title": "The Stolen Weapon",
+   "say": "To understand how the internet almost broke, we have to look back to a stolen government cyber weapon."
+  },
+  {
+   "type": "photo",
+   "image": "fort meade maryland",
+   "caption": "NSA Headquarters // Fort Meade, Maryland",
+   "mode": "full",
+   "say": "For more than five years, the United States National Security Agency held a secret zero-day vulnerability in Microsoft's Server Message Block protocol."
+  },
+  {
+   "type": "flow",
+   "title": "THE SMBv1 EXPLOIT CHAIN",
+   "kicker": "EXPLOITATION ROUTINE",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "Target Host",
+     "sub": "Exposed SMBv1 Port"
+    },
+    {
+     "icon": "code",
+     "label": "EternalBlue",
+     "sub": "Buffer Vulnerability"
+    },
+    {
+     "icon": "terminal",
+     "label": "DoublePulsar",
+     "sub": "Payload Injector"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Remote Code Execution",
+     "negative": true
+    },
+    {
+     "label": "Kernel Injection",
+     "negative": true
+    }
+   ],
+   "focus": 1,
+   "say": "The exploit, dubbed EternalBlue, abused a flaw logged as CVE-2017-0144, allowing unauthenticated attackers to execute code remotely across unpatched networks."
+  },
+  {
+   "type": "timeline",
+   "title": "THE ROAD TO DISASTER",
+   "events": [
+    {
+     "year": "Mar 2016",
+     "text": "Buckeye group repurposes EternalBlue exploit"
+    },
+    {
+     "year": "14 Mar 2017",
+     "text": "Microsoft releases patch bulletin MS17-010"
+    },
+    {
+     "year": "14 Apr 2017",
+     "text": "The Shadow Brokers leak NSA weapons"
+    }
+   ],
+   "say": "Microsoft released security bulletin MS17-010 in March 2017. But just one month later, an anonymous group called The Shadow Brokers leaked the NSA toolset to the public."
+  },
+  {
+   "type": "quote",
+   "text": "An equivalent scenario with conventional weapons would be the U.S. military having some of its Tomahawk missiles stolen.",
+   "author": "Brad Smith, President of Microsoft",
+   "say": "Microsoft's Brad Smith later noted that an equivalent scenario with conventional weapons would be the U.S. military having its Tomahawk missiles stolen."
+  },
+  {
+   "type": "statement",
+   "text": "Millions of servers remained !unpatched two months after warning",
+   "icon": "triangle-alert",
+   "say": "Despite the danger, thousands of enterprise networks failed to install the critical update, leaving their exposed ports fully open to the world."
+  },
+  {
+   "type": "terminal",
+   "title": "MALWARE BUILD ENVIRONMENT",
+   "lines": [
+    "[+] Environment: Microsoft Visual C++ 6.0",
+    "[+] Target Vulnerability: CVE-2017-0144",
+    "[+] Payload: Cryptoworm Routine",
+    "[!] Status: Ready for Automated Propagation"
+   ],
+   "say": "Around early May, cybercriminals compiled a weapon using Microsoft Visual C++ 6.0, binding the EternalBlue exploit to an autonomous encrypting worm."
+  },
+  {
+   "type": "map",
+   "title": "INITIAL INFECTIONS DETECTED",
+   "kicker": "12 MAY 2017 // 07:44 UTC",
+   "pins": [
+    {
+     "lat": 35.8617,
+     "lon": 104.1954,
+     "label": "First Traces"
+    }
+   ],
+   "arcs": [],
+   "highlight": [
+    "Russia",
+    "Ukraine",
+    "India",
+    "Taiwan"
+   ],
+   "focus": [
+    104.1954,
+    35.8617
+   ],
+   "zoom": 2,
+   "say": "At precisely 07:44 UTC on Friday, May twelfth, 2017, the first infection traces flared up in Asia before sweeping globally."
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "title": "The Global Outbreak",
+   "say": "Within hours, the outbreak morphed into the largest fast-moving ransomware epidemic in digital history."
+  },
+  {
+   "type": "statement",
+   "text": "Russia, Ukraine, India, and Taiwan sustained the !heaviest initial damage",
+   "icon": "alert-triangle",
+   "say": "Kaspersky Lab identified Russia, Ukraine, India, and Taiwan as sustaining the heaviest initial damage as vulnerable networks infected each other autonomously."
+  },
+  {
+   "type": "photo",
+   "image": "hospital corridor",
+   "caption": "UK National Health Service // Compromised Facilities",
+   "mode": "exhibit",
+   "say": "In the United Kingdom, the National Health Service was thrown into total crisis."
+  },
+  {
+   "type": "number",
+   "value": 81,
+   "prefix": "",
+   "suffix": " Trusts",
+   "label": "COMPROMISED HOSPITAL TRUSTS",
+   "kicker": "NHS ENGLAND IMPACT",
+   "negative": true,
+   "icon": "building-2",
+   "source": "National Audit Office",
+   "say": "Eighty-one out of two hundred and thirty-six hospital trusts in England were disrupted, affecting up to seventy thousand clinical devices."
+  },
+  {
+   "type": "list",
+   "title": "DISRUPTED HEALTHCARE EQUIPMENT",
+   "items": [
+    "MRI Diagnostic Scanners",
+    "Blood Storage Refrigerators",
+    "Surgical Theater Gear",
+    "Patient Administrative Records"
+   ],
+   "icons": [
+    "monitor",
+    "snowflake",
+    "activity",
+    "file-warning"
+   ],
+   "say": "MRI scanners, blood storage units, and surgical theater software were locked out completely, forcing staff to resort to pen and paper."
+  },
+  {
+   "type": "headline",
+   "outlet": "PRESS RELEASE",
+   "date": "12 MAY 2017",
+   "text": "WannaCry Ransomware Demands $300 in Bitcoin Per Machine",
+   "sub": "Files encrypted with .WNCRY extension across major corporate systems",
+   "say": "The ransomware locked user files, appended a dot WNCRY extension, and displayed a stark red window demanding three hundred dollars in Bitcoin within three days."
+  },
+  {
+   "type": "quote",
+   "text": "you have not so enough time. [sic]",
+   "author": "WannaCry On-Screen Ransom Warning",
+   "say": "The ransom note warned victims directly: you have not so enough time."
+  },
+  {
+   "type": "cash",
+   "value": "$600",
+   "label": "SCALED RANSOM AFTER 7 DAYS",
+   "kicker": "BITCOIN EXTORTION DEMAND",
+   "mode": "grow",
+   "say": "If victims failed to pay within three days, the ransom doubled to six hundred dollars, threatening complete deletion after seven days."
+  },
+  {
+   "type": "compare",
+   "left": {
+    "kicker": "COMMON BELIEF",
+    "title": "Windows XP Blamed",
+    "points": [
+     "Media blamed ancient OS",
+     "Supposed weak link",
+     "Widespread panic on XP"
+    ]
+   },
+   "right": {
+    "kicker": "VERIFIED DATA",
+    "title": "Windows 7 Affected",
+    "points": [
+     "98% infections on Win 7",
+     "XP accounted for <0.1%",
+     "XP crashed instead of encrypting"
+    ]
+   },
+   "say": "While public commentary blamed obsolete Windows XP machines, Kaspersky Lab data later proved ninety-eight percent of compromised systems were actually running Windows 7."
+  },
+  {
+   "type": "statement",
+   "text": "Attempting EternalBlue on Windows XP usually caused a !Blue Screen crash",
+   "icon": "monitor",
+   "say": "In fact, testing showed that attempting the exploit on Windows XP caused system crashes rather than spreading the encryption payload."
+  },
+  {
+   "type": "photo",
+   "image": "assembly line",
+   "caption": "Nissan Factory // Tyne and Wear, England",
+   "mode": "full",
+   "say": "Major multinational corporations hit included Spain's Telefónica, FedEx, Renault, and Nissan's production plant in Tyne and Wear."
+  },
+  {
+   "type": "statement",
+   "text": "The worm moved without human action, scanning millions of IP addresses",
+   "icon": "zap",
+   "say": "The worm did not rely on phishing emails. It scanned the open internet for vulnerable systems and self-executed in memory."
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "title": "The Bedroom Analyst",
+   "say": "As panic hit international headlines, the defense against the worm began in a quiet seaside bedroom."
+  },
+  {
+   "type": "map",
+   "title": "LOCATION OF MALWARETECH SINKHOLE OPERATION",
+   "kicker": "DEVON, UNITED KINGDOM",
+   "pins": [
+    {
+     "lat": 51.2078,
+     "lon": -4.1167,
+     "label": "Ilfracombe"
+    }
+   ],
+   "arcs": [],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "focus": [
+    -4.1167,
+    51.2078
+   ],
+   "zoom": 4,
+   "say": "Marcus Hutchins, a security researcher known online as MalwareTech, was working from his home in Ilfracombe, Devon."
+  },
+  {
+   "type": "photo",
+   "image": "laptop keyboard",
+   "caption": "Kryptos Logic Security Analysis",
+   "mode": "exhibit",
+   "say": "Employed by threat intelligence firm Kryptos Logic, Hutchins obtained a sample of the WannaCry binary on Friday afternoon."
+  },
+  {
+   "type": "terminal",
+   "title": "REVERSE ENGINEERING ENVIRONMENT",
+   "lines": [
+    "Executing WannaCry Binary in Sandbox...",
+    "Querying Outbound Network Connection...",
+    "GET http://iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+    "[!] Domain Lookup Failed: NXDOMAIN"
+   ],
+   "say": "Running the code inside an isolated analysis environment, he noticed the malware made a web request to an unusually long, unregistered domain name."
+  },
+  {
+   "type": "statement",
+   "text": "iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+   "icon": "globe",
+   "say": "The string was iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea dot com."
+  },
+  {
+   "type": "flow",
+   "title": "THE KILL SWITCH LOGIC TRAP",
+   "kicker": "MALWARE CODE PATHWAY",
+   "nodes": [
+    {
+     "icon": "globe",
+     "label": "Domain Query",
+     "sub": "Hardcoded URL"
+    },
+    {
+     "icon": "x",
+     "label": "Domain Unregistered",
+     "sub": "Returns Offline"
+    },
+    {
+     "icon": "lock",
+     "label": "WannaCry Triggers",
+     "sub": "Encrypts Target Files"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Fails",
+     "negative": true
+    },
+    {
+     "label": "Proceeds",
+     "negative": true
+    }
+   ],
+   "focus": 1,
+   "say": "The malware was written to check if this specific web address was active before launching its destructive routine."
+  },
+  {
+   "type": "flow",
+   "title": "THE SINKHOLE DEFENSE MECHANISM",
+   "kicker": "SINKHOLE ROUTING",
+   "nodes": [
+    {
+     "icon": "globe",
+     "label": "Domain Query",
+     "sub": "Hardcoded URL"
+    },
+    {
+     "icon": "check",
+     "label": "Domain Registered",
+     "sub": "Returns Active IP"
+    },
+    {
+     "icon": "shield",
+     "label": "Execution Aborted",
+     "sub": "Self-Terminates"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Succeeds",
+     "negative": false
+    },
+    {
+     "label": "Stops Worm",
+     "negative": false
+    }
+   ],
+   "focus": 1,
+   "say": "If the domain lookup failed, the worm assumed it was live on a real target and encrypted the system. But if the domain resolved successfully, the malware self-terminated."
+  },
+  {
+   "type": "number",
+   "value": 10,
+   "prefix": "$",
+   "suffix": ".00",
+   "label": "DOMAIN REGISTRATION COST",
+   "kicker": "DOMAIN REGISTRATION",
+   "negative": false,
+   "icon": "credit-card",
+   "say": "Hutchins registered the domain for approximately ten dollars, planning to set up a DNS sinkhole to map the infection spread."
+  },
+  {
+   "type": "timeline",
+   "title": "THE MOMENT THE WORM HALTED",
+   "events": [
+    {
+     "year": "07:44 UTC",
+     "text": "Earliest infection traces recorded"
+    },
+    {
+     "year": "15:03 UTC",
+     "text": "Marcus Hutchins registers sinkhole domain"
+    },
+    {
+     "year": "15:03 UTC",
+     "text": "Worm execution abruptly halts"
+    }
+   ],
+   "say": "At 15:03 UTC, the moment the DNS registration went live globally, the worm's propagation mechanism crashed across the globe."
+  },
+  {
+   "type": "statement",
+   "text": "A ten-dollar domain purchase accidentally !neutered the cyberweapon",
+   "icon": "shield",
+   "say": "Without realizing it at the precise moment of purchase, Hutchins had activated a built-in kill switch, sparing millions of uninfected machines."
+  },
+  {
+   "type": "statement",
+   "text": "If you are enjoying this breakdown, tap subscribe to help Breach cover more cyber stories.",
+   "icon": "thumbs-up",
+   "say": "If you are enjoying this investigative breakdown, hit the subscribe button to support Breach as we uncover real cyber incidents."
+  },
+  {
+   "type": "statement",
+   "text": "But saving the internet immediately triggered an aggressive !cyber retaliation",
+   "icon": "flame",
+   "say": "But halting the initial attack was not the end of the crisis."
+  },
+  {
+   "type": "chapter",
+   "n": 4,
+   "title": "The War for the Sinkhole",
+   "say": "As news of the sinkhole domain spread, attackers attempted to destroy the server keeping the attack at bay."
+  },
+  {
+   "type": "terminal",
+   "title": "SINKHOLE SERVER ATTACK LOGS",
+   "lines": [
+    "[!] ALERT: Mirai Botnet DDoS Detected",
+    "[!] Incoming UDP Flood on Sinkhole IP",
+    "[+] Switching to Cached Web Server",
+    "[+] Sinkhole Online // Kill Switch Maintained"
+   ],
+   "say": "Between May nineteenth and May twenty-second, threat actors launched a Mirai botnet variant, flooding the sinkhole domain with massive denial-of-service traffic."
+  },
+  {
+   "type": "statement",
+   "text": "Hutchins maintained the kill switch by routing traffic to cached servers",
+   "icon": "server",
+   "say": "Hutchins kept the defense operational by switching the domain to a high-capacity cached web page capable of absorbing the traffic."
+  },
+  {
+   "type": "timeline",
+   "title": "THE VARIANT COUNTER-MEASURES",
+   "events": [
+    {
+     "year": "13 May 2017",
+     "text": "Microsoft issues free Windows XP emergency patches"
+    },
+    {
+     "year": "14 May 2017",
+     "text": "Matt Suiche registers second kill switch domain"
+    },
+    {
+     "year": "15 May 2017",
+     "text": "Check Point registers third kill switch domain"
+    }
+   ],
+   "say": "When new WannaCry variants surfaced with different hardcoded domains, researchers Matt Suiche and analysts at Check Point registered second and third kill switch domains."
+  },
+  {
+   "type": "headline",
+   "outlet": "MICROSOFT ADVISORY",
+   "date": "13 MAY 2017",
+   "text": "Microsoft Releases Out-of-Band Security Patches for Legacy Systems",
+   "sub": "Free patches issued for Windows XP, Windows Server 2003, and Windows 8",
+   "say": "Microsoft took the rare step of publishing free out-of-band updates for legacy operating systems like Windows XP to prevent secondary waves."
+  },
+  {
+   "type": "cash",
+   "value": "$130,634",
+   "label": "TOTAL EXTORTION FUNDS COLLECTED",
+   "kicker": "327 RANSOM TRANSFERS",
+   "mode": "burn",
+   "source": "Blockchain Records",
+   "say": "Despite the massive disruption, the attackers collected only three hundred and twenty-seven ransom payments totaling roughly one hundred and thirty thousand dollars."
+  },
+  {
+   "type": "number",
+   "value": 4000000000,
+   "prefix": "$",
+   "suffix": "",
+   "label": "ESTIMATED ECONOMIC DAMAGE",
+   "kicker": "CYENCE RISK MODEL",
+   "negative": true,
+   "icon": "trending-down",
+   "source": "Cyence",
+   "say": "Yet cyber modeling firm Cyence estimated total economic losses caused by downtime and recovery reached four billion dollars."
+  },
+  {
+   "type": "photo",
+   "image": "london hospital",
+   "caption": "UK NHS Financial Impact",
+   "mode": "exhibit",
+   "say": "The UK National Health Service alone absorbed ninety-two million pounds in technical recovery and cancelled services."
+  },
+  {
+   "type": "chapter",
+   "n": 5,
+   "title": "The Hero's Downfall",
+   "say": "By August 2017, Marcus Hutchins was celebrated worldwide as the hero who saved the internet. But his story took a dramatic turn."
+  },
+  {
+   "type": "photo",
+   "image": "las vegas airport",
+   "caption": "McCarran International Airport // Las Vegas",
+   "mode": "full",
+   "say": "On August third, 2017, after attending the DEF CON security conference in Las Vegas, Hutchins walked toward his flight home at McCarran International Airport."
+  },
+  {
+   "type": "statement",
+   "text": "FBI agents intercepted Marcus Hutchins at the boarding gate",
+   "icon": "shield-alert",
+   "say": "Federal agents intercepted him before he could board, placing him under arrest."
+  },
+  {
+   "type": "headline",
+   "outlet": "COURT RECORD",
+   "date": "3 AUG 2017",
+   "text": "U.S. Federal Indictment Unsealed in Eastern District of Wisconsin",
+   "sub": "Charges relate to historical creation of Kronos and UPAS Kit malware",
+   "say": "An indictment unsealed in the Eastern District of Wisconsin charged Hutchins with creating and distributing banking trojans years prior."
+  },
+  {
+   "type": "flow",
+   "title": "HISTORICAL MALWARE CHARGES",
+   "kicker": "FBI INDICTMENT ALLEGATIONS",
+   "nodes": [
+    {
+     "icon": "user",
+     "label": "Marcus Hutchins",
+     "sub": "Alias MalwareTech"
+    },
+    {
+     "icon": "user-x",
+     "label": "Dark Web Contacts",
+     "sub": "Aliases Vinny & Randy"
+    },
+    {
+     "icon": "code",
+     "label": "Kronos Banking Trojan",
+     "sub": "Form Grabber Payload"
+    }
+   ],
+   "edges": [
+    {
+     "label": "Created & Shared",
+     "negative": true
+    },
+    {
+     "label": "Distributed",
+     "negative": true
+    }
+   ],
+   "focus": 2,
+   "say": "FBI investigators tied his early online handles to the UPAS Kit and Kronos banking trojans using seized dark-web chat logs and AlphaBay forum data."
+  },
+  {
+   "type": "quote",
+   "text": "I regret these actions and accept full responsibility for my mistakes.",
+   "author": "Marcus Hutchins, Court Submission",
+   "say": "In April 2019, Hutchins pleaded guilty to two federal charges, stating he accepted full responsibility for mistakes made in his youth."
+  },
+  {
+   "type": "headline",
+   "outlet": "COURT RECORD",
+   "date": "26 JUL 2019",
+   "text": "U.S. District Judge Sentences Hutchins to Time Served",
+   "sub": "Sentenced to time served and one year of supervised release",
+   "say": "In July 2019, Federal Judge Joseph Peter Stadtmueller sentenced Hutchins to time served and one year of supervised release."
+  },
+  {
+   "type": "chapter",
+   "n": 6,
+   "title": "The Final Reckoning",
+   "say": "With the hero's past resolved, international intelligence agencies turned to pinning down the state actors behind the attack."
+  },
+  {
+   "type": "map",
+   "title": "ATTRIBUTION DESIGNATION",
+   "kicker": "DECEMBER 2017 ATTRIBUTION",
+   "pins": [
+    {
+     "lat": 39.0392,
+     "lon": 125.7625,
+     "label": "Pyongyang"
+    }
+   ],
+   "arcs": [],
+   "highlight": [
+    "North Korea"
+   ],
+   "focus": [
+    125.7625,
+    39.0392
+   ],
+   "zoom": 3,
+   "say": "In December 2017, the United States and United Kingdom formally attributed the WannaCry outbreak to North Korea."
+  },
+  {
+   "type": "quote",
+   "text": "We do not make this allegation lightly. It is based on evidence.",
+   "author": "Tom Bossert, U.S. Homeland Security Advisor",
+   "say": "U.S. Homeland Security Advisor Tom Bossert confirmed the attribution was based on clear forensic evidence."
+  },
+  {
+   "type": "headline",
+   "outlet": "COURT RECORD",
+   "date": "FEB 2021",
+   "text": "US Department of Justice Unseals Charges Against North Korean Operatives",
+   "sub": "Park Jin-hyok, Jon Chang Hyok, and Kim Il charged with conspiracy",
+   "say": "The Department of Justice unsealed indictments charging operatives Park Jin-hyok, Jon Chang Hyok, and Kim Il of the Reconnaissance General Bureau."
+  },
+  {
+   "type": "list",
+   "title": "LINGUISTIC & FORENSIC EVIDENCE",
+   "items": [
+    "Korean Hangul font tags in ransom notes",
+    "System time set to UTC+09:00",
+    "Fluent Chinese and English notes",
+    "Machine-translated secondary languages"
+   ],
+   "icons": [
+    "file-text",
+    "clock",
+    "code",
+    "globe"
+   ],
+   "say": "Investigators uncovered Korean Hangul font tags embedded inside the ransom code alongside system time stamps matched to UTC plus nine."
+  },
+  {
+   "type": "quote",
+   "text": "privately disclosed the flaw used to attack hospitals when they found it, not when they lost it, the attack may not have happened",
+   "author": "Edward Snowden, Whistleblower",
+   "say": "Whistleblower Edward Snowden argued that had the NSA disclosed the vulnerability when found rather than keeping it, the attack might never have happened."
+  },
+  {
+   "type": "statement",
+   "text": "The PATCH Act was introduced in U.S. Congress to limit state vulnerability stockpiling",
+   "icon": "gavel",
+   "say": "The crisis prompted bipartisan U.S. lawmakers to introduce the PATCH Act to rethink government stockpiling of software bugs."
+  },
+  {
+   "type": "outro",
+   "text": "A ten-dollar domain stopped a global threat, but software vulnerabilities remain eternal.",
+   "next": "Up next: How NotPetya weaponized the exact same exploit weeks later to freeze global shipping."
+  }
+ ],
+ "title": "How a $10 Domain Stopped a Global Cyberattack",
+ "thumbnail": {
+  "text": "The *10 Dollar Hero",
+  "big": "$10",
+  "tag": "GLOBAL ATTACK",
+  "icon": "globe",
+  "image": "server room"
+ },
+ "thumbnail_b": {
+  "text": "Hero *Arrested",
+  "big": "FBI",
+  "tag": "TWIST ENDING",
+  "icon": "gavel",
+  "image": "las vegas airport"
+ },
+ "factcheck": [
+  "Scene 2: Corrected value to 200,000 to match Europol's documented impact estimate.",
+  "Scene 3: Removed unsupported age reference ('twenty-two-year-old') from voiceover script.",
+  "Scene 14: Converted chart scene with unverified regional percentage values into a statement scene.",
+  "Scene 26: Removed unsupported age reference ('twenty-two-year-old') from voiceover script.",
+  "Scene 32: Replaced unmentioned corporate entity ('NAMECHEAP') in kicker with 'DOMAIN REGISTRATION'.",
+  "Scene 33: Fixed event 3 timestamp to 15:03 UTC to match the fact sheet execution halt time.",
+  "Scene 51: Removed unverified judge rationale claims ('due to exceptional public service during WannaCry') from headline subtext and voiceover script.",
+  "Scene 53: Removed duplicated word ('officially') from voiceover script.",
+  "Scene 55: Updated headline date to FEB 2021 to accurately align with the unsealed indictment of all three named North Korean operatives."
+ ],
+ "topic": "How a $10 Domain Stopped a Global Cyberattack",
+ "sources": [
+  "Wikipedia: WannaCry ransomware attack",
+  "Wikipedia: Marcus Hutchins",
+  "Wikipedia: EternalBlue"
+ ],
+ "kind": "long",
+ "channel": "cyber",
+ "cfg": {
+  "voice": "am_onyx",
+  "speed": 1.0
+ },
+ "publishAt": "2026-12-11T19:00:00Z"
+}
