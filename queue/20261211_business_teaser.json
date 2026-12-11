@@ -1,0 +1,75 @@
+{
+ "title": "How Wirecard Faked $2 Billion That Never Existed",
+ "description": "Inside the collapse of Wirecard, fake bank balances, and a fugitive COO hiding under a priest's identity.",
+ "hashtags": [
+  "#shorts",
+  "#wirecard",
+  "#finance"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "A €24 billion empire vanished overnight.",
+   "icon": "trending-down",
+   "image": "wirecard headquarters munich",
+   "say": "A twenty-four billion euro tech giant vanished overnight, but nearly two billion euros of its cash never actually existed."
+  },
+  {
+   "type": "fact",
+   "text": "Regulators *banned short sellers* instead of investigating fraud!",
+   "icon": "shield-alert",
+   "say": "German regulators didn't investigate the company. Instead, they banned short selling and prosecuted journalists who reported accounting anomalies."
+  },
+  {
+   "type": "number",
+   "num": 1900000000,
+   "prefix": "€",
+   "suffix": "",
+   "label": "Missing Cash Balance",
+   "negative": true,
+   "say": "By June 2020, auditors discovered 1.9 billion euros was completely missing and likely never existed."
+  },
+  {
+   "type": "rank",
+   "rank": "1",
+   "title": "Fugitive COO",
+   "value": "WANTED",
+   "icon": "user-x",
+   "negative": true,
+   "say": "COO Jan Marsalek fled to Russia using a passport under the identity of a real Russian priest."
+  },
+  {
+   "type": "fact",
+   "text": "Hired *intelligence spies* and hackers to target critics.",
+   "icon": "skull",
+   "say": "Wirecard even hired former foreign intelligence heads and hacker groups to target whistleblowers and financial critics."
+  },
+  {
+   "type": "end",
+   "text": "Watch the *full story* now.",
+   "icon": "search",
+   "say": "How did they fool top auditors for over a decade? Watch the full story to find out."
+  }
+ ],
+ "factcheck": [
+  "Corrected currency in Scene 1 narration from dollars to euros to match the source peak market cap metric (€24 billion).",
+  "Removed invalid exclamation mark formatting symbol ('!twenty-four') in Scene 1 text.",
+  "Refined ending narration in Scene 6 to complete the sentence naturally while preserving source accuracy."
+ ],
+ "teaser": true,
+ "sources": [
+  "Wikipedia: Wirecard scandal",
+  "Wikipedia: Wirecard",
+  "Wikipedia: Jan Marsalek",
+  "Wikipedia: Markus Braun"
+ ],
+ "topic": "How Wirecard Faked $2B That Never Existed",
+ "kind": "short",
+ "short_kind": "teaser",
+ "channel": "business",
+ "cfg": {
+  "voice": "bm_george",
+  "speed": 0.98
+ },
+ "publishAt": "2026-12-12T00:00:00Z"
+}
