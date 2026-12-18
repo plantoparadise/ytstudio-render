@@ -69,7 +69,7 @@ def scene3d(channel, job, plan):
                 os.path.join(ROOT, "video", "src", "scene3d", "job.js"))
     tm = json.load(open(os.path.join(pub, "timings.json"), encoding="utf-8"))
     pp = os.path.join(job, "props.json")
-    props = {"timings": tm, "audio": f"jobs/{jid}/vo.mp3", "tail": plan.get("tail", 0.8)}
+    props = {"timings": tm, "audio": f"jobs/{jid}/vo.mp3", "tail": plan.get("tail", 0.8), "qaStrict": True}
     if plan.get("music") == "phonk":  # original synthesized beat, no Content ID
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "phonk.py"), os.path.join(pub, "music.wav"), str(tm["duration"] + 3), str(plan.get("seed", 7))], check=True)
         props["music"] = f"jobs/{jid}/music.wav"

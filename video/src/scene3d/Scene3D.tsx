@@ -3,7 +3,7 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
-import { AbsoluteFill, Audio, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Audio, cancelRender, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { loadFont } from '@remotion/google-fonts/Fredoka';
 import * as avatarKit from '../vhoo/avatar-kit.js';
 // @ts-ignore build.py copies the job's scene here
@@ -16,7 +16,7 @@ export type Timings = {
   segments: { kind: string; t0: number; t1: number; text?: string; clip?: string; hits?: [number, number][] }[];
   hussBeats: { kind: string; t0: number; t1: number; hits: [number, number][] }[];
 };
-export type Scene3DProps = { timings: Timings; audio?: string; music?: string; tail?: number; captions?: boolean };
+export type Scene3DProps = { timings: Timings; audio?: string; music?: string; musicFrom?: number; musicLow?: number; musicHigh?: number; tail?: number; captions?: boolean; qaStrict?: boolean };
 
 export const scene3dLength = (p: Scene3DProps) => Math.ceil(((p.timings?.duration || 10) + (p.tail ?? 0.6)) * 30);
 
@@ -61,7 +61,53 @@ const Captions: React.FC<{ t: number; timings: Timings }> = ({ t, timings }) => 
   );
 };
 
-export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3', music, captions = true }) => {
+// Automatic shot QA: at 2 moments per segment, cast rays through the face band of the frame.
+// Anything opaque (not a character) within 1.2 m of the lens = a blocked shot.
+function qaCheck(b: Built, timings: Timings, fps: number, duration: number) {
+  const ray = new THREE.Raycaster();
+  const issues: string[] = [];
+  const isAvatar = (o: THREE.Object3D) => { for (let p: THREE.Object3D | null = o; p; p = p.parent) if (p.name && p.name.endsWith('_root')) return true; return false; };
+  const shown = (o: THREE.Object3D) => { for (let p: THREE.Object3D | null = o; p; p = p.parent) if (!p.visible) return false; return true; };
+  const segs = timings.segments?.length ? timings.segments : [{ kind: 'say', t0: 0, t1: duration }];
+  segs.forEach((sg, i) => {
+    for (const f of [0.3, 0.75]) {
+      const t = sg.t0 + (sg.t1 - sg.t0) * f;
+      b.update(t, Math.round(t * fps), fps);
+      b.scene.updateMatrixWorld(true); (b.camera as THREE.PerspectiveCamera).updateMatrixWorld();
+      for (const [x, y] of [[0, 0.15], [-0.28, 0.15], [0.28, 0.15], [0, 0.42]]) {
+        ray.setFromCamera(new THREE.Vector2(x, y), b.camera as THREE.PerspectiveCamera);
+        const h = ray.intersectObjects(b.scene.children, true).find((h) => {
+          const o = h.object as THREE.Mesh; const m = o.material as THREE.Material | undefined;
+          return o.isMesh && shown(o) && m && !m.transparent && m.side !== THREE.BackSide;
+        });
+        if (h && !isAvatar(h.object) && h.distance < 1.2) issues.push(`segment ${i} (t=${t.toFixed(1)}s): view blocked by ${h.object.name || (h.object as THREE.Mesh).geometry.type} ${h.distance.toFixed(2)}m from camera`);
+      }
+    }
+  });
+  b.update(0, 0, fps);
+  return Array.from(new Set(issues));
+}
+
+// Smooth music ducking: merge words into phrases, ramp the duck in/out (no per-word pumping)
+function makePhrases(t: Timings) {
+  const out: [number, number][] = [];
+  for (const [a, b] of t.times) {
+    const last = out[out.length - 1];
+    if (last && a - last[1] < 0.7) last[1] = b; else out.push([a, b]);
+  }
+  return out;
+}
+function talkLevel(ph: [number, number][], ts: number) {
+  let v = 0;
+  for (const [a, b] of ph) {
+    const up = (ts - (a - 0.25)) / 0.25, down = ((b + 0.35) - ts) / 0.35;
+    v = Math.max(v, Math.min(1, Math.max(0, Math.min(up, down))));
+  }
+  return v;
+}
+const lerpVol = (hi: number, lo: number, k: number) => hi + (lo - hi) * k;
+
+export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3', music, musicFrom = 0, musicLow = 0.14, musicHigh = 0.3, captions = true, qaStrict = false }) => {
   const frame = useCurrentFrame();
   const { width, height, fps, durationInFrames } = useVideoConfig();
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -83,10 +129,12 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
       r.toneMappingExposure = 1.05;
       const b: Built = await createScene({ THREE, RoundedBoxGeometry, avatarKit, width, height, duration: durationInFrames / fps, fps, timings });
       if (dead) return;
+      const issues = qaCheck(b, timings, fps, durationInFrames / fps);
+      if (issues.length) { console.error('[QA] ' + issues.join('\n[QA] ')); if (qaStrict) throw new Error('Shot QA failed:\n' + issues.join('\n')); }
       ref.current = { r, b };
       setReady(true);
       continueRender(handle);
-    })().catch((e) => { console.error(e); throw e; });
+    })().catch((e) => { console.error(e); cancelRender(e); });
     return () => { dead = true; };
   }, []);
 
@@ -98,16 +146,16 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
   }, [frame, ready]);
 
   const t = frame / fps;
+  const phrases = React.useMemo(() => makePhrases(timings), [timings]);
   return (
     <AbsoluteFill style={{ background: '#000' }}>
       <canvas ref={canvas} width={width} height={height} style={{ width, height }} />
       {captions && <Captions t={t} timings={timings} />}
       {audio && <Audio src={staticFile(audio)} />}
-      {music && <Audio src={staticFile(music)} volume={(f) => {
+      {music && <Audio src={staticFile(music)} startFrom={Math.round(musicFrom * fps)} volume={(f) => {
         const ts = f / fps;
-        const talk = timings.times.some(([a, b]) => ts >= a - 0.1 && ts <= b + 0.15);
         const end = Math.min(1, Math.max(0, (durationInFrames / fps - ts) / 0.8));
-        return (talk ? 0.14 : 0.3) * end;
+        return lerpVol(musicHigh, musicLow, talkLevel(phrases, ts)) * end;
       }} />}
     </AbsoluteFill>
   );

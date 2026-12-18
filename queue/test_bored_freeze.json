@@ -1,0 +1,24 @@
+{
+  "kind": "scene3d",
+  "channel": "money",
+  "scene": "bored_freeze",
+  "music": "numbers",
+  "title": "If you say \"I'm bored\", you freeze... except me 🧊",
+  "description": "In this town, saying \"I'm bored\" freezes you solid. I'm the only one it doesn't work on.",
+  "hashtags": ["#inthistown", "#roblox", "#shorts"],
+  "segments": [
+    {"say": "In this town, if you say I'm bored, you freeze solid."},
+    {"say": "My little sister said it on a long car ride."},
+    {"say": "We drove home with a sister popsicle."},
+    {"say": "My history teacher said it in his own class."},
+    {"say": "He froze mid sentence, and we got the day off."},
+    {"say": "Then the police chief said it on a slow night."},
+    {"say": "Now he directs traffic as an ice statue."},
+    {"say": "Except me."},
+    {"say": "I can say I'm bored all day and never freeze."},
+    {"say": "So the town hired me to unfreeze everyone."},
+    {"say": "I tell them jokes until they melt."},
+    {"say": "Until I met the mayor's grandma."},
+    {"say": "She wasn't frozen. She just hated my jokes."}
+  ]
+}

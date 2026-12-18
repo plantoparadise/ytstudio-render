@@ -1,0 +1,23 @@
+{
+  "kind": "scene3d",
+  "channel": "money",
+  "scene": "crush_numbers",
+  "music": "lofi",
+  "title": "In this town, everyone can see their crush count... mine says 0 💔 #roblox",
+  "description": "In this town, a number above your head shows how many people have a crush on you.",
+  "hashtags": ["#roblox", "#inthistown", "#shorts"],
+  "segments": [
+    {"say": "In this town, everyone can see how many people have a crush on them."},
+    {"say": "Mine says zero."},
+    {"say": "Chad? Forty seven."},
+    {"say": "The teacher? Three."},
+    {"say": "Even the school dog has twelve."},
+    {"say": "Then a new girl moved to town. Her number? Also zero."},
+    {"say": "The only two zeros in the whole town."},
+    {"say": "So I walked over... and said hi."},
+    {"say": "Her number changed to one."},
+    {"say": "And so did mine."},
+    {"say": "Chad's dropped to forty five."},
+    {"say": "Subscribe if yours says zero too."}
+  ]
+}

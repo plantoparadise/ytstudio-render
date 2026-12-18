@@ -1,0 +1,24 @@
+{
+  "kind": "scene3d",
+  "channel": "money",
+  "scene": "blue_complain",
+  "music": "numbers",
+  "title": "If you complain, you turn blue... except me 💙",
+  "description": "In this town, every complaint turns you blue. Everyone's blue except me... right?",
+  "hashtags": ["#inthistown", "#roblox", "#shorts"],
+  "segments": [
+    {"say": "In this town, if you complain, you turn blue."},
+    {"say": "My mom complained about the dirty dishes."},
+    {"say": "Now she's the color of a blueberry."},
+    {"say": "My coach complained about the referee."},
+    {"say": "He turned blue... and so did the whole team."},
+    {"say": "Then the mayor complained about the rain."},
+    {"say": "Now the whole town is blue. Even the rain."},
+    {"say": "Except me."},
+    {"say": "I can complain all day and never turn blue."},
+    {"say": "So the town made me the official complainer."},
+    {"say": "Every morning, I complain about everything."},
+    {"say": "Until my friend handed me a mirror."},
+    {"say": "Turns out I'm colorblind. I've been blue since I was four."}
+  ]
+}

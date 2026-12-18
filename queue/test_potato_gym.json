@@ -1,0 +1,26 @@
+{
+  "kind": "scene3d",
+  "channel": "money",
+  "scene": "potato_gym",
+  "music": "numbers_instrumental",
+  "title": "If you skip the gym, you turn into a potato... except me 🥔",
+  "description": "In this town, skipping the gym turns you into a potato. I never skip. Huss huss huss.",
+  "hashtags": ["#inthistown", "#huss", "#roblox", "#shorts"],
+  "segments": [
+    {"say": "In this town, if you skip the gym, you turn into a potato."},
+    {"say": "My dad skipped leg day once."},
+    {"say": "Now he's a potato with a mustache."},
+    {"say": "My coach skipped practice to watch TV."},
+    {"say": "He's a whole sack of potatoes. The team carries him."},
+    {"say": "Then the mayor skipped every workout for a year."},
+    {"say": "Town hall is a french fry stand now."},
+    {"say": "Except me."},
+    {"say": "I never skip. Not one day."},
+    {"huss": "double"},
+    {"say": "So the town made me the official trainer."},
+    {"say": "Every morning, the whole town trains with me."},
+    {"huss": "single"},
+    {"say": "Then, for one day... I stayed in bed."},
+    {"say": "Turns out I was never immune. I just never skipped."}
+  ]
+}
