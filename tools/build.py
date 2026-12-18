@@ -109,8 +109,11 @@ def scene_prepare(job, plan):
     segs = os.path.join(job, "segments.json")
     json.dump(plan["segments"], open(segs, "w", encoding="utf-8"))
     if not os.path.exists(os.path.join(pub, "timings.json")):
-        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "edge_voice.py"), segs, pub,
-                        plan.get("voice", "en-US-AndrewNeural"), plan.get("rate", "+4%")], check=True)
+        if plan.get("voices") == "gemini":  # per-character Gemini TTS, Whisper-checked, Edge fallback per line
+            subprocess.run([sys.executable, os.path.join(ROOT, "tools", "gemini_voice.py"), segs, pub], check=True)
+        else:
+            subprocess.run([sys.executable, os.path.join(ROOT, "tools", "edge_voice.py"), segs, pub,
+                            plan.get("voice", "en-US-AndrewNeural"), plan.get("rate", "+4%")], check=True)
     open(os.path.join(ROOT, "video", "src", "scene3d", "job.js"), "w").write(f"export {{ createScene }} from './library/{plan['scene']}.js';\n")
     tm = json.load(open(os.path.join(pub, "timings.json"), encoding="utf-8"))
     props = {"timings": tm, "audio": f"jobs/{jid}/vo.mp3", "tail": plan.get("tail", 0.8), "captionStyle": plan.get("captionStyle", "serif")}

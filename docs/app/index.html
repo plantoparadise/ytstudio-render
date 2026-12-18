@@ -72,6 +72,8 @@ li.row:active{background:#141417}
 .sheet a{color:var(--ink)}
 .sheet img{width:100%;border-radius:8px;background:#18181b}
 .grab{width:36px;height:4px;background:#3a3a40;border-radius:2px;margin:0 auto 12px}
+.note{display:none;margin:0 16px 12px;padding:12px 14px;border-radius:14px;background:#1d1216;border:1px solid #ff2d4a55;color:#fff;font-size:14px;line-height:1.4;gap:10px;align-items:flex-start}
+.note.on{display:flex}.note a{color:#ff6b80}.note .x{margin-left:auto;background:none;border:0;color:#999;font-size:18px;padding:0 0 0 8px}
 </style>
 </head>
 <body>
@@ -80,6 +82,7 @@ li.row:active{background:#141417}
   <div><h1>HUSS<b>LY</b></h1><div class="up" id="up">loading…</div></div>
   <button id="rf" aria-label="Refresh">↻</button>
 </header>
+<div class="note" id="note"><div id="nt"></div><button class="x" id="nx" aria-label="dismiss">✕</button></div>
 <div class="kpis" id="kpis"></div>
 <section>
   <h2>Where the views come from</h2>
@@ -160,7 +163,15 @@ $("list").onclick = e => { const r = e.target.closest("[data-i]"); if (r) open(+
 $("sheet").onclick = e => { if (e.target.id === "sheet") $("sheet").classList.remove("on"); };
 document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
-load();
+async function note(){ // messages from the studio (render done, posted, problems)
+  try { const n = await (await fetch("notice.json?t=" + Date.now(), {cache:"no-store"})).json();
+    if (!n || !n.id || localStorage.seen === n.id) return $("note").classList.remove("on");
+    $("nt").innerHTML = esc(n.text) + (n.link ? ` <a href="${esc(n.link)}" target="_blank" rel="noopener">Open ↗</a>` : "") + (n.date ? `<div class="up">${ago(n.date)}</div>` : "");
+    $("note").classList.add("on"); $("nx").onclick = () => { localStorage.seen = n.id; $("note").classList.remove("on"); };
+  } catch(e){}
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden) note(); });
+load(); note();
 </script>
 </body>
 </html>
