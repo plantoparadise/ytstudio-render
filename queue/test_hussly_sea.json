@@ -1,0 +1,414 @@
+{
+ "format": "mystery",
+ "series": {
+  "id": "the-hour-the-sea-leaves",
+  "title": "The Hour the Sea Leaves",
+  "part": 1,
+  "of": 4
+ },
+ "title": "The Sea Leaves for One Hour (Part 1)",
+ "caption": "Every day the sea vanishes for one hour. Today we found out why. 🌊🚪\n#hussly #inthistown #robloxstory #mystery #roblox",
+ "time": "day",
+ "cast": [
+  {
+   "id": "me",
+   "role": "hero"
+  },
+  {
+   "id": "mia",
+   "name": "Mia",
+   "role": "best friend",
+   "shirt": "#f59e0b",
+   "style": "hoodie",
+   "hair": "pigtails",
+   "hat": "none"
+  },
+  {
+   "id": "otto",
+   "name": "Grandpa Otto",
+   "role": "grandpa, horn keeper",
+   "shirt": "#475569",
+   "style": "sweater",
+   "hair": "none",
+   "hat": "cap",
+   "extras": "mustache"
+  }
+ ],
+ "beats": [
+  {
+   "say": "In this town, the sea disappears for one hour every single day.",
+   "loc": "beach",
+   "shot": "aerial",
+   "who": [],
+   "do": "stand",
+   "face": "deadpan",
+   "props": [
+    {
+     "type": "sign",
+     "text": "4:00 PM"
+    }
+   ]
+  },
+  {
+   "say": "At four o'clock sharp, the water drains away like a bathtub.",
+   "loc": "beach",
+   "shot": "wide",
+   "who": [],
+   "do": "stand",
+   "face": "deadpan"
+  },
+  {
+   "say": "Three thousand people walk out onto the sea floor.",
+   "loc": "beach",
+   "shot": "reveal",
+   "who": [
+    "crowd"
+   ],
+   "do": "walk",
+   "face": "happy"
+  },
+  {
+   "say": "They sell fish tacos, play soccer, and hang laundry on shipwrecks.",
+   "loc": "beach",
+   "shot": "wide",
+   "who": [
+    "crowd"
+   ],
+   "do": "cheer",
+   "face": "grin"
+  },
+  {
+   "say": "Then a giant horn blows, and everyone sprints back before the sea returns.",
+   "loc": "beach",
+   "shot": "aerial",
+   "who": [
+    "crowd"
+   ],
+   "do": "run",
+   "face": "panic",
+   "props": [
+    {
+     "type": "countdown",
+     "text": "0:10"
+    }
+   ]
+  },
+  {
+   "say": "Our mayor was late once. We call him Soggy Gary.",
+   "loc": "beach",
+   "shot": "full",
+   "who": [
+    "crowd"
+   ],
+   "do": "sit",
+   "face": "sad"
+  },
+  {
+   "say": "I'm the kid in the red shirt, and I live in the lighthouse.",
+   "loc": "beach",
+   "shot": "full",
+   "who": [
+    "me"
+   ],
+   "do": "wave",
+   "face": "happy"
+  },
+  {
+   "say": "My best friend Mia owns four thousand shells and one toaster.",
+   "loc": "beach",
+   "shot": "full",
+   "who": [
+    "me",
+    "mia"
+   ],
+   "do": "pick_up",
+   "face": "grin"
+  },
+  {
+   "say": "My grandpa Otto blows the horn. He has never missed once.",
+   "loc": "rooftop",
+   "shot": "full",
+   "who": [
+    "otto"
+   ],
+   "do": "stand",
+   "face": "smug"
+  },
+  {
+   "say": "There's one rule: never go past the red flags.",
+   "loc": "beach",
+   "shot": "wide",
+   "who": [
+    "me",
+    "mia"
+   ],
+   "do": "point",
+   "face": "deadpan",
+   "props": [
+    {
+     "type": "sign",
+     "text": "STOP"
+    }
+   ]
+  },
+  {
+   "say": "Grandpa says the mud out there swallows kids whole.",
+   "loc": "beach",
+   "shot": "close",
+   "who": [
+    "otto"
+   ],
+   "do": "talk",
+   "face": "worried"
+  },
+  {
+   "say": "But yesterday, the water left five minutes early.",
+   "loc": "beach",
+   "shot": "aerial",
+   "who": [],
+   "do": "stand",
+   "face": "shock",
+   "props": [
+    {
+     "type": "countdown",
+     "text": "3:55"
+    }
+   ]
+  },
+  {
+   "say": "Mia ran past the flags, and I chased her.",
+   "loc": "beach",
+   "shot": "wide",
+   "who": [
+    "me",
+    "mia"
+   ],
+   "do": "run",
+   "face": "panic"
+  },
+  {
+   "say": "She was kneeling beside a metal ring, bigger than a swimming pool.",
+   "loc": "beach",
+   "shot": "reveal",
+   "who": [
+    "mia"
+   ],
+   "do": "point",
+   "face": "shock"
+  },
+  {
+   "say": "We dug with our hands and found a door.",
+   "loc": "beach",
+   "shot": "close",
+   "who": [
+    "me",
+    "mia"
+   ],
+   "do": "pick_up",
+   "face": "confused"
+  },
+  {
+   "say": "A door as big as a football field.",
+   "loc": "door_room",
+   "shot": "reveal",
+   "who": [],
+   "do": "stand",
+   "face": "deadpan",
+   "props": [
+    {
+     "type": "door",
+     "text": "?"
+    }
+   ]
+  },
+  {
+   "say": "Then the horn blew, and we ran home with the sea chasing us.",
+   "loc": "beach",
+   "shot": "wide",
+   "who": [
+    "me",
+    "mia"
+   ],
+   "do": "run",
+   "face": "scared"
+  },
+  {
+   "say": "That night Grandpa went pale and said, forget you ever saw it.",
+   "loc": "living_room",
+   "shot": "full",
+   "who": [
+    "me",
+    "otto"
+   ],
+   "do": "talk",
+   "face": "worried"
+  },
+  {
+   "say": "So the next day, we went back with a flashlight.",
+   "loc": "beach",
+   "shot": "full",
+   "who": [
+    "me",
+    "mia"
+   ],
+   "do": "walk",
+   "face": "grin",
+   "props": [
+    {
+     "type": "flashlight"
+    },
+    {
+     "type": "backpack"
+    }
+   ]
+  },
+  {
+   "say": "We grabbed the ring and pulled with everything we had.",
+   "loc": "beach",
+   "shot": "full",
+   "who": [
+    "me",
+    "mia"
+   ],
+   "do": "pull",
+   "face": "angry",
+   "huss": "double"
+  },
+  {
+   "say": "The door cracked open, and cold air hissed out.",
+   "loc": "door_room",
+   "shot": "push",
+   "who": [
+    "me",
+    "mia"
+   ],
+   "do": "gasp",
+   "face": "shock"
+  },
+  {
+   "say": "Inside, a staircase went down into the dark.",
+   "loc": "tunnel",
+   "shot": "pov",
+   "who": [],
+   "do": "stand",
+   "face": "scared",
+   "props": [
+    {
+     "type": "flashlight"
+    },
+    {
+     "type": "light_beam"
+    }
+   ]
+  },
+  {
+   "say": "On the wall someone had carved: The sea is a lid. Keep it closed.",
+   "loc": "tunnel",
+   "shot": "close",
+   "who": [
+    "me"
+   ],
+   "do": "look_around",
+   "face": "shock",
+   "props": [
+    {
+     "type": "sign",
+     "text": "THE SEA IS A LID"
+    }
+   ]
+  },
+  {
+   "say": "Below it was a list of every horn keeper in our town's history.",
+   "loc": "tunnel",
+   "shot": "pov",
+   "who": [],
+   "do": "stand",
+   "face": "confused",
+   "props": [
+    {
+     "type": "sign",
+     "text": "KEEPERS"
+    }
+   ]
+  },
+  {
+   "say": "The last name was Grandpa Otto.",
+   "loc": "tunnel",
+   "shot": "push",
+   "who": [
+    "me"
+   ],
+   "do": "look_up",
+   "face": "shock"
+  },
+  {
+   "say": "So the horn isn't a warning. It pushes the sea back over the door.",
+   "loc": "beach",
+   "shot": "reveal",
+   "who": [],
+   "do": "stand",
+   "face": "deadpan",
+   "props": [
+    {
+     "type": "door",
+     "text": "?"
+    }
+   ]
+  },
+  {
+   "say": "Behind us, a voice said, step away from the door.",
+   "loc": "beach",
+   "shot": "full",
+   "who": [
+    "me",
+    "mia",
+    "otto"
+   ],
+   "do": "scared",
+   "face": "shock"
+  },
+  {
+   "say": "It was Grandpa, and his hands were empty.",
+   "loc": "beach",
+   "shot": "close",
+   "who": [
+    "otto"
+   ],
+   "do": "stand",
+   "face": "worried"
+  },
+  {
+   "say": "So who just blew the horn?",
+   "loc": "beach",
+   "shot": "close",
+   "who": [
+    "otto"
+   ],
+   "do": "look_up",
+   "face": "panic",
+   "props": [
+    {
+     "type": "countdown",
+     "text": "0:00"
+    }
+   ]
+  },
+  {
+   "say": "Then, from deep down the stairs, something knocked three times.",
+   "loc": "tunnel",
+   "shot": "push",
+   "who": [],
+   "do": "stand",
+   "face": "scared",
+   "props": [
+    {
+     "type": "monster",
+     "size": "giant"
+    }
+   ]
+  }
+ ],
+ "summary": "In our town the sea vanishes for one hour a day and everyone lives on the sea floor until the horn blows. Mia and I (the kid in the red shirt, lighthouse) find a huge metal door buried past the red flags. Inside, a carving reads 'The sea is a lid. Keep it closed.' with a list of horn keepers ending in my Grandpa Otto. The horn pushes the sea back over the door. Grandpa stands empty-handed as the horn blows by itself, and something knocks three times from below.",
+ "cliffhanger": "Who blew the horn if Grandpa didn't, and what is knocking on the door under the sea?",
+ "writer": "claude"
+}

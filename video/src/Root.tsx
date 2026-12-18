@@ -122,6 +122,9 @@ export const Root: React.FC = () => (
     <Composition id="Scene3D" component={Scene3D} width={1080} height={1920} fps={30} durationInFrames={300}
       defaultProps={{ timings: { words: [], times: [], duration: 10, segments: [], hussBeats: [] } } as Scene3DProps}
       calculateMetadata={({ props }) => ({ durationInFrames: scene3dLength(props) })} />
+    <Composition id="Scene3DLong" component={Scene3D} width={1920} height={1080} fps={30} durationInFrames={300}
+      defaultProps={{ timings: { words: [], times: [], duration: 10, segments: [], hussBeats: [] } } as Scene3DProps}
+      calculateMetadata={({ props }) => ({ durationInFrames: scene3dLength(props) })} />
     <Still id="Thumb" component={Thumb} width={1280} height={720} defaultProps={{ channel: 'business', text: 'The bank that *vanished*', big: '$40B', tag: 'IN 72 HOURS' }} />
   </>
 );

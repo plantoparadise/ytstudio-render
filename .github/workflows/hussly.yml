@@ -1,0 +1,109 @@
+name: hussly
+# Hussly render: prepare (voice, props, thumbnail) -> parallel chunk renders -> join + audio -> public release -> brain posts it.
+on:
+  workflow_dispatch:
+    inputs:
+      job: { description: "queue/<job>.json", required: true }
+
+permissions:
+  contents: write
+
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      chunks: ${{ steps.p.outputs.chunks }}
+      comp: ${{ steps.p.outputs.comp }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: video/package-lock.json }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null || true
+          pip install -q edge-tts numpy soundfile
+          cd video && npm ci --no-audit --no-fund
+      - name: music (kept in the private repo)
+        env: { GH_TOKEN: "${{ secrets.BRAIN_TOKEN }}" }
+        run: |
+          mkdir -p video/public/music
+          gh api -H "Accept: application/vnd.github.raw" repos/${{ github.repository_owner }}/ytstudio/contents/hussly/music/numbers.mp3 > video/public/music/numbers.mp3 || rm -f video/public/music/numbers.mp3
+      - name: prepare
+        id: p
+        run: |
+          J="${{ github.event.inputs.job }}"
+          mkdir -p "jobs/$J" && cp "queue/$J.json" "jobs/$J/plan.json"
+          python tools/build.py hussly "jobs/$J" --prepare
+          echo "chunks=$(python -c "import json;print(json.dumps(json.load(open('jobs/$J/render.json'))['chunks']))")" >> $GITHUB_OUTPUT
+          echo "comp=$(python -c "import json;print(json.load(open('jobs/$J/render.json'))['comp'])")" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prep
+          retention-days: 2
+          path: |
+            jobs/${{ github.event.inputs.job }}/
+            video/public/jobs/${{ github.event.inputs.job }}/
+            video/public/music/
+
+  chunk:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: true
+      max-parallel: 18
+      matrix:
+        frames: ${{ fromJson(needs.prep.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: video/package-lock.json }
+      - run: cd video && npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with: { name: prep, path: . }
+      - name: render frames ${{ matrix.frames }}
+        run: |
+          J="${{ github.event.inputs.job }}"
+          cd video && npx remotion render ${{ needs.prep.outputs.comp }} "../out/c_${{ matrix.frames }}.mp4" --props="../jobs/$J/props.json" \
+            --frames=${{ matrix.frames }} --muted --gl=swangle --concurrency=2 --log=error
+      - uses: actions/upload-artifact@v4
+        with: { name: "c_${{ matrix.frames }}", path: out/, retention-days: 1 }
+
+  finish:
+    needs: [prep, chunk]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: video/package-lock.json }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null || true
+          cd video && npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with: { name: prep, path: . }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "c_*", path: out, merge-multiple: true }
+      - name: join chunks + full audio track
+        run: |
+          J="${{ github.event.inputs.job }}"
+          cd video && npx remotion render ${{ needs.prep.outputs.comp }} ../out/audio.mp3 --props="../jobs/$J/props.json" --codec=mp3 --log=error && cd ..
+          ls out/c_*.mp4 | sort -t_ -k2 -n | sed "s#^#file '$PWD/#; s#\$#'#" > out/list.txt
+          cat out/list.txt
+          ffmpeg -loglevel error -y -f concat -safe 0 -i out/list.txt -i out/audio.mp3 -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest "jobs/$J/video.mp4"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "jobs/$J/video.mp4"
+      - name: publish files (public link for Instagram/Facebook)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          J="${{ github.event.inputs.job }}"
+          files="jobs/$J/video.mp4 jobs/$J/meta.json"; [ -f "jobs/$J/thumb.jpg" ] && files="$files jobs/$J/thumb.jpg"
+          gh release delete "$J" -y --cleanup-tag 2>/dev/null || true
+          gh release create "$J" $files --title "$J" --notes "Hussly render" --latest=false
+      - name: tell the brain repo to post it
+        env: { GH_TOKEN: "${{ secrets.BRAIN_TOKEN }}" }
+        run: |
+          gh api repos/${{ github.repository_owner }}/ytstudio/dispatches -f event_type=hussly_rendered \
+            -f "client_payload[job]=${{ github.event.inputs.job }}"

@@ -6,8 +6,11 @@ import json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
-import voice  # noqa: E402
-import images  # noqa: E402
+try:  # Kokoro/images are only needed by the documentary pipeline
+    import voice  # noqa: E402
+    import images  # noqa: E402
+except ImportError:
+    voice = images = None
 
 FPS = 30
 OVER = 10  # scene overlap for transitions (matches Root.tsx)
@@ -81,9 +84,101 @@ def scene3d(channel, job, plan):
     print("done:", job)
 
 
+def hussly_prepare(job, plan):
+    """Hussly story job: writer script -> voice + timings + render props. Returns (composition, props path, duration)."""
+    import shutil
+    jid = os.path.basename(job)
+    pub = os.path.join(ROOT, "video", "public", "jobs", jid); os.makedirs(pub, exist_ok=True)
+    segs = []
+    for b in plan["beats"]:
+        segs.append({"say": b["say"]})
+        if b.get("huss") in ("single", "double"):
+            segs.append({"huss": b["huss"]})
+    sp = os.path.join(job, "segments.json")
+    json.dump(segs, open(sp, "w", encoding="utf-8"))
+    if not os.path.exists(os.path.join(pub, "timings.json")):
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "edge_voice.py"), sp, pub, "en-US-AndrewNeural", "+4%"], check=True)
+    open(os.path.join(ROOT, "video", "src", "scene3d", "job.js"), "w").write("export { createScene } from './story/engine.js';\n")
+    tm = json.load(open(os.path.join(pub, "timings.json"), encoding="utf-8"))
+    long = plan["format"] == "long"
+    ser = plan.get("series") or {}
+    props = {"timings": tm, "audio": f"jobs/{jid}/vo.mp3", "qaStrict": True, "plan": plan, "tail": 0.8}
+    if ser.get("part") and ser.get("part", 1) < ser.get("of", 1):
+        props["tail"] = 3.0
+        props["endCard"] = f"PART {ser['part'] + 1} TOMORROW"
+        props["endCardSub"] = "SUBSCRIBE" if long else "FOLLOW"
+    numbers = os.path.join(ROOT, "video", "public", "music", "numbers.mp3")
+    if not long and os.path.exists(numbers):  # Shorts: the trending song (owner's choice)
+        props.update(music="music/numbers.mp3", musicLow=0.16, musicHigh=0.36)
+    else:  # long videos: our own beat, no Content ID claim on the money video
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "lofi.py" if os.path.exists(os.path.join(ROOT, "tools", "lofi.py")) else "phonk.py"),
+                        os.path.join(pub, "music.wav"), str(tm["duration"] + 4)], check=True)
+        props.update(music=f"jobs/{jid}/music.wav", musicLow=0.10, musicHigh=0.22)
+    pp = os.path.join(job, "props.json")
+    json.dump(props, open(pp, "w", encoding="utf-8"))
+    return ("Scene3DLong" if long else "Scene3D"), pp, tm["duration"] + props["tail"]
+
+
+def hussly_thumb(job, plan, gl="swangle"):
+    """Long-video thumbnail: one 3D frame of the writer's thumbnail idea + big text -> thumb.jpg (1920x1080)."""
+    th = plan.get("thumbnail") or {}
+    beat = {"say": "", "loc": th.get("loc") or plan["beats"][-1]["loc"], "shot": "close" if th.get("who") else "wide",
+            "who": th.get("who") or ["me"], "do": "scared" if th.get("face") in ("scared", "panic", "shock") else "point",
+            "face": th.get("face") or "shock", "props": th.get("props") or []}
+    tp = {"timings": {"words": [], "times": [], "duration": 1.0, "segments": [{"kind": "say", "t0": 0, "t1": 1}], "hussBeats": []},
+          "audio": "", "captions": False, "qaStrict": False, "tail": 0.5, "thumbText": th.get("text", ""),
+          "plan": {"beats": [beat], "cast": plan.get("cast", []), "time": plan.get("time", "day")}}
+    pp = os.path.join(job, "thumb_props.json"); json.dump(tp, open(pp, "w", encoding="utf-8"))
+    npx("still", "Scene3DLong", os.path.join(job, "thumb.jpg"), f"--props={pp}", "--frame=20", f"--gl={gl}", "--image-format=jpeg", "--jpeg-quality=90")
+
+
+def hussly_meta(job, plan, dur):
+    ser = plan.get("series") or {}
+    chap = ""
+    if plan["format"] == "long" and plan.get("chapters"):
+        tm = json.load(open(os.path.join(ROOT, "video", "public", "jobs", os.path.basename(job), "timings.json"), encoding="utf-8"))
+        says = [s for s in tm["segments"] if s["kind"] == "say"]
+        rows = []
+        for c in plan["chapters"]:
+            t = 0 if not rows else int(says[min(c.get("beat", 0), len(says) - 1)]["t0"])
+            rows.append(f"{t // 60}:{t % 60:02d} {c['title']}")
+        chap = "\n\n" + "\n".join(rows)
+    desc = (plan.get("caption", "") + chap).strip()
+    json.dump({"title": plan["title"][:100], "description": desc[:4900], "tags": ["hussly", "in this town", "roblox story", "animation", "story"],
+               "categoryId": "1" if plan["format"] == "long" else "24", "duration": dur, "format": plan["format"], "series": ser,
+               "caption": plan.get("caption", "")},
+              open(os.path.join(job, "meta.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+
+
+def hussly(job, plan, frames=None, out=None):
+    comp, pp, dur = hussly_prepare(job, plan)
+    args = ["render", comp, out or os.path.join(job, "video.mp4"), f"--props={pp}", "--gl=swangle", "--concurrency=2"]
+    if frames:
+        args.append(f"--frames={frames}")
+    npx(*args)
+    hussly_meta(job, plan, dur)
+    if plan["format"] == "long":
+        hussly_thumb(job, plan)
+    print("done:", job)
+
+
 def main():
     channel, job = sys.argv[1], os.path.abspath(sys.argv[2])
     plan = json.load(open(os.path.join(job, "plan.json"), encoding="utf-8"))
+    if channel == "hussly" or plan.get("format") in ("mystery", "long", "chain", "loop", "rule"):
+        frames = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--frames=")), None)
+        out = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--out=")), None)
+        if "--prepare" in sys.argv:  # CI: voice + props + meta (+ thumbnail), then chunks render in parallel
+            comp, pp, dur = hussly_prepare(job, plan)
+            hussly_meta(job, plan, dur)
+            if plan["format"] == "long" and "--no-thumb" not in sys.argv:
+                hussly_thumb(job, plan)
+            frames = int(round(dur * 30)); size = 1500
+            chunks = [f"{a}-{min(frames, a + size) - 1}" for a in range(0, frames, size)]
+            json.dump({"comp": comp, "props": os.path.relpath(pp, ROOT).replace(os.sep, "/"), "frames": frames, "chunks": chunks},
+                      open(os.path.join(job, "render.json"), "w"))
+            print(json.dumps({"comp": comp, "frames": frames, "chunks": chunks})); return
+        return hussly(job, plan, frames, out)
     if plan.get("kind") == "scene3d":
         return scene3d(channel, job, plan)
     if plan.get("kind") in ("story", "toy", "whatif", "explainer"):
