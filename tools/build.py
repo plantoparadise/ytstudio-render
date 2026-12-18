@@ -174,7 +174,7 @@ def main():
             hussly_meta(job, plan, dur)
             if plan["format"] == "long" and "--no-thumb" not in sys.argv:
                 hussly_thumb(job, plan)
-            frames = int(round(dur * 30)); size = 1500
+            frames = int(round(dur * 30)); size = 600  # ~1 s/frame with bloom: 600-frame chunks finish in ~10 min on parallel runners
             chunks = [f"{a}-{min(frames, a + size) - 1}" for a in range(0, frames, size)]
             json.dump({"comp": comp, "props": os.path.relpath(pp, ROOT).replace(os.sep, "/"), "frames": frames, "chunks": chunks},
                       open(os.path.join(job, "render.json"), "w"))
