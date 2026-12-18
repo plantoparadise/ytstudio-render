@@ -63,6 +63,11 @@ def main():
                 dull = np.stack([np.convolve(mu[:, c], np.ones(64) / 64, "same") for c in (0, 1)], 1)
                 mu = mu * (1 - w[:, None]) + dull * w[:, None] * 1.4
         mix[:len(mu)] += mu * g[:, None]
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    if props.get("ambience"):  # night-town bed (wind + distant murmur), ~-30 dB under the voice
+        import hussly_sfx as _hs
+        amb = _hs.ambience(n / SR)[:n]
+        mix[:len(amb)] += amb * float(props["ambience"])
     if props.get("sfx"):  # signature sound effects: [[time, name, gain], ...]
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import hussly_sfx
@@ -74,9 +79,14 @@ def main():
                 continue
             seg = fx[:n - a]
             mix[a:a + len(seg)] += seg * gain
-    peak = float(np.abs(mix).max() or 1)
-    if peak > 0.99:
-        mix *= 0.99 / peak
+    # master: bring it up to Shorts loudness (~-10 LUFS-ish): RMS target, then a soft clipper/limiter for the peaks
+    target = 10 ** (-12.5 / 20)
+    rms = float(np.sqrt((mix ** 2).mean()) or 1e-9)
+    mix *= target / rms
+    knee = 0.7
+    over = np.abs(mix) > knee
+    mix[over] = np.sign(mix[over]) * (knee + (1 - knee) * np.tanh((np.abs(mix[over]) - knee) / (1 - knee)))
+    mix *= 0.97 / max(1e-9, float(np.abs(mix).max()))
     sf.write(out, mix, SR)
     print(f"mixed {n / SR:.1f}s -> {out}")
 

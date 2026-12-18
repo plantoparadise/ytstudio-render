@@ -122,6 +122,7 @@ export function softBody(a, THREE, o = {}) {
   hideIn(a.parts.torso);
   for (const k of ['leftLeg', 'rightLeg']) hideIn(a.joints[k]);
   const T = a.joints.torso;
+  const sm0 = () => new THREE.MeshStandardMaterial({ color: shoe, roughness: 0.5 });
   const hm = cloth(hoodie), dark = cloth('#111115'), red = new THREE.MeshStandardMaterial({ color: accent, roughness: 0.5, emissive: accent, emissiveIntensity: 0.25 });
 
   // ---- hoodie body: lathe, then sculpted: sloped shoulders, flatter front/back, slight chest, loose hem
@@ -164,12 +165,18 @@ export function softBody(a, THREE, o = {}) {
     put(j, new THREE.SphereGeometry(0.42, 22, 16), hm, sx * -0.05, 0.12, 0, 1.15, 0.85, 0.9); // shoulder cap melts into the body
     put(j, new THREE.CylinderGeometry(0.29, 0.27, 0.17, 20), dark, sx * 0.24, -1.22, 0); // cuff
     put(j, new THREE.TorusGeometry(0.285, 0.018, 6, 24), red, sx * 0.235, -1.14, 0).rotation.x = Math.PI / 2;
-    // cartoon hand: palm + mitten fingers + thumb, a bit oversized like toy figures
-    const hand = new THREE.Group(); hand.position.set(sx * 0.26, -1.47, 0.02); j.add(hand);
-    put(hand, new THREE.SphereGeometry(0.25, 22, 16), handM, 0, 0, 0, 0.72, 1.0, 0.95);           // palm faces the leg (like a real relaxed arm)
-    put(hand, new THREE.SphereGeometry(0.19, 20, 14), handM, -sx * 0.03, -0.2, 0.02, 0.8, 0.9, 1.15); // curled fingers
-    const th = put(hand, new THREE.CapsuleGeometry(0.075, 0.14, 6, 10), handM, -sx * 0.05, -0.04, 0.22); th.rotation.set(1.1, 0, 0); // thumb points forward
-    for (let f = -1; f <= 1; f++) put(hand, new THREE.CylinderGeometry(0.006, 0.006, 0.12, 4), new THREE.MeshStandardMaterial({ color: '#c99a70' }), -sx * 0.16, -0.22, f * 0.07).rotation.x = Math.PI / 2; // finger creases on the outside
+    // cartoon hand: palm facing the leg, four separate fingers gently curled, thumb forward
+    const hand = new THREE.Group(); hand.position.set(sx * 0.26, -1.44, 0.02); hand.scale.setScalar(1.3); j.add(hand);
+    put(hand, new THREE.SphereGeometry(0.2, 22, 16), handM, 0, 0, 0, 0.62, 1.0, 1.12);                 // palm
+    for (let f = 0; f < 4; f++) {
+      const z = 0.15 - f * 0.1, len = [0.15, 0.17, 0.16, 0.12][f];
+      const fg = new THREE.Group(); fg.position.set(sx * 0.01, -0.17, z); fg.rotation.z = sx * 0.22; hand.add(fg); // knuckle
+      put(fg, new THREE.CapsuleGeometry(0.052, len, 6, 12), handM, 0, -len / 2 - 0.03, 0);
+      const tip = new THREE.Group(); tip.position.set(0, -len - 0.05, 0); tip.rotation.z = sx * 0.45; fg.add(tip); // curl
+      put(tip, new THREE.CapsuleGeometry(0.048, 0.07, 6, 10), handM, 0, -0.06, 0);
+    }
+    const thg = new THREE.Group(); thg.position.set(sx * -0.03, -0.02, 0.17); thg.rotation.set(0.75, 0, sx * 0.35); hand.add(thg);
+    put(thg, new THREE.CapsuleGeometry(0.058, 0.13, 6, 12), handM, 0, -0.1, 0);
   }
 
   // ---- pants (slightly baggy, bunching over the shoes) + chunky sneakers
@@ -178,10 +185,23 @@ export function softBody(a, THREE, o = {}) {
   for (const [k, sx] of [['leftLeg', 1], ['rightLeg', -1]]) {
     const j = a.joints[k];
     put(j, lg, cloth(pants, 0.85), sx * 0.02, 0, 0, 1, 1, 0.95);
-    const sm = new THREE.MeshStandardMaterial({ color: shoe, roughness: 0.5 });
-    put(j, new THREE.SphereGeometry(0.42, 24, 16), sm, sx * 0.02, -1.74, 0.14, 1.0, 0.5, 1.3);
-    put(j, new THREE.CylinderGeometry(0.44, 0.46, 0.12, 24), new THREE.MeshStandardMaterial({ color: '#d4d4d8', roughness: 0.7 }), sx * 0.02, -1.94, 0.12, 1, 1, 1.35);
-    put(j, new THREE.SphereGeometry(0.1, 10, 8), red, sx * 0.02, -1.66, -0.38, 1.2, 0.8, 0.4); // red heel tab
+    // sneaker: side-profile extrusions (sole with toe spring, padded upper), collar, tongue, laces, red stripe
+    const shoeG = new THREE.Group(); shoeG.position.set(sx * 0.02, -2.0, 0); j.add(shoeG);
+    const ext = (pts, w, bev) => {
+      const sh = new THREE.Shape(); sh.moveTo(pts[0][0], pts[0][1]); for (let i = 1; i < pts.length; i++) sh.lineTo(pts[i][0], pts[i][1]);
+      const geo = new THREE.ExtrudeGeometry(sh, { depth: w - 2 * bev, bevelEnabled: true, bevelThickness: bev, bevelSize: bev, bevelSegments: 4, curveSegments: 8 });
+      geo.rotateY(-Math.PI / 2); geo.translate((w - 2 * bev) / 2, 0, 0); return geo;
+    };
+    const curve = (x0, x1, f, n = 10) => Array.from({ length: n + 1 }, (_, i) => { const u = i / n; return [x0 + (x1 - x0) * u, f(u)]; });
+    const solePts = [[-0.42, 0.0], [0.45, 0.0], ...curve(0.45, 0.72, (u) => u * u * 0.12, 6).slice(1), [0.74, 0.17], [0.55, 0.15], [-0.44, 0.15]];
+    put(shoeG, ext(solePts, 0.7, 0.04), new THREE.MeshStandardMaterial({ color: '#e5e5ea', roughness: 0.75 }), 0, 0.04, 0);
+    put(shoeG, new THREE.BoxGeometry(0.72, 0.025, 1.1), new THREE.MeshStandardMaterial({ color: '#9ca3af', roughness: 0.8 }), 0, 0.1, 0.12); // tread line
+    const upPts = [[-0.38, 0.12], ...curve(-0.38, 0.62, (u) => 0.12 + 0.34 * Math.pow(1 - u, 1.4) * (u < 0.15 ? 0.8 + u * 1.3 : 1) + (u > 0.75 ? -0.04 * (u - 0.75) / 0.25 : 0), 16), [0.66, 0.16], [0.6, 0.12]];
+    put(shoeG, ext(upPts, 0.62, 0.07), sm0(), 0, 0.06, 0);
+    put(shoeG, new THREE.TorusGeometry(0.24, 0.06, 10, 22), sm0(), 0, 0.5, -0.12, 1.05, 1, 1.2).rotation.x = Math.PI / 2; // ankle collar
+    const tongue = put(shoeG, new THREE.CapsuleGeometry(0.11, 0.18, 6, 12), sm0(), 0, 0.46, 0.08, 1.3, 1, 0.5); tongue.rotation.x = 0.7;
+    for (let l = 0; l < 3; l++) put(shoeG, new THREE.BoxGeometry(0.3, 0.025, 0.03), new THREE.MeshStandardMaterial({ color: '#d4d4d8' }), 0, 0.42 - l * 0.06, 0.16 + l * 0.09).rotation.x = 0.7; // laces
+    for (const side of [-1, 1]) { const st = put(shoeG, new THREE.CapsuleGeometry(0.035, 0.42, 4, 10), red, side * 0.315, 0.26, 0.1); st.rotation.set(Math.PI / 2 + 0.35, 0, 0); } // red stripes
   }
   return a;
 }

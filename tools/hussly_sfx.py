@@ -212,6 +212,37 @@ def wall(d=2.2):  # the reference "drop": dense full-band explosion + distorted 
 SFX.update(shing=shing, wall=wall)
 
 
+def crack(d=0.9):  # glass/rock shatter layer for big impacts: clustered bright ticks + crunchy crumble
+    t = _t(d); x = np.zeros(len(t))
+    for i in range(70):
+        a = int(abs(rng.normal(0, 0.12)) * SR); ln = int(rng.uniform(0.004, 0.02) * SR)
+        if a + ln >= len(t): continue
+        g = rng.standard_normal(ln); g = g - _box(g, 2)
+        x[a:a + ln] += g * np.exp(-np.arange(ln) / ln * 4) * rng.uniform(0.3, 1.0) * np.exp(-a / SR * 5)
+    crumble = _box(rng.standard_normal(len(t)), 12) * np.exp(-t * 4) * (1 + np.sin(2 * np.pi * 31 * t)) * 0.6
+    x = np.tanh((x + crumble) * 1.5)
+    return _st(x / np.abs(x).max() * 0.85, 0.007)
+
+
+def step(d=0.22):  # cobblestone footstep: soft thud + small stone clack
+    t = _t(d)
+    thud = np.sin(2 * np.pi * (90 * np.exp(-t * 20) + 55) * t) * np.exp(-t * 35)
+    n = rng.standard_normal(len(t)); clack = (n - _box(n, 3)) * np.exp(-t * 120) * 0.5
+    return _st((thud + clack) * 0.6)
+
+
+SFX.update(crack=crack, step=step)
+
+
+def ambience(dur, seed=4):  # quiet night-town bed: wind + distant murmur, very low under everything
+    r = np.random.default_rng(seed); n = int(dur * SR); t = np.arange(n) / SR
+    wind = _box(_box(r.standard_normal(n), 60), 60) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.13 * t + 1))
+    mur = _box(r.standard_normal(n), 9) - _box(r.standard_normal(n), 30)
+    mur *= 0.5 + 0.5 * np.abs(np.sin(2 * np.pi * 0.7 * t) * np.sin(2 * np.pi * 0.23 * t + 2))
+    x = wind / (np.abs(wind).max() + 1e-9) + mur / (np.abs(mur).max() + 1e-9) * 0.35
+    return _st(x / np.abs(x).max() * 0.5, 0.015)
+
+
 def auto_cues(plan, timings, end_t):
     """Signature sound design from the story structure (no manual work):
     whoosh on location changes, boom on big reveals, heartbeat under fear, ticks on countdowns,
@@ -250,7 +281,7 @@ def auto_cues(plan, timings, end_t):
     for i in big:
         t0 = says[i]["t0"]
         gap = min(0.9, max(0.45, t0 - (says[i - 1]["t1"] if i else 0)))
-        cues += [[t0 - gap - 0.35, "shing", 0.35], [t0 - gap, "cut", gap + 0.05], [t0, "wall", 0.7], [says[i]["t1"], "drop", 0.45]]
+        cues += [[t0 - gap - 0.35, "shing", 0.35], [t0 - gap, "cut", gap + 0.05], [t0, "wall", 0.7], [t0, "crack", 0.4], [says[i]["t1"], "drop", 0.45]]
     # the big moves own their moment: no boom near an impact/drop, no whoosh on top of a swish
     keys = [c[0] for c in cues if c[1] in ("impact", "drop", "wall")]
     sw = [c[0] for c in cues if c[1] == "swish"]

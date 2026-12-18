@@ -118,7 +118,7 @@ def scene_prepare(job, plan):
     mus = os.path.join(pub, "music.wav")
     if plan.get("music") == "aura":  # dark choir + bells + 808, drops on the power moment
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "aura.py"), mus, str(tm["duration"] + 4), str(seed), str(_anchor(plan.get("drop", "end-6"), tm))], check=True)
-        lo, hi = 0.23, 0.30  # matched to the reference reels: music ~3 dB under the voice, barely ducked
+        lo, hi = 0.2, 0.38  # reference: music ~3.5 dB under the voice, ducks ~5 dB while someone talks
     else:
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "phonk.py"), mus, str(tm["duration"] + 4), str(seed)], check=True)
         lo, hi = 0.03, 0.06
@@ -130,6 +130,7 @@ def scene_prepare(job, plan):
             g = _anchor(g, tm) - t0
         cues.append([round(t0, 3), name, g])
     props["sfx"] = cues
+    props["ambience"] = plan.get("ambience", 0.05)
     pp = os.path.join(job, "props.json")
     json.dump(props, open(pp, "w", encoding="utf-8"))
     dur = tm["duration"] + props["tail"]

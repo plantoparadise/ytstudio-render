@@ -59,16 +59,17 @@ def plate(x, secs=1.8, mix=0.25, seed=5, hp=250):  # stereo plate-ish reverb (de
 
 
 # ---------------- instruments ----------------
-def lead_note(f, d):  # 5-voice supersaw, "aah" formants, filter envelope = the buzzy vocal stab
-    n = int(d * SR)
-    x = sum(bl_saw(f * (1 + det), n, ph) for det, ph in ((-0.011, 0.3), (-0.005, 1.7), (0, 0), (0.0055, 2.4), (0.012, 4.1))) / 3
-    x = peak(peak(peak(x, 720, 9, 2.2), 1180, 7, 2.5), 2600, 4, 2.0)
-    fe = 1800 + 3500 * np.exp(-np.arange(n) / SR * 18)  # bright attack, darker tail
-    y = np.zeros(n); blk = 480
-    for i in range(0, n, blk):  # block-wise swept low-pass
-        seg = sos_lp(x[max(0, i - 2000):i + blk], fe[i])
-        y[i:i + blk] = seg[-len(x[i:i + blk]):]
-    return np.tanh(y * 1.6) * adsr(n, 0.004, 0.06, 0.75, 0.03)
+def lead_note(f, d):  # phonk lead: overdriven cowbell (square + square a fifth up, band-passed, hard-clipped) on a short brass body
+    n = int(d * SR); t = np.arange(n) / SR
+    sq = lambda fr: np.sign(np.sin(2 * np.pi * fr * t)) * 0.5 + 0.5 * signal.sawtooth(2 * np.pi * fr * t, 0.5)
+    bell = sq(f * 2) + 0.8 * sq(f * 2 * 1.4983)
+    bell = signal.sosfilt(signal.butter(2, [1100 / (SR / 2), 3200 / (SR / 2)], "band", output="sos"), bell)
+    bell = np.clip(bell * 6, -1, 1) * np.exp(-t * 9) * 0.9                        # ~180 ms decay, clipped hard
+    brass = sum(bl_saw(f * (1 + det), n, ph) for det, ph in ((-0.006, 0.4), (0.0, 0.0), (0.006, 2.2))) / 2
+    brass = sos_lp(peak(brass, 900, 6, 1.5), 2600) * np.exp(-t * 5)
+    x = np.tanh((bell + brass * 0.7) * 1.8)
+    x[: int(0.001 * SR)] *= np.linspace(0, 1, int(0.001 * SR))
+    return x * adsr(n, 0.001, 0.0, 1.0, 0.04)
 
 
 def k808(f, d, glide=None):
@@ -144,7 +145,9 @@ def main():
     pre = ts < drop
     lead_f = np.where(pre, sos_lp(lead, 900) * 1.3, lead)  # muffled before the drop, opens on the drop
     hum = np.sin(2 * np.pi * st(0) * ts) * 0.25 * np.clip(ts / 2, 0, 1) * pre
-    L = plate(lead_f * duck * 0.62, 1.6, 0.28, seed)
+    slap = np.concatenate([np.zeros(int(0.08 * SR)), lead_f[:-int(0.08 * SR)]]) * 0.35  # 80 ms slapback
+    L = plate((lead_f + slap) * duck * 0.62, 1.2, 0.2, seed)
+    d = int(0.012 * SR); L[1] = np.concatenate([np.zeros(d), L[1][:-d]]) * 0.9 + L[1] * 0.1  # wide lead (Haas)
     P = plate(perc * duck, 0.7, 0.12, seed + 1)
     low = bass * duck * 0.9 + kicks * 0.85 + hum
     mix = L + P + np.stack([low, low])
