@@ -107,9 +107,10 @@ def hussly_prepare(job, plan):
         props["tail"] = 3.0
         props["endCard"] = f"PART {ser['part'] + 1} TOMORROW"
         props["endCardSub"] = "SUBSCRIBE" if long else "FOLLOW"
-    numbers = os.path.join(ROOT, "video", "public", "music", "numbers.mp3")
-    if not long and os.path.exists(numbers):  # Shorts: the trending song (owner's choice)
-        props.update(music="music/numbers.mp3", musicFrom=6.0, musicLow=0.06, musicHigh=0.12)  # skip the 6 s quiet intro, sit under the voice
+    if not long:  # Shorts: our own drift-phonk beat (synthesized, never claimed); a different variation per video
+        seed = sum(map(ord, jid)) % 97 + 1
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "phonk.py"), os.path.join(pub, "music.wav"), str(tm["duration"] + 4), str(seed)], check=True)
+        props.update(music=f"jobs/{jid}/music.wav", musicLow=0.025, musicHigh=0.05)  # beat is ~9 dB hotter than a mastered song
     else:  # long videos: our own beat, no Content ID claim on the money video
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "lofi.py" if os.path.exists(os.path.join(ROOT, "tools", "lofi.py")) else "phonk.py"),
                         os.path.join(pub, "music.wav"), str(tm["duration"] + 4)], check=True)

@@ -26,11 +26,6 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null || true
           pip install -q edge-tts numpy soundfile
           cd video && npm ci --no-audit --no-fund
-      - name: music (kept in the private repo)
-        env: { GH_TOKEN: "${{ secrets.BRAIN_TOKEN }}" }
-        run: |
-          mkdir -p video/public/music
-          gh api -H "Accept: application/vnd.github.raw" repos/${{ github.repository_owner }}/ytstudio/contents/hussly/music/numbers.mp3 > video/public/music/numbers.mp3 || rm -f video/public/music/numbers.mp3
       - name: prepare
         id: p
         run: |
