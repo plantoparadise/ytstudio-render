@@ -1,0 +1,64 @@
+"""Mix the soundtrack straight from props.json (voice + ducked music), same curve as Scene3D.tsx.
+Replaces the slow Remotion audio-only render (which re-evaluated every 3D frame on one machine).
+Usage: python tools/mixaudio.py <props.json> <out.wav> <frames> [fps]
+"""
+import json, os, subprocess, sys
+import numpy as np
+import soundfile as sf
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PUB = os.path.join(ROOT, "video", "public")
+SR = 48000
+
+
+def load(path, start=0.0):
+    a = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(start), "-i", path, "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"],
+                       capture_output=True, check=True).stdout
+    return np.frombuffer(a, np.float32).reshape(-1, 2)
+
+
+def phrases(times):  # makePhrases(): merge words closer than 0.7 s
+    out = []
+    for a, b in times:
+        if out and a - out[-1][1] < 0.7:
+            out[-1][1] = b
+        else:
+            out.append([a, b])
+    return out
+
+
+def talk_level(ph, ts):  # talkLevel(): ramp in 0.25 s before a phrase, out 0.35 s after
+    v = np.zeros_like(ts)
+    for a, b in ph:
+        up = (ts - (a - 0.25)) / 0.25
+        down = ((b + 0.35) - ts) / 0.35
+        v = np.maximum(v, np.clip(np.minimum(up, down), 0, 1))
+    return v
+
+
+def main():
+    props = json.load(open(sys.argv[1], encoding="utf-8"))
+    out, frames = sys.argv[2], int(sys.argv[3])
+    fps = float(sys.argv[4]) if len(sys.argv) > 4 else 30.0
+    n = int(round(frames / fps * SR))
+    mix = np.zeros((n, 2), np.float32)
+    if props.get("audio"):
+        vo = load(os.path.join(PUB, props["audio"]))[:n]
+        mix[:len(vo)] += vo
+    if props.get("music"):
+        mu = load(os.path.join(PUB, props["music"]), props.get("musicFrom", 0))[:n]
+        ts = np.arange(len(mu)) / SR
+        hi, lo = props.get("musicHigh", 0.3), props.get("musicLow", 0.14)
+        k = talk_level(phrases(props["timings"].get("times", [])), ts)
+        dur = n / SR
+        end = np.clip((dur - ts) / 0.8, 0, 1)
+        mix[:len(mu)] += mu * ((hi + (lo - hi) * k) * end)[:, None]
+    peak = float(np.abs(mix).max() or 1)
+    if peak > 0.99:
+        mix *= 0.99 / peak
+    sf.write(out, mix, SR)
+    print(f"mixed {n / SR:.1f}s -> {out}")
+
+
+if __name__ == "__main__":
+    main()
