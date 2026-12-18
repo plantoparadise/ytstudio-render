@@ -1,6 +1,8 @@
 """Hussly signature sound effects, synthesized (no samples, no copyright). 48 kHz stereo float arrays.
   python tools/hussly_sfx.py <outdir>      writes every effect as wav so you can listen
 Used by mixaudio.py through props["sfx"] = [[time_s, name, gain], ...].
+Two cue names are music moves, not sounds (third value = duration s): "cut" = music drops to dead silence,
+"muffle" = music goes low-passed / underwater (tension).
 """
 import os, sys
 import numpy as np
@@ -111,6 +113,74 @@ SFX = {"whoosh": whoosh, "boom": boom, "hit": hit, "riser": riser, "heartbeat": 
 _cache = {}
 
 
+# ---- "anime edit" kit, modelled on the reference reels' sound design (all synthesized) ----
+def _box(x, w):  # cheap low-pass: moving average of w samples (vectorised, fast on long music)
+    c = np.cumsum(np.concatenate([np.zeros(w), x]))
+    return (c[w:] - c[:-w]) / w
+
+
+def impact(d=1.4):  # anime punch: hard transient + 808 sub + noise burst + short room tail
+    t = _t(d)
+    sub = np.sin(2 * np.pi * np.cumsum(48 + 110 * np.exp(-t * 18)) / SR) * np.exp(-t * 2.8)
+    snap = rng.standard_normal(len(t)) * np.exp(-t * 60)
+    body = _box(rng.standard_normal(len(t)), 6) * np.exp(-t * 9) * 0.7
+    tail = _box(rng.standard_normal(len(t)), 3) * np.exp(-t * 4) * 0.12
+    x = np.tanh((sub * 1.4 + snap * 0.8 + body + tail) * 1.6)
+    return _st(x / np.abs(x).max() * 0.97, 0.003)
+
+
+def drop(d=2.6):  # the bass slam when the music comes back after a silence cut
+    t = _t(d)
+    f = 55 * 2 ** (-t * 0.35) + 60 * np.exp(-t * 25)
+    sub = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 1.1)
+    click = rng.standard_normal(len(t)) * np.exp(-t * 80) * 0.5
+    x = np.tanh((sub + click) * 2.2)
+    x[-int(0.3 * SR):] *= np.linspace(1, 0, int(0.3 * SR))
+    return _st(x / np.abs(x).max() * 0.97)
+
+
+def reverse(d=0.9):  # reverse cymbal / suck-in that ENDS at the cue time (cue it at t - 0.9)
+    t = _t(d)
+    n = rng.standard_normal(len(t))
+    hi = n - _box(n, 4)  # bright
+    x = (hi * np.exp(-t * 4.5))[::-1]
+    x[-int(0.01 * SR):] *= np.linspace(1, 0, int(0.01 * SR))
+    return _st(x / np.abs(x).max() * 0.7, 0.01)
+
+
+def swish(d=0.22):  # fast camera rush
+    t = _t(d)
+    n = rng.standard_normal(len(t))
+    x = (n - _box(n, 3)) * 0.5 + _box(n, 8)
+    x *= np.sin(np.pi * (t / d) ** 0.6) ** 2
+    return _st(x / np.abs(x).max() * 0.75, 0.004)
+
+
+def rumble(d=2.2):  # debris / ground shake under an aura burst
+    t = _t(d)
+    x = _box(_box(rng.standard_normal(len(t)), 120), 120) * (1 + 0.5 * np.sin(2 * np.pi * 9 * t))
+    x *= _env(len(t), 0.05, 1.2)
+    return _st(np.tanh(x / np.abs(x).max() * 1.5) * 0.9, 0.02)
+
+
+def aura(d=4.5):  # sustained choir-like minor chord with vibrato (the "aura" moment)
+    t = _t(d)
+    vib = 1 + 0.006 * np.sin(2 * np.pi * 5.4 * t) * np.clip(t / 1.2, 0, 1)
+    x = np.zeros(len(t))
+    for f0, g in ((110, 1), (130.8, .7), (164.8, .8), (220, .6), (261.6, .4)):
+        ph = 2 * np.pi * np.cumsum(f0 * vib) / SR
+        for h in range(1, 12):  # "aah" vowel: boost harmonics near 700 Hz and 1200 Hz
+            fh = f0 * h
+            w = np.exp(-((fh - 700) / 260) ** 2) + 0.6 * np.exp(-((fh - 1200) / 300) ** 2) + 0.25 / h
+            x += np.sin(h * ph + h * f0) * w * g
+    shimmer = (rng.standard_normal(len(t)) - _box(rng.standard_normal(len(t)), 2)) * 0.02
+    x = (x + shimmer) * _env(len(t), 0.7, 1.6)
+    return _st(x / np.abs(x).max() * 0.8, 0.012)
+
+
+SFX.update(impact=impact, drop=drop, reverse=reverse, swish=swish, rumble=rumble, aura=aura)
+
+
 def get(name):
     if name not in _cache:
         _cache[name] = SFX[name]()
@@ -134,11 +204,33 @@ def auto_cues(plan, timings, end_t):
             cues.append([t0, "boom", 0.5])
         if do in ("scared", "hide") or face == "terror":
             cues.append([t0, "heartbeat", 0.35])
+        if do in ("scared", "hide", "whisper", "sneak") or face == "terror":
+            cues.append([max(0, t0 - 0.2), "muffle", says[i]["t1"] - t0 + 0.5])
         if "countdown" in props:
             for k in range(4): cues.append([t0 + 0.2 + k * 0.5, "tick", 0.3])
         if props & {"monster", "creature_crowd", "screen", "machine"}:
             cues.append([t0 + 0.1, "glitch", 0.25])
+        if shot in ("push", "rush", "crash") or b.get("cam") in ("push", "rush"):
+            cues.append([max(0, t0 - 0.12), "swish", 0.4])
+        if do in ("aura", "power", "steps_back") or "aura" in props:
+            cues += [[t0, "aura", 0.45], [t0, "rumble", 0.35]]
         last_loc = b.get("loc")
+    # the signature move: music cuts to dead silence before the biggest line, then slams back
+    score = lambda b: 3 * bool(b.get("punch")) + (b.get("shot") in ("reveal", "push")) + (b.get("face") in ("angry", "shock"))
+    ranked = sorted((i for i, b in enumerate(beats[:len(says)]) if i and score(b) >= 2), key=lambda i: (-score(beats[i]), -i))
+    big = []
+    for i in ranked:  # max 3, at least 12 s apart, so each one hits hard
+        if len(big) < 3 and all(abs(says[i]["t0"] - says[j]["t0"]) >= 12 for j in big):
+            big.append(i)
+    for i in big:
+        t0 = says[i]["t0"]
+        gap = min(0.9, max(0.45, t0 - (says[i - 1]["t1"] if i else 0)))
+        cues += [[t0 - gap, "cut", gap + 0.05], [t0 - 0.9, "reverse", 0.3], [t0, "impact", 0.55], [says[i]["t1"], "drop", 0.5]]
+    # the big moves own their moment: no boom near an impact/drop, no whoosh on top of a swish
+    keys = [c[0] for c in cues if c[1] in ("impact", "drop")]
+    sw = [c[0] for c in cues if c[1] == "swish"]
+    cues = [c for c in cues if not (c[1] == "boom" and any(abs(c[0] - k) < 1.5 for k in keys))
+            and not (c[1] == "whoosh" and any(abs(c[0] - k) < 0.4 for k in sw))]
     # thin out: never two booms closer than 3 s (keeps impacts special)
     out, last = [], {}
     for c in sorted(cues):

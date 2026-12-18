@@ -52,7 +52,17 @@ def main():
         k = talk_level(phrases(props["timings"].get("times", [])), ts)
         dur = n / SR
         end = np.clip((dur - ts) / 0.8, 0, 1)
-        mix[:len(mu)] += mu * ((hi + (lo - hi) * k) * end)[:, None]
+        g = (hi + (lo - hi) * k) * end
+        for t0, kind, dur in props.get("sfx") or []:  # music moves from the anime-edit kit
+            if kind not in ("cut", "muffle"):
+                continue
+            w = np.clip(np.minimum((ts - t0) / 0.03, (t0 + dur - ts) / 0.06), 0, 1)  # window, 30 ms in / 60 ms out
+            if kind == "cut":
+                g = g * (1 - w)
+            else:
+                dull = np.stack([np.convolve(mu[:, c], np.ones(64) / 64, "same") for c in (0, 1)], 1)
+                mu = mu * (1 - w[:, None]) + dull * w[:, None] * 1.4
+        mix[:len(mu)] += mu * g[:, None]
     if props.get("sfx"):  # signature sound effects: [[time, name, gain], ...]
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import hussly_sfx
