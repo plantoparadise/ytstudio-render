@@ -1,20 +1,139 @@
 {
-  "kind": "scene3d",
-  "channel": "hussly",
-  "scene": "hussly_hood",
-  "music": "phonk",
-  "seed": 23,
-  "title": "In this town, nobody touches the kid in the black hoodie",
-  "description": "Nobody. Not even the guards.",
-  "hashtags": ["#hussly", "#shorts"],
-  "segments": [
-    {"say": "In this town, nobody touches the kid in the black hoodie."},
-    {"say": "Hey, you. Hood off. NOW.", "voice": "en-US-ChristopherNeural", "pitch": "-6Hz", "rate": "+8%", "who": "guard"},
-    {"say": "He didn't even look at him."},
-    {"say": "Guards! Take him DOWN!", "voice": "en-US-GuyNeural", "pitch": "-12Hz", "rate": "+10%", "who": "captain"},
-    {"say": "Then... he looked up."},
-    {"pause": 1.9},
-    {"say": "Okay... okay. Keep the hood.", "voice": "en-US-ChristopherNeural", "pitch": "-2Hz", "rate": "-6%", "who": "guard"},
-    {"say": "Follow. Tomorrow, you find out WHY."}
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hussly_hood",
+ "music": "phonk",
+ "seed": 23,
+ "title": "In this town, nobody touches the kid in the black hoodie",
+ "description": "Nobody. Not even the guards.",
+ "hashtags": [
+  "#hussly",
+  "#shorts"
+ ],
+ "segments": [
+  {
+   "say": "In this town, nobody touches the kid in the black hoodie."
+  },
+  {
+   "say": "Hey, you. Hood off. NOW.",
+   "voice": "en-US-ChristopherNeural",
+   "pitch": "-6Hz",
+   "rate": "+8%",
+   "who": "guard"
+  },
+  {
+   "say": "He didn't even look at him."
+  },
+  {
+   "say": "Guards! Take him DOWN!",
+   "voice": "en-US-GuyNeural",
+   "pitch": "-12Hz",
+   "rate": "+10%",
+   "who": "captain"
+  },
+  {
+   "say": "Then... he looked up."
+  },
+  {
+   "pause": 1.9
+  },
+  {
+   "say": "Okay... okay. Keep the hood.",
+   "voice": "en-US-ChristopherNeural",
+   "pitch": "-2Hz",
+   "rate": "-6%",
+   "who": "guard"
+  },
+  {
+   "say": "Follow. Tomorrow, you find out WHY."
+  }
+ ],
+ "captionStyle": "serif",
+ "sfx": [
+  [
+   0.02,
+   "whoosh",
+   0.5
+  ],
+  [
+   0.9,
+   "drop",
+   0.35
+  ],
+  [
+   "w:NOW-0.12",
+   "swish",
+   0.4
+  ],
+  [
+   "w:NOW",
+   "impact",
+   0.4
+  ],
+  [
+   "w:DOWN-0.1",
+   "swish",
+   0.45
+  ],
+  [
+   "w:DOWN",
+   "boom",
+   0.45
+  ],
+  [
+   "s4-0.05",
+   "cut",
+   "s5+0.12"
+  ],
+  [
+   "w:up-0.2",
+   "aura",
+   0.55
+  ],
+  [
+   "s5-0.78",
+   "reverse",
+   0.4
+  ],
+  [
+   "s5+0.12",
+   "impact",
+   0.75
+  ],
+  [
+   "s5+0.14",
+   "drop",
+   0.6
+  ],
+  [
+   "s5+0.17",
+   "rumble",
+   0.5
+  ],
+  [
+   "s5+0.64",
+   "impact",
+   0.4
+  ],
+  [
+   "s5+0.22",
+   "whoosh",
+   0.5
+  ],
+  [
+   "s6-0.1",
+   "muffle",
+   "s6e+0.1"
+  ],
+  [
+   "end-1.6",
+   "riser",
+   0.35
+  ],
+  [
+   "w:WHY",
+   "hit",
+   0.55
   ]
+ ]
 }

@@ -85,6 +85,54 @@ def scene3d(channel, job, plan):
     print("done:", job)
 
 
+def _anchor(v, tm):
+    """Cue time from a number or an anchor: 'w:NOW-0.12' (word start), 's5+0.12' / 's5e' (segment start/end), 'end'."""
+    if isinstance(v, (int, float)):
+        return float(v)
+    import re
+    m = re.match(r"^(w:([^+-]+)|s(\d+)(e?)|end)([+-][\d.]+)?$", v)
+    if not m:
+        raise ValueError(f"bad cue anchor {v}")
+    if m.group(2):
+        t = tm["times"][tm["words"].index(m.group(2))][0]
+    elif m.group(3):
+        sg = tm["segments"][int(m.group(3))]; t = sg["t1"] if m.group(4) else sg["t0"]
+    else:
+        t = tm["duration"]
+    return t + float(m.group(5) or 0)
+
+
+def scene_prepare(job, plan):
+    """Hand-made scene job (kind scene3d) for the parallel GitHub render: voice + props + music + sfx + meta."""
+    jid = os.path.basename(job)
+    pub = os.path.join(ROOT, "video", "public", "jobs", jid); os.makedirs(pub, exist_ok=True)
+    segs = os.path.join(job, "segments.json")
+    json.dump(plan["segments"], open(segs, "w", encoding="utf-8"))
+    if not os.path.exists(os.path.join(pub, "timings.json")):
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "edge_voice.py"), segs, pub,
+                        plan.get("voice", "en-US-AndrewNeural"), plan.get("rate", "+4%")], check=True)
+    open(os.path.join(ROOT, "video", "src", "scene3d", "job.js"), "w").write(f"export {{ createScene }} from './library/{plan['scene']}.js';\n")
+    tm = json.load(open(os.path.join(pub, "timings.json"), encoding="utf-8"))
+    props = {"timings": tm, "audio": f"jobs/{jid}/vo.mp3", "tail": plan.get("tail", 0.8), "captionStyle": plan.get("captionStyle", "serif")}
+    seed = plan.get("seed") or sum(map(ord, jid)) % 97 + 1
+    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "phonk.py"), os.path.join(pub, "music.wav"), str(tm["duration"] + 4), str(seed)], check=True)
+    props.update(music=f"jobs/{jid}/music.wav", musicLow=plan.get("musicLow", 0.03), musicHigh=plan.get("musicHigh", 0.06))
+    cues = []
+    for t, name, g in plan.get("sfx", []):  # director cues with anchors; cut/muffle may give an END anchor instead of a duration
+        t0 = _anchor(t, tm)
+        if name in ("cut", "muffle") and isinstance(g, str):
+            g = _anchor(g, tm) - t0
+        cues.append([round(t0, 3), name, g])
+    props["sfx"] = cues
+    pp = os.path.join(job, "props.json")
+    json.dump(props, open(pp, "w", encoding="utf-8"))
+    dur = tm["duration"] + props["tail"]
+    desc = plan.get("description", "").strip() + "\n\n" + " ".join(plan.get("hashtags", ["#shorts"]))
+    json.dump({"title": plan["title"][:100], "description": desc[:4900], "tags": plan.get("tags", [])[:15], "categoryId": "24", "duration": dur},
+              open(os.path.join(job, "meta.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    return "Scene3D", pp, dur
+
+
 def hussly_prepare(job, plan):
     """Hussly story job: writer script -> voice + timings + render props. Returns (composition, props path, duration)."""
     import shutil
@@ -174,11 +222,14 @@ def main():
         frames = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--frames=")), None)
         out = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--out=")), None)
         if "--prepare" in sys.argv:  # CI: voice + props + meta (+ thumbnail), then chunks render in parallel
-            comp, pp, dur = hussly_prepare(job, plan)
-            hussly_meta(job, plan, dur)
-            if plan["format"] == "long" and "--no-thumb" not in sys.argv:
-                hussly_thumb(job, plan)
-            frames = int(round(dur * 30)); size = 600  # ~1 s/frame with bloom: 600-frame chunks finish in ~10 min on parallel runners
+            if plan.get("kind") == "scene3d":  # hand-made scene (library/<scene>.js)
+                comp, pp, dur = scene_prepare(job, plan)
+            else:
+                comp, pp, dur = hussly_prepare(job, plan)
+                hussly_meta(job, plan, dur)
+                if plan["format"] == "long" and "--no-thumb" not in sys.argv:
+                    hussly_thumb(job, plan)
+            frames = int(round(dur * 30)); size = 120 if plan.get("kind") == "scene3d" else 600  # Shorts: many small chunks run at once  # ~1 s/frame with bloom: 600-frame chunks finish in ~10 min on parallel runners
             chunks = [f"{a}-{min(frames, a + size) - 1}" for a in range(0, frames, size)]
             json.dump({"comp": comp, "props": os.path.relpath(pp, ROOT).replace(os.sep, "/"), "frames": frames, "chunks": chunks},
                       open(os.path.join(job, "render.json"), "w"))

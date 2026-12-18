@@ -42,6 +42,7 @@ jobs:
             jobs/${{ github.event.inputs.job }}/
             video/public/jobs/${{ github.event.inputs.job }}/
             video/public/music/
+            video/src/scene3d/job.js
 
   chunk:
     needs: prep
