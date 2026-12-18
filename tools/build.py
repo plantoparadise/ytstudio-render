@@ -138,7 +138,9 @@ def scene_prepare(job, plan):
     json.dump(props, open(pp, "w", encoding="utf-8"))
     dur = tm["duration"] + props["tail"]
     desc = plan.get("description", "").strip() + "\n\n" + " ".join(plan.get("hashtags", ["#shorts"]))
-    json.dump({"title": plan["title"][:100], "description": desc[:4900], "tags": plan.get("tags", [])[:15], "categoryId": "24", "duration": dur},
+    json.dump({"title": plan["title"][:100], "description": desc[:4900], "tags": plan.get("tags", ["hussly", "in this town", "roblox story", "animation", "story"])[:15],
+               "categoryId": "24", "duration": dur, "format": plan.get("format", "short"), "series": plan.get("series") or {},
+               "caption": plan.get("caption", plan.get("description", ""))},
               open(os.path.join(job, "meta.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     return "Scene3D", pp, dur
 
