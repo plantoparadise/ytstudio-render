@@ -166,10 +166,10 @@ export function softBody(a, THREE, o = {}) {
     put(j, new THREE.TorusGeometry(0.285, 0.018, 6, 24), red, sx * 0.235, -1.14, 0).rotation.x = Math.PI / 2;
     // cartoon hand: palm + mitten fingers + thumb, a bit oversized like toy figures
     const hand = new THREE.Group(); hand.position.set(sx * 0.26, -1.47, 0.02); j.add(hand);
-    put(hand, new THREE.SphereGeometry(0.26, 22, 16), handM, 0, 0, 0, 0.92, 1.0, 0.8);            // palm
-    put(hand, new THREE.SphereGeometry(0.2, 20, 14), handM, 0, -0.2, 0.05, 1.15, 0.9, 0.85);       // curled fingers
-    const th = put(hand, new THREE.CapsuleGeometry(0.075, 0.16, 6, 10), handM, -sx * 0.22, -0.02, 0.1); th.rotation.set(0.4, 0, sx * 0.7); // thumb
-    for (let f = -1; f <= 1; f++) put(hand, new THREE.CylinderGeometry(0.006, 0.006, 0.12, 4), new THREE.MeshStandardMaterial({ color: '#c99a70' }), f * 0.07, -0.25, 0.21); // finger creases
+    put(hand, new THREE.SphereGeometry(0.25, 22, 16), handM, 0, 0, 0, 0.72, 1.0, 0.95);           // palm faces the leg (like a real relaxed arm)
+    put(hand, new THREE.SphereGeometry(0.19, 20, 14), handM, -sx * 0.03, -0.2, 0.02, 0.8, 0.9, 1.15); // curled fingers
+    const th = put(hand, new THREE.CapsuleGeometry(0.075, 0.14, 6, 10), handM, -sx * 0.05, -0.04, 0.22); th.rotation.set(1.1, 0, 0); // thumb points forward
+    for (let f = -1; f <= 1; f++) put(hand, new THREE.CylinderGeometry(0.006, 0.006, 0.12, 4), new THREE.MeshStandardMaterial({ color: '#c99a70' }), -sx * 0.16, -0.22, f * 0.07).rotation.x = Math.PI / 2; // finger creases on the outside
   }
 
   // ---- pants (slightly baggy, bunching over the shoes) + chunky sneakers
@@ -179,9 +179,9 @@ export function softBody(a, THREE, o = {}) {
     const j = a.joints[k];
     put(j, lg, cloth(pants, 0.85), sx * 0.02, 0, 0, 1, 1, 0.95);
     const sm = new THREE.MeshStandardMaterial({ color: shoe, roughness: 0.5 });
-    put(j, new THREE.SphereGeometry(0.5, 24, 16), sm, sx * 0.02, -1.72, 0.2, 1.0, 0.52, 1.45);
-    put(j, new THREE.CylinderGeometry(0.53, 0.56, 0.14, 24), new THREE.MeshStandardMaterial({ color: '#d4d4d8', roughness: 0.7 }), sx * 0.02, -1.93, 0.18, 1, 1, 1.5);
-    put(j, new THREE.SphereGeometry(0.12, 10, 8), red, sx * 0.02 + sx * 0.42, -1.72, -0.1, 0.4, 0.8, 1.2); // red heel tab
+    put(j, new THREE.SphereGeometry(0.42, 24, 16), sm, sx * 0.02, -1.74, 0.14, 1.0, 0.5, 1.3);
+    put(j, new THREE.CylinderGeometry(0.44, 0.46, 0.12, 24), new THREE.MeshStandardMaterial({ color: '#d4d4d8', roughness: 0.7 }), sx * 0.02, -1.94, 0.12, 1, 1, 1.35);
+    put(j, new THREE.SphereGeometry(0.1, 10, 8), red, sx * 0.02, -1.66, -0.38, 1.2, 0.8, 0.4); // red heel tab
   }
   return a;
 }
