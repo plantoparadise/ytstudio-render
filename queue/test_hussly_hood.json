@@ -2,8 +2,8 @@
  "kind": "scene3d",
  "channel": "hussly",
  "scene": "hussly_hood",
- "music": "phonk",
- "seed": 23,
+ "music": "aura",
+ "seed": 3,
  "title": "In this town, nobody touches the kid in the black hoodie",
  "description": "Nobody. Not even the guards.",
  "hashtags": [
@@ -135,5 +135,6 @@
    "hit",
    0.55
   ]
- ]
+ ],
+ "drop": "s5+0.12"
 }

@@ -101,6 +101,68 @@ export function createHussly(avatarKit, THREE, opts = {}) {
   return a;
 }
 
+
+// ---- Soft cartoon body (not Roblox boxes): rounded hoodie with pocket, cuffs and strings, soft sleeves,
+// mitten hands, rounded pants, chunky sneakers. Rides the same rig joints, so every pose/walk still works.
+let _knit = null;
+function knitTex(THREE) {
+  if (_knit) return _knit;
+  const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+  g.fillStyle = '#808080'; g.fillRect(0, 0, 256, 256);
+  for (let y = 0; y < 256; y += 4) for (let x = 0; x < 256; x += 4) { const v = 118 + ((x * 7 + y * 13) % 23); g.fillStyle = `rgb(${v},${v},${v})`; g.fillRect(x, y, 4, 2); }
+  _knit = new THREE.CanvasTexture(c); _knit.wrapS = _knit.wrapT = THREE.RepeatWrapping; _knit.repeat.set(3, 3);
+  return _knit;
+}
+export function softBody(a, THREE, o = {}) {
+  const hoodie = o.hoodie || '#1b1b21', pants = o.pants || '#101013', shoe = o.shoe || '#f4f4f5', skin = o.skin || HUSSLY_HERO.skin, accent = o.accent || '#e11d2a';
+  const cloth = (c, r = 0.92) => new THREE.MeshStandardMaterial({ color: c, roughness: r, bumpMap: knitTex(THREE), bumpScale: 0.6 });
+  const put = (parent, geo, m, x, y, z, sx = 1, sy = 1, sz = 1) => { const o2 = new THREE.Mesh(geo, m); o2.position.set(x, y, z); o2.scale.set(sx, sy, sz); o2.castShadow = o2.receiveShadow = true; parent.add(o2); return o2; };
+  // hide the box body (keep the head, hand mounts and joints)
+  const keep = new Set(); a.joints.head.traverse((x) => keep.add(x)); Object.values(a.hands).forEach((h) => h.traverse((x) => keep.add(x)));
+  const hideIn = (root) => root.traverse((x) => { if (x.isMesh && !keep.has(x)) { x.material = x.material.clone(); x.material.visible = false; x.castShadow = false; } });
+  hideIn(a.parts.torso);
+  for (const k of ['leftLeg', 'rightLeg']) hideIn(a.joints[k]);
+  const T = a.joints.torso;
+  // hoodie body: lathe profile, oval section, soft shoulders, ribbed hem
+  const prof = [[0, -0.34], [0.88, -0.36], [0.95, -0.28], [0.93, -0.16], [0.9, -0.06], [0.86, 0.4], [0.85, 0.75], [0.9, 1.25], [0.96, 1.6], [0.92, 1.86], [0.72, 2.0], [0.42, 2.08], [0, 2.1]].map(([r, y]) => new THREE.Vector2(r, y));
+  const hm = cloth(hoodie);
+  put(T, new THREE.LatheGeometry(prof, 40), hm, 0, 0, 0, 1.0, 1, 0.74);
+  put(T, new THREE.TorusGeometry(0.9, 0.09, 10, 40), cloth('#0c0c0f'), 0, -0.26, 0, 1, 1, 0.76).rotation.x = Math.PI / 2; // hem rib
+  const red = new THREE.MeshStandardMaterial({ color: accent, roughness: 0.5, emissive: accent, emissiveIntensity: 0.25 });
+  put(T, new THREE.TorusGeometry(0.905, 0.022, 6, 48), red, 0, -0.15, 0, 1, 1, 0.76).rotation.x = Math.PI / 2; // red piping
+  // kangaroo pocket
+  const pk = put(T, new THREE.CapsuleGeometry(0.28, 0.9, 6, 16), cloth('#18181d'), 0, 0.3, 0.62, 1, 1, 0.22); pk.rotation.z = Math.PI / 2;
+  // collar (the hood bunched behind the neck) + strings
+  put(T, new THREE.TorusGeometry(0.5, 0.17, 10, 28), hm, 0, 2.02, -0.04, 1, 1, 0.9).rotation.x = Math.PI / 2;
+  const str = new THREE.MeshStandardMaterial({ color: '#e5e7eb', roughness: 0.6 });
+  for (const sx of [-1, 1]) {
+    const s1 = put(T, new THREE.CylinderGeometry(0.035, 0.035, 0.7, 6), str, sx * 0.2, 1.66, 0.72); s1.rotation.z = sx * 0.06;
+    put(T, new THREE.CylinderGeometry(0.05, 0.05, 0.12, 8), new THREE.MeshStandardMaterial({ color: accent, roughness: 0.5 }), sx * 0.22, 1.28, 0.73); // red aglets
+  }
+  // sleeves + mitten hands on the arm joints (the joint itself is the shoulder pivot)
+  for (const [k, sx] of [['leftArm', 1], ['rightArm', -1]]) {
+    const j = a.joints[k];
+    hideIn(j);
+    const sl = put(j, new THREE.CapsuleGeometry(0.31, 1.3, 8, 20), hm, sx * 0.3, -0.45, 0, 1, 1, 0.95); sl.rotation.z = sx * 0.1;
+    put(j, new THREE.SphereGeometry(0.36, 20, 14), hm, sx * 0.16, 0.2, 0, 1.2, 0.8, 0.95); // shoulder blends into the body
+    put(j, new THREE.CylinderGeometry(0.3, 0.28, 0.2, 18), cloth('#0c0c0f'), sx * 0.39, -1.3, 0); // cuff
+    put(j, new THREE.TorusGeometry(0.3, 0.02, 6, 24), red, sx * 0.385, -1.19, 0).rotation.x = Math.PI / 2;
+    const hand = put(j, new THREE.SphereGeometry(0.34, 20, 16), new THREE.MeshStandardMaterial({ color: skin, roughness: 0.6 }), sx * 0.41, -1.56, 0.05, 0.9, 1.08, 0.85);
+    put(hand, new THREE.SphereGeometry(0.13, 12, 10), hand.material, sx * -0.3, 0.12, 0.12); // thumb
+  }
+  // pants + sneakers on the leg joints
+  for (const [k, sx] of [['leftLeg', 1], ['rightLeg', -1]]) {
+    const j = a.joints[k];
+    put(j, new THREE.CapsuleGeometry(0.45, 1.05, 8, 18), cloth(pants, 0.85), sx * 0.02, -0.82, 0, 1, 1, 0.95);
+    put(j, new THREE.CylinderGeometry(0.47, 0.5, 0.3, 18), cloth(pants, 0.85), sx * 0.02, -1.42, 0); // hem
+    const sm = new THREE.MeshStandardMaterial({ color: shoe, roughness: 0.55 });
+    put(j, new THREE.SphereGeometry(0.5, 24, 16), sm, sx * 0.02, -1.74, 0.2, 1.0, 0.5, 1.45); // chunky toe box
+    put(j, new THREE.CylinderGeometry(0.52, 0.55, 0.14, 24), new THREE.MeshStandardMaterial({ color: '#d4d4d8', roughness: 0.7 }), sx * 0.02, -1.93, 0.18, 1, 1, 1.5); // sole
+    put(j, new THREE.TorusGeometry(0.3, 0.05, 6, 18), new THREE.MeshStandardMaterial({ color: '#27272a', roughness: 0.6 }), sx * 0.02, -1.6, 0.42, 1, 0.6, 1).rotation.x = -0.9; // laces hint
+  }
+  return a;
+}
+
 // ---- Exact logo hero: 3D model generated from the logo (public/models/hussly.glb, TRELLIS image-to-3D).
 // The model is the head + hair + mask + hood; it replaces the kit head and rides the head joint, the body stays the black hoodie rig.
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
@@ -131,6 +193,7 @@ export async function createHusslyGLB(avatarKit, THREE, opts = {}) {
     const glow = new THREE.PointLight('#ff2030', 4.5, 4, 1.4); glow.position.set(0, 0.9, -1.2); a.joints.head.add(glow);
     a.setFace = (nm) => { a.currentFace = nm; }; // face is baked into the model (logo eyes)
     a.glb = holder;
+    if (opts.soft !== false) softBody(a, THREE);
     return a;
   } catch (e) {
     console.error('hussly.glb failed, using built hero', e);

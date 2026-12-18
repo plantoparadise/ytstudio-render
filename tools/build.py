@@ -115,8 +115,14 @@ def scene_prepare(job, plan):
     tm = json.load(open(os.path.join(pub, "timings.json"), encoding="utf-8"))
     props = {"timings": tm, "audio": f"jobs/{jid}/vo.mp3", "tail": plan.get("tail", 0.8), "captionStyle": plan.get("captionStyle", "serif")}
     seed = plan.get("seed") or sum(map(ord, jid)) % 97 + 1
-    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "phonk.py"), os.path.join(pub, "music.wav"), str(tm["duration"] + 4), str(seed)], check=True)
-    props.update(music=f"jobs/{jid}/music.wav", musicLow=plan.get("musicLow", 0.03), musicHigh=plan.get("musicHigh", 0.06))
+    mus = os.path.join(pub, "music.wav")
+    if plan.get("music") == "aura":  # dark choir + bells + 808, drops on the power moment
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "aura.py"), mus, str(tm["duration"] + 4), str(seed), str(_anchor(plan.get("drop", "end-6"), tm))], check=True)
+        lo, hi = 0.12, 0.22
+    else:
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "phonk.py"), mus, str(tm["duration"] + 4), str(seed)], check=True)
+        lo, hi = 0.03, 0.06
+    props.update(music=f"jobs/{jid}/music.wav", musicLow=plan.get("musicLow", lo), musicHigh=plan.get("musicHigh", hi))
     cues = []
     for t, name, g in plan.get("sfx", []):  # director cues with anchors; cut/muffle may give an END anchor instead of a duration
         t0 = _anchor(t, tm)
