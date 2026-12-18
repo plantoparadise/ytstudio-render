@@ -70,6 +70,12 @@ def hat(r, d=0.05):
     return (n - np.convolve(n, np.ones(3) / 3, "same")) * np.exp(-t * 90)
 
 
+def put(buf, a, y, g=1.0):  # add y into buf at sample a, clipped to the buffer
+    if a >= len(buf) or a < 0:
+        return
+    m = min(len(y), len(buf) - a); buf[a:a + m] += y[:m] * g
+
+
 def main():
     out, secs = sys.argv[1], float(sys.argv[2])
     seed = int(sys.argv[3]) if len(sys.argv) > 3 else 1
@@ -94,20 +100,20 @@ def main():
             if (i + b) % 3 == 0 or i == 0:
                 bt = t + i * beat / 2; ai = int(bt * SR)
                 y = bell(st(48 + melody[(i + b) % 8] + (rt if i % 4 == 0 else 0) * 0), 1.4)
-                bells[ai:ai + len(y)] += y[:n - ai] * (0.35 if i else 0.5)
+                put(bells, ai, y, (0.35 if i else 0.5))
         if t >= drop - 0.01:
             nxt = prog[(b + 1) % 4][0]
             for o, d, gl in ((0, beat * 2.5, None), (beat * 2.5, beat * 1.5, st(nxt))):
                 ai = int((t + o) * SR); y = k808(st(rt + 12), d, gl)
-                bass[ai:ai + len(y)] += y[:n - ai]
+                put(bass, ai, y)
             for i in range(4):
                 bt = t + i * beat
-                if i in (0,) or (i == 2 and b % 2): y = kick(); ai = int(bt * SR); drums[ai:ai + len(y)] += y[:n - ai] * 0.9
-                if i == 2: y = clap(r); ai = int(bt * SR); drums[ai:ai + len(y)] += y[:n - ai] * 0.55
+                if i in (0,) or (i == 2 and b % 2): y = kick(); ai = int(bt * SR); put(drums, ai, y, 0.9)
+                if i == 2: y = clap(r); ai = int(bt * SR); put(drums, ai, y, 0.55)
                 rolls = 3 if (i == 3 and b % 2) else 2
                 for k in range(rolls * (2 if (i == 3 and b % 4 == 3) else 1)):
                     sub = beat / (rolls * (2 if (i == 3 and b % 4 == 3) else 1))
-                    y = hat(r); ai = int((bt + k * sub) * SR); drums[ai:ai + len(y)] += y[:n - ai] * 0.22
+                    y = hat(r); ai = int((bt + k * sub) * SR); put(drums, ai, y, 0.22)
         t += bar; b += 1
     ts = np.arange(n) / SR
     pre = np.clip((ts - 0) / 1.5, 0, 1)
