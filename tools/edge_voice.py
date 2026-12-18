@@ -1,6 +1,6 @@
 """Free Edge-TTS narration with word timings + fixed Huss clip splicing.
 Usage: python tools/edge_voice.py <segments.json> <out_dir> [voice] [rate]
-segments.json = [{"say": "In this town..."}, {"huss": "double"}, {"say": "..."}, {"pause": 0.4}]
+segments.json = [{"say": "In this town..."}, {"huss": "double"}, {"say": "...", "voice": "en-US-ChristopherNeural", "pitch": "-8Hz", "who": "guard"}, {"pause": 0.4}]
 Writes out_dir/vo.mp3 and out_dir/timings.json:
   {words, times:[[t0,t1]], duration, segments:[{kind, text|clip, t0, t1, hits?}], hussBeats:[{t0,t1,kind,hits}]}
 """
@@ -26,9 +26,9 @@ def to_wav(src, dst, trim=False):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, *af, "-ar", str(SR), "-ac", "1", dst], check=True)
 
 
-async def tts(text, voice, rate, mp3):
+async def tts(text, voice, rate, mp3, pitch="+0Hz"):
     words = []
-    com = edge_tts.Communicate(text, voice=voice, rate=rate, boundary="WordBoundary")
+    com = edge_tts.Communicate(text, voice=voice, rate=rate, pitch=pitch, boundary="WordBoundary")
     with open(mp3, "wb") as fh:
         async for c in com.stream():
             if c["type"] == "audio":
@@ -50,7 +50,7 @@ def main():
             mp3, wav = os.path.join(tmp, f"{i}.mp3"), os.path.join(tmp, f"{i}.wav")
             for attempt in range(5):
                 try:
-                    ws = asyncio.run(tts(s["say"], voice, rate, mp3)); break
+                    ws = asyncio.run(tts(s["say"], s.get("voice", voice), s.get("rate", rate), mp3, s.get("pitch", "+0Hz"))); break  # per-line voice = character dialogue
                 except Exception as e:  # Edge endpoint hiccups: retry
                     print("edge retry", attempt + 1, type(e).__name__); time.sleep(3 * (attempt + 1))
             else:
@@ -60,7 +60,7 @@ def main():
             # Edge pads ~0.1 s at both ends; keep it, it reads naturally between beats
             for w, a, b in ws:
                 words.append(w); times.append([round(t + a, 3), round(t + b, 3)])
-            segments.append({"kind": "say", "text": s["say"], "t0": round(t, 3), "t1": round(t + d, 3)})
+            segments.append({"kind": "say", "text": s["say"], "t0": round(t, 3), "t1": round(t + d, 3), **({"who": s["who"]} if s.get("who") else {})})
             parts.append(wav); t += d
         elif "huss" in s:
             f, hits = HUSS[s["huss"]]

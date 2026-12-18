@@ -68,11 +68,12 @@ def scene3d(channel, job, plan):
     json.dump(plan["segments"], open(segs, "w", encoding="utf-8"))
     subprocess.run([sys.executable, os.path.join(ROOT, "tools", "edge_voice.py"), segs, pub,
                     plan.get("voice", "en-US-AndrewNeural"), plan.get("rate", "+4%")], check=True)
-    shutil.copy(os.path.join(ROOT, "video", "src", "scene3d", "library", plan["scene"] + ".js"),
-                os.path.join(ROOT, "video", "src", "scene3d", "job.js"))
+    open(os.path.join(ROOT, "video", "src", "scene3d", "job.js"), "w").write(f"export {{ createScene }} from './library/{plan['scene']}.js';\n")  # re-export: library scenes import ../story kits
     tm = json.load(open(os.path.join(pub, "timings.json"), encoding="utf-8"))
     pp = os.path.join(job, "props.json")
-    props = {"timings": tm, "audio": f"jobs/{jid}/vo.mp3", "tail": plan.get("tail", 0.8), "qaStrict": True}
+    props = {"timings": tm, "audio": f"jobs/{jid}/vo.mp3", "tail": plan.get("tail", 0.8), "qaStrict": plan.get("qaStrict", True)}
+    if plan.get("captionStyle"):
+        props["captionStyle"] = plan["captionStyle"]
     if plan.get("music") == "phonk":  # original synthesized beat, no Content ID
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "phonk.py"), os.path.join(pub, "music.wav"), str(tm["duration"] + 3), str(plan.get("seed", 7))], check=True)
         props["music"] = f"jobs/{jid}/music.wav"

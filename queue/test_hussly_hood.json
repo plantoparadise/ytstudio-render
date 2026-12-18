@@ -1,0 +1,20 @@
+{
+  "kind": "scene3d",
+  "channel": "hussly",
+  "scene": "hussly_hood",
+  "music": "phonk",
+  "seed": 23,
+  "title": "In this town, nobody touches the kid in the black hoodie",
+  "description": "Nobody. Not even the guards.",
+  "hashtags": ["#hussly", "#shorts"],
+  "segments": [
+    {"say": "In this town, nobody touches the kid in the black hoodie."},
+    {"say": "Hey, you. Hood off. NOW.", "voice": "en-US-ChristopherNeural", "pitch": "-6Hz", "rate": "+8%", "who": "guard"},
+    {"say": "He didn't even look at him."},
+    {"say": "Guards! Take him DOWN!", "voice": "en-US-GuyNeural", "pitch": "-12Hz", "rate": "+10%", "who": "captain"},
+    {"say": "Then... he looked up."},
+    {"pause": 1.9},
+    {"say": "Okay... okay. Keep the hood.", "voice": "en-US-ChristopherNeural", "pitch": "-2Hz", "rate": "-6%", "who": "guard"},
+    {"say": "Follow. Tomorrow, you find out WHY."}
+  ]
+}

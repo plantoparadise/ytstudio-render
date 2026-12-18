@@ -7,6 +7,12 @@ import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer
 import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
+import { ShaderPass } from 'three/examples/jsm/postprocessing/ShaderPass.js';
+import { BokehPass } from 'three/examples/jsm/postprocessing/BokehPass.js';
+// @ts-ignore plain JS kit
+import { AnimeShader } from './story/fx.js';
+import { loadFont as loadSerif } from '@remotion/google-fonts/LibreBaskerville';
+import { loadFont as loadCaps } from '@remotion/google-fonts/Cinzel';
 import { AbsoluteFill, Audio, cancelRender, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { loadFont } from '@remotion/google-fonts/Fredoka';
 import * as avatarKit from '../vhoo/avatar-kit.js';
@@ -14,17 +20,20 @@ import * as avatarKit from '../vhoo/avatar-kit.js';
 import { createScene } from './job.js';
 
 const { fontFamily } = loadFont('normal', { weights: ['600', '700'] });
+const serif = loadSerif('normal', { weights: ['700'] }).fontFamily;
+const caps = loadCaps('normal', { weights: ['900'] }).fontFamily;
 
 export type Timings = {
   words: string[]; times: [number, number][]; duration: number;
   segments: { kind: string; t0: number; t1: number; text?: string; clip?: string; hits?: [number, number][] }[];
   hussBeats: { kind: string; t0: number; t1: number; hits: [number, number][] }[];
 };
-export type Scene3DProps = { timings: Timings; audio?: string; music?: string; musicFrom?: number; musicLow?: number; musicHigh?: number; tail?: number; captions?: boolean; qaStrict?: boolean; plan?: any; endCard?: string; endCardSub?: string; thumbText?: string };
+export type Scene3DProps = { timings: Timings; audio?: string; music?: string; musicFrom?: number; musicLow?: number; musicHigh?: number; tail?: number; captions?: boolean; captionStyle?: 'pop' | 'serif'; qaStrict?: boolean; plan?: any; endCard?: string; endCardSub?: string; thumbText?: string };
 
 export const scene3dLength = (p: Scene3DProps) => Math.ceil(((p.timings?.duration || 10) + (p.tail ?? 0.6)) * 30);
 
-type Built = { scene: THREE.Scene; camera: THREE.Camera; update: (t: number, f: number, fps: number) => void };
+type Post = { impact?: number; flash?: number; ca?: number; blur?: number; center?: [number, number]; focus?: number; aperture?: number; grade?: number };
+type Built = { scene: THREE.Scene; camera: THREE.Camera; update: (t: number, f: number, fps: number) => void; post?: Post; dof?: boolean };
 
 // Captions: 1-3 word chunks split on pauses / punctuation, active word highlighted
 function chunks(t: Timings) {
@@ -61,6 +70,35 @@ const Captions: React.FC<{ t: number; timings: Timings; land?: boolean }> = ({ t
           }}>{w.replace(/[.,!?]+$/, '').toUpperCase()}</span>
         );
       })}
+    </div>
+  );
+};
+
+// Serif "anime edit" captions: whole phrase at once, ALL-CAPS words in the script are the punch word (big Cinzel line)
+const SerifCaptions: React.FC<{ t: number; timings: Timings; land?: boolean }> = ({ t, timings, land }) => {
+  const list = React.useMemo(() => chunks(timings), [timings]);
+  const c = list.find((x) => t >= x.a - 0.05 && t < x.b + 0.25);
+  if (!c) return null;
+  const u = Math.min(1, (t - c.a + 0.05) / 0.16);
+  const back = 1 + 2.6 * Math.pow(u - 1, 3) + 1.6 * Math.pow(u - 1, 2);
+  const lines: { w: string; big: boolean }[][] = [];
+  let cur: { w: string; big: boolean }[] = [];
+  c.w.forEach((w) => {
+    const clean = w.replace(/[^A-Za-z']/g, '');
+    const big = clean.length > 1 && clean === clean.toUpperCase();
+    if (big) { if (cur.length) lines.push(cur); lines.push([{ w, big }]); cur = []; } else cur.push({ w, big });
+  });
+  if (cur.length) lines.push(cur);
+  const sh = '0 4px 18px rgba(0,0,0,0.85), 0 2px 3px rgba(0,0,0,0.9)';
+  return (
+    <div style={{ position: 'absolute', top: land ? '80%' : '66%', left: 50, right: 50, transform: `translateY(-50%) scale(${0.7 + 0.3 * back})`, opacity: Math.min(1, u * 2), textAlign: 'center', color: '#fff' }}>
+      {lines.map((ln, i) => (
+        <div key={i} style={ln[0].big
+          ? { fontFamily: caps, fontWeight: 900, fontSize: land ? 120 : 150, lineHeight: 1.0, letterSpacing: 2, textShadow: sh + ', 0 0 30px rgba(255,255,255,0.25)' }
+          : { fontFamily: serif, fontWeight: 700, fontSize: land ? 58 : 70, lineHeight: 1.15, textShadow: sh }}>
+          {ln.map((x) => x.w).join(' ')}
+        </div>
+      ))}
     </div>
   );
 };
@@ -125,11 +163,11 @@ function talkLevel(ph: [number, number][], ts: number) {
 }
 const lerpVol = (hi: number, lo: number, k: number) => hi + (lo - hi) * k;
 
-export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3', music, musicFrom = 0, musicLow = 0.14, musicHigh = 0.3, captions = true, qaStrict = false, plan, endCard, endCardSub, thumbText }) => {
+export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3', music, musicFrom = 0, musicLow = 0.14, musicHigh = 0.3, captions = true, captionStyle, qaStrict = false, plan, endCard, endCardSub, thumbText }) => {
   const frame = useCurrentFrame();
   const { width, height, fps, durationInFrames } = useVideoConfig();
   const canvas = useRef<HTMLCanvasElement>(null);
-  const ref = useRef<{ r: THREE.WebGLRenderer; b: Built; fx?: EffectComposer } | null>(null);
+  const ref = useRef<{ r: THREE.WebGLRenderer; b: Built; fx?: EffectComposer; anime?: ShaderPass; bokeh?: BokehPass } | null>(null);
   const [ready, setReady] = useState(false);
   const [handle] = useState(() => delayRender('scene3d init', { timeoutInMilliseconds: 120000 }));
 
@@ -149,15 +187,17 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
       if (dead) return;
       const issues = qaCheck(b, timings, fps, durationInFrames / fps);
       if (issues.length) { console.error('[QA] ' + issues.join('\n[QA] ')); if (qaStrict) throw new Error('Shot QA failed:\n' + issues.join('\n')); }
-      let fx: EffectComposer | undefined;
-      if (plan) { // story engine: soft glow on lights/eyes/screens, multisampled so edges stay clean
+      let fx: EffectComposer | undefined, anime: ShaderPass | undefined, bokeh: BokehPass | undefined;
+      if (plan || b.post) { // story engine: soft glow on lights/eyes/screens, multisampled so edges stay clean
         const rt = new THREE.WebGLRenderTarget(width, height, { samples: 4, type: THREE.HalfFloatType });
         fx = new EffectComposer(r, rt);
         fx.addPass(new RenderPass(b.scene, b.camera));
         fx.addPass(new UnrealBloomPass(new THREE.Vector2(width / 2, height / 2), 0.22, 0.45, 0.95));
+        if (b.dof) { bokeh = new BokehPass(b.scene, b.camera, { focus: 6, aperture: 0.004, maxblur: 0.012 }); fx.addPass(bokeh); }
         fx.addPass(new OutputPass());
+        if (b.post) { anime = new ShaderPass(AnimeShader); (anime.uniforms as any).res.value = [width, height]; fx.addPass(anime); }
       }
-      ref.current = { r, b, fx };
+      ref.current = { r, b, fx, anime, bokeh };
       setReady(true);
       continueRender(handle);
     })().catch((e) => { console.error(e); cancelRender(e); });
@@ -166,8 +206,14 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
 
   useLayoutEffect(() => {
     if (!ready || !ref.current) return;
-    const { r, b, fx } = ref.current;
+    const { r, b, fx, anime, bokeh } = ref.current;
     b.update(frame / fps, frame, fps);
+    if (anime && b.post) {
+      const p = b.post, U = anime.uniforms as any;
+      U.impact.value = p.impact || 0; U.flash.value = p.flash || 0; U.ca.value = p.ca || 0; U.blur.value = p.blur || 0;
+      U.grade.value = p.grade ?? 0; U.time.value = frame / fps; U.center.value = p.center || [0.5, 0.5];
+    }
+    if (bokeh && b.post) { const U = bokeh.uniforms as any; U.focus.value = b.post.focus ?? 6; U.aperture.value = b.post.aperture ?? 0.004; }
     if (fx) fx.render(); else r.render(b.scene, b.camera);
   }, [frame, ready]);
 
@@ -177,7 +223,9 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
     <AbsoluteFill style={{ background: '#000' }}>
       <canvas ref={canvas} width={width} height={height} style={{ width, height, filter: plan ? 'saturate(1.12) contrast(1.04)' : undefined }} />
       {plan && <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 58%, rgba(0,0,0,0.28) 100%)' }} />}
-      {captions && t < (timings.duration || 0) + 0.2 && <Captions t={t} timings={timings} land={width > height} />}
+      {captions && t < (timings.duration || 0) + 0.2 && (captionStyle === 'serif'
+        ? <SerifCaptions t={t} timings={timings} land={width > height} />
+        : <Captions t={t} timings={timings} land={width > height} />)}
       {thumbText && <div style={{ position: 'absolute', left: 50, right: 50, top: 40, fontFamily, fontWeight: 700, fontSize: width > height ? 150 : 170, lineHeight: 0.95,
         color: '#ffe14d', WebkitTextStroke: '18px #111', paintOrder: 'stroke fill', textShadow: '0 12px 0 rgba(0,0,0,0.45)', transform: 'rotate(-3deg)' }}>{thumbText.toUpperCase()}</div>}
       {endCard && <EndCard t={t} start={(timings.duration || 0) + 0.25} text={endCard} sub={endCardSub} land={width > height} />}
