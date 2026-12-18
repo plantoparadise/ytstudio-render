@@ -3,7 +3,8 @@
 import { makeTools, KITS } from './kits.js';
 import { makeSky, dressWorld } from './world.js';
 
-const HERO = { skin: '#f6d2aa', shirt: '#dc2626', shirtStyle: 'tee', hair: 'spiky', hairColor: '#1f2937', pants: '#1e3a8a', shoe: '#f8fafc', height: 0.94 };
+import { HUSSLY_HERO } from './hero.js';
+const HERO = HUSSLY_HERO;
 const CROWD = [
   { shirt: '#3b82f6', shirtStyle: 'hoodie', longSleeve: true, hat: 'beanie', hatColor: '#ef4444' },
   { shirt: '#a855f7', shirtStyle: 'tee', hair: 'pigtails', hairColor: '#111827' },

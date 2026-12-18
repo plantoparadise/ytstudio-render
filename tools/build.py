@@ -115,6 +115,9 @@ def hussly_prepare(job, plan):
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "lofi.py" if os.path.exists(os.path.join(ROOT, "tools", "lofi.py")) else "phonk.py"),
                         os.path.join(pub, "music.wav"), str(tm["duration"] + 4)], check=True)
         props.update(music=f"jobs/{jid}/music.wav", musicLow=0.06, musicHigh=0.13)
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import hussly_sfx  # signature sound design (whoosh/boom/heartbeat/riser+hit), director cues win if given
+    props["sfx"] = plan.get("sfx") or hussly_sfx.auto_cues(plan, tm, tm["duration"] + 0.25 if props.get("endCard") else tm["duration"] - 0.4)
     pp = os.path.join(job, "props.json")
     json.dump(props, open(pp, "w", encoding="utf-8"))
     return ("Scene3DLong" if long else "Scene3D"), pp, tm["duration"] + props["tail"]

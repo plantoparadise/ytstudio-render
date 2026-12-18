@@ -53,6 +53,17 @@ def main():
         dur = n / SR
         end = np.clip((dur - ts) / 0.8, 0, 1)
         mix[:len(mu)] += mu * ((hi + (lo - hi) * k) * end)[:, None]
+    if props.get("sfx"):  # signature sound effects: [[time, name, gain], ...]
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import hussly_sfx
+        for t0, name, gain in props["sfx"]:
+            if name not in hussly_sfx.SFX:
+                continue
+            fx = hussly_sfx.get(name); a = int(max(0, t0) * SR)
+            if a >= n:
+                continue
+            seg = fx[:n - a]
+            mix[a:a + len(seg)] += seg * gain
     peak = float(np.abs(mix).max() or 1)
     if peak > 0.99:
         mix *= 0.99 / peak

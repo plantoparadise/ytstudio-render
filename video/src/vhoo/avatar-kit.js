@@ -647,6 +647,30 @@ function addHeadgear(head, spec, aniso) {
     st.position.set(0, -0.14, 0.62);
     head.add(st);
   }
+  if (spec.mask) { // face mask over nose+mouth (Hussly mascot): wraps the lower head, brand text on the front
+    const mk = typeof spec.mask === 'object' ? spec.mask : { color: '#0b0b0d', text: 'HUSSLY', textColor: '#e11d2a' };
+    const mm = toyMat(mk.color || '#0b0b0d', 0.75);
+    const band = new THREE.Mesh(new RoundedBoxGeometry(1.42, 0.64, 1.3, 3, 0.26), mm);
+    band.position.set(0, -0.34, 0);
+    band.castShadow = true;
+    head.add(band);
+    if (mk.text) {
+      const cv = document.createElement('canvas'); cv.width = 512; cv.height = 192;
+      const g = cv.getContext('2d');
+      g.clearRect(0, 0, 512, 192);
+      g.font = 'italic 900 112px Impact, "Arial Black", sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.save(); g.translate(256, 100); g.rotate(-0.06);
+      g.fillStyle = mk.textColor || '#e11d2a'; g.fillText(String(mk.text).toUpperCase(), 0, 0);
+      // brushed / scratched look like the logo
+      g.globalCompositeOperation = 'destination-out';
+      for (let i = 0; i < 26; i++) { g.fillRect(-240 + ((i * 97) % 480), -60 + ((i * 53) % 120), 18 + (i % 5) * 6, 3); }
+      g.restore();
+      const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
+      const lab = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.375), new THREE.MeshStandardMaterial({ map: tex, transparent: true, emissive: '#ff2a2a', emissiveMap: tex, emissiveIntensity: 0.35, roughness: 0.6, polygonOffset: true, polygonOffsetFactor: -3 }));
+      lab.position.set(0, -0.35, 0.655);
+      head.add(lab);
+    }
+  }
   if (spec.beard) {
     const bm = toyMat(spec.beard, 0.88);
     const bd = new THREE.Mesh(new RoundedBoxGeometry(1.16, 0.74, 0.38, 3, 0.16), bm);
