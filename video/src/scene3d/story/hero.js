@@ -100,3 +100,40 @@ export function createHussly(avatarKit, THREE, opts = {}) {
   }
   return a;
 }
+
+// ---- Exact logo hero: 3D model generated from the logo (public/models/hussly.glb, TRELLIS image-to-3D).
+// The model is the head + hair + mask + hood; it replaces the kit head and rides the head joint, the body stays the black hoodie rig.
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { staticFile } from 'remotion';
+let glbPromise = null;
+export const HUSSLY_GLB = { scale: 2.5, y: 0.32, z: 0.05, ry: 0, label: [0, -0.17, 1.13] }; // fit inside the head joint (head is 1.36 units wide)
+export async function createHusslyGLB(avatarKit, THREE, opts = {}) {
+  const a = avatarKit.createAvatar({ ...HUSSLY_HERO, mask: undefined }, { name: opts.name || 'hussly' });
+  try {
+    glbPromise = glbPromise || new GLTFLoader().loadAsync(staticFile('models/hussly.glb'));
+    const gltf = await glbPromise;
+    const model = gltf.scene.clone(true);
+    model.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; const m = o.material; if (m) { m.metalness = 0; m.roughness = 0.75; m.color = new THREE.Color(2.2, 2.2, 2.2); m.emissive = new THREE.Color('#ffffff'); m.emissiveMap = m.map; m.emissiveIntensity = 0.6; m.needsUpdate = true; } } });
+    let head = null;
+    a.joints.head.traverse((o) => { if (!head && o.isMesh && o.geometry?.parameters?.width === 1.36) head = o; });
+    if (head) { head.visible = false; head.children.forEach((c) => (c.visible = false)); }
+    const holder = new THREE.Group();
+    const c = HUSSLY_GLB; holder.scale.setScalar(c.scale); holder.position.set(0, (head ? head.position.y : 0.62) + c.y, c.z); holder.rotation.y = c.ry;
+    holder.add(model); a.joints.head.add(holder);
+    // red HUSSLY on the mask (lost in the 3D conversion), brushed like the logo
+    const cv = document.createElement('canvas'); cv.width = 512; cv.height = 160; const g = cv.getContext('2d');
+    g.font = 'italic 900 118px Impact, "Arial Black", sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.translate(256, 84); g.rotate(-0.05); g.fillStyle = '#e8192c'; g.fillText('HUSSLY', 0, 0);
+    g.globalCompositeOperation = 'destination-out'; for (let i = 0; i < 30; i++) g.fillRect(-240 + ((i * 97) % 480), -55 + ((i * 53) % 110), 16 + (i % 5) * 7, 3);
+    const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace;
+    const lab = new THREE.Mesh(new THREE.PlaneGeometry(1.05, 0.33), new THREE.MeshStandardMaterial({ map: tx, transparent: true, emissive: '#ff2030', emissiveMap: tx, emissiveIntensity: 0.6, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4 }));
+    lab.position.set(c.label[0], (head ? head.position.y : 0.62) + c.label[1], c.label[2]); lab.rotation.x = -0.05; a.joints.head.add(lab);
+    const glow = new THREE.PointLight('#ff2030', 4.5, 4, 1.4); glow.position.set(0, 0.9, -1.2); a.joints.head.add(glow);
+    a.setFace = (nm) => { a.currentFace = nm; }; // face is baked into the model (logo eyes)
+    a.glb = holder;
+    return a;
+  } catch (e) {
+    console.error('hussly.glb failed, using built hero', e);
+    return createHussly(avatarKit, THREE, opts);
+  }
+}
