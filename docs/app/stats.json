@@ -1,0 +1,56 @@
+{
+ "updated": "2026-12-18T16:19Z",
+ "totals": {
+  "youtube": {
+   "followers": 160,
+   "views": 2651,
+   "posts": 1
+  },
+  "instagram": {
+   "followers": 0,
+   "posts": 0,
+   "views": 0
+  },
+  "facebook": {
+   "followers": 0,
+   "posts": 0,
+   "views": 0
+  }
+ },
+ "videos": [
+  {
+   "id": "youtube:AsBMYdEh978",
+   "title": "Huss Huss Huss",
+   "format": "manual",
+   "date": "2026-12-12T00:20:28Z",
+   "thumb": "https://i.ytimg.com/vi/AsBMYdEh978/mqdefault.jpg",
+   "platforms": {
+    "youtube": {
+     "url": "https://youtu.be/AsBMYdEh978",
+     "views": 2632,
+     "likes": 13,
+     "comments": 0,
+     "status": "public"
+    }
+   },
+   "views": 2632
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-18",
+   "youtube": {
+    "followers": 160,
+    "views": 2651
+   },
+   "instagram": {
+    "followers": 0,
+    "views": 0
+   },
+   "facebook": {
+    "followers": 0,
+    "views": 0
+   }
+  }
+ ]
+}

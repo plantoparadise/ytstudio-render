@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Hussly">
+<title>Hussly</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{--bg:#0b0b0c;--line:#202024;--ink:#f4f4f5;--mute:#8b8b93;--dim:#5c5c64;--red:#ff3b30;
+  --yt:#ff3b30;--fb:#4f8cff;--ig:#c29000}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{background:var(--bg);color:var(--ink)}
+body{font:15px/1.35 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;
+  padding:env(safe-area-inset-top) 0 calc(env(safe-area-inset-bottom) + 24px);min-height:100vh}
+header{display:flex;align-items:center;gap:12px;padding:18px 18px 14px}
+header img{width:42px;height:42px;border-radius:50%}
+header h1{font-size:22px;font-weight:800;letter-spacing:.5px;font-style:italic}
+header h1 b{color:var(--red)}
+header .up{font-size:12px;color:var(--mute)}
+header button{margin-left:auto;background:none;border:0;color:var(--mute);font-size:22px;width:40px;height:40px}
+header button.spin{animation:s 1s linear infinite}@keyframes s{to{transform:rotate(360deg)}}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kpi{padding:14px 12px 12px;min-width:0}
+.kpi .p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body{max-width:640px;margin:0 auto}
+.kpi+.kpi{border-left:1px solid var(--line)}
+.kpi .p{font-size:11px;color:var(--mute);display:flex;align-items:center;gap:6px;text-transform:uppercase;letter-spacing:.6px}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
+.kpi .n{font-size:26px;font-weight:700;margin-top:6px;font-variant-numeric:tabular-nums}
+.kpi .l{font-size:12px;color:var(--mute)}
+.kpi .v{font-size:13px;margin-top:8px;font-variant-numeric:tabular-nums}
+.d{font-size:12px;color:var(--mute)}.d.up{color:#3fbf6b}
+section{padding:18px 18px 0}
+h2{font-size:13px;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.8px;margin-bottom:10px}
+.bar{display:flex;gap:2px;height:12px}
+.bar i{display:block;height:100%;min-width:4px}
+.bar i:first-child{border-radius:4px 0 0 4px}.bar i:last-child{border-radius:0 4px 4px 0}.bar i:only-child{border-radius:4px}
+.legend{display:flex;gap:16px;margin-top:10px;font-size:13px;flex-wrap:wrap}
+.legend span{display:flex;align-items:center;gap:6px}.legend b{font-variant-numeric:tabular-nums}
+.empty{color:var(--dim);font-size:13px}
+.tabs{display:flex;gap:22px;border-bottom:1px solid var(--line);margin:22px 18px 0}
+.tabs button{background:none;border:0;color:var(--mute);font:inherit;font-weight:600;padding:10px 0;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button.on{color:var(--ink);border-color:var(--red)}
+.tabs .sort{margin-left:auto;font-weight:500;font-size:13px}
+ul{list-style:none}
+li.row{display:flex;gap:12px;padding:12px 18px;border-bottom:1px solid var(--line);cursor:pointer}
+li.row:active{background:#141417}
+.th{width:96px;height:54px;border-radius:6px;background:#18181b center/cover;flex:none;position:relative}
+.th.short{width:44px;height:78px}
+.th em{position:absolute;right:4px;bottom:4px;font:600 10px/1 sans-serif;background:rgba(0,0,0,.75);padding:2px 4px;border-radius:3px;font-style:normal}
+.info{min-width:0;flex:1}
+.t{font-weight:600;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.m{font-size:12px;color:var(--mute);margin-top:3px}
+.pv{display:flex;gap:12px;margin-top:6px;font-size:13px;font-variant-numeric:tabular-nums}
+.pv span{display:flex;align-items:center;gap:5px;color:var(--mute)}
+.pv span.top{color:var(--ink);font-weight:700}
+.tag{font-size:11px;color:var(--red);border:1px solid #4a1f1c;padding:0 5px;border-radius:3px;margin-left:6px}
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:flex-end}
+.sheet.on{display:flex}
+.sheet>div{background:#141417;width:100%;border-radius:14px 14px 0 0;padding:18px 18px calc(env(safe-area-inset-bottom) + 18px);max-height:85vh;overflow:auto}
+.sheet h3{font-size:17px;margin:12px 0 4px}
+.sheet table{width:100%;border-collapse:collapse;margin-top:14px;font-variant-numeric:tabular-nums}
+.sheet td,.sheet th{padding:10px 0;border-bottom:1px solid var(--line);text-align:right;font-size:14px}
+.sheet th{color:var(--mute);font-weight:500;font-size:12px}
+.sheet td:first-child,.sheet th:first-child{text-align:left}
+.sheet a{color:var(--ink)}
+.sheet img{width:100%;border-radius:8px;background:#18181b}
+.grab{width:36px;height:4px;background:#3a3a40;border-radius:2px;margin:0 auto 12px}
+</style>
+</head>
+<body>
+<header>
+  <img src="logo-96.png" alt="">
+  <div><h1>HUSS<b>LY</b></h1><div class="up" id="up">loading…</div></div>
+  <button id="rf" aria-label="Refresh">↻</button>
+</header>
+<div class="kpis" id="kpis"></div>
+<section>
+  <h2>Where the views come from</h2>
+  <div id="share"></div>
+</section>
+<div class="tabs" id="tabs">
+  <button data-f="all" class="on">All</button><button data-f="long">Long</button><button data-f="short">Shorts</button>
+  <button class="sort" id="sort">Newest</button>
+</div>
+<ul id="list"></ul>
+<div class="sheet" id="sheet"><div id="sh"></div></div>
+<script>
+const P = [["youtube","YouTube","var(--yt)"],["facebook","Facebook","var(--fb)"],["instagram","Instagram","var(--ig)"]];
+let S = null, F = "all", SORT = "new";
+const $ = id => document.getElementById(id);
+const fmt = n => n == null ? "–" : n >= 1e6 ? (n/1e6).toFixed(n>=1e7?0:1).replace(/\.0$/,"")+"M" : n >= 1e4 ? Math.round(n/1e3)+"K" : n >= 1e3 ? (n/1e3).toFixed(1).replace(/\.0$/,"")+"K" : String(n);
+const ago = iso => { if(!iso) return ""; const s=(Date.now()-new Date(iso))/1e3;
+  return s<3600?Math.max(1,Math.round(s/60))+" min ago":s<86400?Math.round(s/3600)+"h ago":s<86400*30?Math.round(s/86400)+"d ago":new Date(iso).toLocaleDateString(); };
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const isShort = v => v.format && v.format !== "long";
+const kind = v => v.format === "long" ? "Long" : v.format === "manual" ? "Posted by hand" : v.format === "mystery" ? "Mystery Short" : "Short";
+
+function delta(p, key){
+  const h = (S.history||[]).filter(x => x[p]); if (h.length < 2) return "";
+  const prev = h[h.length-2][p][key], now = h[h.length-1][p][key], d = now - prev;
+  return d > 0 ? `<span class="d up">+${fmt(d)} today</span>` : `<span class="d">no change</span>`;
+}
+
+function render(){
+  $("up").textContent = "updated " + ago(S.updated);
+  $("kpis").innerHTML = P.map(([k,name,c]) => { const t = (S.totals||{})[k] || {};
+    return `<div class="kpi"><div class="p"><span class="dot" style="background:${c}"></span>${name}</div>
+      <div class="n">${fmt(t.followers)}</div><div class="l">${k==="youtube"?"subscribers":"followers"}</div>
+      ${delta(k,"followers")}<div class="v">${fmt(t.views)} <span class="l">views</span></div></div>`; }).join("");
+  const tot = P.map(([k]) => (S.videos||[]).reduce((a,v) => a + ((v.platforms[k]||{}).views||0), 0)), sum = tot.reduce((a,b)=>a+b,0);
+  $("share").innerHTML = sum ? `<div class="bar">${P.map(([k,n,c],i) => tot[i] ? `<i style="width:${tot[i]/sum*100}%;background:${c}" title="${n}: ${tot[i].toLocaleString()} views"></i>` : "").join("")}</div>
+    <div class="legend">${P.map(([k,n,c],i) => `<span><span class="dot" style="background:${c}"></span>${n} <b>${Math.round(tot[i]/sum*100)}%</b></span>`).join("")}</div>`
+    : `<div class="empty">No views yet.</div>`;
+  let vs = (S.videos||[]).filter(v => F==="all" || (F==="long" ? v.format==="long" : isShort(v)));
+  vs = vs.slice().sort(SORT==="new" ? (a,b) => (b.date||"").localeCompare(a.date||"") : (a,b) => b.views - a.views);
+  $("list").innerHTML = vs.length ? vs.map((v,i) => { const best = Math.max(...P.map(([k]) => (v.platforms[k]||{}).views||0));
+    const ser = v.series && v.series.part ? `Part ${v.series.part}/${v.series.of} · ` : "";
+    const yt = v.platforms.youtube||{};
+    return `<li class="row" data-i="${S.videos.indexOf(v)}"><div class="th${isShort(v)?" short":""}" style="background-image:url('${esc(v.thumb)}')"></div>
+      <div class="info"><div class="t">${esc(v.title)}</div>
+      <div class="m">${ser}${kind(v)} · ${ago(v.date)}${yt.status && yt.status!=="public" ? `<span class="tag">${esc(yt.status)}</span>` : ""}</div>
+      <div class="pv">${P.filter(([k]) => v.platforms[k]).map(([k,n,c]) => { const x = v.platforms[k];
+        return `<span class="${best && x.views===best ? "top" : ""}" title="${n}"><span class="dot" style="background:${c}"></span>${x.pending ? "…" : fmt(x.views)}</span>`; }).join("")}</div></div></li>`; }).join("")
+    : `<li class="row"><div class="empty">Nothing here yet. Videos show up after the nightly run.</div></li>`;
+}
+
+function open(i){
+  const v = S.videos[i];
+  const rows = P.filter(([k]) => v.platforms[k]).map(([k,n,c]) => { const x = v.platforms[k];
+    return `<tr><td><span class="dot" style="background:${c}"></span> ${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${n} ↗</a>` : n}</td>
+      <td>${x.pending ? "posting…" : (x.views||0).toLocaleString()}</td><td>${(x.likes||0).toLocaleString()}</td><td>${(x.comments||0).toLocaleString()}</td></tr>`; }).join("");
+  $("sh").innerHTML = `<div class="grab"></div><img src="${esc(v.thumb)}" alt="">
+    <h3>${esc(v.title)}</h3><div class="m">${kind(v)} · ${v.date ? new Date(v.date).toLocaleString() : ""}</div>
+    <table><tr><th>Platform</th><th>Views</th><th>Likes</th><th>Comments</th></tr>${rows}
+    <tr><td><b>Total</b></td><td><b>${v.views.toLocaleString()}</b></td><td></td><td></td></tr></table>`;
+  $("sheet").classList.add("on");
+}
+
+async function load(){
+  $("rf").classList.add("spin");
+  try { S = await (await fetch("stats.json?t=" + Date.now(), {cache:"no-store"})).json(); localStorage.s = JSON.stringify(S); }
+  catch(e){ if (localStorage.s) S = JSON.parse(localStorage.s); }
+  $("rf").classList.remove("spin");
+  if (S) render(); else $("up").textContent = "offline";
+}
+
+$("rf").onclick = load;
+$("tabs").onclick = e => { const b = e.target.closest("button"); if (!b) return;
+  if (b.id === "sort") { SORT = SORT==="new" ? "top" : "new"; b.textContent = SORT==="new" ? "Newest" : "Most viewed"; }
+  else { F = b.dataset.f; [...$("tabs").querySelectorAll("[data-f]")].forEach(x => x.classList.toggle("on", x===b)); }
+  if (S) render(); };
+$("list").onclick = e => { const r = e.target.closest("[data-i]"); if (r) open(+r.dataset.i); };
+$("sheet").onclick = e => { if (e.target.id === "sheet") $("sheet").classList.remove("on"); };
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+load();
+</script>
+</body>
+</html>
