@@ -3,7 +3,7 @@
 import { makeTools, KITS } from './kits.js';
 import { makeSky, dressWorld } from './world.js';
 
-import { HUSSLY_HERO } from './hero.js';
+import { HUSSLY_HERO, createHussly } from './hero.js';
 const HERO = HUSSLY_HERO;
 const CROWD = [
   { shirt: '#3b82f6', shirtStyle: 'hoodie', longSleeve: true, hat: 'beanie', hatColor: '#ef4444' },
@@ -87,7 +87,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
   // ---- cast
   const cast = {};
   const castList = [{ id: 'me', role: 'hero' }, ...(plan.cast || []).filter((c) => c.id !== 'me')];
-  castList.forEach((c) => { const a = avatarKit.createAvatar(castSpec(c), { name: c.id }); scene.add(a.root); cast[c.id] = a; });
+  castList.forEach((c) => { const a = c.id === 'me' ? createHussly(avatarKit, THREE) : avatarKit.createAvatar(castSpec(c), { name: c.id }); scene.add(a.root); cast[c.id] = a; });
   const crowd = CROWD.map((s, i) => { const a = avatarKit.createAvatar({ skin: '#f6d2aa', pants: '#334155', shoe: '#f8fafc', ...s, height: 0.92 + (i % 3) * 0.05 }, { name: 'crowd' + i }); scene.add(a.root); return a; });
   const everyone = [...Object.values(cast), ...crowd];
 

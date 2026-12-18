@@ -650,8 +650,8 @@ function addHeadgear(head, spec, aniso) {
   if (spec.mask) { // face mask over nose+mouth (Hussly mascot): wraps the lower head, brand text on the front
     const mk = typeof spec.mask === 'object' ? spec.mask : { color: '#0b0b0d', text: 'HUSSLY', textColor: '#e11d2a' };
     const mm = toyMat(mk.color || '#0b0b0d', 0.75);
-    const band = new THREE.Mesh(new RoundedBoxGeometry(1.42, 0.64, 1.3, 3, 0.26), mm);
-    band.position.set(0, -0.34, 0);
+    const band = new THREE.Mesh(new RoundedBoxGeometry(1.42, 0.68, 1.3, 3, 0.26), mm);
+    band.position.set(0, -0.33, 0);
     band.castShadow = true;
     head.add(band);
     if (mk.text) {
