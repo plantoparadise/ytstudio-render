@@ -136,9 +136,9 @@ export function makeTools(THREE, RoundedBoxGeometry) {
 // light profiles
 const DAY = { sky: '#7ec8ff', fog: ['#bfe6ff', 30, 110], hemi: ['#f4fbff', '#58b368', 1.15], sun: ['#fff6e5', 1.6] };
 const DUSK = { sky: '#f59e7a', fog: ['#fbbf9a', 25, 95], hemi: ['#ffd7b5', '#5b4a6b', 0.9], sun: ['#ffb070', 1.4] };
-const NIGHT = { sky: '#0b1640', fog: ['#0f1d4d', 18, 80], hemi: ['#8fa8ff', '#1e1b4b', 0.55], sun: ['#a5b4fc', 0.75] };
+const NIGHT = { sky: '#0b1640', fog: ['#0f1d4d', 18, 80], hemi: ['#9fb4ff', '#26306b', 1.05], sun: ['#b4c2ff', 1.15] };
 const INDOOR = { sky: '#1f2937', fog: ['#1f2937', 40, 120], hemi: ['#ffffff', '#c9b79c', 1.0], sun: ['#fff6e5', 1.1] };
-const DARK = { sky: '#05060f', fog: ['#05060f', 14, 60], hemi: ['#6d7bd6', '#0b0b1a', 0.4], sun: ['#93a5ff', 0.55] };
+const DARK = { sky: '#05060f', fog: ['#05060f', 14, 60], hemi: ['#7d8ce6', '#161a3a', 0.85], sun: ['#a3b3ff', 0.95] };
 const pick = (time) => (time === 'night' ? NIGHT : time === 'dusk' ? DUSK : DAY);
 
 // ---------- kits ----------
@@ -243,7 +243,7 @@ export const KITS = {
     pts.setAttribute('position', new T.THREE.Float32BufferAttribute(arr, 3));
     const ff = new T.THREE.Points(pts, new T.THREE.PointsMaterial({ color: '#fef08a', size: 0.12, transparent: true, opacity: 0.95 }));
     g.add(ff); r.tick = (t) => { ff.position.y = Math.sin(t * 0.8) * 0.15; ff.rotation.y = Math.sin(t * 0.1) * 0.05; };
-    r.light = { ...DARK, hemi: ['#7dd3fc', '#1e1b4b', 0.55] };
+    r.light = { ...DARK, hemi: ['#7dd3fc', '#232a5e', 0.95] };
     return r;
   },
   abandoned_town(T, time) {
@@ -370,15 +370,18 @@ export const KITS = {
     return { group: g, light: pick(time), focus: [0, 2, -10] };
   },
   beach(T, time) {
-    const g = new T.THREE.Group();
+    const g = new T.THREE.Group(); let r;
     T.ground(g, '#fde68a', '#fcd77a');
-    const sea = new T.THREE.Mesh(new T.THREE.PlaneGeometry(240, 120), new T.THREE.MeshStandardMaterial({ color: '#0ea5e9', roughness: 0.15, metalness: 0.2 })); sea.rotation.x = -Math.PI / 2; T.at(sea, 0, 0.05, -68, g);
+    const waves = T.canvasTex(256, 256, (c, w, h) => { c.fillStyle = '#0b8fd6'; c.fillRect(0, 0, w, h); for (let i = 0; i < 60; i++) { c.strokeStyle = i % 3 ? 'rgba(255,255,255,0.10)' : 'rgba(186,230,253,0.35)'; c.lineWidth = 2 + (i % 4); const y = T.rnd() * h, x = T.rnd() * w; c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + 14, y - 5, x + 30, y); c.stroke(); } }, [60, 30]);
+    const sea = new T.THREE.Mesh(new T.THREE.PlaneGeometry(900, 420), new T.THREE.MeshStandardMaterial({ map: waves, roughness: 0.25, metalness: 0.15 })); sea.rotation.x = -Math.PI / 2; T.at(sea, 0, 0.05, -218, g);
+    const foam = T.box(900, 0.03, 0.9, T.mat('#f0f9ff', 0.6), 0.01); T.at(foam, 0, 0.06, -8.4, g);
+    const wet = T.box(900, 0.02, 3.5, T.mat('#d9b866', 0.7), 0.01); T.at(wet, 0, 0.04, -6.5, g);
     for (const [x, z] of [[-8, -5], [8, -6], [-12, -9], [13, -4]]) {
       const tr = T.cyl(0.18, 0.25, 4.5, T.mat('#a16207'), 8); tr.rotation.z = 0.15; T.at(tr, x, 2.2, z, g);
       for (let k = 0; k < 6; k++) { const lf = T.box(2.2, 0.05, 0.5, T.mat('#16a34a', 0.8), 0.02); lf.rotation.set(0.3, k, -0.4); T.at(lf, x + 0.3, 4.4, z, g); }
     }
     const um = new T.THREE.Mesh(new T.THREE.ConeGeometry(1.6, 0.7, 12), T.mat('#ef4444', 0.6)); T.at(um, 5, 2.4, -3.8, g); T.at(T.cyl(0.04, 0.04, 2.4, T.mat('#f8fafc'), 6), 5, 1.2, -3.8, g);
-    return { group: g, light: pick(time), focus: [0, 1, -30] };
+    r = { group: g, light: pick(time), focus: [0, 1, -30] }; r.tick = (t) => { waves.offset.set(t * 0.01, t * 0.02); }; return r;
   },
   desert(T, time) {
     const g = new T.THREE.Group();

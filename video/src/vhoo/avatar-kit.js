@@ -48,7 +48,7 @@ const GEO = {
   neck: new THREE.CylinderGeometry(0.38, 0.42, 0.25, 12),
   cord: new RoundedBoxGeometry(0.085, 0.56, 0.085, 2, 0.04),
   cordTip: new THREE.SphereGeometry(0.06, 8, 6),
-  facePlane: new THREE.PlaneGeometry(0.84, 0.8),
+  facePlane: new THREE.PlaneGeometry(1.08, 1.03),
   shirtPlaneF: new THREE.PlaneGeometry(1.78, 1.78),
   shirtPlaneB: (() => {
     const g = new THREE.PlaneGeometry(1.78, 1.78);
@@ -794,7 +794,7 @@ export function createAvatar(specOrPreset = DEFAULT_AVATAR_SPEC, options = {}) {
     polygonOffsetFactor: -2,
   });
   const facePlane = new THREE.Mesh(GEO.facePlane, headMat);
-  facePlane.position.set(0, -0.02, 0.63);
+  facePlane.position.set(0, 0.0, 0.632);
   headMesh.add(facePlane);
 
   const hairCrownGroup = new THREE.Group();

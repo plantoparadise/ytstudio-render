@@ -81,10 +81,13 @@ export function makeFaceTexture(skinHex = '#f6d2aa', faceName = 'neutral', aniso
   return cached(`face|${skinHex}|${fn}`, () => {
     const S = 256;
     const cv = document.createElement('canvas');
-    cv.width = S;
-    cv.height = S;
+    cv.width = S * 2; // drawn at 2x for sharp close-ups
+    cv.height = S * 2;
     const ctx = cv.getContext('2d');
-    ctx.clearRect(0, 0, S, S);
+    ctx.clearRect(0, 0, S * 2, S * 2);
+    ctx.scale(2, 2);
+    // bigger, more expressive features (closer to the cartoon-Roblox reference look)
+    ctx.translate(128, 120); ctx.scale(1.3, 1.3); ctx.translate(-128, -120);
 
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';

@@ -109,11 +109,11 @@ def hussly_prepare(job, plan):
         props["endCardSub"] = "SUBSCRIBE" if long else "FOLLOW"
     numbers = os.path.join(ROOT, "video", "public", "music", "numbers.mp3")
     if not long and os.path.exists(numbers):  # Shorts: the trending song (owner's choice)
-        props.update(music="music/numbers.mp3", musicLow=0.16, musicHigh=0.36)
+        props.update(music="music/numbers.mp3", musicFrom=6.0, musicLow=0.06, musicHigh=0.12)  # skip the 6 s quiet intro, sit under the voice
     else:  # long videos: our own beat, no Content ID claim on the money video
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "lofi.py" if os.path.exists(os.path.join(ROOT, "tools", "lofi.py")) else "phonk.py"),
                         os.path.join(pub, "music.wav"), str(tm["duration"] + 4)], check=True)
-        props.update(music=f"jobs/{jid}/music.wav", musicLow=0.10, musicHigh=0.22)
+        props.update(music=f"jobs/{jid}/music.wav", musicLow=0.06, musicHigh=0.13)
     pp = os.path.join(job, "props.json")
     json.dump(props, open(pp, "w", encoding="utf-8"))
     return ("Scene3DLong" if long else "Scene3D"), pp, tm["duration"] + props["tail"]

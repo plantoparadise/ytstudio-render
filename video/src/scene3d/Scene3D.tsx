@@ -3,6 +3,10 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
+import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 import { AbsoluteFill, Audio, cancelRender, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { loadFont } from '@remotion/google-fonts/Fredoka';
 import * as avatarKit from '../vhoo/avatar-kit.js';
@@ -125,7 +129,7 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
   const frame = useCurrentFrame();
   const { width, height, fps, durationInFrames } = useVideoConfig();
   const canvas = useRef<HTMLCanvasElement>(null);
-  const ref = useRef<{ r: THREE.WebGLRenderer; b: Built } | null>(null);
+  const ref = useRef<{ r: THREE.WebGLRenderer; b: Built; fx?: EffectComposer } | null>(null);
   const [ready, setReady] = useState(false);
   const [handle] = useState(() => delayRender('scene3d init', { timeoutInMilliseconds: 120000 }));
 
@@ -145,7 +149,15 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
       if (dead) return;
       const issues = qaCheck(b, timings, fps, durationInFrames / fps);
       if (issues.length) { console.error('[QA] ' + issues.join('\n[QA] ')); if (qaStrict) throw new Error('Shot QA failed:\n' + issues.join('\n')); }
-      ref.current = { r, b };
+      let fx: EffectComposer | undefined;
+      if (plan) { // story engine: soft glow on lights/eyes/screens, multisampled so edges stay clean
+        const rt = new THREE.WebGLRenderTarget(width, height, { samples: 4, type: THREE.HalfFloatType });
+        fx = new EffectComposer(r, rt);
+        fx.addPass(new RenderPass(b.scene, b.camera));
+        fx.addPass(new UnrealBloomPass(new THREE.Vector2(width / 2, height / 2), 0.22, 0.45, 0.95));
+        fx.addPass(new OutputPass());
+      }
+      ref.current = { r, b, fx };
       setReady(true);
       continueRender(handle);
     })().catch((e) => { console.error(e); cancelRender(e); });
@@ -154,16 +166,17 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
 
   useLayoutEffect(() => {
     if (!ready || !ref.current) return;
-    const { r, b } = ref.current;
+    const { r, b, fx } = ref.current;
     b.update(frame / fps, frame, fps);
-    r.render(b.scene, b.camera);
+    if (fx) fx.render(); else r.render(b.scene, b.camera);
   }, [frame, ready]);
 
   const t = frame / fps;
   const phrases = React.useMemo(() => makePhrases(timings), [timings]);
   return (
     <AbsoluteFill style={{ background: '#000' }}>
-      <canvas ref={canvas} width={width} height={height} style={{ width, height }} />
+      <canvas ref={canvas} width={width} height={height} style={{ width, height, filter: plan ? 'saturate(1.12) contrast(1.04)' : undefined }} />
+      {plan && <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 58%, rgba(0,0,0,0.28) 100%)' }} />}
       {captions && t < (timings.duration || 0) + 0.2 && <Captions t={t} timings={timings} land={width > height} />}
       {thumbText && <div style={{ position: 'absolute', left: 50, right: 50, top: 40, fontFamily, fontWeight: 700, fontSize: width > height ? 150 : 170, lineHeight: 0.95,
         color: '#ffe14d', WebkitTextStroke: '18px #111', paintOrder: 'stroke fill', textShadow: '0 12px 0 rgba(0,0,0,0.45)', transform: 'rotate(-3deg)' }}>{thumbText.toUpperCase()}</div>}

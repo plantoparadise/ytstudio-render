@@ -1,6 +1,7 @@
 // Hussly story engine: turns a writer plan (beats: say/loc/shot/who/do/face/props/huss) into a 3D animated scene.
 // createScene contract (Scene3D.tsx): returns { scene, camera, update(t) }.
 import { makeTools, KITS } from './kits.js';
+import { makeSky, dressWorld } from './world.js';
 
 const HERO = { skin: '#f6d2aa', shirt: '#dc2626', shirtStyle: 'tee', hair: 'spiky', hairColor: '#1f2937', pants: '#1e3a8a', shoe: '#f8fafc', height: 0.94 };
 const CROWD = [
@@ -65,7 +66,8 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
   const sets = {};
   locs.forEach((loc, i) => {
     const k = (KITS[loc] || KITS.town)(T, time);
-    k.origin = [i * 110, 0, 0];
+    dressWorld(T, k, loc, time);
+    k.origin = [i * 1000, 0, 0];
     k.group.position.set(k.origin[0], 0, 0);
     scene.add(k.group); sets[loc] = k;
   });
@@ -79,6 +81,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
   starGeo.setAttribute('position', new THREE.Float32BufferAttribute(sa, 3));
   const stars = new THREE.Points(starGeo, new THREE.PointsMaterial({ color: '#ffffff', size: 1.3, sizeAttenuation: true, fog: false }));
   scene.add(stars);
+  const sky = makeSky(THREE); scene.add(sky.dome);
 
   // ---- cast
   const cast = {};
@@ -216,13 +219,15 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
     let pos, look;
     const shot = (b.shot === 'aerial' && indoor) ? 'wide' : b.shot;
     const hy = subj ? subj.y : 1.5;
-    const close = () => [P(sx + side * 0.6, hy + 0.4, (subj ? subj.z : 0) + (wide169 ? 2.8 : 3.2)), P(sx, hy + 0.2, subj ? subj.z : 0), wide169 ? 34 : 38];
+    const close = () => [P(sx + side * 0.6, hy + 0.45, (subj ? subj.z : 0) + (wide169 ? 2.8 : 3.2)), P(sx, hy + 0.12, subj ? subj.z : 0), wide169 ? 34 : 38];
     const full = () => [P(sx + side, Math.max(1.2, hy + 0.05), (subj ? subj.z : 0) + (wide169 ? 4.4 : 5.0)), P(sx, Math.max(0.8, hy - 0.4), subj ? subj.z : 0), 44];
-    const wideS = () => indoor ? [P(side * 2, 2.7, 8.4), P(0, 1.5, -3), 55] : [P(sx * 0.4 + side * 3, 3.4, 12.5), P(sx * 0.4, 2.3, -4), 50];
-    if (shot === 'close') [pos, look, F.fov] = close();
+    const wideS = () => indoor ? [P(side * 2, 2.7, 8.4), P(0, 1.5, -3), 55] : [P(sx * 0.4 + side * 3, 1.9, 12.5), P(sx * 0.4, 3.0, -6), 54];
+    const big = ['shock', 'panic', 'terror', 'scared'].includes(b.face);
+    if (shot === 'close' && big && subj) { pos = P(sx + side * 0.25, hy + 0.36, (subj ? subj.z : 0) + 2.0); look = P(sx, hy + 0.3, subj ? subj.z : 0); F.fov = 34; }
+    else if (shot === 'close') [pos, look, F.fov] = close();
     else if (shot === 'full') [pos, look, F.fov] = full();
     else if (shot === 'wide') [pos, look, F.fov] = wideS();
-    else if (shot === 'aerial') { pos = P(sx * 0.3 + side * 4, 24 - u * 3, 21 - u * 2); look = P(sx * 0.3, 0, -7); F.fov = 50; }
+    else if (shot === 'aerial') { pos = P(sx * 0.3 + side * 4, 27 - u * 3, 9 - u * 2); look = P(sx * 0.3, 0, -17); F.fov = 52; }
     else if (shot === 'pov') { pos = P(sx - 0.55, hy + 0.12, (subj ? subj.z : 0) + 2.2); look = P(focus.x, Math.max(1.4, focus.y), focus.z); F.fov = 50; }
     else if (shot === 'reveal') { const [p0, l0, f0] = close(); const [p1, l1] = wideS(); const e = eio(u); pos = p0.clone().lerp(p1.clone().add(P(0, indoor ? 0.5 : 4, indoor ? 0 : 3)), e); look = l0.clone().lerp(focus.clone(), e); F.fov = lerp(f0, 52, e); }
     else { const [p0, l0, f0] = full(); const [p1, l1, f1] = close(); const e = eio(u); pos = p0.clone().lerp(p1, e); look = l0.clone().lerp(l1, e); F.fov = lerp(f0, f1, e); } // push
@@ -238,7 +243,8 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
     for (const loc of locs) sets[loc].group.visible = sets[loc] === set;
     // lighting
     const L = set.light;
-    scene.background.set(L.sky); scene.fog.color.set(L.fog[0]); scene.fog.near = L.fog[1]; scene.fog.far = L.fog[2];
+    scene.background.set(L.sky); scene.fog.color.set(L.fog[0]);
+    sky.dome.visible = !!set.sky; if (set.sky) { sky.set(set.sky); sky.dome.position.set(O[0], 0, 0); } scene.fog.near = L.fog[1]; scene.fog.far = L.fog[2];
     hemi.color.set(L.hemi[0]); hemi.groundColor.set(L.hemi[1]); hemi.intensity = L.hemi[2];
     sun.color.set(L.sun[0]); sun.intensity = L.sun[1];
     sun.position.set(O[0] + 8, 18, 10); sun.target.position.set(O[0], 0, -1);
