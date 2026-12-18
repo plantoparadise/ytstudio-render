@@ -118,7 +118,7 @@ def scene_prepare(job, plan):
     mus = os.path.join(pub, "music.wav")
     if plan.get("music") == "aura":  # dark choir + bells + 808, drops on the power moment
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "aura.py"), mus, str(tm["duration"] + 4), str(seed), str(_anchor(plan.get("drop", "end-6"), tm))], check=True)
-        lo, hi = 0.12, 0.22
+        lo, hi = 0.23, 0.30  # matched to the reference reels: music ~3 dB under the voice, barely ducked
     else:
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "phonk.py"), mus, str(tm["duration"] + 4), str(seed)], check=True)
         lo, hi = 0.03, 0.06
