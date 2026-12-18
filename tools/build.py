@@ -94,7 +94,8 @@ def _anchor(v, tm):
     if not m:
         raise ValueError(f"bad cue anchor {v}")
     if m.group(2):
-        t = tm["times"][tm["words"].index(m.group(2))][0]
+        clean = [re.sub(r"[^\w']", "", w) for w in tm["words"]]  # Gemini timings keep punctuation ("NOW.")
+        t = tm["times"][clean.index(m.group(2))][0]
     elif m.group(3):
         sg = tm["segments"][int(m.group(3))]; t = sg["t1"] if m.group(4) else sg["t0"]
     else:
