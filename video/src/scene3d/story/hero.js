@@ -114,51 +114,74 @@ function knitTex(THREE) {
   return _knit;
 }
 export function softBody(a, THREE, o = {}) {
-  const hoodie = o.hoodie || '#1b1b21', pants = o.pants || '#101013', shoe = o.shoe || '#f4f4f5', skin = o.skin || HUSSLY_HERO.skin, accent = o.accent || '#e11d2a';
-  const cloth = (c, r = 0.92) => new THREE.MeshStandardMaterial({ color: c, roughness: r, bumpMap: knitTex(THREE), bumpScale: 0.6 });
+  const hoodie = o.hoodie || '#1b1b21', pants = o.pants || '#121216', shoe = o.shoe || '#f4f4f5', skin = o.skin || HUSSLY_HERO.skin, accent = o.accent || '#e11d2a';
+  const cloth = (c, r = 0.9) => new THREE.MeshStandardMaterial({ color: c, roughness: r, bumpMap: knitTex(THREE), bumpScale: 0.5 });
   const put = (parent, geo, m, x, y, z, sx = 1, sy = 1, sz = 1) => { const o2 = new THREE.Mesh(geo, m); o2.position.set(x, y, z); o2.scale.set(sx, sy, sz); o2.castShadow = o2.receiveShadow = true; parent.add(o2); return o2; };
-  // hide the box body (keep the head, hand mounts and joints)
   const keep = new Set(); a.joints.head.traverse((x) => keep.add(x)); Object.values(a.hands).forEach((h) => h.traverse((x) => keep.add(x)));
   const hideIn = (root) => root.traverse((x) => { if (x.isMesh && !keep.has(x)) { x.material = x.material.clone(); x.material.visible = false; x.castShadow = false; } });
   hideIn(a.parts.torso);
   for (const k of ['leftLeg', 'rightLeg']) hideIn(a.joints[k]);
   const T = a.joints.torso;
-  // hoodie body: lathe profile, oval section, soft shoulders, ribbed hem
-  const prof = [[0, -0.34], [0.88, -0.36], [0.95, -0.28], [0.93, -0.16], [0.9, -0.06], [0.86, 0.4], [0.85, 0.75], [0.9, 1.25], [0.96, 1.6], [0.92, 1.86], [0.72, 2.0], [0.42, 2.08], [0, 2.1]].map(([r, y]) => new THREE.Vector2(r, y));
-  const hm = cloth(hoodie);
-  put(T, new THREE.LatheGeometry(prof, 40), hm, 0, 0, 0, 1.0, 1, 0.74);
-  put(T, new THREE.TorusGeometry(0.9, 0.09, 10, 40), cloth('#0c0c0f'), 0, -0.26, 0, 1, 1, 0.76).rotation.x = Math.PI / 2; // hem rib
-  const red = new THREE.MeshStandardMaterial({ color: accent, roughness: 0.5, emissive: accent, emissiveIntensity: 0.25 });
-  put(T, new THREE.TorusGeometry(0.905, 0.022, 6, 48), red, 0, -0.15, 0, 1, 1, 0.76).rotation.x = Math.PI / 2; // red piping
-  // kangaroo pocket
-  const pk = put(T, new THREE.CapsuleGeometry(0.28, 0.9, 6, 16), cloth('#18181d'), 0, 0.3, 0.62, 1, 1, 0.22); pk.rotation.z = Math.PI / 2;
-  // collar (the hood bunched behind the neck) + strings
-  put(T, new THREE.TorusGeometry(0.5, 0.17, 10, 28), hm, 0, 2.02, -0.04, 1, 1, 0.9).rotation.x = Math.PI / 2;
+  const hm = cloth(hoodie), dark = cloth('#111115'), red = new THREE.MeshStandardMaterial({ color: accent, roughness: 0.5, emissive: accent, emissiveIntensity: 0.25 });
+
+  // ---- hoodie body: lathe, then sculpted: sloped shoulders, flatter front/back, slight chest, loose hem
+  const prof = [[0, -0.36], [0.9, -0.38], [0.97, -0.3], [0.95, -0.16], [0.9, -0.04], [0.86, 0.35], [0.86, 0.8], [0.92, 1.25], [0.97, 1.58], [0.95, 1.8], [0.8, 1.96], [0.5, 2.06], [0, 2.1]].map(([r, y]) => new THREE.Vector2(r, y));
+  const g = new THREE.LatheGeometry(prof, 48);
+  const p = g.attributes.position;
+  for (let i = 0; i < p.count; i++) {
+    let x = p.getX(i), y = p.getY(i), z = p.getZ(i);
+    z *= 0.7;                                                   // oval section
+    if (y > 1.45) y -= Math.pow(Math.abs(x) / 0.95, 2) * (y - 1.45) * 0.55; // shoulder slope
+    if (z > 0) z *= 1 - 0.12 * Math.max(0, 1 - Math.abs(y - 1.2)); // flatter chest plane
+    p.setXYZ(i, x, y, z);
+  }
+  g.computeVertexNormals();
+  put(T, g, hm, 0, 0, 0);
+  put(T, new THREE.TorusGeometry(0.92, 0.08, 10, 48), dark, 0, -0.3, 0, 1, 1, 0.72).rotation.x = Math.PI / 2; // hem rib
+  put(T, new THREE.TorusGeometry(0.925, 0.02, 6, 48), red, 0, -0.2, 0, 1, 1, 0.72).rotation.x = Math.PI / 2;  // red piping
+  // kangaroo pocket: trapezoid with rounded corners, sits on the belly
+  const sh = new THREE.Shape(); const w1 = 0.62, w2 = 0.44, h = 0.5, rr = 0.08;
+  sh.moveTo(-w1 + rr, 0); sh.lineTo(w1 - rr, 0); sh.quadraticCurveTo(w1, 0, w1 - 0.02, rr); sh.lineTo(w2, h - rr); sh.quadraticCurveTo(w2 - 0.02, h, w2 - rr, h);
+  sh.lineTo(-w2 + rr, h); sh.quadraticCurveTo(-w2 + 0.02, h, -w2, h - rr); sh.lineTo(-w1 + 0.02, rr); sh.quadraticCurveTo(-w1, 0, -w1 + rr, 0);
+  const pg = new THREE.ExtrudeGeometry(sh, { depth: 0.03, bevelEnabled: true, bevelThickness: 0.03, bevelSize: 0.03, bevelSegments: 3, curveSegments: 6 });
+  const pocket = put(T, pg, cloth('#17171c'), 0, 0.0, 0.6); pocket.rotation.x = -0.08;
+  // neckband + strings (the hood itself is part of the logo head)
+  put(T, new THREE.TorusGeometry(0.42, 0.09, 10, 28), dark, 0, 2.0, 0.02, 1, 1, 0.85).rotation.x = Math.PI / 2;
   const str = new THREE.MeshStandardMaterial({ color: '#e5e7eb', roughness: 0.6 });
   for (const sx of [-1, 1]) {
-    const s1 = put(T, new THREE.CylinderGeometry(0.035, 0.035, 0.7, 6), str, sx * 0.2, 1.66, 0.72); s1.rotation.z = sx * 0.06;
-    put(T, new THREE.CylinderGeometry(0.05, 0.05, 0.12, 8), new THREE.MeshStandardMaterial({ color: accent, roughness: 0.5 }), sx * 0.22, 1.28, 0.73); // red aglets
+    put(T, new THREE.CylinderGeometry(0.03, 0.03, 0.62, 6), str, sx * 0.17, 1.66, 0.62).rotation.z = sx * 0.05;
+    put(T, new THREE.CylinderGeometry(0.045, 0.045, 0.1, 8), red, sx * 0.185, 1.32, 0.63);
   }
-  // sleeves + mitten hands on the arm joints (the joint itself is the shoulder pivot)
+
+  // ---- sleeves: tapered lathe tube from inside the shoulder to a ribbed cuff, with a soft elbow fold
+  const sp = [[0, 0.32], [0.33, 0.3], [0.37, 0.1], [0.35, -0.35], [0.33, -0.62], [0.34, -0.7], [0.31, -0.78], [0.29, -1.12], [0, -1.16]].map(([r, y]) => new THREE.Vector2(r, y));
+  const slg = new THREE.LatheGeometry(sp, 28);
+  const handM = new THREE.MeshStandardMaterial({ color: skin, roughness: 0.55 });
   for (const [k, sx] of [['leftArm', 1], ['rightArm', -1]]) {
     const j = a.joints[k];
     hideIn(j);
-    const sl = put(j, new THREE.CapsuleGeometry(0.31, 1.3, 8, 20), hm, sx * 0.3, -0.45, 0, 1, 1, 0.95); sl.rotation.z = sx * 0.1;
-    put(j, new THREE.SphereGeometry(0.36, 20, 14), hm, sx * 0.16, 0.2, 0, 1.2, 0.8, 0.95); // shoulder blends into the body
-    put(j, new THREE.CylinderGeometry(0.3, 0.28, 0.2, 18), cloth('#0c0c0f'), sx * 0.39, -1.3, 0); // cuff
-    put(j, new THREE.TorusGeometry(0.3, 0.02, 6, 24), red, sx * 0.385, -1.19, 0).rotation.x = Math.PI / 2;
-    const hand = put(j, new THREE.SphereGeometry(0.34, 20, 16), new THREE.MeshStandardMaterial({ color: skin, roughness: 0.6 }), sx * 0.41, -1.56, 0.05, 0.9, 1.08, 0.85);
-    put(hand, new THREE.SphereGeometry(0.13, 12, 10), hand.material, sx * -0.3, 0.12, 0.12); // thumb
+    const sl = put(j, slg, hm, sx * 0.1, -0.08, 0, 1, 1, 0.95); sl.rotation.z = sx * 0.12;
+    put(j, new THREE.SphereGeometry(0.42, 22, 16), hm, sx * -0.05, 0.12, 0, 1.15, 0.85, 0.9); // shoulder cap melts into the body
+    put(j, new THREE.CylinderGeometry(0.29, 0.27, 0.17, 20), dark, sx * 0.24, -1.22, 0); // cuff
+    put(j, new THREE.TorusGeometry(0.285, 0.018, 6, 24), red, sx * 0.235, -1.14, 0).rotation.x = Math.PI / 2;
+    // cartoon hand: palm + mitten fingers + thumb, a bit oversized like toy figures
+    const hand = new THREE.Group(); hand.position.set(sx * 0.26, -1.47, 0.02); j.add(hand);
+    put(hand, new THREE.SphereGeometry(0.26, 22, 16), handM, 0, 0, 0, 0.92, 1.0, 0.8);            // palm
+    put(hand, new THREE.SphereGeometry(0.2, 20, 14), handM, 0, -0.2, 0.05, 1.15, 0.9, 0.85);       // curled fingers
+    const th = put(hand, new THREE.CapsuleGeometry(0.075, 0.16, 6, 10), handM, -sx * 0.22, -0.02, 0.1); th.rotation.set(0.4, 0, sx * 0.7); // thumb
+    for (let f = -1; f <= 1; f++) put(hand, new THREE.CylinderGeometry(0.006, 0.006, 0.12, 4), new THREE.MeshStandardMaterial({ color: '#c99a70' }), f * 0.07, -0.25, 0.21); // finger creases
   }
-  // pants + sneakers on the leg joints
+
+  // ---- pants (slightly baggy, bunching over the shoes) + chunky sneakers
+  const lp = [[0, 0.1], [0.47, 0.08], [0.46, -0.6], [0.44, -1.2], [0.48, -1.38], [0.5, -1.5], [0, -1.52]].map(([r, y]) => new THREE.Vector2(r, y));
+  const lg = new THREE.LatheGeometry(lp, 24);
   for (const [k, sx] of [['leftLeg', 1], ['rightLeg', -1]]) {
     const j = a.joints[k];
-    put(j, new THREE.CapsuleGeometry(0.45, 1.05, 8, 18), cloth(pants, 0.85), sx * 0.02, -0.82, 0, 1, 1, 0.95);
-    put(j, new THREE.CylinderGeometry(0.47, 0.5, 0.3, 18), cloth(pants, 0.85), sx * 0.02, -1.42, 0); // hem
-    const sm = new THREE.MeshStandardMaterial({ color: shoe, roughness: 0.55 });
-    put(j, new THREE.SphereGeometry(0.5, 24, 16), sm, sx * 0.02, -1.74, 0.2, 1.0, 0.5, 1.45); // chunky toe box
-    put(j, new THREE.CylinderGeometry(0.52, 0.55, 0.14, 24), new THREE.MeshStandardMaterial({ color: '#d4d4d8', roughness: 0.7 }), sx * 0.02, -1.93, 0.18, 1, 1, 1.5); // sole
-    put(j, new THREE.TorusGeometry(0.3, 0.05, 6, 18), new THREE.MeshStandardMaterial({ color: '#27272a', roughness: 0.6 }), sx * 0.02, -1.6, 0.42, 1, 0.6, 1).rotation.x = -0.9; // laces hint
+    put(j, lg, cloth(pants, 0.85), sx * 0.02, 0, 0, 1, 1, 0.95);
+    const sm = new THREE.MeshStandardMaterial({ color: shoe, roughness: 0.5 });
+    put(j, new THREE.SphereGeometry(0.5, 24, 16), sm, sx * 0.02, -1.72, 0.2, 1.0, 0.52, 1.45);
+    put(j, new THREE.CylinderGeometry(0.53, 0.56, 0.14, 24), new THREE.MeshStandardMaterial({ color: '#d4d4d8', roughness: 0.7 }), sx * 0.02, -1.93, 0.18, 1, 1, 1.5);
+    put(j, new THREE.SphereGeometry(0.12, 10, 8), red, sx * 0.02 + sx * 0.42, -1.72, -0.1, 0.4, 0.8, 1.2); // red heel tab
   }
   return a;
 }
