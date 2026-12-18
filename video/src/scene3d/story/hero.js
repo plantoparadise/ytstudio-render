@@ -165,16 +165,19 @@ export function softBody(a, THREE, o = {}) {
     put(j, new THREE.SphereGeometry(0.42, 22, 16), hm, sx * -0.05, 0.12, 0, 1.15, 0.85, 0.9); // shoulder cap melts into the body
     put(j, new THREE.CylinderGeometry(0.29, 0.27, 0.17, 20), dark, sx * 0.24, -1.22, 0); // cuff
     put(j, new THREE.TorusGeometry(0.285, 0.018, 6, 24), red, sx * 0.235, -1.14, 0).rotation.x = Math.PI / 2;
-    // cartoon hand: puffy palm + four fat fused fingers (no knuckle segments), chunky thumb forward
+    // cartoon "C" hand: puffy palm, fat fused fingers curling into a C toward the leg, thumb closing the C
     const hand = new THREE.Group(); hand.position.set(sx * 0.24, -1.5, 0.02); hand.scale.setScalar(1.6); j.add(hand);
     put(hand, new THREE.SphereGeometry(0.21, 24, 18), handM, 0, -0.02, 0, 0.7, 1.0, 1.15);             // palm
     for (let f = 0; f < 4; f++) {
-      const z = 0.12 - f * 0.08, len = [0.22, 0.26, 0.25, 0.2][f];
-      const fg = new THREE.Group(); fg.position.set(sx * 0.0, -0.14, z); fg.rotation.z = -sx * 0.07; fg.rotation.x = (f - 1.5) * -0.05; hand.add(fg);
-      put(fg, new THREE.CapsuleGeometry(0.068, len, 8, 16), handM, 0, -len / 2 - 0.02, 0, 0.92, 1, 1);  // one chubby sausage
+      const z = 0.12 - f * 0.08, len = [0.11, 0.13, 0.125, 0.1][f];
+      const fg = new THREE.Group(); fg.position.set(sx * 0.02, -0.15, z); fg.rotation.z = -sx * 0.45; fg.rotation.x = (f - 1.5) * -0.05; hand.add(fg);
+      put(fg, new THREE.CapsuleGeometry(0.07, len, 8, 16), handM, 0, -len / 2, 0, 0.92, 1, 1);
+      const tip = new THREE.Group(); tip.position.set(0, -len, 0); tip.rotation.z = -sx * 0.95; fg.add(tip);   // curl round into the C
+      put(tip, new THREE.SphereGeometry(0.072, 14, 10), handM, 0, 0, 0, 0.92, 1, 1);                  // fused joint, no gap
+      put(tip, new THREE.CapsuleGeometry(0.066, len * 0.7, 8, 14), handM, 0, -len * 0.35, 0, 0.92, 1, 1);
     }
-    const thg = new THREE.Group(); thg.position.set(sx * -0.02, -0.04, 0.17); thg.rotation.set(0.6, 0, sx * 0.2); hand.add(thg);
-    put(thg, new THREE.CapsuleGeometry(0.075, 0.13, 8, 16), handM, 0, -0.1, 0);
+    const thg = new THREE.Group(); thg.position.set(sx * -0.02, -0.06, 0.17); thg.rotation.set(0.35, 0, -sx * 0.55); hand.add(thg);
+    put(thg, new THREE.CapsuleGeometry(0.075, 0.14, 8, 16), handM, 0, -0.1, 0);
   }
 
   // ---- pants (slightly baggy, bunching over the shoes) + chunky sneakers
