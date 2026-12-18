@@ -187,6 +187,31 @@ def get(name):
     return _cache[name]
 
 
+# ---- reference-matched hits: the "shing -> dead silence -> wall" move ----
+def shing(d=0.7):  # bright metallic glint (blade catching light): inharmonic partials + shimmer
+    t = _t(d)
+    x = sum(np.sin(2 * np.pi * f * t + i) * np.exp(-t * k) * g for i, (f, k, g) in enumerate(((3520, 5, 1), (4987, 7, 0.7), (6240, 9, 0.5), (7905, 12, 0.35), (9310, 15, 0.25))))
+    x *= 1 + 0.4 * np.sin(2 * np.pi * 23 * t)
+    n = rng.standard_normal(len(t)); air = (n - _box(n, 2)) * np.exp(-t * 18) * 0.25
+    x = (x / 2.5 + air) * _env(len(t), 0.003, 0.3)
+    return _st(x / np.abs(x).max() * 0.6, 0.009)
+
+
+def wall(d=2.2):  # the reference "drop": dense full-band explosion + distorted sub, long tail
+    t = _t(d)
+    sub = np.sin(2 * np.pi * np.cumsum(30 + 70 * np.exp(-t * 14)) / SR) * np.exp(-t * 1.3)
+    n = rng.standard_normal(len(t))
+    body = _box(n, 4) * np.exp(-t * 2.6) * 0.9          # wide crunchy noise (mid band)
+    rumble = _box(_box(n, 40), 40) * np.exp(-t * 1.5) * 6  # low rumble
+    crack = (n - _box(n, 2)) * np.exp(-t * 35) * 0.8     # bright transient
+    x = np.tanh((sub * 1.6 + body + rumble + crack) * 2.0)
+    x[-int(0.4 * SR):] *= np.linspace(1, 0, int(0.4 * SR))
+    return _st(x / np.abs(x).max() * 0.98, 0.012)
+
+
+SFX.update(shing=shing, wall=wall)
+
+
 def auto_cues(plan, timings, end_t):
     """Signature sound design from the story structure (no manual work):
     whoosh on location changes, boom on big reveals, heartbeat under fear, ticks on countdowns,
@@ -225,9 +250,9 @@ def auto_cues(plan, timings, end_t):
     for i in big:
         t0 = says[i]["t0"]
         gap = min(0.9, max(0.45, t0 - (says[i - 1]["t1"] if i else 0)))
-        cues += [[t0 - gap, "cut", gap + 0.05], [t0 - 0.9, "reverse", 0.3], [t0, "impact", 0.55], [says[i]["t1"], "drop", 0.5]]
+        cues += [[t0 - gap - 0.35, "shing", 0.35], [t0 - gap, "cut", gap + 0.05], [t0, "wall", 0.7], [says[i]["t1"], "drop", 0.45]]
     # the big moves own their moment: no boom near an impact/drop, no whoosh on top of a swish
-    keys = [c[0] for c in cues if c[1] in ("impact", "drop")]
+    keys = [c[0] for c in cues if c[1] in ("impact", "drop", "wall")]
     sw = [c[0] for c in cues if c[1] == "swish"]
     cues = [c for c in cues if not (c[1] == "boom" and any(abs(c[0] - k) < 1.5 for k in keys))
             and not (c[1] == "whoosh" and any(abs(c[0] - k) < 0.4 for k in sw))]

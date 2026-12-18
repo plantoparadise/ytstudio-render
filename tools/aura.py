@@ -1,127 +1,165 @@
-"""Hussly "aura" phonk: gated vocal-saw lead creeping up by semitones, huge distorted 808 sub, half-time clap,
-rattling hats. Modelled on the reference reels' recipe (key G# minor-ish, ~84 bpm half-time, bass louder than
-anything else), fully synthesized: no samples, no Content ID.
-Quiet intro (filtered lead + sub hum) until the drop, then everything slams in on the power moment.
+"""Hussly "aura" phonk v3, produced properly: band-limited supersaw "aah" lead chopped in 16ths, distorted 808 on
+G#0 that glides, punchy kick + layered clap + rattling hats, kick-driven sidechain pump, plate reverb, glue
+compression and a limiter. Modelled on the reference reels' recipe (G# minor, ~84 bpm half-time, sub louder than
+everything). Fully synthesized: no samples, no Content ID.
 Usage: python tools/aura.py <out.wav> <seconds> [seed] [drop_at_seconds]
 """
 import sys
 import numpy as np
 import soundfile as sf
+from scipy import signal
 
 SR = 48000
 
 
 def put(buf, a, y, g=1.0):
-    if a >= len(buf) or a < 0:
-        return
+    if a >= len(buf) or a < 0: return
     m = min(len(y), len(buf) - a); buf[a:a + m] += y[:m] * g
 
 
-def env(n, a, r):
-    e = np.ones(n); na, nr = min(int(a * SR), n), min(int(r * SR), n)
+def adsr(n, a, d, s, r):
+    e = np.full(n, s, float); na, nd, nr = int(a * SR), int(d * SR), int(r * SR)
+    na = min(na, n)
     if na: e[:na] = np.linspace(0, 1, na)
-    if nr: e[-nr:] *= np.linspace(1, 0, nr) ** 2
+    nd = min(nd, n - na)
+    if nd: e[na:na + nd] = np.linspace(1, s, nd)
+    if nr and nr < n: e[-nr:] *= np.linspace(1, 0, nr)
     return e
 
 
-def lp(x, w):  # moving-average low-pass (w samples)
-    if w <= 1: return x
-    c = np.cumsum(np.concatenate([np.zeros(w), x])); return (c[w:] - c[:-w]) / w
+def bl_saw(f, n, phase0=0.0):  # band-limited saw via additive partials (no aliasing fizz)
+    t = np.arange(n) / SR; x = np.zeros(n)
+    for h in range(1, int(9000 / f)):
+        x += np.sin(2 * np.pi * f * h * t + phase0 * h) / h
+    return x * (2 / np.pi)
 
 
-def reverb(x, secs=1.6, mix=0.25, seed=3):
+def sos_lp(x, fc):
+    return signal.sosfilt(signal.butter(2, min(fc, SR / 2 - 100) / (SR / 2), "low", output="sos"), x)
+
+
+def sos_hp(x, fc):
+    return signal.sosfilt(signal.butter(2, fc / (SR / 2), "high", output="sos"), x)
+
+
+def peak(x, fc, gain_db, q=1.2):  # RBJ peaking EQ
+    A = 10 ** (gain_db / 40); w = 2 * np.pi * fc / SR; al = np.sin(w) / (2 * q)
+    b = [1 + al * A, -2 * np.cos(w), 1 - al * A]; a = [1 + al / A, -2 * np.cos(w), 1 - al / A]
+    return signal.lfilter(np.array(b) / a[0], np.array(a) / a[0], x)
+
+
+def plate(x, secs=1.8, mix=0.25, seed=5, hp=250):  # stereo plate-ish reverb (decorrelated noise IRs)
     r = np.random.default_rng(seed); n = int(secs * SR); t = np.arange(n) / SR
-    ir = r.standard_normal(n) * np.exp(-t * 6.9 / secs); ir[:int(0.01 * SR)] = 0
-    L = len(x) + n; F = 1 << (L - 1).bit_length()
-    wet = np.fft.irfft(np.fft.rfft(x, F) * np.fft.rfft(ir / np.sqrt(np.sum(ir ** 2)), F), F)[:len(x)]
-    return x * (1 - mix) + wet * mix * 0.6
+    ir = r.standard_normal((2, n)) * np.exp(-t * 6.9 / secs); ir[:, :int(0.008 * SR)] = 0
+    ir = np.stack([sos_lp(i, 7000) for i in ir])
+    xs = sos_hp(x, hp); L = len(x) + n; F = 1 << (L - 1).bit_length()
+    X = np.fft.rfft(xs, F)
+    wet = np.stack([np.fft.irfft(X * np.fft.rfft(i / np.sqrt((i ** 2).sum()), F), F)[:len(x)] for i in ir])
+    return np.stack([x, x]) * (1 - mix) + wet * mix * 0.7
 
 
-def vox(f0, d):  # buzzy vocal-saw: 3 detuned saws through "aah" formants, tiny pitch scoop
-    t = np.arange(int(d * SR)) / SR
-    scoop = 1 - 0.03 * np.exp(-t * 40)
-    x = np.zeros(len(t))
-    for det in (-0.006, 0.0, 0.0065):
-        ph = 2 * np.pi * np.cumsum(f0 * (1 + det) * scoop) / SR
-        for h in range(1, int(5000 / f0)):
-            fh = f0 * h
-            w = (1.0 / h) * (1 + 2.2 * np.exp(-((fh - 760) / 260) ** 2) + 1.4 * np.exp(-((fh - 1250) / 320) ** 2) + 0.8 * np.exp(-((fh - 2700) / 500) ** 2))
-            x += np.sin(h * ph) * w
-    return np.tanh(x * 0.9) * env(len(t), 0.004, 0.035)
+# ---------------- instruments ----------------
+def lead_note(f, d):  # 5-voice supersaw, "aah" formants, filter envelope = the buzzy vocal stab
+    n = int(d * SR)
+    x = sum(bl_saw(f * (1 + det), n, ph) for det, ph in ((-0.011, 0.3), (-0.005, 1.7), (0, 0), (0.0055, 2.4), (0.012, 4.1))) / 3
+    x = peak(peak(peak(x, 720, 9, 2.2), 1180, 7, 2.5), 2600, 4, 2.0)
+    fe = 1800 + 3500 * np.exp(-np.arange(n) / SR * 18)  # bright attack, darker tail
+    y = np.zeros(n); blk = 480
+    for i in range(0, n, blk):  # block-wise swept low-pass
+        seg = sos_lp(x[max(0, i - 2000):i + blk], fe[i])
+        y[i:i + blk] = seg[-len(x[i:i + blk]):]
+    return np.tanh(y * 1.6) * adsr(n, 0.004, 0.06, 0.75, 0.03)
 
 
-def k808(f, d, to=None):
-    t = np.arange(int(d * SR)) / SR
-    fr = np.full(len(t), f) if to is None else f + (to - f) * np.clip((t - d * 0.45) / (d * 0.35), 0, 1)
-    fr = fr * (1 + 2.5 * np.exp(-t * 45))  # punchy pitch drop at the start = the kick
+def k808(f, d, glide=None):
+    n = int(d * SR); t = np.arange(n) / SR
+    fr = np.full(n, f) if glide is None else f * (glide / f) ** np.clip((t - d * 0.5) / (d * 0.3), 0, 1)
+    fr = fr * (1 + 3.0 * np.exp(-t * 55))
     x = np.sin(2 * np.pi * np.cumsum(fr) / SR)
-    x = np.tanh(x * 2.6) * 0.85 + np.sin(2 * np.pi * np.cumsum(fr * 2) / SR) * 0.5  # distortion harmonics + a touch of octave-up so phones hear it
-    return x * np.exp(-t * 0.55) * env(len(t), 0.002, 0.06)
+    x = np.tanh(x * 3.0) + 0.25 * np.tanh(np.sin(2 * np.pi * np.cumsum(fr * 2) / SR) * 2)  # grit you hear on phones
+    return sos_lp(x, 900) * adsr(n, 0.002, 0.25, 0.8, 0.05)
 
 
-def clap(r, d=0.35):
-    t = np.arange(int(d * SR)) / SR; n = r.standard_normal(len(t)); hp = n - lp(n, 5)
-    e = sum(np.exp(-np.clip(t - o, 0, None) * 70) * (t >= o) for o in (0, 0.009, 0.019, 0.03)) * 0.45 + np.exp(-t * 11) * 0.6
-    body = np.sin(2 * np.pi * 190 * t) * np.exp(-t * 30) * 0.5
-    return (hp * e + body) * 0.9
+def kick():
+    n = int(0.32 * SR); t = np.arange(n) / SR
+    x = np.sin(2 * np.pi * np.cumsum(48 + 160 * np.exp(-t * 38)) / SR) * np.exp(-t * 9)
+    click = sos_hp(np.random.default_rng(1).standard_normal(n), 2500) * np.exp(-t * 300) * 0.4
+    return np.tanh((x + click) * 2.4)
 
 
-def hat(r, d=0.045, open_=False):
-    d = 0.22 if open_ else d
-    t = np.arange(int(d * SR)) / SR; n = r.standard_normal(len(t))
-    return (n - lp(n, 2)) * np.exp(-t * (14 if open_ else 110))
+def clap(r):
+    n = int(0.45 * SR); t = np.arange(n) / SR; nz = r.standard_normal(n)
+    bp = signal.sosfilt(signal.butter(2, [900 / (SR / 2), 5200 / (SR / 2)], "band", output="sos"), nz)
+    e = sum(np.exp(-np.clip(t - o, 0, None) * 85) * (t >= o) for o in (0, 0.008, 0.017, 0.027)) * 0.5 + np.exp(-t * 13) * 0.55
+    snare = np.sin(2 * np.pi * 185 * t) * np.exp(-t * 28) * 0.35
+    return np.tanh((bp * e + snare) * 1.8)
 
 
+def hat(r, open_=False):
+    n = int((0.25 if open_ else 0.05) * SR); t = np.arange(n) / SR
+    return sos_hp(r.standard_normal(n), 7500) * np.exp(-t * (13 if open_ else 95))
+
+
+# ---------------- song ----------------
 def main():
     out, secs = sys.argv[1], float(sys.argv[2])
     seed = int(sys.argv[3]) if len(sys.argv) > 3 else 1
     drop = float(sys.argv[4]) if len(sys.argv) > 4 else min(8.0, secs / 3)
     r = np.random.default_rng(seed)
     bpm = 84 + (seed % 3) * 2; beat = 60 / bpm; s16 = beat / 4; bar = beat * 4
-    root = 25.96 * 2 ** (((seed % 5) - 2) / 12)  # G#0 +-2 semitones per seed
+    root = 25.96 * 2 ** (((seed % 5) - 2) / 12)  # G#0, shifted a little per seed
     st = lambda s: root * 2 ** (s / 12)
     n = int((secs + 3) * SR)
-    lead, bass, drums = np.zeros(n), np.zeros(n), np.zeros(n)
-    gates = [[1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 0, 1, 1, 0], [1, 0, 1, 1, 0, 1, 1, 0, 1, 1, 0, 1, 1, 0, 1, 1]]
-    # lead line: mostly the root, creeping up a semitone at a time at the end of each bar (the menace)
-    lines = [[0] * 12 + [1, 1, 2, 2], [0] * 8 + [-5] * 4 + [-4, -4, -3, 1], [0] * 12 + [2, 1, 2, 3], [7] * 8 + [5] * 4 + [3, 3, 1, 1]]
-    k808_pat = [(0, 0, 5), (6, 0, 4), (10, 0, 3), (13, -2, 3)] if seed % 2 else [(0, 0, 6), (7, 0, 3), (10, 3, 3), (14, -2, 2)]
-    vc = {}
-    b, t = 0, 0.0
+    lead, bass, kicks, perc = (np.zeros(n) for _ in range(4))
+    gate = [[1, 1, 0, 1, 1, 0, 1, 1, 0, 1, 1, 0, 1, 1, 0, 1], [1, 1, 0, 1, 1, 0, 1, 1, 1, 0, 1, 1, 0, 1, 1, 1]]
+    line = [[0] * 12 + [1, 1, 2, 2], [0] * 8 + [-2] * 4 + [-1, -1, 0, 1], [0] * 10 + [3, 3, 2, 2, 1, 1], [-4] * 8 + [-5] * 4 + [-2, -2, 1, 1]]
+    if seed % 2: line = [line[0], line[2], line[1], line[3]]
+    bass_pat = [(0, 0, 5, None), (6, 0, 2, None), (10, 0, 3, -2), (14, -2, 2, 0)]
+    cache = {}
+    k0 = int(np.ceil(drop / bar)); b, t = 0, drop - k0 * bar  # bar grid aligned so a bar starts exactly on the drop
     while t < secs + 2:
-        gate, line = gates[b % 2], lines[b % 4]
         for i in range(16):
-            if gate[i]:
-                semi = 36 + line[i]
-                if semi not in vc: vc[semi] = vox(st(semi), s16 * 0.92)
-                put(lead, int((t + i * s16) * SR), vc[semi], 1.0 if i % 4 == 0 else 0.8)
-        if t >= drop - 0.01:
-            for (step, semi, length) in k808_pat:
-                nxt = None if step != 13 and step != 14 else st(0)
-                put(bass, int((t + step * s16) * SR), k808(st(semi), length * s16 + 0.05, nxt))
-            put(drums, int((t + 8 * s16) * SR), clap(r), 0.8)  # half-time clap on 3
+            if gate[b % 2][i]:
+                semi = 36 + line[b % 4][i]
+                if semi not in cache: cache[semi] = lead_note(st(semi), s16 * 0.9)
+                put(lead, int(max(0, t + i * s16) * SR) if t + i * s16 >= 0 else -1, cache[semi], 1.0 if i % 4 == 0 else 0.82)
+        if t >= drop - 0.01 and t >= 0:
+            for step, semi, ln, gl in bass_pat:
+                put(bass, int((t + step * s16) * SR), k808(st(semi), ln * s16 + 0.04, None if gl is None else st(gl)))
+            for step in ((0, 10) if b % 2 else (0, 7, 10)):
+                put(kicks, int((t + step * s16) * SR), kick(), 0.9)
+            put(perc, int((t + 8 * s16) * SR), clap(r), 0.75)
             for i in range(16):
-                acc = 0.22 if i % 2 == 0 else 0.12
-                if (i == 14 or i == 15) and b % 2:  # rattling rolls into the next bar
-                    for k in range(3): put(drums, int((t + (i + k / 3) * s16) * SR), hat(r), acc)
+                g = 0.2 if i % 2 == 0 else 0.11
+                if i >= 14 and b % 2:
+                    for k in range(3): put(perc, int((t + (i + k / 3) * s16) * SR), hat(r), g * 1.1)
+                elif i == 6 and b % 4 == 3:
+                    put(perc, int((t + i * s16) * SR), hat(r, True), 0.16)
                 else:
-                    put(drums, int((t + i * s16) * SR), hat(r, open_=(i == 6 and b % 4 == 3)), acc)
+                    put(perc, int((t + i * s16) * SR), hat(r), g)
         t += bar; b += 1
     ts = np.arange(n) / SR
+    # sidechain: lead/bass/hats duck on each kick (the "pump")
+    env_k = sos_lp(np.abs(kicks), 12); duck = 1 - 0.45 * np.clip(env_k / (env_k.max() + 1e-9) * 1.6, 0, 1)
     pre = ts < drop
-    lead_pre = lp(lead, 14)  # filtered (muffled) lead before the drop
-    lead_mix = np.where(pre, lead_pre * 1.0, lead * 0.95)
-    hum = np.sin(2 * np.pi * st(0) * ts) * 0.18 * np.clip(ts / 2, 0, 1) * pre  # sub hum under the intro
-    mix = reverb(lead_mix, 1.4, 0.22, seed) + bass * 0.95 + hum + reverb(drums, 0.5, 0.08, seed + 1)
-    a = int(max(0, drop - 1.6) * SR); m = int(drop * SR) - a  # noise riser into the drop
+    lead_f = np.where(pre, sos_lp(lead, 900) * 1.3, lead)  # muffled before the drop, opens on the drop
+    hum = np.sin(2 * np.pi * st(0) * ts) * 0.25 * np.clip(ts / 2, 0, 1) * pre
+    L = plate(lead_f * duck * 0.62, 1.6, 0.28, seed)
+    P = plate(perc * duck, 0.7, 0.12, seed + 1)
+    low = bass * duck * 0.9 + kicks * 0.85 + hum
+    mix = L + P + np.stack([low, low])
+    a = int(max(0, drop - 1.8) * SR); m = int(drop * SR) - a  # white riser into the drop
     if m > 0:
-        nz = r.standard_normal(m); nz = nz - lp(nz, 3)
-        mix[a:a + m] += nz * np.linspace(0, 1, m) ** 3 * 0.1
-    mix = mix[:int(secs * SR)]
-    mix *= env(len(mix), 0.01, 1.0)
-    mix = np.tanh(mix / (np.abs(mix).max() + 1e-9) * 1.6) * 0.9  # loud, glued, a bit crushed (phonk)
-    sf.write(out, np.stack([mix, np.roll(mix, 220)], 1).astype(np.float32), SR)
-    print(f"aura {secs:.0f}s drop@{drop:.1f}s bpm {bpm} -> {out}")
+        mix[:, a:a + m] += sos_hp(r.standard_normal(m), 3000) * np.linspace(0, 1, m) ** 3 * 0.12
+    mix = mix[:, :int(secs * SR)]
+    # master: glue (slow RMS compression) + soft clip + peak normalise
+    rms = np.sqrt(np.abs(sos_lp(mix.mean(0) ** 2, 8)) + 1e-9); thr = np.percentile(rms, 60)
+    mix *= np.minimum(1, (thr / rms) ** 0.35)
+    mix = np.tanh(mix / (np.abs(mix).max() + 1e-9) * 1.8)
+    mix *= adsr(mix.shape[1], 0.01, 0, 1, 1.0)
+    mix = mix / np.abs(mix).max() * 0.9
+    sf.write(out, mix.T.astype(np.float32), SR)
+    print(f"aura v3 {secs:.0f}s drop@{drop:.1f}s bpm {bpm} -> {out}")
 
 
 if __name__ == "__main__":
