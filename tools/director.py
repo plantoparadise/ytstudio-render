@@ -1,0 +1,86 @@
+"""Nightly Hussly director: Claude Code (on GitHub, no PC needed) writes + builds + reviews one hand-made Short,
+then this wrapper verifies it, commits it and starts the render (hussly.yml), which posts it.
+Usage: python tools/director.py [--test]        (--test = job id test_*, rendered but never posted)
+Needs: claude CLI + CLAUDE_CODE_OAUTH_TOKEN, GEMINI_API_KEY, GH_TOKEN (push + workflow dispatch).
+"""
+import base64, datetime as dt, glob, json, os, re, shutil, subprocess, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REPO = os.environ.get("GITHUB_REPOSITORY", "plantoparadise/ytstudio-render")
+
+
+def sh(*a, **k):
+    print("+", " ".join(a), flush=True)
+    return subprocess.run(a, cwd=ROOT, check=True, **k)
+
+
+def notify(text):
+    """Banner in the phone app (docs/app/notice.json)."""
+    try:
+        path = f"repos/{REPO}/contents/docs/app/notice.json"
+        n = {"id": "dir" + dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M"), "text": text,
+             "date": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")}
+        body = {"message": "notice", "content": base64.b64encode(json.dumps(n).encode()).decode()}
+        r = subprocess.run(["gh", "api", path], capture_output=True, text=True)
+        if r.returncode == 0:
+            body["sha"] = json.loads(r.stdout)["sha"]
+        subprocess.run(["gh", "api", "-X", "PUT", path, "--input", "-"], input=json.dumps(body), text=True, check=True, capture_output=True)
+    except Exception as e:
+        print("notify failed:", e)
+
+
+def recent():
+    out = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "queue", "*.json")), key=os.path.getmtime)[-40:]:
+        try:
+            p = json.load(open(f, encoding="utf-8"))
+            if p.get("kind") == "scene3d":
+                out.append(f"- {p.get('title')}: {(p.get('segments') or [{}])[0].get('say', '')}")
+        except Exception:
+            pass
+    return "\n".join(out[-25:]) or "(none yet)"
+
+
+def main():
+    test = "--test" in sys.argv
+    day = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d")
+    jid = ("test_dir_" if test else "hx") + day
+    n = 2
+    while os.path.exists(os.path.join(ROOT, "queue", jid + ".json")):
+        jid = re.sub(r"_\d+$", "", jid) + f"_{n}"; n += 1
+    brief = open(os.path.join(ROOT, "DIRECTOR.md"), encoding="utf-8").read()
+    prompt = (f"{brief}\n\n---\nJID = {jid}\nToday is {day}.\nRecent stories (do NOT repeat these premises):\n{recent()}\n\n"
+              f"Go. Make tonight's Short {jid} now, following every step above.")
+    exe = shutil.which("claude")
+    r = subprocess.run([exe, "-p", "--output-format", "text", "--max-turns", "160",
+                        "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
+                       input=prompt, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=100 * 60)
+    tail = (r.stdout or "")[-3000:]
+    print(tail); print((r.stderr or "")[-1500:])
+    done = re.search(rf"DIRECTOR_DONE {re.escape(jid)}", r.stdout or "")
+    q, lib = os.path.join(ROOT, "queue", jid + ".json"), os.path.join(ROOT, "video", "src", "scene3d", "library", jid + ".js")
+    if not (done and os.path.exists(q) and os.path.exists(lib)):
+        why = re.search(r"DIRECTOR_FAIL \S+ (.*)", r.stdout or "")
+        notify(f"Tonight's Short was not made: {why.group(1)[:160] if why else 'director stopped (exit %d)' % r.returncode}. Nothing was posted.")
+        raise SystemExit("director did not finish")
+    # wrapper checks: the plan prepares cleanly and the scene renders the first and middle frames
+    os.makedirs(os.path.join(ROOT, "jobs", jid), exist_ok=True)
+    shutil.copy(q, os.path.join(ROOT, "jobs", jid, "plan.json"))
+    sh(sys.executable, "tools/build.py", "hussly", f"jobs/{jid}", "--prepare")
+    frames = json.load(open(os.path.join(ROOT, "jobs", jid, "render.json")))["frames"]
+    subprocess.run(["node", "stills.mjs", f"../jobs/{jid}/props.json", f"../out/{jid}_final", f"0,{frames // 2},{frames - 5}", "--comp=Scene3D"],
+                   cwd=os.path.join(ROOT, "video"), check=True)
+    plan = json.load(open(q, encoding="utf-8"))
+    sh("git", "config", "user.name", "hussly-director"); sh("git", "config", "user.email", "hussly-director@users.noreply.github.com")
+    sh("git", "add", q, lib)
+    sh("git", "add", "-f", f"video/public/jobs/{jid}/vo.mp3", f"video/public/jobs/{jid}/timings.json")
+    sh("git", "commit", "-qm", f"director: {jid} {plan.get('title', '')}")
+    for i in range(4):
+        if subprocess.run(["git", "pull", "-q", "--rebase"], cwd=ROOT).returncode == 0 and subprocess.run(["git", "push", "-q"], cwd=ROOT).returncode == 0:
+            break
+    sh("gh", "workflow", "run", "hussly.yml", "-R", REPO, "-f", f"job={jid}")
+    print("queued render:", jid)
+
+
+if __name__ == "__main__":
+    main()
