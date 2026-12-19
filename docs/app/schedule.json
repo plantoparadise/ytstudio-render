@@ -19,7 +19,17 @@
    "duration": 30.373,
    "status": "ready",
    "rendered": "2026-12-19T23:07+00:00"
+  },
+  {
+   "jid": "hx20261219b",
+   "title": "In this town, your power level floats over your head",
+   "format": "short",
+   "postAt": "2026-12-20T23:30:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261219b/video.mp4",
+   "duration": 35.268,
+   "status": "ready",
+   "rendered": "2026-12-19T23:32+00:00"
   }
  ],
- "updated": "2026-12-19T23:17+00:00"
+ "updated": "2026-12-19T23:32+00:00"
 }
