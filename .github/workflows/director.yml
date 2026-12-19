@@ -1,7 +1,7 @@
 name: director
-# Nightly: Claude Code writes, builds and reviews 3 hand-made Hussly Shorts (one per slot, in parallel) (no PC needed), then hussly.yml renders + posts it.
+# Nightly: Claude Code writes, builds and reviews 2 hand-made Hussly Shorts (one per slot, in parallel) (no PC needed), then hussly.yml renders + posts it.
 on:
-  schedule: [{ cron: "30 21 * * *" }]   # 21:30 UTC -> posted ~23:00 UTC (evening in the US)
+  schedule: [{ cron: "0 11 * * *" }]   # 12:00 Tunis: 2 Shorts, posted the same day 17:00 + 23:30 UTC (US lunch / US evening)
   workflow_dispatch:
     inputs:
       test: { description: "test run (rendered, never posted)", default: "no" }
@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       max-parallel: 1   # one Claude session at a time (plan's 5-hour usage limit)
-      matrix: { slot: [a, b, c] }
+      matrix: { slot: [a, b] }
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:

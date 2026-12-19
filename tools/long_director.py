@@ -60,9 +60,15 @@ def recent():
 def write(test):
     now = dt.datetime.now(dt.timezone.utc)
     eid = ("test_lx" if test else "lx") + now.strftime("%Y%m%d")
+    q = os.path.join(ROOT, "queue", eid + ".json")
+    if os.path.exists(q):  # resume run: episode already written -> only the chapters that are not built yet
+        ep = json.load(open(q, encoding="utf-8"))
+        todo = [n for n in range(1, len(ep["chapters"]) + 1)
+                if not os.path.exists(os.path.join(ROOT, "video", "src", "scene3d", "library", eid, f"c{n}.js"))]
+        print(f"resume {eid}: chapters to build {todo}")
+        out("eid", eid); out("chapters", json.dumps(todo or [0])); return
     brief = open(os.path.join(ROOT, "LONG.md"), encoding="utf-8").read()
     txt = claude(f"{brief}\n\n---\nPHASE = WRITE\nEID = {eid}\nToday is {now:%Y-%m-%d}.\nRecent episodes (do NOT repeat):\n{recent()}\n\nGo: write episode {eid} now.", 60)
-    q = os.path.join(ROOT, "queue", eid + ".json")
     world = os.path.join(ROOT, "video", "src", "scene3d", "library", eid, "world.js")
     if f"WRITE_DONE {eid}" not in txt or not os.path.exists(q) or not os.path.exists(world):
         notify("Tonight's long episode was not written (writer stopped). Shorts are not affected.")
@@ -87,6 +93,8 @@ def write(test):
 
 
 def chapter(eid, n):
+    if n == 0:
+        print("nothing to build"); return
     cid = f"{eid}_c{n}"
     brief = open(os.path.join(ROOT, "LONG.md"), encoding="utf-8").read()
     txt = claude(f"{brief}\n\n---\nPHASE = CHAPTER {n}\nEID = {eid}\nN = {n}\n\nGo: build chapter {n} of {eid} now.", 110)
@@ -104,6 +112,8 @@ def chapter(eid, n):
 
 
 def assemble(eid):
+    if subprocess.run(["gh", "release", "view", eid, "-R", REPO], capture_output=True).returncode == 0:
+        print("already assembled"); return
     ep = json.load(open(os.path.join(ROOT, "queue", eid + ".json"), encoding="utf-8"))
     n = len(ep["chapters"]); d = os.path.join(ROOT, "jobs", eid); os.makedirs(d, exist_ok=True)
     have = {}

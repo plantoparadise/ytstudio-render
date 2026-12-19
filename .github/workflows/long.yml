@@ -2,7 +2,9 @@ name: long
 # Nightly long episode ("What if YOU..."): Claude writes it, 6 Claude sessions build+review the chapters in parallel,
 # each chapter renders (hussly.yml part mode), then they are joined, thumbnailed and scheduled. No PC needed.
 on:
-  schedule: [{ cron: "0 21 * * *" }]   # 21:00 UTC; posts next day 20:00 UTC
+  schedule:
+    - cron: "30 16 * * *"   # ~5 h after the Shorts (fresh Claude usage window); posts next day 20:00 UTC
+    - cron: "0 22 * * *"    # resume: builds only the chapters that are still missing (usage limit hit earlier)
   workflow_dispatch:
     inputs:
       test: { description: "test run (rendered, never posted)", default: "no" }
@@ -36,7 +38,7 @@ jobs:
     needs: write
     strategy:
       fail-fast: false
-      max-parallel: 6
+      max-parallel: 2
       matrix: { n: "${{ fromJSON(needs.write.outputs.chapters) }}" }
     runs-on: ubuntu-latest
     timeout-minutes: 150
@@ -87,7 +89,7 @@ jobs:
           BRAIN_TOKEN: ${{ secrets.BRAIN_TOKEN }}
         run: |
           if [ "${{ needs.chapter.result }}" != "success" ]; then
-            python -c "import sys;sys.path.insert(0,'tools');from director import notify;notify('Long episode skipped tonight: a chapter could not be built. Shorts are not affected.')"
+            python -c "import sys;sys.path.insert(0,'tools');from director import notify;notify('Long episode: some chapters stopped (Claude usage limit?). The 22:00 UTC run builds the missing ones.')"
             exit 1
           fi
           python tools/long_director.py assemble "${{ needs.write.outputs.eid }}"

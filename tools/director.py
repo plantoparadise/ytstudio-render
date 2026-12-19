@@ -43,9 +43,9 @@ def recent():
 
 
 SLOTS = {  # world family, post time (UTC, next day): US lunch, US after-school, US evening
-    "a": ("POWER: the people the town fears (guards, police, a king, a boss, a principal, a gang, a giant) meet the hero.", "15:00"),
-    "b": ("EVERYDAY PLACE WITH A TWIST: a school, bakery, gym, hospital, train station, market, sports match, arcade, fair.", "19:00"),
-    "c": ("STRANGE WORLD RULE: a rule of physics, weather, money, time or nature in the town (fantasy / sci-fi) that the hero breaks.", "23:30"),
+    "a": ("A ruler/champion everyone fears (a king, a general, a boss, a champion fighter, a wizard, a principal) shows off his power, then meets the hero.", "17:00"),
+    "b": ("A town with a strange power system or rule (everyone has a power level, a ranking, a magic stat, a strength test, a shop that sells powers) where the hero looks weakest.", "23:30"),
+    "c": ("A place with a twist (school, arena, bakery, train station, market, fair) where a loud show-off rules, until the hero shows up.", "20:00"),
 }
 
 
@@ -55,7 +55,10 @@ def main():
     theme, hhmm = SLOTS[slot]
     now = dt.datetime.now(dt.timezone.utc)
     day = now.strftime("%Y%m%d")
-    post_at = (now + dt.timedelta(days=1)).strftime("%Y-%m-%d") + f"T{hhmm}:00Z"
+    slot_t = now.replace(hour=int(hhmm[:2]), minute=int(hhmm[3:]), second=0, microsecond=0)
+    if slot_t < now + dt.timedelta(hours=2):  # not enough time to render: same slot tomorrow
+        slot_t += dt.timedelta(days=1)
+    post_at = slot_t.strftime("%Y-%m-%dT%H:%M:00Z")
     jid = ("test_dir_" if test else "hx") + day + slot
     n = 2
     while os.path.exists(os.path.join(ROOT, "queue", jid + ".json")):
