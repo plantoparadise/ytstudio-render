@@ -8,28 +8,42 @@ No human checks your work before it is posted. Quality is the whole job.
 Working directory = the render repo root. Your job id is given in the prompt as `JID`.
 
 ## The reference (read these first)
-- `queue/hood01.json` + `video/src/scene3d/library/hussly_hood.js` = the gold standard (story, segments, voices, sfx cues, camera, FX, timing).
+- `STORY_FORMULA.md` = breakdown of the viral reference Short (script, beats, why it works, template, example premises). The STORY must follow it.
+- `queue/hood01.json` + `video/src/scene3d/library/hussly_hood.js` = the gold standard for CRAFT only (segments, voices, sfx cues, camera, FX, timing code). Do NOT copy its story.
 - Other hand-made scenes for more ideas/sets: `video/src/scene3d/library/*.js` (huss_hoops, huss_grandma, potato_gym, bored_freeze, crush_numbers, blue_complain).
 - Kits you may import: `../story/fx.js` (ease, seg, lerp, clamp01, spring, shake, rush, noise1, makeShockwave, makeDebris, makeCrack, makeAuraFlames),
   `../story/hero.js` (`createHusslyGLB`: THE hero), `../story/kits.js` (`makeTools`, `KITS`: ready locations), `../story/world.js` (sky).
 
 ## The hero
 Every story stars **Hussly**: the kid in the black hoodie with the red aura (`await createHusslyGLB(avatarKit, THREE, { name: 'hussly' })`).
-He barely talks; he is calm, unbothered, mysterious and secretly the most powerful person in town. The town reacts to him.
+He is the most powerful person in town and acts like it means nothing: slouched, hands in pockets, chewing something, bored. Deadpan one-liners.
 Other characters: `avatarKit.createAvatar({skin, shirt, pants, shoe, shirtStyle, longSleeve, hair, hairColor, hat, hatColor, beard}, {name})`
 (see hussly_hood.js for valid values: shirtStyle tee/hoodie/zip_hoodie/sweater/plaid/suit, hat police/chef/cap, hair short/ponytail/bob/afro...).
+A boss can be a GIANT (`a.root.scale.setScalar(3..6)`), a crowd/army = many avatars in formation. Floating labels / tags (canvas-texture sprites like a glowing "[ TRAITOR ]" or "LV 1" under someone's feet) sell the rule instantly.
 Faces: `a.setFace('smug'|'angry'|'furious'|'worried'|'shock'|'terror'|'sus'|'joy'...)`. Motion: `resetPose`, `applyIdleBreathing(t,i)`, `applyWalkCycle`, `walkAlongPath(t,t0,t1,[x,z],[x,z],{endYaw,amplitude})`, `joints.{head,torso,leftArm,rightArm,leftLeg,rightLeg}.rotation`.
 
-## Story rules
-- 22-35 seconds spoken. 6-10 segments. Line 1 starts with **"In this town,"** + a rule/fact about the town you can SEE in 1 shot.
-- Shape: rule -> someone challenges / breaks it -> tension (1-2 lines) -> the hero's moment (a `{"pause": 1.5-2.2}` segment = the big visual FX beat, no words) -> the reaction -> a last line that teases ("Tomorrow, you find out WHY." style, vary it).
+## Story formula (from the viral reference: study `STORY_FORMULA.md`)
+The reference that goes viral is NOT "guard says hood off, hero looks up". It is a power fantasy built on CONTRAST:
+a loud, huge, arrogant power (king / champion / boss with an army) vs a tiny, bored, unbothered hero (and sometimes a "nobody" ally who turns out overpowered).
+40-50 seconds, 12-18 segments, every beat 2-3 s, a new camera angle on every line.
+
+1. **The absurd rule (0-5 s, 1-2 lines, narrator):** "In this town, if you ___, you ___." Show it with a big visual cue (a glowing tag, a giant pointing, a crowd freezing).
+2. **The hero breaks it on purpose (5-12 s):** he walks right into it, the mark/tag hits him with an impact frame. He doesn't care (chewing, hands in pockets). Someone warns him ("Bro... keep walking.").
+3. **The boss flexes (12-18 s):** the one who acts like he owns all the power shows it: grows, summons an army, a power-level meter, a wall of guards, a magic storm. Booming line with an ALL-CAPS word.
+4. **Casual banter under threat (18-26 s, 2-3 short lines):** hero + ally talk like friends at a bus stop. A crazy past deed is revealed in one line ("He wants us for waking that dragon." / "And?"). This is where the humour is.
+5. **"GUARDS!" -> the instant flex (26-34 s):** the boss orders the attack; the hero (or the "nobody" ally) ends it in ONE effortless move: a pause segment `{"pause": 1.5-2.0}` = the big visual moment (aura burst, energy slash, shockwave, guards flying, ink impact frames). The hero does not even take his hands out of his pockets.
+6. **The boss is shocked, then steps in himself (34-45 s):** his face drops (shock), the ground cracks under his giant step / he powers up... cut on the peak = cliffhanger for Part 2. Last line can tease ("Part 2: the King fights back." style; vary it).
+
+Rules:
+- The hero speaks 2-4 SHORT deadpan lines max ("What'd we do?", "And?", "You're in my light.", "That's it?"), voice `hero`. Never shouts. The boss SHOUTS.
 - Dialogue lines go to characters with `"who"`. Voices (Gemini TTS, cast in tools/gemini_voice.py):
-  narrator (deep trailer voice), guard (aggressive, raspy), captain (booming), scared (terrified), hero (calm smug youth: use at most ONE short line, he rarely talks), kid (cheeky young kid), woman (shocked whisper), king (huge, authoritative).
-  You may add `"style": "..."` to direct a line ("whispering, terrified") and `"gvoice"` (Gemini voice name) for a new character.
-- ONE word per line may be ALL CAPS: it becomes the big punch caption and a cue anchor (e.g. NOW, DOWN, WHY).
+  narrator (deep trailer voice, opens the video), hero (calm smug youth), guard (aggressive, raspy), captain (booming), king (huge, authoritative), scared (terrified),
+  kid (cheeky young kid), woman (shocked whisper). Add `"style": "..."` to direct a line and `"gvoice"` (Gemini voice: Puck, Charon, Kore, Fenrir, Aoede, Orus, Leda, Zephyr, Algenib, Enceladus...) for a new character (e.g. the baker ally).
+- ONE word per line may be ALL CAPS: it becomes the big punch caption and a cue anchor (e.g. DID, BOTH, YOURSELF).
+- Never reuse lines or beats from hood01 ("hood off", "take him down", "he looked up", "you find out why"). Every night = a brand-new world, rule, boss, ally and power.
 - Original stories only: no real brands, people, games, franchises or channel names. Clean (kid-thriller level): no gore, romance, swearing, politics, religion, real tragedies.
-- Do not repeat a premise from the "recent stories" list in the prompt. Vary the world: guards/police, a school, a bakery, a sports field, a market, a mansion, a train station, a snow town, a beach, a fair...
-- Title <= 55 chars (curiosity), caption 1-2 lines.
+- Do not repeat a premise from the "recent stories" list in the prompt. Vary worlds: royal town, cyber city, sky port, wizard school, desert arena, snow fortress, underwater market, train station, fair...
+- Title <= 55 chars (curiosity), caption 1-2 lines. Title is usually the rule: "In this town, standing next to a traitor makes you one".
 
 ## Files you write
 1. `queue/JID.json` (same schema as hood01.json): `kind:"scene3d"`, `channel:"hussly"`, `scene:"JID"`, `format:"short"`, `music:"aura"`, `voices:"gemini"`,
@@ -47,7 +61,7 @@ Faces: `a.setFace('smug'|'angry'|'furious'|'worried'|'shock'|'terror'|'sus'|'joy
 ## Steps (run them, in order)
 ```
 mkdir -p jobs/JID && python -c "import json;p=json.load(open('queue/JID.json'));json.dump(p,open('jobs/JID/plan.json','w'));json.dump(p['segments'],open('jobs/JID/segments.json','w'))"
-python tools/gemini_voice.py jobs/JID/segments.json video/public/jobs/JID      # voices + word timings (prints what Whisper heard)
+python tools/gemini_voice.py jobs/JID/segments.json video/public/jobs/JID --cast   # voices (one call per character) + word timings; prints what Whisper heard
 python tools/build.py hussly jobs/JID --prepare                                  # props.json, music, sfx; checks every cue anchor
 cd video && node stills.mjs ../jobs/JID/props.json ../out/JID_r1 --comp=Scene3D && cd ..   # one still per line -> out/JID_r1/sheet_*.jpg
 ```

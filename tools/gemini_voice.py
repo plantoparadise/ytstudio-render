@@ -59,7 +59,7 @@ def gemini_tts(model, voice, prompt, out_wav):
 
 
 def norm(s):
-    return re.sub(r"[^a-z0-9 ]", "", s.lower().replace("-", " ")).split()
+    return re.sub(r"[^a-z0-9 ]", "", re.sub(r"[\s\-]+", " ", s.lower())).split()
 
 
 def align(wav):
@@ -101,9 +101,15 @@ def say_gemini(s, wav, tmp, i):
     voice, style = s.get("gvoice", voice), s.get("style", style)
     want = norm(s["say"])
     for model in [m for m in MODELS if m not in DEAD]:
-        prompt = (f"Say as {style}: {s['say']}" if model in READS_PROMPT
-                  else f"Read the following line as {style}. Say ONLY the line, nothing else:\n{s['say']}")
-        for attempt in range(3):
+        n = s["say"].count("\n") + 1
+        if model in READS_PROMPT:
+            prompt = f"Say as {style}: {s['say']}"
+        elif n > 1:
+            prompt = (f"Perform the following {n} lines one after another as {style}. Leave a clear one-second pause between lines. "
+                      f"Say EVERY line exactly as written, including the very short ones, and nothing else:\n\n" + s["say"].replace("\n", "\n\n"))
+        else:
+            prompt = f"Read the following line as {style}. Say ONLY the line, nothing else:\n{s['say']}"
+        for attempt in range(1 if "\n" in s["say"] else 2):  # quota is tiny: few retries
             try:
                 raw = os.path.join(tmp, f"{i}_g.wav")
                 gemini_tts(model, voice, prompt, raw)
@@ -111,8 +117,9 @@ def say_gemini(s, wav, tmp, i):
                 heard = align(wav)
                 if model in READS_PROMPT:  # drop the spoken direction: cut just before the script's first words
                     hn = [" ".join(norm(h[0])) for h in heard]
-                    k = next((j for j in range(len(hn)) if hn[j:j + 2] == want[:2] or (len(want) == 1 and hn[j] == want[0])), None)
-                    if k is None:
+                    sc = [(difflib.SequenceMatcher(None, " ".join(hn[j:j + 3]), " ".join(want[:3])).ratio(), j) for j in range(len(hn))]
+                    best, k = max(sc) if sc else (0, None)
+                    if k is None or best < 0.6:
                         raise ValueError("script start not found in take")
                     if k > 0:
                         cut = max(0.0, heard[k][1] - 0.06)
@@ -121,7 +128,7 @@ def say_gemini(s, wav, tmp, i):
                         heard = align(wav)
                 ratio = difflib.SequenceMatcher(None, want, norm(" ".join(h[0] for h in heard))).ratio()
                 print(f"  [{who}/{voice}/{model}] heard: {' '.join(h[0] for h in heard)!r} match={ratio:.2f}")
-                if ratio >= 0.85:
+                if ratio >= (0.85 if len(want) > 4 else 0.6):  # Whisper mishears very short lines
                     return map_words(s["say"], heard)
             except Exception as e:
                 msg = getattr(e, "read", lambda: b"")()[:200]
@@ -132,50 +139,96 @@ def say_gemini(s, wav, tmp, i):
     return None
 
 
-def batched(segs, limit=700):
-    """Merge runs of consecutive 'say' lines with the same who/style into one TTS call. Returns list of (indices, merged_segment)."""
-    out, cur = [], []
-    key = lambda s: (s.get("who", "narrator"), s.get("style"), s.get("gvoice"))
+def cast_groups(segs, limit=650):
+    """All lines of the same character (who/style/voice) in as few TTS calls as possible (free tier = ~10 calls/day/model)."""
+    groups = {}
     for i, s in enumerate(segs):
-        if "say" in s and cur and key(segs[cur[-1]]) == key(s) and sum(len(segs[k]["say"]) for k in cur) + len(s["say"]) <= limit:
-            cur.append(i); continue
-        if cur: out.append(cur)
-        cur = [i] if "say" in s else []
-        if "say" not in s: out.append([i])
-    if cur: out.append(cur)
-    return [(g, {**segs[g[0]], "say": " ".join(segs[k]["say"] for k in g)} if "say" in segs[g[0]] else segs[g[0]]) for g in out]
+        if "say" in s:
+            groups.setdefault((s.get("who", "narrator"), s.get("style"), s.get("gvoice")), []).append(i)
+    out = []
+    for idx in groups.values():
+        cur = []
+        for i in idx:
+            if cur and sum(len(segs[k]["say"]) for k in cur) + len(segs[i]["say"]) > limit:
+                out.append(cur); cur = []
+            cur.append(i)
+        out.append(cur)
+    return out
+
+
+def slice_wav(src, a, b, dst):
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-i", src, dst], check=True)
+
+
+def edge_line(s, wav, tmp, i):
+    v, p = EDGE_FALLBACK.get(s.get("who"), ("en-US-AndrewNeural", "+0Hz"))
+    mp3 = os.path.join(tmp, f"{i}_e.mp3")
+    ws = asyncio.run(ev.tts(s["say"], s.get("voice", v), s.get("rate", "+4%"), mp3, s.get("pitch", p)))
+    ev.to_wav(mp3, wav)
+    return ws
+
+
+KOKORO = {"narrator": "am_onyx", "storyteller": "am_onyx", "hero": "am_puck", "guard": "am_fenrir", "scared": "am_fenrir",
+          "captain": "bm_george", "king": "bm_george", "kid": "af_sky", "woman": "af_bella"}
+
+
+def kokoro_line(s, wav):
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import voice as kv
+    kv.say(s["say"], KOKORO.get(s.get("who"), "am_michael"), 1.0, wav, lead=0.05, tail=0.1, trim=True)
+    return map_words(s["say"], align(wav))
+
+
+def synth_all(segs, tmp, by_cast):
+    """-> {segment index: (wav, [(word, t0, t1)])} for every say line."""
+    res = {}
+    groups = cast_groups(segs) if by_cast else [[i] for i, s in enumerate(segs) if "say" in s]
+    for g in groups:
+        first = segs[g[0]]
+        merged = {**first, "say": "\n".join(segs[k]["say"] for k in g)}
+        gw = os.path.join(tmp, f"g{g[0]}.wav")
+        ws = say_gemini(merged, gw, tmp, f"g{g[0]}")
+        if ws is None:
+            for k in g:  # one line at a time: Gemini, then Edge, then Kokoro (local, never fails)
+                w = os.path.join(tmp, f"{k}.wav")
+                lw = say_gemini(segs[k], w, tmp, k) if len(g) > 1 else None
+                if lw is None:
+                    try:
+                        lw = edge_line(segs[k], w, tmp, k); print("  -> edge", k)
+                    except Exception as e:
+                        print("  edge failed:", type(e).__name__); lw = kokoro_line(segs[k], w); print("  -> kokoro", k)
+                res[k] = (w, lw)
+            continue
+        if len(g) == 1:
+            res[g[0]] = (gw, ws); continue
+        d, n = ev.dur(gw), 0
+        spans = []
+        for k in g:
+            m = len(segs[k]["say"].split()); spans.append((k, ws[n:n + m])); n += m
+        for j, (k, w) in enumerate(spans):  # cut each line out of the character's take
+            a = max(0.0, w[0][1] - 0.06)
+            b = min(d, w[-1][2] + 0.18) if j == len(spans) - 1 else min(w[-1][2] + 0.18, spans[j + 1][1][0][1] - 0.03)
+            out = os.path.join(tmp, f"{k}.wav"); slice_wav(gw, a, b, out)
+            res[k] = (out, [(x, max(0.0, t0 - a), max(0.0, t1 - a)) for x, t0, t1 in w])
+    return res
 
 
 def main():
     segs = json.load(open(sys.argv[1], encoding="utf-8"))
-    batch = "--batch" in sys.argv
+    by_cast = "--batch" in sys.argv or "--cast" in sys.argv
     out = sys.argv[2]; os.makedirs(out, exist_ok=True)
     tmp = tempfile.mkdtemp()
+    lines = synth_all(segs, tmp, by_cast)
     parts, words, times, segments, huss_beats, t = [], [], [], [], [], 0.0
-    for grp, s in (batched(segs) if batch else [([i], x) for i, x in enumerate(segs)]):
-        i = grp[0]
+    for i, s in enumerate(segs):
         if "say" in s:
-            wav = os.path.join(tmp, f"{i}.wav")
-            ws = say_gemini(s, wav, tmp, i)
-            if ws is None:  # Edge fallback for this line only
-                print("  -> edge fallback")
-                v, p = EDGE_FALLBACK.get(s.get("who"), ("en-US-AndrewNeural", "+0Hz"))
-                mp3 = os.path.join(tmp, f"{i}.mp3")
-                ws = asyncio.run(ev.tts(s["say"], s.get("voice", v), s.get("rate", "+4%"), mp3, s.get("pitch", p)))
-                ev.to_wav(mp3, wav)
+            wav, ws = lines[i]
             pad = os.path.join(tmp, f"{i}_p.wav")  # 0.12 s breath after each line
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "apad=pad_dur=0.12", pad], check=True)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "apad=pad_dur=0.12", "-ar", str(SR), "-ac", "1", pad], check=True)
             d = ev.dur(pad)
             for w, a, b in ws:
                 words.append(w); times.append([round(t + a, 3), round(t + b, 3)])
-            # split the call back into the script's segments (each one starts just before its first word)
-            k, starts = 0, []
-            for gi in grp:
-                starts.append(ws[k][1] if k < len(ws) else d); k += len(segs[gi]["say"].split())
-            for n, gi in enumerate(grp):
-                a = 0.0 if n == 0 else max(0.0, starts[n] - 0.08)
-                b = d if n == len(grp) - 1 else max(a + 0.05, starts[n + 1] - 0.08)
-                segments.append({"kind": "say", "text": segs[gi]["say"], "t0": round(t + a, 3), "t1": round(t + b, 3), **({"who": segs[gi]["who"]} if segs[gi].get("who") else {})})
+            segments.append({"kind": "say", "text": s["say"], "t0": round(t, 3), "t1": round(t + d, 3), **({"who": s["who"]} if s.get("who") else {})})
             parts.append(pad); t += d
         elif "huss" in s:
             f, hits = ev.HUSS[s["huss"]]

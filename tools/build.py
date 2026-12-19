@@ -111,7 +111,7 @@ def scene_prepare(job, plan):
     json.dump(plan["segments"], open(segs, "w", encoding="utf-8"))
     if not os.path.exists(os.path.join(pub, "timings.json")):
         if plan.get("voices") == "gemini":  # per-character Gemini TTS, Whisper-checked, Edge fallback per line
-            subprocess.run([sys.executable, os.path.join(ROOT, "tools", "gemini_voice.py"), segs, pub] + (["--batch"] if plan.get("batchVoice") else []), check=True)
+            subprocess.run([sys.executable, os.path.join(ROOT, "tools", "gemini_voice.py"), segs, pub, "--cast"], check=True)
         else:
             subprocess.run([sys.executable, os.path.join(ROOT, "tools", "edge_voice.py"), segs, pub,
                             plan.get("voice", "en-US-AndrewNeural"), plan.get("rate", "+4%")], check=True)
