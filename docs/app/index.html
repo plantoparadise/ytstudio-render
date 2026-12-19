@@ -80,6 +80,12 @@ li.row:active{background:#141417}
 .rc>div:last-child{min-width:0;flex:1}.rc .t{font-weight:700;font-size:14px;line-height:1.3;overflow-wrap:anywhere}.rc .m{font-size:12px;color:var(--mute);margin-top:3px}
 .badge{font-size:11px;padding:1px 6px;border-radius:4px;margin-left:6px;background:#22301f;color:#8be37a}.badge.test{background:#2c2433;color:#c9a6ff}.badge.posting{background:#332a14;color:#ffd166}
 .vid{width:100%;max-height:70vh;border-radius:12px;background:#000;margin:8px 0}
+.bn{position:fixed;left:0;right:0;bottom:0;display:flex;background:rgba(11,11,12,.96);border-top:1px solid var(--line);padding:6px 0 calc(6px + env(safe-area-inset-bottom));backdrop-filter:blur(10px);max-width:640px;margin:0 auto}
+.bn button{flex:1;background:none;border:0;color:var(--dim);font:600 11px/1.2 inherit;display:flex;flex-direction:column;align-items:center;gap:2px;position:relative}
+.bn button span{font-size:20px}.bn button.on{color:var(--ink)}
+.bn i{position:absolute;top:0;left:calc(50% + 8px);background:var(--red);color:#fff;font:700 10px/16px inherit;min-width:16px;padding:0 4px;border-radius:8px;font-style:normal}
+.bn i:empty{display:none}
+body{padding-bottom:84px}
 </style>
 </head>
 <body>
@@ -89,7 +95,7 @@ li.row:active{background:#141417}
   <button id="rf" aria-label="Refresh">↻</button>
 </header>
 <div class="note" id="note"><div id="nt"></div><button class="x" id="nx" aria-label="dismiss">✕</button></div>
-<section class="rdy" id="rdy" style="display:none"><h2>Ready to post</h2><div id="rl"></div></section>
+<div id="pg-home">
 <div class="kpis" id="kpis"></div>
 <section>
   <h2>Where the views come from</h2>
@@ -100,6 +106,10 @@ li.row:active{background:#141417}
   <button class="sort" id="sort">Newest</button>
 </div>
 <ul id="list"></ul>
+</div>
+<div id="pg-sched" style="display:none"><section class="rdy"><h2>Ready to post</h2><div id="rl"></div>
+<div class="empty" id="rempty">Nothing waiting. New videos appear here after the nightly run.</div></section></div>
+<nav class="bn" id="bn"><button data-p="home" class="on"><span>▦</span>Home</button><button data-p="sched"><span>◷</span>Schedule<i id="rcount"></i></button></nav>
 <div class="sheet" id="sheet"><div id="sh"></div></div>
 <script>
 const P = [["youtube","YouTube","var(--yt)"],["facebook","Facebook","var(--fb)"],["instagram","Instagram","var(--ig)"]];
@@ -187,7 +197,8 @@ async function ready(){ // videos rendered and waiting for their post time (docs
     R = (d.items||[]).filter(x => x.status !== "posting" || (Date.now() - new Date(x.postedAt||0)) < 3*3600e3)
       .sort((a,b) => (a.postAt||"").localeCompare(b.postAt||""));
   } catch(e){ R = []; }
-  $("rdy").style.display = R.length ? "" : "none";
+  $("rempty").style.display = R.length ? "none" : "";
+  $("rcount").textContent = R.filter(x => x.status === "ready").length || "";
   $("rl").innerHTML = R.map((x,i) => `<div class="rc" data-r="${i}"><div class="pl">▶</div><div><div class="t">${esc(x.title)}</div>
     <div class="m">${x.format==="long"?"Long":"Short"} · ${x.status==="ready" ? "posts " + when(x.postAt) : x.status==="test" ? "test render (never posted)" : "posting now"}
     <span class="badge ${x.status}">${x.status}</span></div></div></div>`).join("");
@@ -199,7 +210,12 @@ $("rl").onclick = e => { const r = e.target.closest("[data-r]"); if (!r) return;
   $("sheet").classList.add("on"); };
 document.addEventListener("visibilitychange", () => { if (!document.hidden) ready(); });
 $("rf").addEventListener("click", ready);
+$("bn").onclick = e => { const b = e.target.closest("[data-p]"); if (!b) return;
+  [...$("bn").children].forEach(x => x.classList.toggle("on", x === b));
+  $("pg-home").style.display = b.dataset.p === "home" ? "" : "none"; $("pg-sched").style.display = b.dataset.p === "sched" ? "" : "none";
+  if (b.dataset.p === "sched") ready(); scrollTo(0, 0); };
 load(); note(); ready();
+if (location.hash === "#schedule") $("bn").children[1].click();
 </script>
 </body>
 </html>
