@@ -15,6 +15,7 @@ jobs:
   direct:
     strategy:
       fail-fast: false
+      max-parallel: 1   # one Claude session at a time (plan's 5-hour usage limit)
       matrix: { slot: [a, b, c] }
     runs-on: ubuntu-latest
     timeout-minutes: 150
