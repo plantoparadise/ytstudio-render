@@ -9,7 +9,17 @@
    "duration": 29.434,
    "status": "test",
    "rendered": "2026-12-19T13:45+00:00"
+  },
+  {
+   "jid": "hx20261219a",
+   "title": "In this town, stepping on his carpet means a duel",
+   "format": "short",
+   "postAt": "2026-12-20T17:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261219a/video.mp4",
+   "duration": 30.373,
+   "status": "ready",
+   "rendered": "2026-12-19T23:07+00:00"
   }
  ],
- "updated": "2026-12-19T22:49+00:00"
+ "updated": "2026-12-19T23:07+00:00"
 }
