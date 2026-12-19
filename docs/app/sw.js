@@ -1,4 +1,4 @@
-const C = "hussly-v2", SHELL = ["./", "index.html", "manifest.webmanifest", "logo-96.png", "icon-192.png"];
+const C = "hussly-v3", SHELL = ["./", "index.html", "manifest.webmanifest", "logo-96.png", "icon-192.png"];
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(SHELL))); });
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", e => {

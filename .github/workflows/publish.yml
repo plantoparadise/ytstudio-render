@@ -1,0 +1,21 @@
+name: publish
+# Timed poster: every 20 min, ready videos whose postAt has passed are sent to the brain repo, which posts them.
+on:
+  schedule: [{ cron: "*/20 * * * *" }]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: publish, cancel-in-progress: false }
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          BRAIN_TOKEN: ${{ secrets.BRAIN_TOKEN }}
+        run: python tools/schedule.py tick

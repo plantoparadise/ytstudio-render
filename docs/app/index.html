@@ -74,6 +74,12 @@ li.row:active{background:#141417}
 .grab{width:36px;height:4px;background:#3a3a40;border-radius:2px;margin:0 auto 12px}
 .note{display:none;margin:0 16px 12px;padding:12px 14px;border-radius:14px;background:#1d1216;border:1px solid #ff2d4a55;color:#fff;font-size:14px;line-height:1.4;gap:10px;align-items:flex-start}
 .note.on{display:flex}.note a{color:#ff6b80}.note .x{margin-left:auto;background:none;border:0;color:#999;font-size:18px;padding:0 0 0 8px}
+.rdy{margin:0 16px 14px}.rdy h2{margin:0 0 8px}
+.rc{display:flex;gap:12px;align-items:center;padding:10px;border-radius:14px;background:#141418;margin-bottom:8px;border:1px solid #23232b}
+.rc .pl{width:46px;height:46px;border-radius:12px;background:#ff2d4a;display:flex;align-items:center;justify-content:center;font-size:18px;flex:none;color:#fff}
+.rc>div:last-child{min-width:0;flex:1}.rc .t{font-weight:700;font-size:14px;line-height:1.3;overflow-wrap:anywhere}.rc .m{font-size:12px;color:var(--mute);margin-top:3px}
+.badge{font-size:11px;padding:1px 6px;border-radius:4px;margin-left:6px;background:#22301f;color:#8be37a}.badge.test{background:#2c2433;color:#c9a6ff}.badge.posting{background:#332a14;color:#ffd166}
+.vid{width:100%;max-height:70vh;border-radius:12px;background:#000;margin:8px 0}
 </style>
 </head>
 <body>
@@ -83,6 +89,7 @@ li.row:active{background:#141417}
   <button id="rf" aria-label="Refresh">↻</button>
 </header>
 <div class="note" id="note"><div id="nt"></div><button class="x" id="nx" aria-label="dismiss">✕</button></div>
+<section class="rdy" id="rdy" style="display:none"><h2>Ready to post</h2><div id="rl"></div></section>
 <div class="kpis" id="kpis"></div>
 <section>
   <h2>Where the views come from</h2>
@@ -160,7 +167,7 @@ $("tabs").onclick = e => { const b = e.target.closest("button"); if (!b) return;
   else { F = b.dataset.f; [...$("tabs").querySelectorAll("[data-f]")].forEach(x => x.classList.toggle("on", x===b)); }
   if (S) render(); };
 $("list").onclick = e => { const r = e.target.closest("[data-i]"); if (r) open(+r.dataset.i); };
-$("sheet").onclick = e => { if (e.target.id === "sheet") $("sheet").classList.remove("on"); };
+$("sheet").onclick = e => { if (e.target.id === "sheet") { $("sheet").classList.remove("on"); const v = $("sh").querySelector("video"); if (v) v.pause(); } };
 document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 async function note(){ // messages from the studio (render done, posted, problems)
@@ -171,7 +178,28 @@ async function note(){ // messages from the studio (render done, posted, problem
   } catch(e){}
 }
 document.addEventListener("visibilitychange", () => { if (!document.hidden) note(); });
-load(); note();
+let R = [];
+const when = iso => { if (!iso) return "now"; const d = new Date(iso), s = (d - Date.now()) / 1e3;
+  const hm = d.toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"});
+  return s <= 0 ? "now" : s < 3600 ? `in ${Math.round(s/60)} min (${hm})` : s < 86400 ? `in ${Math.round(s/3600)}h (${hm})` : d.toLocaleString([], {weekday:"short", hour:"2-digit", minute:"2-digit"}); };
+async function ready(){ // videos rendered and waiting for their post time (docs/app/schedule.json)
+  try { const d = await (await fetch("schedule.json?t=" + Date.now(), {cache:"no-store"})).json();
+    R = (d.items||[]).filter(x => x.status !== "posting" || (Date.now() - new Date(x.postedAt||0)) < 3*3600e3)
+      .sort((a,b) => (a.postAt||"").localeCompare(b.postAt||""));
+  } catch(e){ R = []; }
+  $("rdy").style.display = R.length ? "" : "none";
+  $("rl").innerHTML = R.map((x,i) => `<div class="rc" data-r="${i}"><div class="pl">▶</div><div><div class="t">${esc(x.title)}</div>
+    <div class="m">${x.format==="long"?"Long":"Short"} · ${x.status==="ready" ? "posts " + when(x.postAt) : x.status==="test" ? "test render (never posted)" : "posting now"}
+    <span class="badge ${x.status}">${x.status}</span></div></div></div>`).join("");
+}
+$("rl").onclick = e => { const r = e.target.closest("[data-r]"); if (!r) return; const x = R[+r.dataset.r];
+  $("sh").innerHTML = `<div class="grab"></div><video class="vid" src="${esc(x.video)}" controls playsinline preload="metadata"></video>
+    <h3>${esc(x.title)}</h3><div class="m">${x.status==="ready" ? "Posts " + when(x.postAt) + " on YouTube, Instagram, Facebook" : x.status==="test" ? "Test render: never posted" : "Posting now"}</div>
+    <p class="m"><a href="${esc(x.video)}" target="_blank" rel="noopener">Open / download the video ↗</a></p>`;
+  $("sheet").classList.add("on"); };
+document.addEventListener("visibilitychange", () => { if (!document.hidden) ready(); });
+$("rf").addEventListener("click", ready);
+load(); note(); ready();
 </script>
 </body>
 </html>

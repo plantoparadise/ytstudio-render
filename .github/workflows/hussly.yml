@@ -100,8 +100,6 @@ jobs:
           files="jobs/$J/video.mp4 jobs/$J/meta.json"; [ -f "jobs/$J/thumb.jpg" ] && files="$files jobs/$J/thumb.jpg"
           gh release delete "$J" -y --cleanup-tag 2>/dev/null || true
           gh release create "$J" $files --title "$J" --notes "Hussly render" --latest=false
-      - name: tell the brain repo to post it
-        env: { GH_TOKEN: "${{ secrets.BRAIN_TOKEN }}" }
-        run: |
-          gh api repos/${{ github.repository_owner }}/ytstudio/dispatches -f event_type=hussly_rendered \
-            -f "client_payload[job]=${{ github.event.inputs.job }}"
+      - name: post now or park as ready (schedule.json)
+        env: { GH_TOKEN: "${{ github.token }}", BRAIN_TOKEN: "${{ secrets.BRAIN_TOKEN }}" }
+        run: python tools/schedule.py add "${{ github.event.inputs.job }}"

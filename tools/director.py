@@ -1,6 +1,7 @@
 """Nightly Hussly director: Claude Code (on GitHub, no PC needed) writes + builds + reviews one hand-made Short,
 then this wrapper verifies it, commits it and starts the render (hussly.yml), which posts it.
-Usage: python tools/director.py [--test]        (--test = job id test_*, rendered but never posted)
+Usage: python tools/director.py [--slot=a|b|c] [--test]   (--test = job id test_*, rendered but never posted)
+Each slot has its own world family (so tonight's 3 Shorts never overlap) and its own post time tomorrow (UTC).
 Needs: claude CLI + CLAUDE_CODE_OAUTH_TOKEN, GEMINI_API_KEY, GH_TOKEN (push + workflow dispatch).
 """
 import base64, datetime as dt, glob, json, os, re, shutil, subprocess, sys
@@ -41,15 +42,26 @@ def recent():
     return "\n".join(out[-25:]) or "(none yet)"
 
 
+SLOTS = {  # world family, post time (UTC, next day): US lunch, US after-school, US evening
+    "a": ("POWER: the people the town fears (guards, police, a king, a boss, a principal, a gang, a giant) meet the hero.", "15:00"),
+    "b": ("EVERYDAY PLACE WITH A TWIST: a school, bakery, gym, hospital, train station, market, sports match, arcade, fair.", "19:00"),
+    "c": ("STRANGE WORLD RULE: a rule of physics, weather, money, time or nature in the town (fantasy / sci-fi) that the hero breaks.", "23:30"),
+}
+
+
 def main():
     test = "--test" in sys.argv
-    day = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d")
-    jid = ("test_dir_" if test else "hx") + day
+    slot = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--slot=")), "a")
+    theme, hhmm = SLOTS[slot]
+    now = dt.datetime.now(dt.timezone.utc)
+    day = now.strftime("%Y%m%d")
+    post_at = (now + dt.timedelta(days=1)).strftime("%Y-%m-%d") + f"T{hhmm}:00Z"
+    jid = ("test_dir_" if test else "hx") + day + slot
     n = 2
     while os.path.exists(os.path.join(ROOT, "queue", jid + ".json")):
         jid = re.sub(r"_\d+$", "", jid) + f"_{n}"; n += 1
     brief = open(os.path.join(ROOT, "DIRECTOR.md"), encoding="utf-8").read()
-    prompt = (f"{brief}\n\n---\nJID = {jid}\nToday is {day}.\nRecent stories (do NOT repeat these premises):\n{recent()}\n\n"
+    prompt = (f"{brief}\n\n---\nJID = {jid}\nToday is {day}.\nTonight's world family for this Short: {theme}\nRecent stories (do NOT repeat these premises):\n{recent()}\n\n"
               f"Go. Make tonight's Short {jid} now, following every step above.")
     exe = shutil.which("claude")
     r = subprocess.run([exe, "-p", "--output-format", "text", "--max-turns", "160",
@@ -71,6 +83,8 @@ def main():
     subprocess.run(["node", "stills.mjs", f"../jobs/{jid}/props.json", f"../out/{jid}_final", f"0,{frames // 2},{frames - 5}", "--comp=Scene3D"],
                    cwd=os.path.join(ROOT, "video"), check=True)
     plan = json.load(open(q, encoding="utf-8"))
+    plan["postAt"] = post_at  # parked as "ready" in the phone app until then
+    json.dump(plan, open(q, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     sh("git", "config", "user.name", "hussly-director"); sh("git", "config", "user.email", "hussly-director@users.noreply.github.com")
     sh("git", "add", q, lib)
     sh("git", "add", "-f", f"video/public/jobs/{jid}/vo.mp3", f"video/public/jobs/{jid}/timings.json")
