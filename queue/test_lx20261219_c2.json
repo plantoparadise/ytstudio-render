@@ -1,0 +1,126 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "format": "part",
+ "episode": "test_lx20261219",
+ "chapter": 2,
+ "scene": "test_lx20261219/c2",
+ "comp": "Scene3DLong",
+ "title": "You Wake Up In A Town Where Everyone Is Frozen (2/6)",
+ "segments": [
+  {
+   "say": "Day two. A strange knocking wakes you up.",
+   "who": "storyteller"
+  },
+  {
+   "say": "It's coming from inside the bakery freezer.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You open the door, and a small kid tumbles out.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Finally! Twelve cupcakes, eleven now! Somebody ate one!",
+   "who": "kid"
+  },
+  {
+   "say": "His name is Pip. He's the only other person who moves.",
+   "who": "storyteller"
+  },
+  {
+   "say": "He's also the only person who counts absolutely everything.",
+   "who": "storyteller"
+  },
+  {
+   "say": "There are four hundred and six cobblestones between here and the tower.",
+   "who": "kid"
+  },
+  {
+   "say": "Well, four hundred and five. I stepped on one.",
+   "who": "kid"
+  },
+  {
+   "say": "Together, you walk down the silent main street.",
+   "who": "storyteller"
+  },
+  {
+   "say": "On the ground, you spot a trail of tiny footprints.",
+   "who": "storyteller"
+  },
+  {
+   "say": "They're smaller than Pip's. And they lead straight to the tower.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You push the frozen bus. It slides like it's made of ice.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Push anything frozen, and it glides forever. Remember that.",
+   "who": "storyteller"
+  },
+  {
+   "say": "At the tower, the door has three locks and no keyholes.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Pip leans on it, and it swings open on its own.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Two hundred and fourteen stairs. I counted them last night.",
+   "who": "kid"
+  },
+  {
+   "say": "You climb. Dust floats up. Gears tick far above your head.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Stair ninety. Stair ninety-one. Stair ninety-two.",
+   "who": "kid"
+  },
+  {
+   "say": "Hussly, I'm scared. Stair ninety-three.",
+   "who": "kid",
+   "style": "whispering, nervous"
+  },
+  {
+   "say": "At the top, a giant brass clock mechanism hums in the dark.",
+   "who": "storyteller"
+  },
+  {
+   "pause": 1.5
+  },
+  {
+   "say": "A huge golden key sticks out of its side.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Engraved on it, in tiny letters, is one word: HUSSLY.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Your own name. Someone knew you were coming.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Don't touch it. The calendar said never to wind it.",
+   "who": "kid"
+  },
+  {
+   "say": "But Pip is already holding the key. And already turning it.",
+   "who": "storyteller"
+  }
+ ],
+ "voices": "gemini",
+ "batchVoice": true,
+ "music": "aura",
+ "musicLow": 0.1,
+ "musicHigh": 0.2,
+ "seed": 29,
+ "captionStyle": "serif",
+ "ambience": 0.04,
+ "tail": 0.4,
+ "sfx": []
+}

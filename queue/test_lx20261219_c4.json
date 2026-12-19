@@ -1,0 +1,132 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "format": "part",
+ "episode": "test_lx20261219",
+ "chapter": 4,
+ "scene": "test_lx20261219/c4",
+ "comp": "Scene3DLong",
+ "title": "You Wake Up In A Town Where Everyone Is Frozen (4/6)",
+ "segments": [
+  {
+   "say": "The world flips upside down, and you fall.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The tower swings like a pendulum. Snow explodes everywhere.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Whoa. It's still snowing in here. Cool.",
+   "who": "giant",
+   "gvoice": "Charon",
+   "style": "booming, slow, muffled, like a huge friendly kid"
+  },
+  {
+   "say": "Houses slide down the street like toy blocks on a tray.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The yellow bus tumbles past you, honking its frozen horn.",
+   "who": "storyteller"
+  },
+  {
+   "say": "One shake! Two shakes! Three shakes! Hussly, hold on!",
+   "who": "kid",
+   "style": "screaming"
+  },
+  {
+   "say": "You grab Pip and dive into the bakery.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Cupcakes rain down like soft pink hailstones.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Mmm. Achoo!",
+   "who": "woman",
+   "style": "a muffled sneeze"
+  },
+  {
+   "say": "Nana Dot slides past you, still frozen in the middle of her sneeze.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You use her as a sled and ride down the sloping street.",
+   "who": "storyteller"
+  },
+  {
+   "pause": 1.5
+  },
+  {
+   "say": "A gigantic hand slams the globe down onto the shelf.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Everything stops. Snow falls slowly. The music box hums.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You crawl out of a drift. Pip is counting under his breath.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Forty-one snowflakes landed on my nose. Hussly, we're alive!",
+   "who": "kid",
+   "style": "out of breath"
+  },
+  {
+   "say": "But the glass wall now has a long, thin crack.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Mom! The little town has a hole in it!",
+   "who": "giant",
+   "gvoice": "Charon",
+   "style": "booming, slow, muffled, like a huge friendly kid"
+  },
+  {
+   "say": "The giant kid presses his nose against the glass.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Everything freezes again. The people. The pigeon. Even Pip.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Only you stay awake. Because you wound the key.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You realize the rule. When the giant looks, the town freezes.",
+   "who": "storyteller"
+  },
+  {
+   "say": "When the giant looks away, it all moves again.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Then, through the swirling snow, you hear a heavy footstep.",
+   "who": "storyteller"
+  },
+  {
+   "say": "A tall shape stands up from the drifts, brushing off his coat.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Mayor Brisk. Unfrozen. And he's smiling.",
+   "who": "storyteller"
+  }
+ ],
+ "voices": "gemini",
+ "batchVoice": true,
+ "music": "aura",
+ "musicLow": 0.1,
+ "musicHigh": 0.2,
+ "seed": 43,
+ "captionStyle": "serif",
+ "ambience": 0.04,
+ "tail": 0.4,
+ "sfx": []
+}

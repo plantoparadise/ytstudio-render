@@ -1,0 +1,134 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "format": "part",
+ "episode": "test_lx20261219",
+ "chapter": 6,
+ "scene": "test_lx20261219/c6",
+ "comp": "Scene3DLong",
+ "title": "You Wake Up In A Town Where Everyone Is Frozen (6/6)",
+ "segments": [
+  {
+   "say": "Achoo!",
+   "who": "woman",
+   "style": "the loudest cartoon sneeze ever"
+  },
+  {
+   "say": "Nana Dot wakes up in the middle of her sneeze.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The blast hits the locks, and all three of them pop open.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Sorry, dears. I've been holding that one for years.",
+   "who": "woman"
+  },
+  {
+   "say": "You drop through the trapdoor into a dark, glittering room.",
+   "who": "storyteller"
+  },
+  {
+   "say": "A giant music box, with a tiny golden handle, waits for you.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Pip, Mayor Brisk, and Nana Dot all grab it together.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Everybody turn on three! One, two, three!",
+   "who": "kid"
+  },
+  {
+   "pause": 1.6
+  },
+  {
+   "say": "The handle spins. The song starts. And the glass wall slides open.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Cold air rushes in. The whole town cheers.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You step out onto a long wooden shelf, in a giant bedroom.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Toy robots, dinosaurs and tin soldiers stand frozen all around.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The giant kid is asleep in bed, snoring like a thunderstorm.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Zzz... don't shake the little town... zzz...",
+   "who": "giant",
+   "gvoice": "Charon",
+   "style": "sleepy whisper"
+  },
+  {
+   "say": "Pip counts the shelf. Seventy-two toys. Seventy-three, with Hussly.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Hussly, go home. Wind the key one last time.",
+   "who": "captain"
+  },
+  {
+   "say": "You and the town hurry back inside the globe.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You turn the golden key, backwards this time.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The clocks all say 3:08. Then 3:09. Time finally moves.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Nana Dot opens the bakery. The bus drives away. The pigeon flies.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Day thirty. The town is alive. You are the hero.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You answered the question. You found out who pressed pause.",
+   "who": "storyteller"
+  },
+  {
+   "say": "But on your last night, you look at the bedroom window.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Outside it, a gigantic eye is looking in at the giant kid.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Maybe his whole room is a snow globe, too.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Next time: what if you woke up on a shelf of a thousand globes?",
+   "who": "storyteller"
+  }
+ ],
+ "voices": "gemini",
+ "batchVoice": true,
+ "music": "aura",
+ "musicLow": 0.1,
+ "musicHigh": 0.2,
+ "seed": 57,
+ "captionStyle": "serif",
+ "ambience": 0.04,
+ "tail": 0.4,
+ "sfx": [],
+ "endCard": "SUBSCRIBE",
+ "endCardSub": "NEW WHAT IF EVERY DAY"
+}

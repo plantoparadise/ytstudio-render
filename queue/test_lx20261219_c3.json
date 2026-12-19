@@ -1,0 +1,136 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "format": "part",
+ "episode": "test_lx20261219",
+ "chapter": 3,
+ "scene": "test_lx20261219/c3",
+ "comp": "Scene3DLong",
+ "title": "You Wake Up In A Town Where Everyone Is Frozen (3/6)",
+ "segments": [
+  {
+   "say": "The key turns. Click. Click. Click.",
+   "who": "storyteller"
+  },
+  {
+   "say": "A soft music box song starts playing across the whole town.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The streetlamps flicker. The pigeon gently flaps one wing.",
+   "who": "storyteller"
+  },
+  {
+   "say": "It's moving! Everything's moving! Hussly, I counted wrong!",
+   "who": "kid",
+   "style": "excited"
+  },
+  {
+   "say": "But the frozen people stay frozen. Only the song moves.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The clock face swings open like a little window.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You climb out onto the ledge and look at the horizon.",
+   "who": "storyteller"
+  },
+  {
+   "say": "It should be hills and fields. Instead, it's a wall.",
+   "who": "storyteller"
+  },
+  {
+   "say": "A curved wall, shining and smooth, as clear as water.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Glass. The whole town is sitting inside glass.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Hussly... the sky has a seam. Right there. Look.",
+   "who": "kid",
+   "style": "whispering"
+  },
+  {
+   "say": "A thin line runs across the sky, high above the tower.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The 'clouds' are painted on. The 'sun' is a small bulb.",
+   "who": "storyteller"
+  },
+  {
+   "say": "White flakes rest on every rooftop. They've never melted.",
+   "who": "storyteller"
+  },
+  {
+   "pause": 1.4
+  },
+  {
+   "say": "Snow. Of course. The town doesn't have winter. It has a lid.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Achoo!",
+   "who": "woman",
+   "style": "a huge cartoon sneeze"
+  },
+  {
+   "say": "Nana Dot sneezes, and the flakes swirl up, then drift back down.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Everything finally makes sense. Almost everything.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The people are not frozen by magic. They are toys, waiting.",
+   "who": "storyteller"
+  },
+  {
+   "say": "And toys only move when nobody is looking, right?",
+   "who": "storyteller"
+  },
+  {
+   "say": "You were never inside a town.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You were inside a snow globe, sitting on a shelf.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Then the glass wall in front of you goes dark.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The music stops. The snow stops. Even the wind stops.",
+   "who": "storyteller"
+  },
+  {
+   "say": "A giant shape moves closer, filling the entire horizon.",
+   "who": "storyteller"
+  },
+  {
+   "say": "It's an eye. A human eye. Bigger than the tower.",
+   "who": "storyteller"
+  },
+  {
+   "say": "It blinks. And the whole world tilts sideways.",
+   "who": "storyteller"
+  }
+ ],
+ "voices": "gemini",
+ "batchVoice": true,
+ "music": "aura",
+ "musicLow": 0.1,
+ "musicHigh": 0.2,
+ "seed": 36,
+ "captionStyle": "serif",
+ "ambience": 0.04,
+ "tail": 0.4,
+ "sfx": []
+}

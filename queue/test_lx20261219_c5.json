@@ -1,0 +1,134 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "format": "part",
+ "episode": "test_lx20261219",
+ "chapter": 5,
+ "scene": "test_lx20261219/c5",
+ "comp": "Scene3DLong",
+ "title": "You Wake Up In A Town Where Everyone Is Frozen (5/6)",
+ "segments": [
+  {
+   "say": "Hussly! You wound the key. I knew you would.",
+   "who": "captain",
+   "style": "proud, booming"
+  },
+  {
+   "say": "He's been awake for years. Waiting for a winder.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Every time the giant looks away, we get eleven seconds.",
+   "who": "captain"
+  },
+  {
+   "say": "Eleven seconds to run. Then we freeze again.",
+   "who": "captain"
+  },
+  {
+   "say": "Under the tower, there's a trapdoor. It leads to the music box.",
+   "who": "captain"
+  },
+  {
+   "say": "The music box has a handle. Turn it, and the glass opens.",
+   "who": "captain"
+  },
+  {
+   "say": "The tower is six hundred steps from here. Eleven seconds at a time.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Pip wakes up the moment the giant turns away.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Eleven seconds! I've been practicing! Ten! Nine!",
+   "who": "kid",
+   "style": "shouting"
+  },
+  {
+   "say": "The giant kid wanders off. His giant shadow slides away.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You sprint. The cobblestones fly under your shoes.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Pip counts out loud. Six. Five. Four.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Three. Two. One. The giant footsteps come back.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You freeze mid-leap, your arms spread like a flying squirrel.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The giant kid taps the glass. The whole sky shivers.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Hello? Anybody home?",
+   "who": "giant",
+   "gvoice": "Charon",
+   "style": "booming, slow, muffled, like a huge friendly kid"
+  },
+  {
+   "say": "Then he yawns, and wanders away again. Go!",
+   "who": "storyteller"
+  },
+  {
+   "pause": 1.5
+  },
+  {
+   "say": "You dash across the bakery roof. Nana Dot is still frozen.",
+   "who": "storyteller"
+  },
+  {
+   "say": "But your foot hits her tray, and the cupcakes launch.",
+   "who": "storyteller"
+  },
+  {
+   "say": "They bounce off the glass like tiny pink cannonballs.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The giant kid laughs and turns around, distracted.",
+   "who": "storyteller"
+  },
+  {
+   "say": "That bought us twenty seconds! Twenty! I counted!",
+   "who": "kid",
+   "style": "delighted"
+  },
+  {
+   "say": "The trapdoor is right there, under the clock tower.",
+   "who": "storyteller"
+  },
+  {
+   "say": "It's heavy. The three locks are rusted shut.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Behind you, the giant kid's eye appears again.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Nine seconds left. Eight. Seven. And the lock won't budge.",
+   "who": "storyteller"
+  }
+ ],
+ "voices": "gemini",
+ "batchVoice": true,
+ "music": "aura",
+ "musicLow": 0.1,
+ "musicHigh": 0.2,
+ "seed": 50,
+ "captionStyle": "serif",
+ "ambience": 0.04,
+ "tail": 0.4,
+ "sfx": []
+}

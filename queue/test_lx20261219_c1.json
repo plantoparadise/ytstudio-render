@@ -1,0 +1,125 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "format": "part",
+ "episode": "test_lx20261219",
+ "chapter": 1,
+ "scene": "test_lx20261219/c1",
+ "comp": "Scene3DLong",
+ "title": "You Wake Up In A Town Where Everyone Is Frozen (1/6)",
+ "segments": [
+  {
+   "say": "You wake up, and the entire town is frozen.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Not asleep. Frozen. Like toy statues on a shop shelf.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Your clock says 3:07. It will never say anything else.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You have thirty days to find out why.",
+   "who": "storyteller"
+  },
+  {
+   "say": "And on day thirty, you'll learn who pressed pause.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You step outside, and the street is completely silent.",
+   "who": "storyteller"
+  },
+  {
+   "say": "A pigeon hangs in the air, wings stretched wide open.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You poke it. It spins slowly, then stays right there.",
+   "who": "storyteller"
+  },
+  {
+   "say": "A yellow bus sits crooked, its door stuck halfway open.",
+   "who": "storyteller"
+  },
+  {
+   "pause": 1.6
+  },
+  {
+   "say": "Down the street, Mayor Brisk is frozen mid-shout.",
+   "who": "storyteller"
+  },
+  {
+   "say": "His mouth is wide open. His tall hat floats above his head.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You wave a hand in front of his eyes. Nothing.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You walk into the bakery. The air still smells warm.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Nana Dot stands frozen in the middle of a giant sneeze.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Twelve cupcakes hover over her tray, like tiny frosted planets.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You take one. It's warm. Best breakfast of your life.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Then you start counting clocks. Forty-one in the whole town.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Every single one says 3:07.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Night comes, but the streetlamps stay lit. Nobody goes home.",
+   "who": "storyteller"
+  },
+  {
+   "say": "On the bakery wall hangs a calendar. Today is circled in red.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Under it, tiny writing says: Day one. Never wind the tower.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You look up at the clock tower at the end of the street.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Its hands are stuck at 3:07, just like all the others.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Then, for one second, the minute hand twitches.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Tick. Like something up there just woke up.",
+   "who": "storyteller"
+  }
+ ],
+ "voices": "gemini",
+ "batchVoice": true,
+ "music": "aura",
+ "musicLow": 0.1,
+ "musicHigh": 0.2,
+ "seed": 22,
+ "captionStyle": "serif",
+ "ambience": 0.04,
+ "tail": 0.4,
+ "sfx": []
+}
