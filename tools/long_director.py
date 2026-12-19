@@ -39,7 +39,7 @@ def push(paths, msg, force=()):
         sh("git", "add", "-f", *force)
     sh("git", "commit", "-qm", msg)
     for i in range(8):
-        if sh("git", "pull", "-q", "--rebase", check=False).returncode == 0 and sh("git", "push", "-q", check=False).returncode == 0:
+        if sh("git", "pull", "-q", "--rebase", "--autostash", check=False).returncode == 0 and sh("git", "push", "-q", check=False).returncode == 0:
             return
         time.sleep(5 + i * 5)
     raise SystemExit("push failed")

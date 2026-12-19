@@ -4,7 +4,7 @@ Usage: python tools/director.py [--slot=a|b|c] [--test]   (--test = job id test_
 Each slot has its own world family (so tonight's 3 Shorts never overlap) and its own post time tomorrow (UTC).
 Needs: claude CLI + CLAUDE_CODE_OAUTH_TOKEN, GEMINI_API_KEY, GH_TOKEN (push + workflow dispatch).
 """
-import base64, datetime as dt, glob, json, os, re, shutil, subprocess, sys
+import base64, datetime as dt, glob, json, os, re, shutil, subprocess, sys, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.environ.get("GITHUB_REPOSITORY", "plantoparadise/ytstudio-render")
@@ -89,9 +89,13 @@ def main():
     sh("git", "add", q, lib)
     sh("git", "add", "-f", f"video/public/jobs/{jid}/vo.mp3", f"video/public/jobs/{jid}/timings.json")
     sh("git", "commit", "-qm", f"director: {jid} {plan.get('title', '')}")
-    for i in range(4):
-        if subprocess.run(["git", "pull", "-q", "--rebase"], cwd=ROOT).returncode == 0 and subprocess.run(["git", "push", "-q"], cwd=ROOT).returncode == 0:
+    for i in range(8):
+        if subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT).returncode == 0 and subprocess.run(["git", "push", "-q"], cwd=ROOT).returncode == 0:
             break
+        time.sleep(5 + i * 5)
+    else:
+        notify(f"Short {jid} was made but could not be saved (git push failed). Nothing was posted.")
+        raise SystemExit("push failed")
     sh("gh", "workflow", "run", "hussly.yml", "-R", REPO, "-f", f"job={jid}")
     print("queued render:", jid)
 
