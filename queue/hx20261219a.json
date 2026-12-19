@@ -1,0 +1,240 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261219a",
+ "format": "short",
+ "music": "aura",
+ "voices": "gemini",
+ "seed": 2026,
+ "title": "In this town, stepping on his carpet means a duel",
+ "caption": "In this town, stepping on the Champion's carpet means a duel. Nobody told the janitor.",
+ "description": "The Champion has an army. We have a mop. Part 2 is coming.",
+ "hashtags": [
+  "#hussly",
+  "#shorts",
+  "#roblox",
+  "#anime"
+ ],
+ "segments": [
+  {
+   "say": "In this town, if you step on the Champion's carpet, you have to fight him.",
+   "who": "narrator"
+  },
+  {
+   "say": "Bro... that's the carpet. Walk around.",
+   "who": "janitor",
+   "gvoice": "Puck",
+   "style": "a nervous, friendly working guy whispering urgently"
+  },
+  {
+   "say": "NOBODY walks my carpet! Behold my POWER!",
+   "who": "king"
+  },
+  {
+   "say": "Nice rug.",
+   "who": "hero"
+  },
+  {
+   "say": "He's mad because I mopped the floor with his cape.",
+   "who": "janitor",
+   "gvoice": "Puck",
+   "style": "a casual, relaxed working guy, matter of fact, like chatting at a bus stop"
+  },
+  {
+   "say": "And?",
+   "who": "hero"
+  },
+  {
+   "say": "GLADIATORS! Crush them BOTH!",
+   "who": "king"
+  },
+  {
+   "say": "Careful. The floor's WET.",
+   "who": "janitor",
+   "gvoice": "Puck",
+   "style": "suddenly dead serious, low and cold, menacing calm"
+  },
+  {
+   "pause": 1.8
+  },
+  {
+   "say": "My... entire... army?!",
+   "who": "king",
+   "style": "stunned, voice cracking in disbelief, shocked"
+  },
+  {
+   "say": "That's it?",
+   "who": "hero"
+  },
+  {
+   "say": "Part 2: the Champion fights back.",
+   "who": "narrator"
+  }
+ ],
+ "captionStyle": "serif",
+ "drop": "s8+0.12",
+ "ambience": 0.05,
+ "sfx": [
+  [
+   0.02,
+   "whoosh",
+   0.5
+  ],
+  [
+   "w:POWER-0.12",
+   "swish",
+   0.45
+  ],
+  [
+   "w:POWER",
+   "impact",
+   0.5
+  ],
+  [
+   "s2+0.1",
+   "rumble",
+   0.4
+  ],
+  [
+   "s1-0.05",
+   "impact",
+   0.45
+  ],
+  [
+   "w:BOTH-0.1",
+   "swish",
+   0.45
+  ],
+  [
+   "w:BOTH",
+   "impact",
+   0.45
+  ],
+  [
+   "w:WET-0.1",
+   "swish",
+   0.4
+  ],
+  [
+   "w:WET",
+   "impact",
+   0.35
+  ],
+  [
+   "s7-0.05",
+   "cut",
+   "s8+0.12"
+  ],
+  [
+   "s8-0.3",
+   "shing",
+   0.45
+  ],
+  [
+   "s8+0.12",
+   "wall",
+   0.8
+  ],
+  [
+   "s8+0.12",
+   "crack",
+   0.5
+  ],
+  [
+   "s8+0.64",
+   "impact",
+   0.45
+  ],
+  [
+   "s8+0.2",
+   "rumble",
+   0.4
+  ],
+  [
+   "s9-0.1",
+   "muffle",
+   "s9e+0.1"
+  ],
+  [
+   "s11-0.9",
+   "riser",
+   0.35
+  ],
+  [
+   "s11+1.5",
+   "boom",
+   0.7
+  ],
+  [
+   "s11+1.5",
+   "crack",
+   0.6
+  ],
+  [
+   "s6+0.2",
+   "rumble",
+   0.3
+  ],
+  [
+   0.25,
+   "step",
+   0.35
+  ],
+  [
+   0.77,
+   "step",
+   0.35
+  ],
+  [
+   1.29,
+   "step",
+   0.35
+  ],
+  [
+   1.81,
+   "step",
+   0.35
+  ],
+  [
+   2.33,
+   "step",
+   0.35
+  ],
+  [
+   2.85,
+   "step",
+   0.35
+  ],
+  [
+   "w:BOTH+0.20",
+   "step",
+   0.25
+  ],
+  [
+   "w:BOTH+0.50",
+   "step",
+   0.25
+  ],
+  [
+   "w:BOTH+0.80",
+   "step",
+   0.25
+  ],
+  [
+   "w:BOTH+1.10",
+   "step",
+   0.25
+  ],
+  [
+   "w:BOTH+1.40",
+   "step",
+   0.25
+  ],
+  [
+   "w:BOTH+1.70",
+   "step",
+   0.25
+  ]
+ ],
+ "postAt": "2026-12-20T17:00:00Z"
+}
