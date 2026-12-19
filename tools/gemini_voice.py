@@ -12,7 +12,10 @@ from scipy.signal import resample_poly
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import edge_voice as ev
 
-MODELS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]  # both obey style direction (3.8 reads it aloud)
+# free tier = ~10 requests/day per model, so rotate. 3.8 models read the direction aloud: we cut it off at the first script word.
+MODELS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts", "gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]
+READS_PROMPT = {"gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"}
+DEAD = set()  # models that returned 429 this run
 CAST = {  # who -> (Gemini voice, acting direction)
     "narrator": ("Charon", "a deep, gritty movie-trailer narrator, low and menacing but fast-paced, punchy, with short dramatic pauses at commas"),
     "guard": ("Fenrir", "an aggressive, raspy, arrogant street guard barking an order, loud and fast"),
@@ -96,15 +99,26 @@ def say_gemini(s, wav, tmp, i):
     who = s.get("who", "narrator")
     voice, style = CAST.get(who, CAST["narrator"])
     voice, style = s.get("gvoice", voice), s.get("style", style)
-    prompt = f"Read the following line as {style}. Say ONLY the line, nothing else:\n{s['say']}"
     want = norm(s["say"])
-    for model in MODELS:
+    for model in [m for m in MODELS if m not in DEAD]:
+        prompt = (f"Say as {style}: {s['say']}" if model in READS_PROMPT
+                  else f"Read the following line as {style}. Say ONLY the line, nothing else:\n{s['say']}")
         for attempt in range(3):
             try:
                 raw = os.path.join(tmp, f"{i}_g.wav")
                 gemini_tts(model, voice, prompt, raw)
                 ev.to_wav(raw, wav, trim=True)
                 heard = align(wav)
+                if model in READS_PROMPT:  # drop the spoken direction: cut just before the script's first words
+                    hn = [" ".join(norm(h[0])) for h in heard]
+                    k = next((j for j in range(len(hn)) if hn[j:j + 2] == want[:2] or (len(want) == 1 and hn[j] == want[0])), None)
+                    if k is None:
+                        raise ValueError("script start not found in take")
+                    if k > 0:
+                        cut = max(0.0, heard[k][1] - 0.06)
+                        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{cut:.3f}", "-i", wav, wav + ".c.wav"], check=True)
+                        os.replace(wav + ".c.wav", wav)
+                        heard = align(wav)
                 ratio = difflib.SequenceMatcher(None, want, norm(" ".join(h[0] for h in heard))).ratio()
                 print(f"  [{who}/{voice}/{model}] heard: {' '.join(h[0] for h in heard)!r} match={ratio:.2f}")
                 if ratio >= 0.85:
@@ -113,7 +127,7 @@ def say_gemini(s, wav, tmp, i):
                 msg = getattr(e, "read", lambda: b"")()[:200]
                 print(f"  gemini {model} try {attempt + 1}: {type(e).__name__} {msg}")
                 if b"RESOURCE_EXHAUSTED" in msg or getattr(e, "code", 0) == 429:
-                    break
+                    DEAD.add(model); break
                 time.sleep(4 * (attempt + 1))
     return None
 
