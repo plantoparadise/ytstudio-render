@@ -1,0 +1,232 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261219b",
+ "format": "short",
+ "music": "aura",
+ "voices": "gemini",
+ "seed": 2026,
+ "title": "In this town, your power level floats over your head",
+ "caption": "In this town, everyone's power level floats over their head. Mine says 1. 🔢",
+ "description": "Level one? Check the meter again.",
+ "hashtags": [
+  "#hussly",
+  "#shorts",
+  "#roblox",
+  "#anime"
+ ],
+ "segments": [
+  {
+   "say": "In this town, your power level floats over your head.",
+   "who": "narrator"
+  },
+  {
+   "say": "Under one hundred? You kneel.",
+   "who": "narrator"
+  },
+  {
+   "say": "Bro... your number is ONE. Kneel.",
+   "who": "scared",
+   "gvoice": "Charon",
+   "style": "a tired, friendly old janitor, casual and deadpan, whispering to a friend"
+  },
+  {
+   "say": "A level one? In MY square?",
+   "who": "king"
+  },
+  {
+   "say": "Is one good?",
+   "who": "hero"
+  },
+  {
+   "say": "Behold! Ninety-nine thousand! KNEEL!",
+   "who": "king"
+  },
+  {
+   "say": "He's mad you broke his Level Meter.",
+   "who": "scared",
+   "gvoice": "Charon",
+   "style": "a tired, friendly old janitor, casual and deadpan, whispering to a friend"
+  },
+  {
+   "say": "And?",
+   "who": "hero"
+  },
+  {
+   "say": "I told him it can't count that HIGH.",
+   "who": "scared",
+   "gvoice": "Charon",
+   "style": "a tired, friendly old janitor, casual and deadpan, whispering to a friend"
+  },
+  {
+   "say": "Guards! Crush them BOTH!",
+   "who": "king"
+  },
+  {
+   "pause": 1.9
+  },
+  {
+   "say": "That's it?",
+   "who": "hero"
+  },
+  {
+   "say": "Impossible! I'll crush you MYSELF!",
+   "who": "king"
+  },
+  {
+   "say": "Part two: the King stops counting.",
+   "who": "narrator"
+  }
+ ],
+ "captionStyle": "serif",
+ "drop": "s10+0.12",
+ "ambience": 0.05,
+ "sfx": [
+  [
+   0.02,
+   "whoosh",
+   0.5
+  ],
+  [
+   "w:ONE",
+   "swish",
+   0.4
+  ],
+  [
+   "w:ONE+0.05",
+   "impact",
+   0.45
+  ],
+  [
+   "s3+1.15",
+   "swish",
+   0.4
+  ],
+  [
+   "s3+1.3",
+   "impact",
+   0.45
+  ],
+  [
+   "w:KNEEL-0.1",
+   "swish",
+   0.45
+  ],
+  [
+   "w:KNEEL",
+   "boom",
+   0.5
+  ],
+  [
+   "s5+0.5",
+   "rumble",
+   0.4
+  ],
+  [
+   "w:HIGH",
+   "ding",
+   0.35
+  ],
+  [
+   "w:BOTH-0.1",
+   "swish",
+   0.45
+  ],
+  [
+   "w:BOTH",
+   "impact",
+   0.45
+  ],
+  [
+   "s9e-0.05",
+   "cut",
+   "s10+0.12"
+  ],
+  [
+   "s10-0.3",
+   "shing",
+   0.45
+  ],
+  [
+   "s10+0.12",
+   "wall",
+   0.8
+  ],
+  [
+   "s10+0.12",
+   "crack",
+   0.5
+  ],
+  [
+   "s10+0.64",
+   "impact",
+   0.45
+  ],
+  [
+   "s10+0.2",
+   "rumble",
+   0.4
+  ],
+  [
+   "s10+0.3",
+   "glitch",
+   0.4
+  ],
+  [
+   "s12-0.1",
+   "muffle",
+   "s12e+0.1"
+  ],
+  [
+   "w:MYSELF-0.1",
+   "swish",
+   0.4
+  ],
+  [
+   "w:MYSELF",
+   "impact",
+   0.45
+  ],
+  [
+   "end-1.6",
+   "riser",
+   0.3
+  ],
+  [
+   "s13+0.95",
+   "boom",
+   0.6
+  ],
+  [
+   "s13+0.95",
+   "crack",
+   0.5
+  ],
+  [
+   0.25,
+   "step",
+   0.3
+  ],
+  [
+   0.77,
+   "step",
+   0.3
+  ],
+  [
+   1.29,
+   "step",
+   0.3
+  ],
+  [
+   1.81,
+   "step",
+   0.3
+  ],
+  [
+   2.33,
+   "step",
+   0.3
+  ]
+ ],
+ "postAt": "2026-12-20T23:30:00Z"
+}
