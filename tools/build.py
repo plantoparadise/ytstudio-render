@@ -111,13 +111,16 @@ def scene_prepare(job, plan):
     json.dump(plan["segments"], open(segs, "w", encoding="utf-8"))
     if not os.path.exists(os.path.join(pub, "timings.json")):
         if plan.get("voices") == "gemini":  # per-character Gemini TTS, Whisper-checked, Edge fallback per line
-            subprocess.run([sys.executable, os.path.join(ROOT, "tools", "gemini_voice.py"), segs, pub], check=True)
+            subprocess.run([sys.executable, os.path.join(ROOT, "tools", "gemini_voice.py"), segs, pub] + (["--batch"] if plan.get("batchVoice") else []), check=True)
         else:
             subprocess.run([sys.executable, os.path.join(ROOT, "tools", "edge_voice.py"), segs, pub,
                             plan.get("voice", "en-US-AndrewNeural"), plan.get("rate", "+4%")], check=True)
     open(os.path.join(ROOT, "video", "src", "scene3d", "job.js"), "w").write(f"export {{ createScene }} from './library/{plan['scene']}.js';\n")
     tm = json.load(open(os.path.join(pub, "timings.json"), encoding="utf-8"))
-    props = {"timings": tm, "audio": f"jobs/{jid}/vo.mp3", "tail": plan.get("tail", 0.8), "captionStyle": plan.get("captionStyle", "serif")}
+    props = {"timings": tm, "audio": f"jobs/{jid}/vo.mp3", "tail": plan.get("tail", 0.8), "captionStyle": plan.get("captionStyle", "serif"),
+             "captions": plan.get("captions", True)}
+    if plan.get("endCard"):  # e.g. last chapter of a long episode: "SUBSCRIBE FOR EPISODE 2"
+        props.update(endCard=plan["endCard"], endCardSub=plan.get("endCardSub", ""), tail=max(props["tail"], 3.0))
     seed = plan.get("seed") or sum(map(ord, jid)) % 97 + 1
     mus = os.path.join(pub, "music.wav")
     if plan.get("music") == "aura":  # dark choir + bells + 808, drops on the power moment
@@ -143,7 +146,7 @@ def scene_prepare(job, plan):
                "categoryId": "24", "duration": dur, "format": plan.get("format", "short"), "series": plan.get("series") or {},
                "caption": plan.get("caption", plan.get("description", ""))},
               open(os.path.join(job, "meta.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
-    return "Scene3D", pp, dur
+    return plan.get("comp", "Scene3D"), pp, dur
 
 
 def hussly_prepare(job, plan):

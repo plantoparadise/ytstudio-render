@@ -22,6 +22,7 @@ CAST = {  # who -> (Gemini voice, acting direction)
     "kid": ("Leda", "an excited, cheeky young kid"),
     "woman": ("Kore", "a shocked townswoman whispering"),
     "king": ("Orus", "a huge, resonant, authoritative king"),
+    "storyteller": ("Charon", "an engaging, slightly dramatic storyteller talking directly to the viewer (\"you\"), natural conversational pace, tension in the voice on cliffhangers"),
 }
 EDGE_FALLBACK = {"guard": ("en-US-ChristopherNeural", "-6Hz"), "captain": ("en-US-GuyNeural", "-12Hz"), "scared": ("en-US-ChristopherNeural", "-2Hz")}
 SR = 24000
@@ -117,12 +118,28 @@ def say_gemini(s, wav, tmp, i):
     return None
 
 
+def batched(segs, limit=700):
+    """Merge runs of consecutive 'say' lines with the same who/style into one TTS call. Returns list of (indices, merged_segment)."""
+    out, cur = [], []
+    key = lambda s: (s.get("who", "narrator"), s.get("style"), s.get("gvoice"))
+    for i, s in enumerate(segs):
+        if "say" in s and cur and key(segs[cur[-1]]) == key(s) and sum(len(segs[k]["say"]) for k in cur) + len(s["say"]) <= limit:
+            cur.append(i); continue
+        if cur: out.append(cur)
+        cur = [i] if "say" in s else []
+        if "say" not in s: out.append([i])
+    if cur: out.append(cur)
+    return [(g, {**segs[g[0]], "say": " ".join(segs[k]["say"] for k in g)} if "say" in segs[g[0]] else segs[g[0]]) for g in out]
+
+
 def main():
     segs = json.load(open(sys.argv[1], encoding="utf-8"))
+    batch = "--batch" in sys.argv
     out = sys.argv[2]; os.makedirs(out, exist_ok=True)
     tmp = tempfile.mkdtemp()
     parts, words, times, segments, huss_beats, t = [], [], [], [], [], 0.0
-    for i, s in enumerate(segs):
+    for grp, s in (batched(segs) if batch else [([i], x) for i, x in enumerate(segs)]):
+        i = grp[0]
         if "say" in s:
             wav = os.path.join(tmp, f"{i}.wav")
             ws = say_gemini(s, wav, tmp, i)
@@ -137,7 +154,14 @@ def main():
             d = ev.dur(pad)
             for w, a, b in ws:
                 words.append(w); times.append([round(t + a, 3), round(t + b, 3)])
-            segments.append({"kind": "say", "text": s["say"], "t0": round(t, 3), "t1": round(t + d, 3), **({"who": s["who"]} if s.get("who") else {})})
+            # split the call back into the script's segments (each one starts just before its first word)
+            k, starts = 0, []
+            for gi in grp:
+                starts.append(ws[k][1] if k < len(ws) else d); k += len(segs[gi]["say"].split())
+            for n, gi in enumerate(grp):
+                a = 0.0 if n == 0 else max(0.0, starts[n] - 0.08)
+                b = d if n == len(grp) - 1 else max(a + 0.05, starts[n + 1] - 0.08)
+                segments.append({"kind": "say", "text": segs[gi]["say"], "t0": round(t + a, 3), "t1": round(t + b, 3), **({"who": segs[gi]["who"]} if segs[gi].get("who") else {})})
             parts.append(pad); t += d
         elif "huss" in s:
             f, hits = ev.HUSS[s["huss"]]

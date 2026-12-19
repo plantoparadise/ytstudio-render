@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       job: { description: "queue/<job>.json", required: true }
+      part: { description: "chapter of a long episode (release only, the episode job posts)", default: "no" }
 
 permissions:
   contents: write
@@ -101,5 +102,6 @@ jobs:
           gh release delete "$J" -y --cleanup-tag 2>/dev/null || true
           gh release create "$J" $files --title "$J" --notes "Hussly render" --latest=false
       - name: post now or park as ready (schedule.json)
+        if: github.event.inputs.part != 'yes'
         env: { GH_TOKEN: "${{ github.token }}", BRAIN_TOKEN: "${{ secrets.BRAIN_TOKEN }}" }
         run: python tools/schedule.py add "${{ github.event.inputs.job }}"
