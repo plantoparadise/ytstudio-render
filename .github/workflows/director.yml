@@ -1,7 +1,7 @@
 name: director
 # Nightly: Claude Code writes, builds and reviews 2 hand-made Hussly Shorts (one per slot, in parallel) (no PC needed), then hussly.yml renders + posts it.
 on:
-  schedule: [{ cron: "0 11 * * *" }]   # 12:00 Tunis: 2 Shorts, posted the same day 17:00 + 23:30 UTC (US lunch / US evening)
+  schedule: [{ cron: "0 22 * * *" }]   # 22:00 UTC: 2 Shorts, posted next day 17:00 + 23:30 UTC (US lunch / US evening)
   workflow_dispatch:
     inputs:
       test: { description: "test run (rendered, never posted)", default: "no" }

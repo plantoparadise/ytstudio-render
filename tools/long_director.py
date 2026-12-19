@@ -77,7 +77,10 @@ def write(test):
     chs = ep["chapters"]
     words = sum(len(s.get("say", "").split()) for c in chs for s in c["segments"])
     print(f"{eid}: {ep['title']} | {len(chs)} chapters, {words} words")
-    ep["postAt"] = (now + dt.timedelta(days=1)).strftime("%Y-%m-%d") + f"T{POST_UTC}:00Z"
+    pt = now.replace(hour=int(POST_UTC[:2]), minute=int(POST_UTC[3:]), second=0, microsecond=0)
+    if pt < now + dt.timedelta(hours=9):  # needs time to build (and maybe resume) + render
+        pt += dt.timedelta(days=1)
+    ep["postAt"] = pt.strftime("%Y-%m-%dT%H:%M:00Z")
     json.dump(ep, open(q, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     files = [q, world]
     for n, c in enumerate(chs, 1):

@@ -3,8 +3,8 @@ name: long
 # each chapter renders (hussly.yml part mode), then they are joined, thumbnailed and scheduled. No PC needed.
 on:
   schedule:
-    - cron: "30 16 * * *"   # ~5 h after the Shorts (fresh Claude usage window); posts next day 20:00 UTC
-    - cron: "0 22 * * *"    # resume: builds only the chapters that are still missing (usage limit hit earlier)
+    - cron: "30 4 * * *"    # 04:30 UTC, ~6 h after the Shorts (fresh Claude usage window); posts 20:00 UTC
+    - cron: "30 10 * * *"   # resume: builds only the chapters that are still missing (usage limit hit earlier)
   workflow_dispatch:
     inputs:
       test: { description: "test run (rendered, never posted)", default: "no" }
@@ -89,7 +89,7 @@ jobs:
           BRAIN_TOKEN: ${{ secrets.BRAIN_TOKEN }}
         run: |
           if [ "${{ needs.chapter.result }}" != "success" ]; then
-            python -c "import sys;sys.path.insert(0,'tools');from director import notify;notify('Long episode: some chapters stopped (Claude usage limit?). The 22:00 UTC run builds the missing ones.')"
+            python -c "import sys;sys.path.insert(0,'tools');from director import notify;notify('Long episode: some chapters stopped (Claude usage limit?). The 10:30 UTC run builds the missing ones.')"
             exit 1
           fi
           python tools/long_director.py assemble "${{ needs.write.outputs.eid }}"
