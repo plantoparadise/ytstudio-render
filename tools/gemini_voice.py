@@ -25,6 +25,7 @@ CAST = {  # who -> (Gemini voice, acting direction)
     "kid": ("Leda", "an excited, cheeky young kid"),
     "woman": ("Kore", "a shocked townswoman whispering"),
     "king": ("Orus", "a huge, resonant, authoritative king"),
+    "farmer": ("Zubenelgenubi", "a humble, easy-going young farmer, warm and a bit slow, completely unbothered, deadpan"),
     "storyteller": ("Charon", "an engaging, slightly dramatic storyteller talking directly to the viewer (\"you\"), natural conversational pace, tension in the voice on cliffhangers"),
 }
 EDGE_FALLBACK = {"guard": ("en-US-ChristopherNeural", "-6Hz"), "captain": ("en-US-GuyNeural", "-12Hz"), "scared": ("en-US-ChristopherNeural", "-2Hz")}

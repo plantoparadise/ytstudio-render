@@ -204,10 +204,18 @@ async function ready(){ // videos rendered and waiting for their post time (docs
     <span class="badge ${x.status}">${x.status}</span></div></div></div>`).join("");
 }
 $("rl").onclick = e => { const r = e.target.closest("[data-r]"); if (!r) return; const x = R[+r.dataset.r];
-  $("sh").innerHTML = `<div class="grab"></div><video class="vid" src="${esc(x.video)}" controls playsinline preload="metadata"></video>
+  $("sh").innerHTML = `<div class="grab"></div><video class="vid" id="pv" controls playsinline></video><div class="m" id="pvs">Loading video…</div>
     <h3>${esc(x.title)}</h3><div class="m">${x.status==="ready" ? "Posts " + when(x.postAt) + " on YouTube, Instagram, Facebook" : x.status==="test" ? "Test render: never posted" : "Posting now"}</div>
     <p class="m"><a href="${esc(x.video)}" target="_blank" rel="noopener">Open / download the video ↗</a></p>`;
-  $("sheet").classList.add("on"); };
+  $("sheet").classList.add("on"); play(x); };
+async function play(x){ // release files are forced downloads (phones won't play them inline): load the small preview copy and play it as a blob
+  const v = $("pv"), s = $("pvs");
+  try { if (!x.preview) throw 0;
+    const r = await fetch(x.preview); if (!r.ok) throw 0;
+    const n = +r.headers.get("content-length") || 0, rd = r.body.getReader(), parts = []; let got = 0;
+    for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); got += value.length; if (s.isConnected) s.textContent = n ? `Loading video… ${Math.min(99, Math.round(got / n * 100))}%` : "Loading video…"; }
+    if (!v.isConnected) return; v.src = URL.createObjectURL(new Blob(parts, {type:"video/mp4"})); s.textContent = "";
+  } catch(e) { if (v.isConnected) { v.src = x.video; s.textContent = "If it doesn't play here, use the link below."; } } }
 document.addEventListener("visibilitychange", () => { if (!document.hidden) ready(); });
 $("rf").addEventListener("click", ready);
 $("bn").onclick = e => { const b = e.target.closest("[data-p]"); if (!b) return;

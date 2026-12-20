@@ -60,6 +60,10 @@ def add(jid):
     if os.path.exists(os.path.join(ROOT, "jobs", jid, "thumb.jpg")):
         item["thumb"] = REL.format(jid, "thumb.jpg")
 
+    pv = os.path.join(ROOT, "jobs", jid, "preview.txt")
+    if os.path.exists(pv):
+        item["preview"] = open(pv).read().strip()
+
     def fn(d):
         d["items"] = [x for x in d["items"] if x["jid"] != jid] + [item]
         d["updated"] = now().isoformat(timespec="minutes")

@@ -28,12 +28,12 @@ export type Timings = {
   segments: { kind: string; t0: number; t1: number; text?: string; clip?: string; hits?: [number, number][] }[];
   hussBeats: { kind: string; t0: number; t1: number; hits: [number, number][] }[];
 };
-export type Scene3DProps = { timings: Timings; audio?: string; music?: string; musicFrom?: number; musicLow?: number; musicHigh?: number; tail?: number; captions?: boolean; captionStyle?: 'pop' | 'serif'; qaStrict?: boolean; plan?: any; endCard?: string; endCardSub?: string; thumbText?: string };
+export type Scene3DProps = { timings: Timings; audio?: string; music?: string; musicFrom?: number; musicLow?: number; musicHigh?: number; tail?: number; captions?: boolean; captionStyle?: 'pop' | 'serif' | 'aura'; qaStrict?: boolean; plan?: any; endCard?: string; endCardSub?: string; thumbText?: string };
 
 export const scene3dLength = (p: Scene3DProps) => Math.ceil(((p.timings?.duration || 10) + (p.tail ?? 0.6)) * 30);
 
-type Post = { impact?: number; flash?: number; ca?: number; blur?: number; center?: [number, number]; focus?: number; aperture?: number; grade?: number };
-type Built = { scene: THREE.Scene; camera: THREE.Camera; update: (t: number, f: number, fps: number) => void; post?: Post; dof?: boolean };
+type Post = { impact?: number; flash?: number; ca?: number; blur?: number; center?: [number, number]; focus?: number; aperture?: number; grade?: number; desat?: number; capY?: number };
+type Built = { scene: THREE.Scene; camera: THREE.Camera; update: (t: number, f: number, fps: number) => void; post?: Post; dof?: boolean; bloom?: [number, number, number]; exposure?: number };
 
 // Captions: 1-3 word chunks split on pauses / punctuation, active word highlighted
 function chunks(t: Timings) {
@@ -99,6 +99,23 @@ const SerifCaptions: React.FC<{ t: number; timings: Timings; land?: boolean }> =
           {ln.map((x) => x.w).join(' ')}
         </div>
       ))}
+    </div>
+  );
+};
+
+// "Aura" captions: carved gold / silver serif, words appear as they are spoken, the last or ALL-CAPS word is gold and bigger
+const AuraCaptions: React.FC<{ t: number; timings: Timings; land?: boolean; y?: number }> = ({ t, timings, land, y = 0.78 }) => {
+  const list = React.useMemo(() => chunks(timings), [timings]);
+  const c = list.find((x) => t >= x.a - 0.04 && t < x.b + 0.3);
+  if (!c) return null;
+  const metal = (gold: boolean) => ({ backgroundImage: gold ? 'linear-gradient(180deg,#fffbe2 12%,#f7dc8c 46%,#b98532 58%,#ffe9a8 88%)' : 'linear-gradient(180deg,#ffffff 15%,#e3e9f5 48%,#8f9db8 60%,#eef3ff 90%)', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent' });
+  const caps1 = (w: string) => { const k = w.replace(/[^A-Za-z']/g, ''); return k.length > 1 && k === k.toUpperCase(); };
+  return (
+    <div style={{ position: 'absolute', top: `${y * 100}%`, left: 60, right: 60, transform: 'translateY(-50%)', textAlign: 'center', filter: 'drop-shadow(0 3px 1px rgba(10,8,30,.95)) drop-shadow(0 0 12px rgba(0,0,0,.75))' }}>
+      {c.w.map((w, i) => {
+        const big = caps1(w), u = Math.min(1, Math.max(0, (t - c.ts[i][0] + 0.05) / 0.12)), gold = big || i === c.w.length - 1;
+        return <span key={i} style={{ display: big ? 'block' : 'inline-block', fontFamily: serif, fontWeight: 700, fontSize: (big ? 128 : 78) * (land ? 0.8 : 1), lineHeight: big ? 1.12 : 1.3, margin: '0 11px', opacity: u, transform: `scale(${0.9 + 0.1 * u})`, ...metal(gold) }}>{w}</span>;
+      })}
     </div>
   );
 };
@@ -192,7 +209,8 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
         const rt = new THREE.WebGLRenderTarget(width, height, { samples: 4, type: THREE.HalfFloatType });
         fx = new EffectComposer(r, rt);
         fx.addPass(new RenderPass(b.scene, b.camera));
-        fx.addPass(new UnrealBloomPass(new THREE.Vector2(width / 2, height / 2), 0.22, 0.45, 0.95));
+        fx.addPass(new UnrealBloomPass(new THREE.Vector2(width / 2, height / 2), ...(b.bloom || [0.22, 0.45, 0.95]) as [number, number, number]));
+        if (b.exposure) r.toneMappingExposure = b.exposure;
         if (b.dof) { bokeh = new BokehPass(b.scene, b.camera, { focus: 6, aperture: 0.004, maxblur: 0.012 }); fx.addPass(bokeh); }
         fx.addPass(new OutputPass());
         if (b.post) { anime = new ShaderPass(AnimeShader); (anime.uniforms as any).res.value = [width, height]; fx.addPass(anime); }
@@ -211,7 +229,7 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
     if (anime && b.post) {
       const p = b.post, U = anime.uniforms as any;
       U.impact.value = p.impact || 0; U.flash.value = p.flash || 0; U.ca.value = p.ca || 0; U.blur.value = p.blur || 0;
-      U.grade.value = p.grade ?? 0; U.time.value = frame / fps; U.center.value = p.center || [0.5, 0.5];
+      U.grade.value = p.grade ?? 0; U.desat.value = p.desat ?? 0; U.time.value = frame / fps; U.center.value = p.center || [0.5, 0.5];
     }
     if (bokeh && b.post) { const U = bokeh.uniforms as any; U.focus.value = b.post.focus ?? 6; U.aperture.value = b.post.aperture ?? 0.004; }
     if (fx) fx.render(); else r.render(b.scene, b.camera);
@@ -223,7 +241,7 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
     <AbsoluteFill style={{ background: '#000' }}>
       <canvas ref={canvas} width={width} height={height} style={{ width, height, filter: plan ? 'saturate(1.12) contrast(1.04)' : undefined }} />
       {plan && <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 58%, rgba(0,0,0,0.28) 100%)' }} />}
-      {captions && t < (timings.duration || 0) + 0.2 && (captionStyle === 'serif'
+      {captions && t < (timings.duration || 0) + 0.2 && (captionStyle === 'aura' ? <AuraCaptions t={t} timings={timings} land={width > height} y={ref.current?.b.post?.capY} /> : captionStyle === 'serif'
         ? <SerifCaptions t={t} timings={timings} land={width > height} />
         : <Captions t={t} timings={timings} land={width > height} />)}
       {thumbText && <div style={{ position: 'absolute', left: 50, right: 50, top: 40, fontFamily, fontWeight: 700, fontSize: width > height ? 150 : 170, lineHeight: 0.95,

@@ -155,7 +155,8 @@ export function softBody(a, THREE, o = {}) {
   }
 
   // ---- sleeves: tapered lathe tube from inside the shoulder to a ribbed cuff, with a soft elbow fold
-  const sp = [[0, 0.32], [0.33, 0.3], [0.37, 0.1], [0.35, -0.35], [0.33, -0.62], [0.34, -0.7], [0.31, -0.78], [0.29, -1.12], [0, -1.16]].map(([r, y]) => new THREE.Vector2(r, y));
+  const sp = [[0, 0.32], [0.33, 0.3], [0.37, 0.1], [0.35, -0.35], [0.33, -0.62], [0.34, -0.7], [0.31, -0.78], [0.29, -1.12], [0, -1.16]].reverse().map(([r, y]) => new THREE.Vector2(r, y));
+  // points must run bottom -> top: the other way the faces point inward and you see through the sleeve into the cuff
   const slg = new THREE.LatheGeometry(sp, 28);
   const handM = new THREE.MeshStandardMaterial({ color: skin, roughness: 0.55 });
   for (const [k, sx] of [['leftArm', 1], ['rightArm', -1]]) {
@@ -164,7 +165,7 @@ export function softBody(a, THREE, o = {}) {
     const sl = put(j, slg, hm, sx * 0.1, -0.08, 0, 1, 1, 0.95); sl.rotation.z = sx * 0.12;
     put(j, new THREE.SphereGeometry(0.42, 22, 16), hm, sx * -0.05, 0.12, 0, 1.15, 0.85, 0.9); // shoulder cap melts into the body
     put(j, new THREE.CylinderGeometry(0.29, 0.27, 0.17, 20), dark, sx * 0.24, -1.22, 0); // cuff
-    put(j, new THREE.TorusGeometry(0.285, 0.018, 6, 24), red, sx * 0.235, -1.14, 0).rotation.x = Math.PI / 2;
+    put(j, new THREE.TorusGeometry(0.3, 0.02, 8, 32), red, sx * 0.235, -1.14, 0).rotation.x = Math.PI / 2;
     // cartoon "C" hand: puffy palm, fat fused fingers curling into a C toward the leg, thumb closing the C
     const hand = new THREE.Group(); hand.position.set(sx * 0.24, -1.5, 0.02); hand.scale.setScalar(1.6); j.add(hand);
     put(hand, new THREE.SphereGeometry(0.21, 24, 18), handM, 0, -0.02, 0, 0.7, 1.0, 1.15);             // palm
@@ -181,7 +182,7 @@ export function softBody(a, THREE, o = {}) {
   }
 
   // ---- pants (slightly baggy, bunching over the shoes) + chunky sneakers
-  const lp = [[0, 0.1], [0.4, 0.08], [0.39, -0.6], [0.37, -1.2], [0.4, -1.4], [0.41, -1.55], [0, -1.57]].map(([r, y]) => new THREE.Vector2(r, y));
+  const lp = [[0, 0.1], [0.4, 0.08], [0.39, -0.6], [0.37, -1.2], [0.4, -1.4], [0.41, -1.55], [0, -1.57]].reverse().map(([r, y]) => new THREE.Vector2(r, y));
   const lg = new THREE.LatheGeometry(lp, 24);
   for (const [k, sx] of [['leftLeg', 1], ['rightLeg', -1]]) {
     const j = a.joints[k];
@@ -202,7 +203,7 @@ export function softBody(a, THREE, o = {}) {
     for (let i = 0; i < up.count; i++) {
       const x = up.getX(i), y = up.getY(i), z = up.getZ(i);
       const zz = z * 0.53 + 0.1;                                   // -0.43 .. 0.63 along the foot
-      const u = (zz + 0.43) / 1.06;                                // 0 heel .. 1 toe
+      const u = Math.max(0, (zz + 0.43) / 1.06); /* never below 0: pow() gave NaN at the heel = black frames with bloom */                               // 0 heel .. 1 toe
       const half = 0.26 + 0.05 * Math.sin(Math.PI * Math.min(1, u * 1.15));  // chunky, wide all the way
       const h = 0.4 - 0.1 * Math.pow(u, 1.4);                      // puffy: stays tall to a round toe
       up.setXYZ(i, x * half, 0.15 + Math.max(y, -0.05) * h, zz);

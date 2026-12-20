@@ -126,6 +126,13 @@ def scene_prepare(job, plan):
     if plan.get("music") == "aura":  # dark choir + bells + 808, drops on the power moment
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "aura.py"), mus, str(tm["duration"] + 4), str(seed), str(_anchor(plan.get("drop", "end-6"), tm))], check=True)
         lo, hi = 0.2, 0.38  # reference: music ~3.5 dB under the voice, ducks ~5 dB while someone talks
+    elif plan.get("music") == "titan":  # aura-walk Shorts: muffled intro -> drop -> stare-down silence -> second drop
+        mm = plan.get("musicMap", {})
+        at = [_anchor(mm[k], tm) if k in mm else -1.0 for k in ("drop", "quiet", "drop2")]
+        if at[0] < 0:
+            at[0] = _anchor(plan.get("drop", "end-6"), tm)
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "titan_beat.py"), mus, str(tm["duration"] + 4), str(seed)] + [str(v) for v in at], check=True)
+        lo, hi = 0.34, 0.8
     else:
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "phonk.py"), mus, str(tm["duration"] + 4), str(seed)], check=True)
         lo, hi = 0.03, 0.06
@@ -245,7 +252,7 @@ def main():
                 hussly_meta(job, plan, dur)
                 if plan["format"] == "long" and "--no-thumb" not in sys.argv:
                     hussly_thumb(job, plan)
-            frames = int(round(dur * 30)); size = 120 if plan.get("kind") == "scene3d" else 600  # Shorts: many small chunks run at once  # ~1 s/frame with bloom: 600-frame chunks finish in ~10 min on parallel runners
+            frames = int(round(dur * 30)); size = plan.get("chunk", 120) if plan.get("kind") == "scene3d" else 600  # Shorts: many small chunks run at once  # ~1 s/frame with bloom: 600-frame chunks finish in ~10 min on parallel runners
             chunks = [f"{a}-{min(frames, a + size) - 1}" for a in range(0, frames, size)]
             json.dump({"comp": comp, "props": os.path.relpath(pp, ROOT).replace(os.sep, "/"), "frames": frames, "chunks": chunks},
                       open(os.path.join(job, "render.json"), "w"))

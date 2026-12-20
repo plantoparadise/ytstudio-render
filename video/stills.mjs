@@ -9,6 +9,7 @@ import { renderStill, selectComposition, openBrowser } from '@remotion/renderer'
 
 const [propsPath, outDir, framesArg] = process.argv.slice(2);
 const opt = (k, d) => (process.argv.find((a) => a.startsWith(`--${k}=`)) || `=${d}`).split('=')[1];
+const gl = opt('gl', process.platform === 'win32' ? 'angle' : 'swangle'); // owner's PC: use the GPU
 const comp = opt('comp', 'Scene3D'), scale = Number(opt('scale', '0.4'));
 const props = JSON.parse(fs.readFileSync(propsPath, 'utf8'));
 fs.mkdirSync(outDir, { recursive: true });
@@ -26,15 +27,15 @@ labels = frames.map((f, i) => `${labels[i] || 'f' + f} @${(f / 30).toFixed(1)}s`
 
 const needRender = !(process.argv.includes('--reuse') && frames.every((_, i) => fs.existsSync(path.join(outDir, `s${String(i).padStart(3, '0')}.png`))));
 const serveUrl = needRender ? await bundle({ entryPoint: path.resolve('src/index.ts'), webpackOverride: (c) => c }) : null;
-const browser = needRender ? await openBrowser('chrome', { chromiumOptions: { gl: 'swangle' } }) : null;
-const composition = needRender ? await selectComposition({ serveUrl, id: comp, inputProps: props, puppeteerInstance: browser, chromiumOptions: { gl: 'swangle' } }) : { durationInFrames: 1e9 };
+const browser = needRender ? await openBrowser('chrome', { chromiumOptions: { gl } }) : null;
+const composition = needRender ? await selectComposition({ serveUrl, id: comp, inputProps: props, puppeteerInstance: browser, chromiumOptions: { gl } }) : { durationInFrames: 1e9 };
 const files = [];
 for (let i = 0; i < frames.length; i++) {
   const f = Math.min(frames[i], composition.durationInFrames - 1);
   const out = path.join(outDir, `s${String(i).padStart(3, '0')}.png`);
   if (process.argv.includes('--reuse') && fs.existsSync(out)) { files.push([out, labels[i]]); continue; }
   try {
-    await renderStill({ composition, serveUrl, output: out, frame: f, inputProps: props, scale, puppeteerInstance: browser, chromiumOptions: { gl: 'swangle' }, logLevel: 'error' });
+    await renderStill({ composition, serveUrl, output: out, frame: f, inputProps: props, scale, puppeteerInstance: browser, chromiumOptions: { gl }, logLevel: 'error' });
     files.push([out, labels[i]]);
   } catch (e) { console.error(`still ${labels[i]} failed: ${String(e.message || e).split('\n')[0]}`); }
 }

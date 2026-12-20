@@ -173,10 +173,10 @@ export function makeAuraFlames(THREE, color = '#ff2030', n = 26) {
 // ---------------- post-processing pass (used by Scene3D when the scene exposes `post`) ----------------
 // impact: manga ink frame (paper white, ink edges, hatching, radial speed lines). ca: RGB split. flash: white. blur: zoom blur.
 export const AnimeShader = {
-  uniforms: { tDiffuse: { value: null }, impact: { value: 0 }, flash: { value: 0 }, ca: { value: 0 }, blur: { value: 0 }, time: { value: 0 }, center: { value: [0.5, 0.5] }, res: { value: [1080, 1920] }, grade: { value: 0 } },
+  uniforms: { tDiffuse: { value: null }, impact: { value: 0 }, flash: { value: 0 }, ca: { value: 0 }, blur: { value: 0 }, time: { value: 0 }, center: { value: [0.5, 0.5] }, res: { value: [1080, 1920] }, grade: { value: 0 }, desat: { value: 0 } },
   vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }',
   fragmentShader: `
-    uniform sampler2D tDiffuse; uniform float impact, flash, ca, blur, time, grade; uniform vec2 center, res; varying vec2 vUv;
+    uniform sampler2D tDiffuse; uniform float impact, flash, ca, blur, time, grade, desat; uniform vec2 center, res; varying vec2 vUv;
     float lum(vec3 c){ return dot(c, vec3(0.299,0.587,0.114)); }
     float hash(float n){ return fract(sin(n)*43758.5453); }
     vec3 samp(vec2 uv){
@@ -192,6 +192,7 @@ export const AnimeShader = {
       // night grade: lift blues in shadows, warm highlights (the reference look)
       float L = lum(c);
       c = mix(c, c*vec3(0.92,0.98,1.12) + vec3(0.0,0.01,0.03)*(1.-L), grade);
+      c = mix(c, vec3(lum(c))*vec3(0.94,0.97,1.12), desat);
       if (impact > 0.001) {
         vec2 px = 1.0/res;
         float l00 = lum(texture2D(tDiffuse, vUv+px*vec2(-1.5,-1.5)).rgb), l10 = lum(texture2D(tDiffuse, vUv+px*vec2(0.,-1.5)).rgb), l20 = lum(texture2D(tDiffuse, vUv+px*vec2(1.5,-1.5)).rgb);

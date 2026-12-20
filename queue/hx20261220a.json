@@ -1,0 +1,238 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261220a",
+ "format": "short",
+ "music": "titan",
+ "voices": "gemini",
+ "seed": 11,
+ "title": "In this town, nobody looks the Titans in the eye",
+ "caption": "Nobody in this town looks the Titans in the eye. Who's the one friend who would look up with you?",
+ "description": "Nobody in this town looks the Titans in the eye. Who's the one friend who would look up with you?",
+ "hashtags": [
+  "#inthistown",
+  "#aura",
+  "#animation",
+  "#fantasy",
+  "#shorts"
+ ],
+ "segments": [
+  {
+   "say": "In this town, nobody looks the TITANS in the eye.",
+   "who": "hero"
+  },
+  {
+   "say": "Except me.",
+   "who": "hero"
+  },
+  {
+   "pause": 4.6
+  },
+  {
+   "say": "My best friend looked down.",
+   "who": "hero"
+  },
+  {
+   "say": "Eyes up.",
+   "who": "hero"
+  },
+  {
+   "pause": 9.2
+  },
+  {
+   "pause": 3.8
+  },
+  {
+   "say": "I said... look DOWN.",
+   "who": "king"
+  },
+  {
+   "pause": 0.9
+  },
+  {
+   "say": "You blinked first.",
+   "who": "hero"
+  },
+  {
+   "pause": 9.6
+  }
+ ],
+ "captionStyle": "aura",
+ "ambience": 0.04,
+ "drop": "s2",
+ "tail": 0.5,
+ "sfx": [
+  [
+   0.35,
+   "step",
+   0.5
+  ],
+  [
+   0.35,
+   "rumble",
+   0.25
+  ],
+  [
+   1.6,
+   "step",
+   0.5
+  ],
+  [
+   1.6,
+   "rumble",
+   0.25
+  ],
+  [
+   2.9,
+   "step",
+   0.5
+  ],
+  [
+   "w:TITANS",
+   "impact",
+   0.4
+  ],
+  [
+   "s1+0.1",
+   "step",
+   0.5
+  ],
+  [
+   "s2-0.75",
+   "reverse",
+   0.4
+  ],
+  [
+   "s2+0.15",
+   "wall",
+   0.7
+  ],
+  [
+   "s2+0.15",
+   "crack",
+   0.6
+  ],
+  [
+   "s4e-0.05",
+   "swish",
+   0.35
+  ],
+  [
+   "s5+0.35",
+   "shing",
+   0.4
+  ],
+  [
+   "s5+2",
+   "whoosh",
+   0.4
+  ],
+  [
+   "s5+4.4",
+   "reverse",
+   0.3
+  ],
+  [
+   "s5+4.75",
+   "wall",
+   0.5
+  ],
+  [
+   "s5+7.4",
+   "impact",
+   0.7
+  ],
+  [
+   "s5+7.4",
+   "crack",
+   0.5
+  ],
+  [
+   "s6+0.75",
+   "wall",
+   0.85
+  ],
+  [
+   "s6+0.75",
+   "crack",
+   0.6
+  ],
+  [
+   "s6+0.75",
+   "rumble",
+   0.5
+  ],
+  [
+   "w:DOWN",
+   "impact",
+   0.6
+  ],
+  [
+   "s9e-0.4",
+   "shing",
+   0.5
+  ],
+  [
+   "s10",
+   "impact",
+   0.6
+  ],
+  [
+   "s10+2.3",
+   "wall",
+   0.8
+  ],
+  [
+   "s10+2.3",
+   "crack",
+   0.6
+  ],
+  [
+   "s10+4.65",
+   "hit",
+   0.22
+  ],
+  [
+   "s10+4.87",
+   "hit",
+   0.22
+  ],
+  [
+   "s10+5.09",
+   "hit",
+   0.22
+  ],
+  [
+   "s10+5.31",
+   "hit",
+   0.22
+  ],
+  [
+   "s10+5.53",
+   "hit",
+   0.22
+  ],
+  [
+   "s10+5.75",
+   "hit",
+   0.22
+  ],
+  [
+   "s10+5.97",
+   "hit",
+   0.22
+  ],
+  [
+   "s10+6.19",
+   "hit",
+   0.22
+  ]
+ ],
+ "musicMap": {
+  "drop": "s2+0.15",
+  "quiet": "s6+0.7",
+  "drop2": "s10"
+ },
+ "postAt": "2026-12-21T17:00:00Z",
+ "chunk": 72
+}
