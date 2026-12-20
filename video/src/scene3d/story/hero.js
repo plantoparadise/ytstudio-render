@@ -113,8 +113,60 @@ function knitTex(THREE) {
   _knit = new THREE.CanvasTexture(c); _knit.wrapS = _knit.wrapT = THREE.RepeatWrapping; _knit.repeat.set(3, 3);
   return _knit;
 }
+// parametric cloth surface: f(u, v) -> [x, y, z], u around, v along
+function loft(THREE, nu, nv, f, closed = true) {
+  const P = [], UV = [], I = [];
+  for (let j = 0; j <= nv; j++) for (let i = 0; i <= nu; i++) { P.push(...f(i / nu, j / nv)); UV.push((i / nu) * 4, (j / nv) * 1.5); }
+  for (let j = 0; j < nv; j++) for (let i = 0; i < nu; i++) { const a = j * (nu + 1) + i, b = a + nu + 1; I.push(a, a + 1, b + 1, a, b + 1, b); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(UV, 2)); g.setIndex(I); g.computeVertexNormals();
+  if (closed) { const n = g.attributes.normal; for (let j = 0; j <= nv; j++) { const a = j * (nu + 1), b = a + nu, v = new THREE.Vector3().fromBufferAttribute(n, a).add(new THREE.Vector3().fromBufferAttribute(n, b)).normalize(); n.setXYZ(a, v.x, v.y, v.z); n.setXYZ(b, v.x, v.y, v.z); } } // no seam
+  return g;
+}
+// ONE outfit in one cloth: fitted mask over mouth and neck, tucked into the hoodie collar; the hood lies folded on his back.
+function collarAndHood(a, THREE, put, hm, red, topY, label) {
+  const T = a.joints.torso, gs = (x, w) => Math.exp(-(x * x) / (w * w)), mixv = (A, v) => { let i = 0; while (i < A.length - 2 && v > A[i + 1][0]) i++; const q = Math.max(0, Math.min(1, (v - A[i][0]) / (A[i + 1][0] - A[i][0]))), k = q * q * (3 - 2 * q); return A[i].map((x, n) => x + (A[i + 1][n] - x) * k); };
+  const y0 = 1.62, H = topY - 0.50 - y0; //        v    rx    rz    cz
+  const R = [[0, 0.80, 0.50, 0.0], [0.22, 0.93, 0.65, 0.03], [0.5, 0.90, 0.71, 0.05], [0.8, 0.79, 0.71, 0.06], [1.0, 0.73, 0.69, 0.06]];
+  const ring = (th, v, off = 0) => {
+    const c = Math.cos(th), s = Math.sin(th), w = Math.min(1, v), [, rx, rz, cz] = mixv(R, w), front = 0.5 + 0.5 * c;
+    const fold = 0.06 * front * (gs(w - 0.30 - 0.10 * (1 - front), 0.06) + 0.8 * gs(w - 0.50 + 0.07 * Math.sin(th * 1.5 + 0.5), 0.05)) - 0.03 * front * gs(w - 0.40, 0.05); // cloth sags in two soft folds under the chin
+    const inn = v > 1 ? (v - 1) * 0.9 : 0, q = 1 + fold + off - inn, y = y0 + H * w - (v > 1 ? (v - 1) * 1.6 : 0) - 0.16 * (1 - front) * w + 0.02 * Math.sin(th * 3) * w * (1 - front);
+    return [s * rx * q, y, cz + c * rz * q];
+  };
+  put(T, loft(THREE, 96, 48, (u, v) => ring(u * Math.PI * 2, v * 1.16)), hm, 0, 0, 0);
+  // fitted mask: hugs the mouth, follows the jaw, narrows to the neck and goes down inside the hoodie. It sits on the head, so it turns with him.
+  const M = [[0, 0.56, 0.54, 0.02], [0.30, 0.55, 0.54, 0.02], [0.52, 0.64, 0.65, 0.04], [0.74, 0.695, 0.715, 0.05], [0.94, 0.69, 0.712, 0.05], [1.0, 0.675, 0.70, 0.05]];
+  const top = topY - a.joints.torso.worldToLocal(a.joints.head.getWorldPosition(new THREE.Vector3())).y, mh = 0.98;
+  const mask = (th, v, off = 0) => {
+    const c = Math.cos(th), s = Math.sin(th), w = Math.min(1, v), [, rx, rz, cz] = mixv(M, w), f = Math.max(0, c), side = Math.abs(s);
+    const nose = 0.045 * gs(s, 0.30) * f * gs(w - 0.84, 0.17), fold = 0.022 * (gs(w - 0.36 - 0.05 * c, 0.035) + gs(w - 0.47 - 0.04 * Math.sin(th * 2), 0.03)) + 0.012 * side * Math.sin(w * 46 + s * c * 5) * gs(w - 0.72, 0.16);
+    const q = 1 + nose + fold + off - (v > 1 ? (v - 1) * 0.8 : 0);
+    return [s * rx * q, top - mh * (1 - w) - (v > 1 ? (v - 1) * 0.7 : 0) - 0.018 * side * w, cz + c * rz * q];
+  };
+  put(a.joints.head, loft(THREE, 112, 64, (u, v) => mask(u * Math.PI * 2, v * 1.1)), hm, 0, 0, 0);
+  // folded hood: a soft pouch around the back of the neck, pointed at the bottom, both ends vanish into the collar
+  const SP = 2.25, hood = (u, v) => {
+    const ph = (u * 2 - 1) * SP, e = Math.pow(Math.max(0, Math.cos((ph / SP) * Math.PI / 2)), 0.65), size = 0.05 + 0.36 * e, an = v * Math.PI * 2, back = gs(ph, 0.75), c = Math.cos(an), s = Math.sin(an);
+    const crease = 1 - 0.3 * gs(Math.atan2(Math.sin(an - 1.75), Math.cos(an - 1.75)), 0.4) * e, wr = 1 + 0.03 * Math.sin(ph * 5 + an * 2) * e, d = 0.74 + 0.14 * e + size * 0.8 * c * crease * wr;
+    const y = 2.0 - 0.1 * Math.abs(ph / SP) + size * 1.02 * s * crease * wr - (0.16 * back + 0.34 * gs(ph, 0.36)) * Math.max(0, -s) * (0.6 + 0.4 * c) - 0.05 * e * gs(Math.atan2(Math.sin(an - 0.75), Math.cos(an - 0.75)), 0.22);
+    return [-Math.sin(ph) * d * 1.04, y, 0.02 - Math.cos(ph) * d * 0.84];
+  };
+  put(T, loft(THREE, 96, 48, hood, false), hm, 0, 0, 0);
+  const seam = Array.from({ length: 16 }, (_, i) => { const p = hood(0.5, 0.2 - i * 0.026); return new THREE.Vector3(p[0], p[1], p[2] - 0.004); }); // sewn middle seam
+  put(T, new THREE.TubeGeometry(new THREE.CatmullRomCurve3(seam), 40, 0.013, 6), hm, 0, 0, 0);
+  // brand printed on the mask, following its curve
+  const half = 0.62, lab = put(a.joints.head, loft(THREE, 32, 10, (u, v) => mask((u * 2 - 1) * half, 0.63 + v * 0.265, 0.012), false), label, 0, 0, 0); lab.castShadow = false;
+  const q = lab.geometry.attributes.uv; for (let i = 0; i < q.count; i++) q.setXY(i, q.getX(i) / 4, q.getY(i) / 1.5);
+  // drawstrings out of two metal eyelets
+  const cord = new THREE.MeshStandardMaterial({ color: '#a9adba', roughness: 0.8 });
+  for (const sx of [-1, 1]) {
+    const E = ring(sx * 0.24, 0.30, 0.02), pts = [E, [sx * 0.215, E[1] - 0.1, E[2] + 0.035], [sx * 0.205, 1.5, 0.665], [sx * 0.215, 1.2 + (sx > 0 ? 0.06 : 0), 0.655]].map((p) => new THREE.Vector3(...p));
+    const eye = put(T, new THREE.TorusGeometry(0.038, 0.014, 8, 18), red, ...E); eye.rotation.y = sx * 0.24;
+    put(T, new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 24, 0.024, 8), cord, 0, 0, 0); put(T, new THREE.CylinderGeometry(0.034, 0.034, 0.1, 10), red, pts[3].x, pts[3].y - 0.04, pts[3].z);
+  }
+}
 export function softBody(a, THREE, o = {}) {
-  const hoodie = o.hoodie || '#1b1b21', pants = o.pants || '#121216', shoe = o.shoe || '#f4f4f5', skin = o.skin || HUSSLY_HERO.skin, accent = o.accent || '#e11d2a';
+  const hoodie = o.hoodie || '#141419', pants = o.pants || '#121216', shoe = o.shoe || '#f4f4f5', skin = o.skin || HUSSLY_HERO.skin, accent = o.accent || '#e11d2a';
   const cloth = (c, r = 0.9) => new THREE.MeshStandardMaterial({ color: c, roughness: r, bumpMap: knitTex(THREE), bumpScale: 0.5 });
   const put = (parent, geo, m, x, y, z, sx = 1, sy = 1, sz = 1) => { const o2 = new THREE.Mesh(geo, m); o2.position.set(x, y, z); o2.scale.set(sx, sy, sz); o2.castShadow = o2.receiveShadow = true; parent.add(o2); return o2; };
   const keep = new Set(); a.joints.head.traverse((x) => keep.add(x)); Object.values(a.hands).forEach((h) => h.traverse((x) => keep.add(x)));
@@ -123,7 +175,7 @@ export function softBody(a, THREE, o = {}) {
   for (const k of ['leftLeg', 'rightLeg']) hideIn(a.joints[k]);
   const T = a.joints.torso;
   const sm0 = () => new THREE.MeshStandardMaterial({ color: shoe, roughness: 0.5 });
-  const hm = cloth(hoodie), dark = cloth('#111115'), red = new THREE.MeshStandardMaterial({ color: accent, roughness: 0.5, emissive: accent, emissiveIntensity: 0.25 });
+  const hm = cloth(hoodie), dark = o.topY ? hm : cloth('#111115'), red = new THREE.MeshStandardMaterial({ color: accent, roughness: 0.5, emissive: accent, emissiveIntensity: 0.25 });
 
   // ---- hoodie body: lathe, then sculpted: sloped shoulders, flatter front/back, slight chest, loose hem
   const prof = [[0, -0.36], [0.9, -0.38], [0.97, -0.3], [0.95, -0.16], [0.9, -0.04], [0.86, 0.35], [0.86, 0.8], [0.92, 1.25], [0.97, 1.58], [0.95, 1.8], [0.8, 1.96], [0.5, 2.06], [0, 2.1]].map(([r, y]) => new THREE.Vector2(r, y));
@@ -138,18 +190,19 @@ export function softBody(a, THREE, o = {}) {
   }
   g.computeVertexNormals();
   put(T, g, hm, 0, 0, 0);
-  put(T, new THREE.TorusGeometry(0.92, 0.08, 10, 48), dark, 0, -0.3, 0, 1, 1, 0.72).rotation.x = Math.PI / 2; // hem rib
-  put(T, new THREE.TorusGeometry(0.925, 0.02, 6, 48), red, 0, -0.2, 0, 1, 1, 0.72).rotation.x = Math.PI / 2;  // red piping
+  put(T, new THREE.TorusGeometry(0.92, 0.08, 10, 48), dark, 0, -0.3, 0, 1, 0.72, 1).rotation.x = Math.PI / 2; // hem rib
+  put(T, new THREE.TorusGeometry(0.925, 0.02, 6, 48), red, 0, -0.16, 0, 1.03, 0.745, 1).rotation.x = Math.PI / 2;  // red piping
   // kangaroo pocket: trapezoid with rounded corners, sits on the belly
   const sh = new THREE.Shape(); const w1 = 0.62, w2 = 0.44, h = 0.5, rr = 0.08;
   sh.moveTo(-w1 + rr, 0); sh.lineTo(w1 - rr, 0); sh.quadraticCurveTo(w1, 0, w1 - 0.02, rr); sh.lineTo(w2, h - rr); sh.quadraticCurveTo(w2 - 0.02, h, w2 - rr, h);
   sh.lineTo(-w2 + rr, h); sh.quadraticCurveTo(-w2 + 0.02, h, -w2, h - rr); sh.lineTo(-w1 + 0.02, rr); sh.quadraticCurveTo(-w1, 0, -w1 + rr, 0);
   const pg = new THREE.ExtrudeGeometry(sh, { depth: 0.03, bevelEnabled: true, bevelThickness: 0.03, bevelSize: 0.03, bevelSegments: 3, curveSegments: 6 });
-  const pocket = put(T, pg, cloth('#17171c'), 0, 0.0, 0.6); pocket.rotation.x = -0.08;
+  const pocket = put(T, pg, hm, 0, 0.0, 0.6); pocket.rotation.x = -0.08;
   // neckband + strings (the hood itself is part of the logo head)
-  put(T, new THREE.TorusGeometry(0.42, 0.09, 10, 28), dark, 0, 2.0, 0.02, 1, 1, 0.85).rotation.x = Math.PI / 2;
+  if (o.topY) collarAndHood(a, THREE, put, hm, red, o.topY, o.label);
+  else put(T, new THREE.TorusGeometry(0.42, 0.09, 10, 28), dark, 0, 2.0, 0.02, 1, 1, 0.85).rotation.x = Math.PI / 2;
   const str = new THREE.MeshStandardMaterial({ color: '#e5e7eb', roughness: 0.6 });
-  for (const sx of [-1, 1]) {
+  if (!o.topY) for (const sx of [-1, 1]) {
     put(T, new THREE.CylinderGeometry(0.03, 0.03, 0.62, 6), str, sx * 0.17, 1.66, 0.62).rotation.z = sx * 0.05;
     put(T, new THREE.CylinderGeometry(0.045, 0.045, 0.1, 8), red, sx * 0.185, 1.32, 0.63);
   }
@@ -223,6 +276,7 @@ import { staticFile } from 'remotion';
 const EYE_GLSL = `
 varying vec3 vObj;
 vec3 hEyes(vec3 c) {
+  if (vObj.y < -0.117 || (vObj.y < -0.05 && vObj.z < 0.17 && length(vObj.xz) > 0.322) || (vObj.y < -0.08 && length(vObj.xz) > 0.3)) discard; // the model's own lumpy cowl: replaced by the one-piece hoodie
   if (vObj.z < 0.2 || vObj.z > 0.276) return c;
   vec2 p = vec2(vObj.x - 0.007, vObj.y + 0.06);
   float k = smoothstep(0.125, 0.105, abs(p.x)) * smoothstep(-0.05, -0.04, p.y) * smoothstep(0.055, 0.045, p.y);
@@ -262,12 +316,14 @@ export async function createHusslyGLB(avatarKit, THREE, opts = {}) {
     g.translate(256, 84); g.rotate(-0.05); g.fillStyle = '#e8192c'; g.fillText('HUSSLY', 0, 0);
     g.globalCompositeOperation = 'destination-out'; for (let i = 0; i < 30; i++) g.fillRect(-240 + ((i * 97) % 480), -55 + ((i * 53) % 110), 16 + (i % 5) * 7, 3);
     const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace;
-    const lab = new THREE.Mesh(new THREE.PlaneGeometry(1.05, 0.33), new THREE.MeshStandardMaterial({ map: tx, transparent: true, emissive: '#ff2030', emissiveMap: tx, emissiveIntensity: 0.6, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4 }));
-    lab.position.set(c.label[0], (head ? head.position.y : 0.62) + c.label[1], c.label[2]); lab.rotation.x = -0.05; a.joints.head.add(lab);
+    const label = new THREE.MeshStandardMaterial({ map: tx, transparent: true, emissive: '#ff2030', emissiveMap: tx, emissiveIntensity: 0.6, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4 });
+    // black mask behind the collar, so nothing shows when he looks up
+    const inner = new THREE.Mesh(new THREE.SphereGeometry(0.645, 36, 18, 0, Math.PI * 2, Math.PI * 0.5, Math.PI * 0.5), new THREE.MeshStandardMaterial({ color: '#101014', roughness: 0.9 })); inner.position.set(0, holder.position.y - 0.114 * c.scale, c.z); a.joints.head.add(inner);
+    a.root.updateMatrixWorld(true); const top = a.joints.torso.worldToLocal(a.joints.head.localToWorld(new THREE.Vector3(0, holder.position.y - 0.109 * c.scale, 0))).y;
     const glow = new THREE.PointLight('#ff2030', 4.5, 4, 1.4); glow.position.set(0, 0.9, -1.2); a.joints.head.add(glow);
     a.setFace = (nm) => { a.currentFace = nm; }; // face is baked into the model (logo eyes)
     a.glb = holder;
-    if (opts.soft !== false) softBody(a, THREE);
+    if (opts.soft !== false) softBody(a, THREE, { topY: top, label });
     return a;
   } catch (e) {
     console.error('hussly.glb failed, using built hero', e);

@@ -16,7 +16,7 @@ Working directory = the render repo root. Your job id is given in the prompt as 
 - `STORY_FORMULA.md` is background on why these stories work. Where it disagrees with this file (length, number of lines), this file wins.
 
 ## The cast
-- **Hussly** (`await createHusslyGLB(avatarKit, THREE, { name: 'hussly' })`): black hoodie, red aura. The most powerful person in town and it means nothing to him. Slow heavy walk, never hurried, never shouts.
+- **Hussly** (`await createHusslyGLB(avatarKit, THREE, { name: 'hussly' })`): one-piece black hoodie (hood folded on his back) with a fitted black HUSSLY mask over mouth and neck, red aura. Do not restyle him. The most powerful person in town and it means nothing to him. Slow heavy walk, never hurried, never shouts.
 - **The farmer** (`createFarmer(avatarKit, THREE, RoundedBoxGeometry)` from `../story/friend.js`): his PERMANENT best friend, in every Short. Poor, kind, straw hat, patched overalls, pitchfork.
   He is SHY and SCARED first (worried face, trembling, hiding behind Hussly, small shaky voice), and only finds his courage because Hussly stands by him. Sweet, never cocky: his "cool" lines are said shyly. Never change his look, never replace him with another friend.
 - **The power changes every night.** Not always giants. Rotate: a king, a champion, a rich celebrity, a judge, a gatekeeper, a teacher, a machine that measures aura, a whole crowd, a dragon, a train... Build what the story needs in three.js.
