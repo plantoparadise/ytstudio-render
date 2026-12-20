@@ -147,8 +147,8 @@ function collarAndHood(a, THREE, put, hm, red, topY, label) {
     const ph = (u * 2 - 1) * SP, P = Math.abs(ph), e = Math.pow(Math.max(0, Math.cos((Math.min(P, 2.25) / 2.25) * Math.PI / 2)), 0.65), fr = sm(1.5, 2.7, P), end = 1 - 0.5 * sm(SP - 0.14, SP, P);
     const size = (0.17 + 0.24 * e) * end, an = v * Math.PI * 2, back = gs(ph, 0.75), c = Math.cos(an), s = Math.sin(an), V = Math.max(0, 1 - Math.abs(Math.PI - P) / 1.15);
     const crease = 1 - 0.3 * gs(Math.atan2(Math.sin(an - 1.75), Math.cos(an - 1.75)), 0.4) * e, wr = 1 + 0.03 * Math.sin(ph * 5 + an * 2) * e + 0.05 * fr * Math.sin(an * 3 + ph * 3), d = 0.74 + 0.14 * e + size * (0.8 - 0.22 * fr) * c * crease * wr;
-    const y = 2.0 - 0.035 * P - 0.30 * Math.pow(V, 1.25) + size * 1.02 * s * crease * wr - (0.16 * back + 0.34 * gs(ph, 0.36)) * Math.max(0, -s) * (0.6 + 0.4 * c) - 0.05 * e * gs(Math.atan2(Math.sin(an - 0.75), Math.cos(an - 0.75)), 0.22);
-    return [-Math.sin(ph) * d * 1.04, y, 0.02 - Math.cos(ph) * d * (0.84 - 0.02 * fr) + (ph > 0 ? 0.035 * sm(2.6, 3.0, P) : 0)];
+    const y = 2.0 - 0.035 * P + 0.19 * fr - 0.25 * Math.pow(V, 1.25) + size * 1.02 * s * crease * wr - (0.16 * back + 0.34 * gs(ph, 0.36)) * Math.max(0, -s) * (0.6 + 0.4 * c) - 0.05 * e * gs(Math.atan2(Math.sin(an - 0.75), Math.cos(an - 0.75)), 0.22);
+    return [-Math.sin(ph) * d * (1.04 - 0.1 * fr), y, 0.02 - Math.cos(ph) * d * (0.84 - 0.02 * fr) + (ph > 0 ? 0.035 * sm(2.6, 3.0, P) : 0)];
   };
   put(T, loft(THREE, 160, 48, hood, false), hm, 0, 0, 0);
   const seam = Array.from({ length: 16 }, (_, i) => { const p = hood(0.5, 0.2 - i * 0.026); return new THREE.Vector3(p[0], p[1], p[2] - 0.004); }); // sewn middle seam
