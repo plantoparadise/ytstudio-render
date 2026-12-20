@@ -17,7 +17,8 @@ def bp(x, a, b): return signal.sosfilt(signal.butter(2, [a / (SR / 2), b / (SR /
 def boom(f, d, hard=1.0):  # kick + 808 in one: drops from 190 Hz into the note, holds, driven so phones hear it too
     n = int(d * SR); t = np.arange(n) / SR
     ph = 2 * np.pi * np.cumsum(f + 150 * np.exp(-t / 0.018) * hard + 18 * np.exp(-t / 0.09)) / SR
-    x = np.sin(ph) * 1.5; y = np.tanh(x * 1.6) + 0.34 * bp(np.tanh(np.sin(ph) * 7), 90, 900)
+    x = np.sin(ph) * 1.5; y = np.tanh(x * 2.4) + 0.8 * bp(np.tanh(np.sin(ph) * 9), 80, 420) + 0.42 * bp(np.tanh(np.sin(ph) * 14), 420, 1800)  # growl: the bass still hits on a phone speaker
+    y += hard * 0.5 * np.sin(2 * np.pi * 900 * t * np.exp(-t / 0.02)) * np.exp(-t / 0.006)  # beater click
     return y * np.minimum(1, t / 0.002) * np.exp(-t / (d * 0.75)) * np.clip((d - t) / 0.03, 0, 1)
 
 
@@ -57,7 +58,7 @@ def main():
                 a = t + s * S8
                 if a < t1:
                     k = (deg, ln); cs.setdefault(k, stab(st(36 + deg), ln * S8 * 0.95, r)); put(lead, int(a * SR), cs[k], lead_g)
-                    if full and c % 4 >= 2: cs.setdefault(("o",) + k, stab(st(48 + deg), ln * S8 * 0.6, r)); put(lead, int(a * SR), cs[("o",) + k], lead_g * 0.35)
+                    if full and c % 4 >= 2: cs.setdefault(("o",) + k, stab(st(48 + deg), ln * S8 * 0.6, r)); put(lead, int(a * SR), cs[("o",) + k], lead_g * 0.5)
             if full:
                 for s, deg, ln in BASS[c % 2]:
                     a = t + s * S8
@@ -90,11 +91,13 @@ def main():
     crash = np.zeros(n); cn = int(2.2 * SR)
     for d in [drop] + ([drop2] if drop2 > 0 else []):
         put(crash, int(d * SR), sos_hp(r.standard_normal(cn), 2200) * np.exp(-np.arange(cn) / SR / 0.55) * 0.2)
+        put(low, int(d * SR), boom(st(0), 1.9, 1.6), 1.0); put(lead, int(d * SR), stab(st(24), 1.6, r) + stab(st(36), 1.6, r) * 0.7, 1.1)  # the slam: everything lands at once
         m = int(1.3 * SR); a = int(d * SR) - m
         if a > 0: crash[a:a + m] += sos_hp(r.standard_normal(m), 2500) * np.linspace(0, 1, m) ** 3 * 0.10
-    L = plate((lead * 0.3 + intro * 0.2) * duck, 1.1, 0.2, seed); d = int(0.011 * SR); L[1] = np.concatenate([np.zeros(d), L[1][:-d]])
-    mix = L + plate(pad * duck, 2.8, 0.5, seed + 2) + plate(perc * 0.42 * (0.4 + 0.6 * duck), 0.6, 0.12, seed + 1) + plate(crash, 1.5, 0.35, seed + 4) + np.stack([low, low]) * 0.95
-    mix = np.tanh(mix[:, :int(secs * SR)] * 1.05); mix *= np.clip((secs - ts[:mix.shape[1]]) / 0.6, 0, 1); mix = mix / np.abs(mix).max() * 0.95
+    L = plate((lead * 0.34 + intro * 0.24) * duck, 1.1, 0.2, seed); d = int(0.011 * SR); L[1] = np.concatenate([np.zeros(d), L[1][:-d]])
+    mix = L + plate(pad * duck, 2.8, 0.5, seed + 2) + plate(perc * 0.55 * (0.4 + 0.6 * duck), 0.6, 0.12, seed + 1) + plate(crash, 1.5, 0.35, seed + 4) + np.stack([low, low]) * 1.15
+    mix = mix[:, :int(secs * SR)]; mix = mix * 0.85 + 1.5 * np.stack([sos_hp(c, 140) for c in mix])  # phones play nothing under ~120 Hz: push growl, riff and drums up
+    mix = np.tanh(mix * 1.5); mix *= np.clip((secs - ts[:mix.shape[1]]) / 0.6, 0, 1); mix = mix / np.abs(mix).max() * 0.95
     sf.write(out, mix.T.astype(np.float32), SR); print(f"titan beat {secs:.0f}s drop {drop:.2f} quiet {quiet:.2f} drop2 {drop2:.2f} -> {out}")
 
 

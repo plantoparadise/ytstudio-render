@@ -211,7 +211,6 @@ export function softBody(a, THREE, o = {}) {
     ug.computeVertexNormals();
     put(shoeG, ug, sm0(), 0, 0, 0);
         for (let l = 0; l < 4; l++) { const z = -0.02 + l * 0.1, yy = 0.15 + (0.4 - 0.1 * Math.pow((z + 0.43) / 1.06, 1.4)) * Math.sqrt(Math.max(0, 1 - ((z - 0.1) / 0.53) ** 2)) + 0.005; put(shoeG, new THREE.CapsuleGeometry(0.014, 0.17, 4, 6), new THREE.MeshStandardMaterial({ color: '#e4e4e7' }), 0, yy, z).rotation.z = Math.PI / 2; } // laces
-    put(shoeG, new THREE.SphereGeometry(0.07, 10, 8), red, 0, 0.42, -0.45, 1, 1.1, 0.5); // heel tab
   }
   return a;
 }
@@ -220,6 +219,28 @@ export function softBody(a, THREE, o = {}) {
 // The model is the head + hair + mask + hood; it replaces the kit head and rides the head joint, the body stays the black hoodie rig.
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { staticFile } from 'remotion';
+// repaint the face strip (hair sits in front, z > 0.28): clean skin, then two mirrored eyes
+const EYE_GLSL = `
+varying vec3 vObj;
+vec3 hEyes(vec3 c) {
+  if (vObj.z < 0.2 || vObj.z > 0.276) return c;
+  vec2 p = vec2(vObj.x - 0.007, vObj.y + 0.06);
+  float k = smoothstep(0.125, 0.105, abs(p.x)) * smoothstep(-0.05, -0.04, p.y) * smoothstep(0.055, 0.045, p.y);
+  if (k <= 0.) return c;
+  vec2 q = p * 10.; float a = q.x * q.x, b = q.y;
+  vec3 skin = vec3(0.1901, 0.0756, 0.0199) + b * vec3(-0.3424, -0.1677, -0.0460) + b * b * vec3(-0.0096, 0.0414, 0.0155) + a * (vec3(-0.1442, -0.0604, -0.0159) + b * vec3(0.0808, 0.0759, 0.0248) + b * b * vec3(0.0101, -0.0196, -0.0127));
+  c = mix(c, clamp(skin, 0., 1.), k);
+  vec2 e = vec2(abs(p.x) - 0.047, p.y + 0.006);
+  float r = length(e / vec2(0.0145, 0.028)) - 1., w = max(fwidth(r), 0.02), lid = e.y - 0.0155 - e.x * 0.35; // slanted lids = calm, determined
+  float eye = smoothstep(w, -w, r) * smoothstep(0.0012, -0.0012, lid);
+  return mix(c, vec3(0.0015, 0.0015, 0.003), eye);
+}`;
+const eyeFix = (s) => {
+  s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vObj;').replace('#include <begin_vertex>', '#include <begin_vertex>\n vObj = position;');
+  s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\n' + EYE_GLSL)
+    .replace('#include <map_fragment>', 'diffuseColor.rgb *= hEyes(texture2D(map, vMapUv).rgb);')
+    .replace('#include <emissivemap_fragment>', 'totalEmissiveRadiance *= hEyes(texture2D(emissiveMap, vEmissiveMapUv).rgb);');
+};
 let glbPromise = null;
 export const HUSSLY_GLB = { scale: 2.5, y: 0.32, z: 0.05, ry: 0, label: [0, -0.17, 1.13] }; // fit inside the head joint (head is 1.36 units wide)
 export async function createHusslyGLB(avatarKit, THREE, opts = {}) {
@@ -228,7 +249,7 @@ export async function createHusslyGLB(avatarKit, THREE, opts = {}) {
     glbPromise = glbPromise || new GLTFLoader().loadAsync(staticFile('models/hussly.glb'));
     const gltf = await glbPromise;
     const model = gltf.scene.clone(true);
-    model.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; const m = o.material; if (m) { m.metalness = 0; m.roughness = 0.75; m.color = new THREE.Color(2.2, 2.2, 2.2); m.emissive = new THREE.Color('#ffffff'); m.emissiveMap = m.map; m.emissiveIntensity = 0.6; m.needsUpdate = true; } } });
+    model.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; const m = o.material; if (m) { m.metalness = 0; m.roughness = 0.75; m.color = new THREE.Color(2.2, 2.2, 2.2); m.emissive = new THREE.Color('#ffffff'); m.emissiveMap = m.map; m.emissiveIntensity = 0.6; m.onBeforeCompile = eyeFix; m.needsUpdate = true; } } });
     let head = null;
     a.joints.head.traverse((o) => { if (!head && o.isMesh && o.geometry?.parameters?.width === 1.36) head = o; });
     if (head) { head.visible = false; head.children.forEach((c) => (c.visible = false)); }

@@ -43,16 +43,27 @@ def recent():
 
 
 SLOTS = {  # world family, post time (UTC, next day): US lunch, US after-school, US evening
-    "a": ("A ruler/champion everyone fears (a king, a general, a boss, a champion fighter, a wizard, a principal) shows off his power, then meets the hero.", "17:00"),
-    "b": ("A town with a strange power system or rule (everyone has a power level, a ranking, a magic stat, a strength test, a shop that sells powers) where the hero looks weakest.", "23:30"),
+    "a": ("Someone everyone fears or envies (a king, a general, a champion, a celebrity, a judge, a wizard, a principal) uses his rule against ordinary people, until it hits the farmer.", "17:00"),
+    "b": ("A town with a strange power system or rule (everyone has a power level, a ranking, a magic stat, a strength test, a shop that sells powers) where the hero or the farmer looks weakest. No titans as the villain in this one.", "23:30"),
     "c": ("A place with a twist (school, arena, bakery, train station, market, fair) where a loud show-off rules, until the hero shows up.", "20:00"),
 }
+
+
+IDEAS = os.path.join(ROOT, "OWNER_IDEAS.md")  # one idea per "- " line; slot a takes the first one each night and removes it
+
+
+def owner_idea(slot):
+    lines = open(IDEAS, encoding="utf-8").read().splitlines() if slot == "a" and os.path.exists(IDEAS) else []
+    return next((l for l in lines if l.startswith("- ")), None)
 
 
 def main():
     test = "--test" in sys.argv
     slot = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--slot=")), "a")
     theme, hhmm = SLOTS[slot]
+    idea = owner_idea(slot)
+    if idea:
+        theme = f"THE OWNER'S OWN IDEA, build exactly this premise and make it great: {idea[2:]}"
     now = dt.datetime.now(dt.timezone.utc)
     day = now.strftime("%Y%m%d")
     slot_t = now.replace(hour=int(hhmm[:2]), minute=int(hhmm[3:]), second=0, microsecond=0)
@@ -89,6 +100,9 @@ def main():
     plan["postAt"] = post_at  # parked as "ready" in the phone app until then
     json.dump(plan, open(q, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     sh("git", "config", "user.name", "hussly-director"); sh("git", "config", "user.email", "hussly-director@users.noreply.github.com")
+    if idea and not test:
+        left = open(IDEAS, encoding="utf-8").read().replace(idea + "\n", "", 1)
+        open(IDEAS, "w", encoding="utf-8", newline="\n").write(left); sh("git", "add", IDEAS)
     sh("git", "add", q, lib)
     sh("git", "add", "-f", f"video/public/jobs/{jid}/vo.mp3", f"video/public/jobs/{jid}/timings.json")
     sh("git", "commit", "-qm", f"director: {jid} {plan.get('title', '')}")

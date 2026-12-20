@@ -18,8 +18,9 @@ Working directory = the render repo root. Your job id is given in the prompt as 
 ## The cast
 - **Hussly** (`await createHusslyGLB(avatarKit, THREE, { name: 'hussly' })`): black hoodie, red aura. The most powerful person in town and it means nothing to him. Slow heavy walk, never hurried, never shouts.
 - **The farmer** (`createFarmer(avatarKit, THREE, RoundedBoxGeometry)` from `../story/friend.js`): his PERMANENT best friend, in every Short. Poor, kind, straw hat, patched overalls, pitchfork.
-  Polite and clueless about how strong he is or how scary things are. Never change his look, never replace him with another friend.
-- **The power**: our own titans (`K.titan()`): black sculpted giants with neon lines and a crown of light. `.face('angry'|'shock'|'talk'|'closed')`, `.walk`, `.stand`, `.bow`, `.j`.
+  He is SHY and SCARED first (worried face, trembling, hiding behind Hussly, small shaky voice), and only finds his courage because Hussly stands by him. Sweet, never cocky: his "cool" lines are said shyly. Never change his look, never replace him with another friend.
+- **The power changes every night.** Not always giants. Rotate: a king, a champion, a rich celebrity, a judge, a gatekeeper, a teacher, a machine that measures aura, a whole crowd, a dragon, a train... Build what the story needs in three.js.
+  Titans stay available for nights that need them (as guards, as a crowd, as the villain, at most every second Short): `K.titan()`: black sculpted giants with neon lines and a crown of light. `.face('angry'|'shock'|'talk'|'closed')`, `.walk`, `.stand`, `.bow`, `.j`.
 - Townsfolk: `avatarKit.createAvatar(...)` + `K.fabric(a)`, as in the references.
 
 ## Story formula: 36-42 seconds, 5-7 spoken lines, the rest is pictures and music
@@ -28,11 +29,14 @@ Working directory = the render repo root. Your job id is given in the prompt as 
 3. **The drop:** a `{"pause": 3.5-5}` on the music drop: the aura walk. Slow motion, stones lifting, light trails, lightning, giants behind.
 4. **The friend beat:** the farmer is scared, or innocently makes it worse; the hero backs him with two or three words. This is the heart of the story: loyalty.
 5. **The second big picture:** a long `{"pause": 8-10}` with 3-4 different shots (galaxy opening in the sky, the farmer doing something impossible, an aerial of the army).
-6. **The giant answers:** one booming line (`king`) with one ALL-CAPS word. Silence. One calm comeback from the hero or the farmer.
-7. **The payoff (last pause 8-10 s):** the giant's face turns to shock, he kneels, then everybody kneels row by row; the two friends walk off as if nothing happened. Vary HOW he loses every night.
+6. **The powerful one answers:** one booming line (`king`) with one ALL-CAPS word. Silence. One calm comeback from the hero or the farmer.
+7. **The payoff (last pause 8-10 s):** the powerful one loses in a way nobody saw coming and that only fits THIS rule, shown without words; the last image is funny or warm and new every night.
 
 Rules:
 - Lines are under 10 words. Simple English a 12-year-old gets with the sound off. One logical idea: rule -> broken -> consequence -> payoff. No random jokes.
+- **Never the same Short twice.** Read the recent list and the last 4 scenes' headers: tonight needs a different place (not always the castle street: red carpet, arena, market, school, train, snow gate, harbour, sky bridge, desert...), a different colour mood, a different villain, a different big picture and above all a DIFFERENT ENDING.
+  Already used, do not reuse: everybody kneels row by row + the friends walk toward the camera (hx20261220a); giants hang their crowns on the sword (hx20261220b).
+  Good engines: the hidden level (the meter reads 1 for Hussly, then 99, 999, breaks), the farmer is refused or humiliated and Hussly makes it his own problem, the rule is turned against the one who made it, a poor man's ordinary object beats a royal one.
 - The payoff must follow from the rule. Someone watching once must be able to say what happened.
 - Dialogue lines carry `"who"`: `hero` (also narrates, first person), `farmer`, `king`, and if really needed scared, kid, woman, guard, captain. `"style": "..."` directs a line.
 - ONE word per line may be ALL CAPS (big gold caption and cue anchor).

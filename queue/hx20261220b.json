@@ -1,22 +1,253 @@
 {
- "kind": "scene3d", "channel": "hussly", "scene": "hx20261220b", "format": "short", "music": "titan", "voices": "gemini", "seed": 14, "chunk": 72,
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261220b",
+ "format": "short",
+ "music": "titan",
+ "voices": "gemini",
+ "seed": 14,
+ "chunk": 72,
  "title": "In this town, nobody touches the King's sword",
  "caption": "Nobody touches the King's sword. My friend needed a place to hang his hat. Who's your friend that would do this?",
  "description": "Nobody touches the King's sword. My friend needed a place to hang his hat. Who's your friend that would do this?",
- "hashtags": ["#inthistown", "#aura", "#animation", "#fantasy", "#shorts"],
- "segments": [
-  {"say": "In this town, nobody touches the King's SWORD.", "who": "hero"},
-  {"say": "My friend needed a place to hang his hat.", "who": "hero"},
-  {"pause": 3.4},
-  {"say": "WHO... touched my sword?", "who": "king"},
-  {"say": "Sorry. I thought it was a fence.", "who": "farmer"},
-  {"say": "Give it back to him.", "who": "hero"},
-  {"pause": 10.2},
-  {"say": "It took an ARMY to lift that.", "who": "king"},
-  {"say": "It's pretty light.", "who": "farmer"},
-  {"pause": 8.6}
+ "hashtags": [
+  "#inthistown",
+  "#aura",
+  "#animation",
+  "#fantasy",
+  "#shorts"
  ],
- "captionStyle": "aura", "ambience": 0.04, "drop": "s6+1.3", "musicMap": {"drop": "s6+1.3", "quiet": "s7-0.1", "drop2": "s9+0.5"}, "tail": 0.5,
- "sfx": [[0.1,"rumble",0.3],["w:SWORD","impact",0.45],["w:SWORD-0.1","shing",0.4],["s1e-0.7","pop",0.35],["s2+0.1","shing",0.3],["s2+1.2","wall",0.6],["s2+1.2","rumble",0.4],["s2+2.3","wall",0.75],["s2+2.3","crack",0.5],["w:WHO","impact",0.5],["s6+0.5","crack",0.4],["s6+0.6","reverse",0.4],["s6+1.3","wall",0.85],["s6+1.3","crack",0.7],["s6+1.3","shing",0.6],["s6+3.5","reverse",0.3],["s6+4.0","wall",0.5],["s6+6.5","whoosh",0.4],["w:ARMY","impact",0.5],["s8e-0.3","shing",0.35],["s9+0.5","wall",0.85],["s9+0.5","crack",0.6],["s9+1.9","impact",0.6],["s9+6.2","swish",0.35]],
+ "segments": [
+  {
+   "say": "In this town, nobody touches the King's SWORD.",
+   "who": "hero"
+  },
+  {
+   "say": "My friend needed a place to hang his hat.",
+   "who": "hero"
+  },
+  {
+   "pause": 3.4
+  },
+  {
+   "say": "WHO... touched my sword?",
+   "who": "king"
+  },
+  {
+   "say": "Sorry. I thought it was a fence.",
+   "who": "farmer",
+   "style": "a shy, gentle young farmer, nervous and a little scared, voice soft and slightly shaky, embarrassed"
+  },
+  {
+   "say": "Give it back to him.",
+   "who": "hero"
+  },
+  {
+   "pause": 10.2
+  },
+  {
+   "say": "It took an ARMY to lift that.",
+   "who": "king"
+  },
+  {
+   "say": "It's pretty light.",
+   "who": "farmer",
+   "style": "a shy, gentle young farmer, nervous and a little scared, voice soft and slightly shaky, embarrassed"
+  },
+  {
+   "pause": 8.6
+  }
+ ],
+ "captionStyle": "aura",
+ "ambience": 0.04,
+ "drop": "s6+1.3",
+ "musicMap": {
+  "drop": "s6+1.3",
+  "quiet": "s7-0.1",
+  "drop2": "s9+0.5"
+ },
+ "tail": 0.5,
+ "sfx": [
+  [
+   0.1,
+   "rumble",
+   0.3
+  ],
+  [
+   "w:SWORD",
+   "impact",
+   0.45
+  ],
+  [
+   "w:SWORD-0.1",
+   "shing",
+   0.4
+  ],
+  [
+   "s1e-0.7",
+   "pop",
+   0.35
+  ],
+  [
+   "s2+0.1",
+   "shing",
+   0.3
+  ],
+  [
+   "s2+1.2",
+   "wall",
+   0.6
+  ],
+  [
+   "s2+1.2",
+   "rumble",
+   0.4
+  ],
+  [
+   "s2+2.3",
+   "wall",
+   0.75
+  ],
+  [
+   "s2+2.3",
+   "crack",
+   0.5
+  ],
+  [
+   "w:WHO",
+   "impact",
+   0.5
+  ],
+  [
+   "s6+0.5",
+   "crack",
+   0.4
+  ],
+  [
+   "s6+0.6",
+   "reverse",
+   0.4
+  ],
+  [
+   "s6+1.3",
+   "wall",
+   0.85
+  ],
+  [
+   "s6+1.3",
+   "crack",
+   0.7
+  ],
+  [
+   "s6+1.3",
+   "shing",
+   0.6
+  ],
+  [
+   "s6+3.5",
+   "reverse",
+   0.3
+  ],
+  [
+   "s6+4.0",
+   "wall",
+   0.5
+  ],
+  [
+   "s6+6.5",
+   "whoosh",
+   0.4
+  ],
+  [
+   "w:ARMY",
+   "impact",
+   0.5
+  ],
+  [
+   "s8e-0.3",
+   "shing",
+   0.35
+  ],
+  [
+   "s9+0.5",
+   "wall",
+   0.85
+  ],
+  [
+   "s9+0.5",
+   "crack",
+   0.6
+  ],
+  [
+   "s9+1.6",
+   "whoosh",
+   0.35
+  ],
+  [
+   "s9+2.37",
+   "impact",
+   0.6
+  ],
+  [
+   "s9+2.37",
+   "shing",
+   0.45
+  ],
+  [
+   "s9+3.97",
+   "impact",
+   0.3
+  ],
+  [
+   "s9+4.27",
+   "hit",
+   0.3
+  ],
+  [
+   "s9+4.57",
+   "impact",
+   0.3
+  ],
+  [
+   "s9+4.87",
+   "hit",
+   0.3
+  ],
+  [
+   "s9+5.17",
+   "impact",
+   0.3
+  ],
+  [
+   "s9+5.47",
+   "hit",
+   0.3
+  ],
+  [
+   "s9+3.97",
+   "shing",
+   0.2
+  ],
+  [
+   "s9+4.57",
+   "shing",
+   0.2
+  ],
+  [
+   "s9+5.17",
+   "shing",
+   0.2
+  ],
+  [
+   "s9+6.25",
+   "swish",
+   0.35
+  ],
+  [
+   "s9+6.65",
+   "pop",
+   0.35
+  ]
+ ],
  "postAt": "2026-12-20T23:30:00Z"
 }

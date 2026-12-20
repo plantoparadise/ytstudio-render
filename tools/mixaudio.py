@@ -80,13 +80,13 @@ def main():
             seg = fx[:n - a]
             mix[a:a + len(seg)] += seg * gain
     # master: bring it up to Shorts loudness (~-10 LUFS-ish): RMS target, then a soft clipper/limiter for the peaks
-    target = 10 ** (-12.5 / 20)
+    target = 10 ** (float(props.get("loud", -12.5)) / 20)
     rms = float(np.sqrt((mix ** 2).mean()) or 1e-9)
     mix *= target / rms
     knee = 0.7
     over = np.abs(mix) > knee
     mix[over] = np.sign(mix[over]) * (knee + (1 - knee) * np.tanh((np.abs(mix[over]) - knee) / (1 - knee)))
-    mix *= 0.97 / max(1e-9, float(np.abs(mix).max()))
+    mix *= (0.86 if "loud" in props else 0.97) / max(1e-9, float(np.abs(mix).max()))
     sf.write(out, mix, SR)
     print(f"mixed {n / SR:.1f}s -> {out}")
 

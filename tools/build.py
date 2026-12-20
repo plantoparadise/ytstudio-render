@@ -132,7 +132,7 @@ def scene_prepare(job, plan):
         if at[0] < 0:
             at[0] = _anchor(plan.get("drop", "end-6"), tm)
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "titan_beat.py"), mus, str(tm["duration"] + 4), str(seed)] + [str(v) for v in at], check=True)
-        lo, hi = 0.34, 0.8
+        lo, hi = 0.36, 1.0; props["loud"] = plan.get("loud", -10.0)  # the beat IS the video: loud master
     else:
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "phonk.py"), mus, str(tm["duration"] + 4), str(seed)], check=True)
         lo, hi = 0.03, 0.06
