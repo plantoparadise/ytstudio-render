@@ -1,0 +1,120 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261220b_2",
+ "format": "short",
+ "music": "titan",
+ "voices": "gemini",
+ "seed": 31,
+ "chunk": 72,
+ "title": "In this town, you need level 100 to pass the gate",
+ "caption": "You need level 100 to pass the gate. The meter said 1. Then it exploded. Who's your friend that would do this?",
+ "description": "You need level 100 to pass the gate. My friend just wanted seeds. The meter read my level: one. Who's your friend that would do this?",
+ "hashtags": [
+  "#inthistown",
+  "#aura",
+  "#animation",
+  "#fantasy",
+  "#shorts"
+ ],
+ "segments": [
+  {
+   "say": "In this town, you need level HUNDRED to pass the gate.",
+   "who": "hero"
+  },
+  {
+   "say": "My friend needed to buy seeds.",
+   "who": "hero"
+  },
+  {
+   "pause": 3.4
+  },
+  {
+   "say": "Level TWO? Go home, farmer.",
+   "who": "king",
+   "style": "a huge arrogant gate guard, deep booming voice, mocking"
+  },
+  {
+   "say": "Oh. Okay. Sorry to bother you.",
+   "who": "farmer",
+   "style": "a shy, gentle young farmer, nervous and a little scared, voice soft and slightly shaky, embarrassed"
+  },
+  {
+   "say": "Check me instead.",
+   "who": "hero"
+  },
+  {
+   "pause": 10.2
+  },
+  {
+   "say": "The meter must be BROKEN.",
+   "who": "king",
+   "style": "a huge gate guard, deep voice, stunned and shaken"
+  },
+  {
+   "say": "He was just being polite.",
+   "who": "farmer",
+   "style": "a shy, gentle young farmer, nervous and a little scared, voice soft and slightly shaky, embarrassed"
+  },
+  {
+   "pause": 8.6
+  }
+ ],
+ "captionStyle": "aura",
+ "ambience": 0.04,
+ "drop": "s6+3.0",
+ "musicMap": {
+  "drop": "s6+3.0",
+  "quiet": "s7-0.1",
+  "drop2": "s9+4.2"
+ },
+ "tail": 0.5,
+ "sfx": [
+  [
+   "s2+1.5",
+   "ding",
+   0.3
+  ],
+  [
+   "s2+2.4",
+   "impact",
+   0.5
+  ],
+  [
+   "s6+0.3",
+   "impact",
+   0.4
+  ],
+  [
+   "s6+2.0",
+   "reverse",
+   0.4
+  ],
+  [
+   "s6+3.0",
+   "wall",
+   0.85
+  ],
+  [
+   "s6+5.8",
+   "rumble",
+   0.4
+  ],
+  [
+   "s9+0.7",
+   "ding",
+   0.3
+  ],
+  [
+   "s9+4.2",
+   "wall",
+   0.8
+  ],
+  [
+   "s9+5.4",
+   "pop",
+   0.3
+  ]
+ ],
+ "postAt": "2026-12-21T19:00:00Z"
+}
