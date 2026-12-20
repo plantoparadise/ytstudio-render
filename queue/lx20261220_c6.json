@@ -1,0 +1,135 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "format": "part",
+ "episode": "lx20261220",
+ "chapter": 6,
+ "scene": "lx20261220/c6",
+ "comp": "Scene3DLong",
+ "title": "You Wake Up 1 Inch Tall With 24 Hours To Escape (6/6)",
+ "segments": [
+  {
+   "say": "You jam the golden key into the lock and turn it.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Click. The cat flap swings open to the cold, dark garden.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Rolla zooms out with two hundred hats bouncing on her back.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The hedge at the end of the lawn is their new home.",
+   "who": "storyteller"
+  },
+  {
+   "say": "But the lawn is as wide as a football field.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Mr. Gruff drags his fog hose around the house, whistling.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Never fear! I will distract him!",
+   "who": "captain",
+   "gvoice": "Algenib",
+   "style": "a gruff, pompous tiny captain, loud but secretly nervous"
+  },
+  {
+   "say": "Captain Crumb charges bravely. Straight into a garden gnome.",
+   "who": "storyteller"
+  },
+  {
+   "say": "White mist creeps across the grass like a hungry ghost.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The mist is thirty feet from the hedge. Then twenty.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You pull out the Grow Dial. Your hand trembles.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Do it! Technically, now is the time!",
+   "who": "kid"
+  },
+  {
+   "say": "You turn the dial all the way to max.",
+   "who": "storyteller"
+  },
+  {
+   "pause": 1.8
+  },
+  {
+   "say": "You burst up through the garden, giant again, and block the hose.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Mr. Gruff drops his tank and stares up at you.",
+   "who": "storyteller"
+  },
+  {
+   "say": "He gulps. 'Wrong house,' he squeaks, and drives away very fast.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The fog cloud drifts harmlessly into the sky. The village is safe.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Two hundred tiny people cheer so loud you can hear it.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Then Grandma Thimble climbs onto your thumb.",
+   "who": "storyteller"
+  },
+  {
+   "say": "So. You wanted to know who shrank you.",
+   "who": "woman",
+   "gvoice": "Kore",
+   "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+  },
+  {
+   "say": "It was me. I slipped the dial into your hoodie last night.",
+   "who": "woman",
+   "gvoice": "Kore",
+   "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+  },
+  {
+   "say": "It only shrinks the kindest person in the house.",
+   "who": "woman",
+   "gvoice": "Kore",
+   "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+  },
+  {
+   "say": "You blush. Pocket jumps into your pocket and refuses to leave.",
+   "who": "storyteller"
+  },
+  {
+   "say": "That night, the dial ticks. A new word glows on its face: everyone.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Next time: what if everyone else shrank, and you were the only giant left?",
+   "who": "storyteller"
+  }
+ ],
+ "voices": "gemini",
+ "batchVoice": true,
+ "music": "aura",
+ "musicLow": 0.1,
+ "musicHigh": 0.2,
+ "seed": 52,
+ "captionStyle": "serif",
+ "ambience": 0.04,
+ "tail": 0.4,
+ "sfx": [],
+ "endCard": "SUBSCRIBE",
+ "endCardSub": "NEW WHAT IF EVERY DAY"
+}

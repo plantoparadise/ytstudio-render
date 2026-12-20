@@ -1,0 +1,702 @@
+{
+ "kind": "episode",
+ "format": "long",
+ "title": "You Wake Up 1 Inch Tall With 24 Hours To Escape",
+ "caption": "You wake up one inch tall, and a giant fog arrives at 6 AM. You have 24 hours to escape this house. #whatif #shrink #hussly",
+ "description": "You wake up exactly one inch tall in your own house. Your sister is a giant, the robot vacuum is hunting you, and at 6 AM tomorrow something terrible arrives. You have 24 hours to escape... and to find out who shrank you.\n\nA second-person 'What If YOU' story in a 3D toy world, starring Hussly.\n\nChapters:\n1. One Inch\n2. Under The Sofa\n3. Nine Lives\n4. The Big Fog\n5. Mia's Tea Party\n6. The Last Minute\n\nSubscribe for a new 'What if YOU' every week!",
+ "tags": [
+  "what if you",
+  "what if",
+  "shrunk",
+  "one inch tall",
+  "tiny world",
+  "story",
+  "survival",
+  "3d animation",
+  "toy world",
+  "hussly",
+  "mystery",
+  "second person",
+  "cartoon",
+  "kids thriller"
+ ],
+ "premise": "You wake up one inch tall at 6 AM; a pest-control fog hits at 6 AM tomorrow; the tiny village under the sofa needs a kind giant, and the Grow Dial was in your pocket all along.",
+ "thumbnail": {
+  "chapter": 3,
+  "line": 22,
+  "text": "It Was Never Broken"
+ },
+ "chapters": [
+  {
+   "title": "One Inch",
+   "summary": "You wake up one inch tall; sister Mia is a giant, Rolla the vacuum chases you, Pocket offers a 3-part fix.",
+   "sets": "your bedroom, under the dresser, the hallway",
+   "segments": [
+    {
+     "say": "You wake up, and you are exactly one inch tall.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Your bed is a field. Your pillow is a snowy hill.",
+     "who": "storyteller"
+    },
+    {
+     "say": "The alarm clock says 6:00 AM, and it ticks like thunder.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You have twenty-four hours to escape this house.",
+     "who": "storyteller"
+    },
+    {
+     "say": "And by six tomorrow morning, you'll learn who shrank you.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You slide down the blanket and land on a giant sock.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Your own sneaker is now a cave you could live in.",
+     "who": "storyteller"
+    },
+    {
+     "say": "The floor shakes. Boom. Boom. Boom.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Your little sister Mia stomps in, humming. She is a giant now.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Hussly? Breakfast! Why is your bed empty?",
+     "who": "mia",
+     "gvoice": "Zephyr",
+     "style": "a sleepy, sweet six-year-old girl, dreamy and giggly"
+    },
+    {
+     "say": "You dive under the dresser as her slipper slams down.",
+     "who": "storyteller"
+    },
+    {
+     "pause": 1.4
+    },
+    {
+     "say": "Psst! Up here! Don't panic. Okay, panic a little.",
+     "who": "kid"
+    },
+    {
+     "say": "A tiny kid in a red scarf waves from a pencil.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Name's Pocket. I'm your guide. Technically, your only friend.",
+     "who": "kid"
+    },
+    {
+     "say": "To grow you back, we need three things.",
+     "who": "kid"
+    },
+    {
+     "say": "A battery. A lens. And a golden key.",
+     "who": "kid"
+    },
+    {
+     "say": "Suddenly, something hums behind you. Something round, with a red eye.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Rolla the robot vacuum rolls out, blinking, hungry for dust.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Run! She eats everything smaller than a sock!",
+     "who": "kid"
+    },
+    {
+     "say": "You sprint across the carpet. Her spinning brush chases your heels.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You leap, catch the door frame, and swing into the hallway.",
+     "who": "storyteller"
+    },
+    {
+     "say": "At the end of the hall, a dusty gap glows under the sofa.",
+     "who": "storyteller"
+    },
+    {
+     "say": "That's home. Just be nice to Grandma Thimble. She's tough.",
+     "who": "kid"
+    },
+    {
+     "say": "Pocket doesn't know it yet, but she already knows your name.",
+     "who": "storyteller"
+    }
+   ]
+  },
+  {
+   "title": "Under The Sofa",
+   "summary": "The hidden village, Captain Crumb, Grandma Thimble, climbing the sofa for the battery, Biscuit the cat wakes.",
+   "sets": "hallway, the village under the sofa, the sofa, the coffee table",
+   "segments": [
+    {
+     "say": "The dusty gap under the sofa is a hidden city.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Matchbox houses. Bottle-cap lamps. Two hundred tiny people staring at you.",
+     "who": "storyteller"
+    },
+    {
+     "say": "A guard blocks your path. This is Captain Crumb.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Halt! State your name, your size, and your business!",
+     "who": "captain",
+     "gvoice": "Algenib",
+     "style": "a gruff, pompous tiny captain, loud but secretly nervous"
+    },
+    {
+     "say": "He's a giant, Captain. Well, a one-inch giant.",
+     "who": "kid"
+    },
+    {
+     "say": "Welcome. Whatever you do, never wake Biscuit the cat.",
+     "who": "captain",
+     "gvoice": "Algenib",
+     "style": "a gruff, pompous tiny captain, loud but secretly nervous"
+    },
+    {
+     "say": "Captain Crumb salutes proudly. At the wall. He's facing the wrong way.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Then a small woman in a thimble hat steps out of the dust.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Hussly. Good. You're exactly on time.",
+     "who": "woman",
+     "gvoice": "Kore",
+     "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+    },
+    {
+     "say": "You never told her your name.",
+     "who": "storyteller"
+    },
+    {
+     "say": "The battery is inside the TV remote, on the sofa.",
+     "who": "woman",
+     "gvoice": "Kore",
+     "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+    },
+    {
+     "say": "To reach it, you must climb the sofa. It's a cliff of fabric.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You tie thread to a hairpin and throw it like a hook.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Climb. Slip. Climb again. Your arms burn.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Halfway there! Technically, you're still at the bottom.",
+     "who": "kid"
+    },
+    {
+     "say": "The thread sways in the breeze from the open window.",
+     "who": "storyteller"
+    },
+    {
+     "say": "At the top, you find a popcorn kernel as big as a beanbag.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Don't touch that! I mean... can I have it?",
+     "who": "kid"
+    },
+    {
+     "say": "The remote lies across the cushion like a fallen skyscraper.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You pry open its back cover. A battery tumbles out.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You roll it like a barrel across the soft hills of cushion.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Then you feel warm breath. And hear a purr like a motorbike.",
+     "who": "storyteller"
+    },
+    {
+     "say": "The fluffiest cushion on the sofa is not a cushion.",
+     "who": "storyteller"
+    },
+    {
+     "pause": 1.6
+    },
+    {
+     "say": "It's Biscuit the cat. And one giant, golden eye just opened.",
+     "who": "storyteller"
+    }
+   ]
+  },
+  {
+   "title": "Nine Lives",
+   "summary": "Cat chase, the key on Biscuit's collar, the kitchen junk drawer lens, then the twist: the Grow Dial was never broken.",
+   "sets": "the sofa, the living room, the kitchen, the village",
+   "segments": [
+    {
+     "say": "Biscuit stretches. One paw covers the entire cushion.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Don't run! Cats chase anything that runs!",
+     "who": "kid"
+    },
+    {
+     "say": "You run. Of course you run. Everyone runs.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Biscuit pounces, and the whole sofa bounces like a trampoline.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You ride a flying cushion down to the floor.",
+     "who": "storyteller"
+    },
+    {
+     "say": "A giant paw slams beside you. Claws like curved swords.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Jump on his tail! Cats never look behind!",
+     "who": "kid"
+    },
+    {
+     "say": "You climb the tail, up the fur, all the way to his collar.",
+     "who": "storyteller"
+    },
+    {
+     "say": "On the collar, a tiny golden key jingles beside a bell.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You unhook it. Ding! The bell rings. Biscuit freezes.",
+     "who": "storyteller"
+    },
+    {
+     "say": "He turns his huge head. His nose is as big as a car.",
+     "who": "storyteller"
+    },
+    {
+     "pause": 1.4
+    },
+    {
+     "say": "Then Biscuit sneezes. You fly through the air like a spitball.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You land in a cereal bowl on the kitchen table. Soggy, but alive.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Last part! The lens! It's in the junk drawer!",
+     "who": "kid"
+    },
+    {
+     "say": "You climb a rubber band, hand over hand, like a bungee rope.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Inside the drawer: tape, glue, one lonely sock, and a shiny lens.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You roll the lens home like a wheel, all the way to the sofa.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Battery. Key. Lens. You have all three parts by sunset.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Wonderful. Now give them to me, dear.",
+     "who": "woman",
+     "gvoice": "Kore",
+     "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+    },
+    {
+     "say": "Hussly, wait. Before you do... check your hoodie pocket.",
+     "who": "kid"
+    },
+    {
+     "say": "Inside your pocket, something ticks. A tiny brass dial.",
+     "who": "storyteller"
+    },
+    {
+     "say": "The Grow Dial. It was never broken. It was with you all along.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You could have grown back at any time.",
+     "who": "storyteller"
+    }
+   ]
+  },
+  {
+   "title": "The Big Fog",
+   "summary": "Why they lied, the Big Fog at 6 AM, the choice, Rolla gets her battery and becomes the village bus, Mia sleepwalks off with it.",
+   "sets": "the village, the window, the hallway, Rolla's charging spot",
+   "segments": [
+    {
+     "say": "Please don't be mad! I'll explain everything. Technically.",
+     "who": "kid"
+    },
+    {
+     "say": "Child, tomorrow at six, the Big Fog comes.",
+     "who": "woman",
+     "gvoice": "Kore",
+     "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+    },
+    {
+     "say": "She points through the window. A white van waits outside.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Every spring, the Pest Men fog the house. It clears out everything small.",
+     "who": "storyteller"
+    },
+    {
+     "say": "That means us. Two hundred of us. And Mrs. Pickle's snail.",
+     "who": "captain",
+     "gvoice": "Algenib",
+     "style": "a gruff, pompous tiny captain, loud but secretly nervous"
+    },
+    {
+     "say": "We needed a giant who could think small. Someone kind.",
+     "who": "kid"
+    },
+    {
+     "say": "You're the only giant who ever said sorry to an ant.",
+     "who": "kid"
+    },
+    {
+     "say": "Decision time. Grow back, and walk away safely.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Or stay tiny, and save two hundred strangers.",
+     "who": "storyteller"
+    },
+    {
+     "pause": 1.5
+    },
+    {
+     "say": "You look at Pocket. At the Captain. At two hundred hopeful faces.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You push the dial back into your pocket. You're staying small.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Then we need a plan. And a very large bus.",
+     "who": "woman",
+     "gvoice": "Kore",
+     "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+    },
+    {
+     "say": "The bus is Rolla. You roll the battery to her, red light blinking.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You slide it in. Click. Her eye turns from red to blue.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Rolla beeps happily. She's not hungry anymore. She wants a hug.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Captain Crumb salutes her. Then hides behind Pocket.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Two hundred villagers climb aboard. Hats, pots, even a fishbowl.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You mount the lens on front. Rolla glows like a tiny sun.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Next stop, the garden! Through the cat flap! Got the key?",
+     "who": "kid"
+    },
+    {
+     "say": "You hold up the golden key, and the whole village cheers.",
+     "who": "storyteller"
+    },
+    {
+     "say": "It's midnight. Six hours left. Rolla rumbles down the hallway.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Then a giant shadow blocks the hall. Mia, sleepwalking in bunny pajamas.",
+     "who": "storyteller"
+    },
+    {
+     "say": "She scoops up Rolla, and everyone riding on her.",
+     "who": "storyteller"
+    }
+   ]
+  },
+  {
+   "title": "Mia's Tea Party",
+   "summary": "Sleepwalking Mia takes everyone to her dollhouse; they play dolls; you whisper her into the garden; the van arrives early.",
+   "sets": "Mia's room, the dollhouse, the stairs, the back door",
+   "segments": [
+    {
+     "say": "Mia hums a lullaby. Her eyes are closed. She's fast asleep.",
+     "who": "storyteller"
+    },
+    {
+     "say": "She carries the whole village up the stairs to her room.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Her room is pink, glittery, and ruled by one giant dollhouse.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Welcome to my tea party, little dolls...",
+     "who": "mia",
+     "gvoice": "Zephyr",
+     "style": "a sleepy, sweet six-year-old girl, dreamy and giggly"
+    },
+    {
+     "say": "She thinks we're dolls! Freeze! Pretend to be plastic!",
+     "who": "kid"
+    },
+    {
+     "say": "Two hundred people freeze in silly poses. Captain Crumb freezes mid-salute.",
+     "who": "storyteller"
+    },
+    {
+     "say": "A giant stuffed bunny watches everyone with button eyes.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Mia pours air-tea into a cup the size of a swimming pool.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Then she lifts you up. You stare into one giant, sleepy eye.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You have a hoodie. You're my favorite doll.",
+     "who": "mia",
+     "gvoice": "Zephyr",
+     "style": "a sleepy, sweet six-year-old girl, dreamy and giggly"
+    },
+    {
+     "say": "You whisper into her ear: dolls would love a garden party.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Her eyes stay shut. But she smiles.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Garden party! Everybody to the garden!",
+     "who": "mia",
+     "gvoice": "Zephyr",
+     "style": "a sleepy, sweet six-year-old girl, dreamy and giggly"
+    },
+    {
+     "say": "She scoops up the whole dollhouse like a picnic basket.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Down the stairs, past the kitchen, toward the back door.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Her slippers go thump. Your stomach goes whoosh.",
+     "who": "storyteller"
+    },
+    {
+     "pause": 1.5
+    },
+    {
+     "say": "The kitchen clock says 5:30. Outside, an engine rumbles.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Headlights sweep across the wall. The van is early.",
+     "who": "storyteller"
+    },
+    {
+     "say": "The cat flap! We need the key in the lock! Now!",
+     "who": "kid"
+    },
+    {
+     "say": "But the lock is ten feet up, and you're one inch tall.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Mia kneels by the back door. Still fast asleep.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Hussly. Mia's hand is a ladder. Use it.",
+     "who": "woman",
+     "gvoice": "Kore",
+     "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+    },
+    {
+     "say": "You sprint up her sleeve, across her shoulder, onto the door.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Outside, the doorbell rings. Ding dong. Mr. Gruff has arrived.",
+     "who": "storyteller"
+    },
+    {
+     "say": "It's 5:58 AM. Two minutes to go.",
+     "who": "storyteller"
+    }
+   ]
+  },
+  {
+   "title": "The Last Minute",
+   "summary": "Key in the cat flap, Rolla drives across the lawn, the fog, you grow to max and block Mr. Gruff; reveal; final twist and tease.",
+   "sets": "the cat flap, the garden lawn, the hedge, the house at sunrise",
+   "segments": [
+    {
+     "say": "You jam the golden key into the lock and turn it.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Click. The cat flap swings open to the cold, dark garden.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Rolla zooms out with two hundred hats bouncing on her back.",
+     "who": "storyteller"
+    },
+    {
+     "say": "The hedge at the end of the lawn is their new home.",
+     "who": "storyteller"
+    },
+    {
+     "say": "But the lawn is as wide as a football field.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Mr. Gruff drags his fog hose around the house, whistling.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Never fear! I will distract him!",
+     "who": "captain",
+     "gvoice": "Algenib",
+     "style": "a gruff, pompous tiny captain, loud but secretly nervous"
+    },
+    {
+     "say": "Captain Crumb charges bravely. Straight into a garden gnome.",
+     "who": "storyteller"
+    },
+    {
+     "say": "White mist creeps across the grass like a hungry ghost.",
+     "who": "storyteller"
+    },
+    {
+     "say": "The mist is thirty feet from the hedge. Then twenty.",
+     "who": "storyteller"
+    },
+    {
+     "say": "You pull out the Grow Dial. Your hand trembles.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Do it! Technically, now is the time!",
+     "who": "kid"
+    },
+    {
+     "say": "You turn the dial all the way to max.",
+     "who": "storyteller"
+    },
+    {
+     "pause": 1.8
+    },
+    {
+     "say": "You burst up through the garden, giant again, and block the hose.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Mr. Gruff drops his tank and stares up at you.",
+     "who": "storyteller"
+    },
+    {
+     "say": "He gulps. 'Wrong house,' he squeaks, and drives away very fast.",
+     "who": "storyteller"
+    },
+    {
+     "say": "The fog cloud drifts harmlessly into the sky. The village is safe.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Two hundred tiny people cheer so loud you can hear it.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Then Grandma Thimble climbs onto your thumb.",
+     "who": "storyteller"
+    },
+    {
+     "say": "So. You wanted to know who shrank you.",
+     "who": "woman",
+     "gvoice": "Kore",
+     "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+    },
+    {
+     "say": "It was me. I slipped the dial into your hoodie last night.",
+     "who": "woman",
+     "gvoice": "Kore",
+     "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+    },
+    {
+     "say": "It only shrinks the kindest person in the house.",
+     "who": "woman",
+     "gvoice": "Kore",
+     "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+    },
+    {
+     "say": "You blush. Pocket jumps into your pocket and refuses to leave.",
+     "who": "storyteller"
+    },
+    {
+     "say": "That night, the dial ticks. A new word glows on its face: everyone.",
+     "who": "storyteller"
+    },
+    {
+     "say": "Next time: what if everyone else shrank, and you were the only giant left?",
+     "who": "storyteller"
+    }
+   ]
+  }
+ ],
+ "postAt": "2026-12-20T20:00:00Z"
+}

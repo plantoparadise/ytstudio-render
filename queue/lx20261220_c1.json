@@ -1,0 +1,123 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "format": "part",
+ "episode": "lx20261220",
+ "chapter": 1,
+ "scene": "lx20261220/c1",
+ "comp": "Scene3DLong",
+ "title": "You Wake Up 1 Inch Tall With 24 Hours To Escape (1/6)",
+ "segments": [
+  {
+   "say": "You wake up, and you are exactly one inch tall.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Your bed is a field. Your pillow is a snowy hill.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The alarm clock says 6:00 AM, and it ticks like thunder.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You have twenty-four hours to escape this house.",
+   "who": "storyteller"
+  },
+  {
+   "say": "And by six tomorrow morning, you'll learn who shrank you.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You slide down the blanket and land on a giant sock.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Your own sneaker is now a cave you could live in.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The floor shakes. Boom. Boom. Boom.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Your little sister Mia stomps in, humming. She is a giant now.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Hussly? Breakfast! Why is your bed empty?",
+   "who": "mia",
+   "gvoice": "Zephyr",
+   "style": "a sleepy, sweet six-year-old girl, dreamy and giggly"
+  },
+  {
+   "say": "You dive under the dresser as her slipper slams down.",
+   "who": "storyteller"
+  },
+  {
+   "pause": 1.4
+  },
+  {
+   "say": "Psst! Up here! Don't panic. Okay, panic a little.",
+   "who": "kid"
+  },
+  {
+   "say": "A tiny kid in a red scarf waves from a pencil.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Name's Pocket. I'm your guide. Technically, your only friend.",
+   "who": "kid"
+  },
+  {
+   "say": "To grow you back, we need three things.",
+   "who": "kid"
+  },
+  {
+   "say": "A battery. A lens. And a golden key.",
+   "who": "kid"
+  },
+  {
+   "say": "Suddenly, something hums behind you. Something round, with a red eye.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Rolla the robot vacuum rolls out, blinking, hungry for dust.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Run! She eats everything smaller than a sock!",
+   "who": "kid"
+  },
+  {
+   "say": "You sprint across the carpet. Her spinning brush chases your heels.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You leap, catch the door frame, and swing into the hallway.",
+   "who": "storyteller"
+  },
+  {
+   "say": "At the end of the hall, a dusty gap glows under the sofa.",
+   "who": "storyteller"
+  },
+  {
+   "say": "That's home. Just be nice to Grandma Thimble. She's tough.",
+   "who": "kid"
+  },
+  {
+   "say": "Pocket doesn't know it yet, but she already knows your name.",
+   "who": "storyteller"
+  }
+ ],
+ "voices": "gemini",
+ "batchVoice": true,
+ "music": "aura",
+ "musicLow": 0.1,
+ "musicHigh": 0.2,
+ "seed": 17,
+ "captionStyle": "serif",
+ "ambience": 0.04,
+ "tail": 0.4,
+ "sfx": []
+}

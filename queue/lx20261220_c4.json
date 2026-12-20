@@ -1,0 +1,123 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "format": "part",
+ "episode": "lx20261220",
+ "chapter": 4,
+ "scene": "lx20261220/c4",
+ "comp": "Scene3DLong",
+ "title": "You Wake Up 1 Inch Tall With 24 Hours To Escape (4/6)",
+ "segments": [
+  {
+   "say": "Please don't be mad! I'll explain everything. Technically.",
+   "who": "kid"
+  },
+  {
+   "say": "Child, tomorrow at six, the Big Fog comes.",
+   "who": "woman",
+   "gvoice": "Kore",
+   "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+  },
+  {
+   "say": "She points through the window. A white van waits outside.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Every spring, the Pest Men fog the house. It clears out everything small.",
+   "who": "storyteller"
+  },
+  {
+   "say": "That means us. Two hundred of us. And Mrs. Pickle's snail.",
+   "who": "captain",
+   "gvoice": "Algenib",
+   "style": "a gruff, pompous tiny captain, loud but secretly nervous"
+  },
+  {
+   "say": "We needed a giant who could think small. Someone kind.",
+   "who": "kid"
+  },
+  {
+   "say": "You're the only giant who ever said sorry to an ant.",
+   "who": "kid"
+  },
+  {
+   "say": "Decision time. Grow back, and walk away safely.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Or stay tiny, and save two hundred strangers.",
+   "who": "storyteller"
+  },
+  {
+   "pause": 1.5
+  },
+  {
+   "say": "You look at Pocket. At the Captain. At two hundred hopeful faces.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You push the dial back into your pocket. You're staying small.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Then we need a plan. And a very large bus.",
+   "who": "woman",
+   "gvoice": "Kore",
+   "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+  },
+  {
+   "say": "The bus is Rolla. You roll the battery to her, red light blinking.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You slide it in. Click. Her eye turns from red to blue.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Rolla beeps happily. She's not hungry anymore. She wants a hug.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Captain Crumb salutes her. Then hides behind Pocket.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Two hundred villagers climb aboard. Hats, pots, even a fishbowl.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You mount the lens on front. Rolla glows like a tiny sun.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Next stop, the garden! Through the cat flap! Got the key?",
+   "who": "kid"
+  },
+  {
+   "say": "You hold up the golden key, and the whole village cheers.",
+   "who": "storyteller"
+  },
+  {
+   "say": "It's midnight. Six hours left. Rolla rumbles down the hallway.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Then a giant shadow blocks the hall. Mia, sleepwalking in bunny pajamas.",
+   "who": "storyteller"
+  },
+  {
+   "say": "She scoops up Rolla, and everyone riding on her.",
+   "who": "storyteller"
+  }
+ ],
+ "voices": "gemini",
+ "batchVoice": true,
+ "music": "aura",
+ "musicLow": 0.1,
+ "musicHigh": 0.2,
+ "seed": 38,
+ "captionStyle": "serif",
+ "ambience": 0.04,
+ "tail": 0.4,
+ "sfx": []
+}

@@ -1,0 +1,129 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "format": "part",
+ "episode": "lx20261220",
+ "chapter": 2,
+ "scene": "lx20261220/c2",
+ "comp": "Scene3DLong",
+ "title": "You Wake Up 1 Inch Tall With 24 Hours To Escape (2/6)",
+ "segments": [
+  {
+   "say": "The dusty gap under the sofa is a hidden city.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Matchbox houses. Bottle-cap lamps. Two hundred tiny people staring at you.",
+   "who": "storyteller"
+  },
+  {
+   "say": "A guard blocks your path. This is Captain Crumb.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Halt! State your name, your size, and your business!",
+   "who": "captain",
+   "gvoice": "Algenib",
+   "style": "a gruff, pompous tiny captain, loud but secretly nervous"
+  },
+  {
+   "say": "He's a giant, Captain. Well, a one-inch giant.",
+   "who": "kid"
+  },
+  {
+   "say": "Welcome. Whatever you do, never wake Biscuit the cat.",
+   "who": "captain",
+   "gvoice": "Algenib",
+   "style": "a gruff, pompous tiny captain, loud but secretly nervous"
+  },
+  {
+   "say": "Captain Crumb salutes proudly. At the wall. He's facing the wrong way.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Then a small woman in a thimble hat steps out of the dust.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Hussly. Good. You're exactly on time.",
+   "who": "woman",
+   "gvoice": "Kore",
+   "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+  },
+  {
+   "say": "You never told her your name.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The battery is inside the TV remote, on the sofa.",
+   "who": "woman",
+   "gvoice": "Kore",
+   "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+  },
+  {
+   "say": "To reach it, you must climb the sofa. It's a cliff of fabric.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You tie thread to a hairpin and throw it like a hook.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Climb. Slip. Climb again. Your arms burn.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Halfway there! Technically, you're still at the bottom.",
+   "who": "kid"
+  },
+  {
+   "say": "The thread sways in the breeze from the open window.",
+   "who": "storyteller"
+  },
+  {
+   "say": "At the top, you find a popcorn kernel as big as a beanbag.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Don't touch that! I mean... can I have it?",
+   "who": "kid"
+  },
+  {
+   "say": "The remote lies across the cushion like a fallen skyscraper.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You pry open its back cover. A battery tumbles out.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You roll it like a barrel across the soft hills of cushion.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Then you feel warm breath. And hear a purr like a motorbike.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The fluffiest cushion on the sofa is not a cushion.",
+   "who": "storyteller"
+  },
+  {
+   "pause": 1.6
+  },
+  {
+   "say": "It's Biscuit the cat. And one giant, golden eye just opened.",
+   "who": "storyteller"
+  }
+ ],
+ "voices": "gemini",
+ "batchVoice": true,
+ "music": "aura",
+ "musicLow": 0.1,
+ "musicHigh": 0.2,
+ "seed": 24,
+ "captionStyle": "serif",
+ "ambience": 0.04,
+ "tail": 0.4,
+ "sfx": []
+}

@@ -1,0 +1,133 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "format": "part",
+ "episode": "lx20261220",
+ "chapter": 5,
+ "scene": "lx20261220/c5",
+ "comp": "Scene3DLong",
+ "title": "You Wake Up 1 Inch Tall With 24 Hours To Escape (5/6)",
+ "segments": [
+  {
+   "say": "Mia hums a lullaby. Her eyes are closed. She's fast asleep.",
+   "who": "storyteller"
+  },
+  {
+   "say": "She carries the whole village up the stairs to her room.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Her room is pink, glittery, and ruled by one giant dollhouse.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Welcome to my tea party, little dolls...",
+   "who": "mia",
+   "gvoice": "Zephyr",
+   "style": "a sleepy, sweet six-year-old girl, dreamy and giggly"
+  },
+  {
+   "say": "She thinks we're dolls! Freeze! Pretend to be plastic!",
+   "who": "kid"
+  },
+  {
+   "say": "Two hundred people freeze in silly poses. Captain Crumb freezes mid-salute.",
+   "who": "storyteller"
+  },
+  {
+   "say": "A giant stuffed bunny watches everyone with button eyes.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Mia pours air-tea into a cup the size of a swimming pool.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Then she lifts you up. You stare into one giant, sleepy eye.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You have a hoodie. You're my favorite doll.",
+   "who": "mia",
+   "gvoice": "Zephyr",
+   "style": "a sleepy, sweet six-year-old girl, dreamy and giggly"
+  },
+  {
+   "say": "You whisper into her ear: dolls would love a garden party.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Her eyes stay shut. But she smiles.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Garden party! Everybody to the garden!",
+   "who": "mia",
+   "gvoice": "Zephyr",
+   "style": "a sleepy, sweet six-year-old girl, dreamy and giggly"
+  },
+  {
+   "say": "She scoops up the whole dollhouse like a picnic basket.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Down the stairs, past the kitchen, toward the back door.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Her slippers go thump. Your stomach goes whoosh.",
+   "who": "storyteller"
+  },
+  {
+   "pause": 1.5
+  },
+  {
+   "say": "The kitchen clock says 5:30. Outside, an engine rumbles.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Headlights sweep across the wall. The van is early.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The cat flap! We need the key in the lock! Now!",
+   "who": "kid"
+  },
+  {
+   "say": "But the lock is ten feet up, and you're one inch tall.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Mia kneels by the back door. Still fast asleep.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Hussly. Mia's hand is a ladder. Use it.",
+   "who": "woman",
+   "gvoice": "Kore",
+   "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+  },
+  {
+   "say": "You sprint up her sleeve, across her shoulder, onto the door.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Outside, the doorbell rings. Ding dong. Mr. Gruff has arrived.",
+   "who": "storyteller"
+  },
+  {
+   "say": "It's 5:58 AM. Two minutes to go.",
+   "who": "storyteller"
+  }
+ ],
+ "voices": "gemini",
+ "batchVoice": true,
+ "music": "aura",
+ "musicLow": 0.1,
+ "musicHigh": 0.2,
+ "seed": 45,
+ "captionStyle": "serif",
+ "ambience": 0.04,
+ "tail": 0.4,
+ "sfx": []
+}

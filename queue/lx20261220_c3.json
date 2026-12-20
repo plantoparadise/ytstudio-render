@@ -1,0 +1,119 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "format": "part",
+ "episode": "lx20261220",
+ "chapter": 3,
+ "scene": "lx20261220/c3",
+ "comp": "Scene3DLong",
+ "title": "You Wake Up 1 Inch Tall With 24 Hours To Escape (3/6)",
+ "segments": [
+  {
+   "say": "Biscuit stretches. One paw covers the entire cushion.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Don't run! Cats chase anything that runs!",
+   "who": "kid"
+  },
+  {
+   "say": "You run. Of course you run. Everyone runs.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Biscuit pounces, and the whole sofa bounces like a trampoline.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You ride a flying cushion down to the floor.",
+   "who": "storyteller"
+  },
+  {
+   "say": "A giant paw slams beside you. Claws like curved swords.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Jump on his tail! Cats never look behind!",
+   "who": "kid"
+  },
+  {
+   "say": "You climb the tail, up the fur, all the way to his collar.",
+   "who": "storyteller"
+  },
+  {
+   "say": "On the collar, a tiny golden key jingles beside a bell.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You unhook it. Ding! The bell rings. Biscuit freezes.",
+   "who": "storyteller"
+  },
+  {
+   "say": "He turns his huge head. His nose is as big as a car.",
+   "who": "storyteller"
+  },
+  {
+   "pause": 1.4
+  },
+  {
+   "say": "Then Biscuit sneezes. You fly through the air like a spitball.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You land in a cereal bowl on the kitchen table. Soggy, but alive.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Last part! The lens! It's in the junk drawer!",
+   "who": "kid"
+  },
+  {
+   "say": "You climb a rubber band, hand over hand, like a bungee rope.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Inside the drawer: tape, glue, one lonely sock, and a shiny lens.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You roll the lens home like a wheel, all the way to the sofa.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Battery. Key. Lens. You have all three parts by sunset.",
+   "who": "storyteller"
+  },
+  {
+   "say": "Wonderful. Now give them to me, dear.",
+   "who": "woman",
+   "gvoice": "Kore",
+   "style": "a warm, wise, slightly crackly tiny grandmother, calm and kind"
+  },
+  {
+   "say": "Hussly, wait. Before you do... check your hoodie pocket.",
+   "who": "kid"
+  },
+  {
+   "say": "Inside your pocket, something ticks. A tiny brass dial.",
+   "who": "storyteller"
+  },
+  {
+   "say": "The Grow Dial. It was never broken. It was with you all along.",
+   "who": "storyteller"
+  },
+  {
+   "say": "You could have grown back at any time.",
+   "who": "storyteller"
+  }
+ ],
+ "voices": "gemini",
+ "batchVoice": true,
+ "music": "aura",
+ "musicLow": 0.1,
+ "musicHigh": 0.2,
+ "seed": 31,
+ "captionStyle": "serif",
+ "ambience": 0.04,
+ "tail": 0.4,
+ "sfx": []
+}
