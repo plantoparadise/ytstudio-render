@@ -22,7 +22,18 @@
    "status": "ready",
    "rendered": "2026-12-20T18:32+00:00",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/57820da382ab5db5b7d517457d9b834c4cdeb226/hx20261220b.mp4"
+  },
+  {
+   "jid": "hx20261220a_2",
+   "title": "In this town, only the highest aura walks the carpet",
+   "format": "short",
+   "postAt": "2026-12-21T13:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261220a_2/video.mp4",
+   "duration": 41.594,
+   "status": "ready",
+   "rendered": "2026-12-20T23:12+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/3c422147691a904e6cbe722a508d6b5238cfe8aa/hx20261220a_2.mp4"
   }
  ],
- "updated": "2026-12-20T22:40+00:00"
+ "updated": "2026-12-20T23:12+00:00"
 }
