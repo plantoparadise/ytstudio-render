@@ -11,7 +11,7 @@ Working directory = the render repo root. Your job id is given in the prompt as 
 - `queue/hx20261220a.json` + `video/src/scene3d/library/hx20261220a.js` (nobody looks the Titans in the eye) and
   `queue/hx20261220b.json` + `video/src/scene3d/library/hx20261220b.js` (nobody touches the King's sword).
   This is the level and the look the owner approved: dark night, sculpted neon giants, floating stone, huge calm hero, deep bass beat, very few words.
-  Copy their craft (kit, cameras, light values, timing code, captions, sfx). Never copy their story, rule or big moment.
+  Copy their craft (kit, cameras, light values, timing code, captions). For sound effects copy ONLY hx20261220b (10 cues); hx20261220a has far too many. Never copy their story, rule or big moment.
 - `video/src/scene3d/story/aura_kit.js`: the header lists every part (night, floor, street, castle, titan, fabric, rocks, trails, motes, galaxy, groundBolt, bolts). ALWAYS build with this kit.
 - `STORY_FORMULA.md` is background on why these stories work. Where it disagrees with this file (length, number of lines), this file wins.
 
@@ -50,7 +50,10 @@ Rules:
    `musicMap: {"drop": anchor of the first big moment, "quiet": anchor where the giant speaks, "drop2": anchor of the payoff}` (the beat is built around these three).
    - sfx cue = `[anchor, name, gain]` or `[anchor, "cut"|"muffle", endAnchor]`. Anchors: seconds, `"w:WORD±x"` (word start, punctuation ignored), `"sN±x"` (segment start), `"sNe±x"` (segment end), `"end-x"`.
    - Names: whoosh, swish, impact, drop, reverse, rumble, aura, shing, wall, crack, step, riser, boom, hit, heartbeat, tick, glitch, ding, pop.
-   - Signature move on the big moment (copy from the references): `shing` 0.3 s before, a `cut` (music silence) up to the moment, then `wall` + `crack` + `impact` + `rumble` on it. Swish + impact on ALL-CAPS words. Footsteps (`step`) when people walk. A riser into the last line.
+   - **Sound effects: few and perfect. At most 10 cues in the whole Short** (the build refuses more than 12). The beat carries the video.
+     One cue = one real thing the viewer SEES, exactly on its frame: a blade (`shing`), a giant's foot or a slam (`wall` for the biggest two, `impact` for smaller), a small object (`pop`), something breaking (`crack`).
+     Never stack two sounds on the same moment, never put a sound on every caption word, every camera cut or every footstep, keep at least 0.8 s between cues. Before the drop: one `reverse` that ends on it. Silence before a hit is stronger than a second hit.
+     If you are not sure a sound is needed, leave it out.
 2. `video/src/scene3d/library/JID.js`: `export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width, height, duration, timings })` returning `{ scene, camera, update, post, dof: true }`.
    - Portrait 1080x1920 (9:16): frame people tall, keep faces in the upper 2/3 (captions sit low-middle).
    - Drive everything from `timings` (segments + words) like the references: `S(i)`, `wordT(/NOW/, i, fallback)`, `speakingIn(t, i)`; never hard-code seconds for speech.

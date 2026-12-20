@@ -143,6 +143,8 @@ def scene_prepare(job, plan):
         if name in ("cut", "muffle") and isinstance(g, str):
             g = _anchor(g, tm) - t0
         cues.append([round(t0, 3), name, g])
+    if plan.get("music") == "titan" and len([c for c in cues if c[1] not in ("cut", "muffle")]) > 12:  # owner rule: few sounds, the right ones
+        raise SystemExit(f"too many sound effects ({len(cues)}): keep the 10 best, one per visible action")
     props["sfx"] = cues
     props["ambience"] = plan.get("ambience", 0.05)
     pp = os.path.join(job, "props.json")
