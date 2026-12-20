@@ -1,0 +1,118 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261220a_2",
+ "format": "short",
+ "music": "titan",
+ "voices": "gemini",
+ "seed": 23,
+ "title": "In this town, only the highest aura walks the carpet",
+ "caption": "Only the highest aura walks the red carpet. My friend stepped on it. Who's your friend that would do this?",
+ "description": "Only the highest aura walks the red carpet. My friend stepped on it. Who's your friend that would do this?",
+ "hashtags": [
+  "#inthistown",
+  "#aura",
+  "#animation",
+  "#fantasy",
+  "#shorts"
+ ],
+ "segments": [
+  {
+   "say": "In this town, only the highest AURA walks the carpet.",
+   "who": "hero"
+  },
+  {
+   "say": "My friend stepped on it by accident.",
+   "who": "hero"
+  },
+  {
+   "pause": 3.4
+  },
+  {
+   "say": "Level two? Get OFF my carpet!",
+   "who": "king",
+   "style": "a huge arrogant champion, booming, showing off to the cameras"
+  },
+  {
+   "say": "Sorry. I just wanted to cross.",
+   "who": "farmer",
+   "style": "a shy, gentle young farmer, nervous and a little scared, voice soft and slightly shaky, embarrassed"
+  },
+  {
+   "say": "His problem is my problem.",
+   "who": "hero"
+  },
+  {
+   "pause": 4.2
+  },
+  {
+   "pause": 6.6
+  },
+  {
+   "say": "Nobody has MORE aura than me!",
+   "who": "king",
+   "style": "a huge arrogant champion, booming, but his voice cracks with panic"
+  },
+  {
+   "say": "Could you hold the rope, please?",
+   "who": "farmer",
+   "style": "a shy, gentle young farmer, nervous and a little scared, voice soft and slightly shaky, embarrassed, polite and sweet"
+  },
+  {
+   "pause": 7.4
+  }
+ ],
+ "captionStyle": "aura",
+ "chunk": 72,
+ "tail": 0.5,
+ "drop": "s6+1.2",
+ "ambience": 0.04,
+ "musicMap": {
+  "drop": "s6+1.2",
+  "quiet": "s8-0.1",
+  "drop2": "s10+0.5"
+ },
+ "sfx": [
+  [
+   "s2+2.5",
+   "impact",
+   0.5
+  ],
+  [
+   "w:OFF",
+   "impact",
+   0.55
+  ],
+  [
+   "s6+0.4",
+   "reverse",
+   0.4
+  ],
+  [
+   "s6+1.2",
+   "wall",
+   0.85
+  ],
+  [
+   "s7+2.6",
+   "ding",
+   0.4
+  ],
+  [
+   "s8e-0.05",
+   "crack",
+   0.6
+  ],
+  [
+   "s10+0.5",
+   "wall",
+   0.8
+  ],
+  [
+   "s10+4.6",
+   "pop",
+   0.3
+  ]
+ ],
+ "postAt": "2026-12-21T13:00:00Z"
+}
