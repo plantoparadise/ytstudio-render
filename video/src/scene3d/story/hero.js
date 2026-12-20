@@ -122,47 +122,47 @@ function loft(THREE, nu, nv, f, closed = true) {
   if (closed) { const n = g.attributes.normal; for (let j = 0; j <= nv; j++) { const a = j * (nu + 1), b = a + nu, v = new THREE.Vector3().fromBufferAttribute(n, a).add(new THREE.Vector3().fromBufferAttribute(n, b)).normalize(); n.setXYZ(a, v.x, v.y, v.z); n.setXYZ(b, v.x, v.y, v.z); } } // no seam
   return g;
 }
-// ONE outfit in one cloth: fitted mask over mouth and neck, tucked into the hoodie collar; the hood lies folded on his back.
+// ONE outfit in one cloth: fitted mask over mouth and neck, tucked into the hoodie; the hood lies folded on his back and crosses in a V on the chest.
 function collarAndHood(a, THREE, put, hm, red, topY, label) {
   const T = a.joints.torso, gs = (x, w) => Math.exp(-(x * x) / (w * w)), mixv = (A, v) => { let i = 0; while (i < A.length - 2 && v > A[i + 1][0]) i++; const q = Math.max(0, Math.min(1, (v - A[i][0]) / (A[i + 1][0] - A[i][0]))), k = q * q * (3 - 2 * q); return A[i].map((x, n) => x + (A[i + 1][n] - x) * k); };
-  const y0 = 1.62, H = topY - 0.50 - y0; //        v    rx    rz    cz
-  const R = [[0, 0.80, 0.50, 0.0], [0.22, 0.93, 0.65, 0.03], [0.5, 0.90, 0.71, 0.05], [0.8, 0.79, 0.71, 0.06], [1.0, 0.73, 0.69, 0.06]];
-  const ring = (th, v, off = 0) => {
-    const c = Math.cos(th), s = Math.sin(th), w = Math.min(1, v), [, rx, rz, cz] = mixv(R, w), front = 0.5 + 0.5 * c;
-    const fold = 0.06 * front * (gs(w - 0.30 - 0.10 * (1 - front), 0.06) + 0.8 * gs(w - 0.50 + 0.07 * Math.sin(th * 1.5 + 0.5), 0.05)) - 0.03 * front * gs(w - 0.40, 0.05); // cloth sags in two soft folds under the chin
-    const inn = v > 1 ? (v - 1) * 0.9 : 0, q = 1 + fold + off - inn, y = y0 + H * w - (v > 1 ? (v - 1) * 1.6 : 0) - 0.16 * (1 - front) * w + 0.02 * Math.sin(th * 3) * w * (1 - front);
-    return [s * rx * q, y, cz + c * rz * q];
-  };
-  put(T, loft(THREE, 96, 48, (u, v) => ring(u * Math.PI * 2, v * 1.16)), hm, 0, 0, 0);
-  // fitted mask: hugs the mouth, follows the jaw, narrows to the neck and goes down inside the hoodie. It sits on the head, so it turns with him.
-  const M = [[0, 0.56, 0.54, 0.02], [0.30, 0.55, 0.54, 0.02], [0.52, 0.64, 0.65, 0.04], [0.74, 0.695, 0.715, 0.05], [0.94, 0.69, 0.712, 0.05], [1.0, 0.675, 0.70, 0.05]];
+  const sm = (a0, b0, x) => { const q = Math.max(0, Math.min(1, (x - a0) / (b0 - a0))); return q * q * (3 - 2 * q); };
+  // fitted mask: over the nose bridge, down the cheeks, under the chin, gathered around the neck, then inside the hoodie. It sits on the head, so it turns with him.
+  //          v     rx    rz    cz
+  const M = [[0, 0.50, 0.46, 0.0], [0.34, 0.49, 0.46, 0.0], [0.50, 0.53, 0.55, 0.03], [0.64, 0.615, 0.665, 0.05], [0.84, 0.672, 0.70, 0.05], [1.0, 0.675, 0.70, 0.05]];
   const top = topY - a.joints.torso.worldToLocal(a.joints.head.getWorldPosition(new THREE.Vector3())).y, mh = 0.98;
   const mask = (th, v, off = 0) => {
-    const c = Math.cos(th), s = Math.sin(th), w = Math.min(1, v), [, rx, rz, cz] = mixv(M, w), f = Math.max(0, c), side = Math.abs(s);
-    const nose = 0.045 * gs(s, 0.30) * f * gs(w - 0.84, 0.17), fold = 0.022 * (gs(w - 0.36 - 0.05 * c, 0.035) + gs(w - 0.47 - 0.04 * Math.sin(th * 2), 0.03)) + 0.012 * side * Math.sin(w * 46 + s * c * 5) * gs(w - 0.72, 0.16);
-    const q = 1 + nose + fold + off - (v > 1 ? (v - 1) * 0.8 : 0);
-    return [s * rx * q, top - mh * (1 - w) - (v > 1 ? (v - 1) * 0.7 : 0) - 0.018 * side * w, cz + c * rz * q];
+    const c = Math.cos(th), s = Math.sin(th), w = Math.min(1, v), [, rx, rz, cz] = mixv(M, w), f = Math.max(0, c), A = Math.abs(Math.atan2(s, c));
+    const nose = 0.085 * gs(A, 0.26) * gs(w - 0.90, 0.13), chin = 0.035 * gs(A, 0.38) * gs(w - 0.63, 0.07), mouth = -0.018 * gs(A, 0.45) * gs(w - 0.755, 0.05);
+    const pull = 0.013 * sm(0.45, 0.9, A) * sm(2.4, 1.7, A) * Math.sin(w * 34 - A * 7) * sm(0.5, 0.62, w) * sm(1.0, 0.9, w); // cloth pulled from the nose to the ears
+    const neck = 0.03 * sm(0.58, 0.48, w) * Math.sin(w * 62 + 1.1 * Math.sin(th * 2 + 0.6)); // gathers on the neck
+    const q = 1 + nose + chin + mouth + pull + neck + off - (v > 1 ? (v - 1) * 0.9 : 0);
+    const edge = 0.04 * gs(A, 0.17) + 0.13 * sm(0.62, 1.35, A); // top line: up on the nose, low under the eyes, up to the ears
+    return [s * rx * q, top - mh * (1 - w) + edge * sm(0.6, 1, w) - (v > 1 ? (v - 1) * 0.7 : 0), cz + c * rz * q];
   };
-  put(a.joints.head, loft(THREE, 112, 64, (u, v) => mask(u * Math.PI * 2, v * 1.1)), hm, 0, 0, 0);
-  // folded hood: a soft pouch around the back of the neck, pointed at the bottom, both ends vanish into the collar
-  const SP = 2.25, hood = (u, v) => {
-    const ph = (u * 2 - 1) * SP, e = Math.pow(Math.max(0, Math.cos((ph / SP) * Math.PI / 2)), 0.65), size = 0.05 + 0.36 * e, an = v * Math.PI * 2, back = gs(ph, 0.75), c = Math.cos(an), s = Math.sin(an);
-    const crease = 1 - 0.3 * gs(Math.atan2(Math.sin(an - 1.75), Math.cos(an - 1.75)), 0.4) * e, wr = 1 + 0.03 * Math.sin(ph * 5 + an * 2) * e, d = 0.74 + 0.14 * e + size * 0.8 * c * crease * wr;
-    const y = 2.0 - 0.1 * Math.abs(ph / SP) + size * 1.02 * s * crease * wr - (0.16 * back + 0.34 * gs(ph, 0.36)) * Math.max(0, -s) * (0.6 + 0.4 * c) - 0.05 * e * gs(Math.atan2(Math.sin(an - 0.75), Math.cos(an - 0.75)), 0.22);
-    return [-Math.sin(ph) * d * 1.04, y, 0.02 - Math.cos(ph) * d * 0.84];
+  put(a.joints.head, loft(THREE, 144, 96, (u, v) => mask(u * Math.PI * 2, v * 1.08)), hm, 0, 0, 0);
+  const hemLine = Array.from({ length: 72 }, (_, i) => new THREE.Vector3(...mask((i / 72) * Math.PI * 2, 0.955, 0.001))); // sewn hem, same black
+  put(a.joints.head, new THREE.TubeGeometry(new THREE.CatmullRomCurve3(hemLine, true), 160, 0.007, 6, true), hm, 0, 0, 0);
+  // the hood: one roll of cloth, thick and pointed on the back, coming over the shoulders and crossing in a V on the chest
+  const SP = Math.PI + 0.16, hood = (u, v) => {
+    const ph = (u * 2 - 1) * SP, P = Math.abs(ph), e = Math.pow(Math.max(0, Math.cos((Math.min(P, 2.25) / 2.25) * Math.PI / 2)), 0.65), fr = sm(1.5, 2.7, P), end = 1 - 0.5 * sm(SP - 0.14, SP, P);
+    const size = (0.17 + 0.24 * e) * end, an = v * Math.PI * 2, back = gs(ph, 0.75), c = Math.cos(an), s = Math.sin(an), V = Math.max(0, 1 - Math.abs(Math.PI - P) / 1.15);
+    const crease = 1 - 0.3 * gs(Math.atan2(Math.sin(an - 1.75), Math.cos(an - 1.75)), 0.4) * e, wr = 1 + 0.03 * Math.sin(ph * 5 + an * 2) * e + 0.05 * fr * Math.sin(an * 3 + ph * 3), d = 0.74 + 0.14 * e + size * (0.8 - 0.22 * fr) * c * crease * wr;
+    const y = 2.0 - 0.035 * P - 0.30 * Math.pow(V, 1.25) + size * 1.02 * s * crease * wr - (0.16 * back + 0.34 * gs(ph, 0.36)) * Math.max(0, -s) * (0.6 + 0.4 * c) - 0.05 * e * gs(Math.atan2(Math.sin(an - 0.75), Math.cos(an - 0.75)), 0.22);
+    return [-Math.sin(ph) * d * 1.04, y, 0.02 - Math.cos(ph) * d * (0.84 - 0.02 * fr) + (ph > 0 ? 0.035 * sm(2.6, 3.0, P) : 0)];
   };
-  put(T, loft(THREE, 96, 48, hood, false), hm, 0, 0, 0);
+  put(T, loft(THREE, 160, 48, hood, false), hm, 0, 0, 0);
   const seam = Array.from({ length: 16 }, (_, i) => { const p = hood(0.5, 0.2 - i * 0.026); return new THREE.Vector3(p[0], p[1], p[2] - 0.004); }); // sewn middle seam
   put(T, new THREE.TubeGeometry(new THREE.CatmullRomCurve3(seam), 40, 0.013, 6), hm, 0, 0, 0);
   // brand printed on the mask, following its curve
-  const half = 0.62, lab = put(a.joints.head, loft(THREE, 32, 10, (u, v) => mask((u * 2 - 1) * half, 0.63 + v * 0.265, 0.012), false), label, 0, 0, 0); lab.castShadow = false;
+  const half = 0.56, lab = put(a.joints.head, loft(THREE, 48, 24, (u, v) => mask((u * 2 - 1) * half, 0.655 + v * 0.235, 0.010), false), label, 0, 0, 0); lab.castShadow = false;
   const q = lab.geometry.attributes.uv; for (let i = 0; i < q.count; i++) q.setXY(i, q.getX(i) / 4, q.getY(i) / 1.5);
-  // drawstrings out of two metal eyelets
+  // drawstrings out of two eyelets on the hood's edge
   const cord = new THREE.MeshStandardMaterial({ color: '#a9adba', roughness: 0.8 });
   for (const sx of [-1, 1]) {
-    const E = ring(sx * 0.24, 0.30, 0.02), pts = [E, [sx * 0.215, E[1] - 0.1, E[2] + 0.035], [sx * 0.205, 1.5, 0.665], [sx * 0.215, 1.2 + (sx > 0 ? 0.06 : 0), 0.655]].map((p) => new THREE.Vector3(...p));
-    const eye = put(T, new THREE.TorusGeometry(0.038, 0.014, 8, 18), red, ...E); eye.rotation.y = sx * 0.24;
-    put(T, new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 24, 0.024, 8), cord, 0, 0, 0); put(T, new THREE.CylinderGeometry(0.034, 0.034, 0.1, 10), red, pts[3].x, pts[3].y - 0.04, pts[3].z);
+    const E = hood(0.5 - sx * (Math.PI - 0.40) / SP / 2, 0.955), z1 = 0.69, x = E[0];
+    const eye = put(T, new THREE.TorusGeometry(0.034, 0.012, 8, 18), red, E[0], E[1], E[2] + 0.006); eye.rotation.set(0.25, sx * 0.35, 0);
+    const pts = [[x, E[1], E[2] - 0.01], [x, E[1] - 0.05, E[2] + 0.03], [x * 0.98, E[1] - 0.2, Math.max(z1, E[2] - 0.01)], [x * 0.96, 1.36, z1 - 0.01], [x * 0.97, 1.14, z1 - 0.025]].map((p) => new THREE.Vector3(...p));
+    put(T, new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 32, 0.021, 8), cord, 0, 0, 0); put(T, new THREE.CylinderGeometry(0.029, 0.029, 0.09, 10), red, pts[4].x, pts[4].y - 0.03, pts[4].z);
   }
 }
 export function softBody(a, THREE, o = {}) {
