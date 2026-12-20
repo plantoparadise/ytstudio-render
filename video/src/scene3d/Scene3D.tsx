@@ -209,6 +209,9 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
         const rt = new THREE.WebGLRenderTarget(width, height, { samples: 4, type: THREE.HalfFloatType });
         fx = new EffectComposer(r, rt);
         fx.addPass(new RenderPass(b.scene, b.camera));
+        // one runaway highlight pixel (a light touching a glossy edge) would bloom into a white blob: cap brightness first
+        fx.addPass(new ShaderPass({ uniforms: { tDiffuse: { value: null } }, vertexShader: 'varying vec2 vUv; void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+          fragmentShader: 'uniform sampler2D tDiffuse; varying vec2 vUv; void main() { vec4 c = texture2D(tDiffuse, vUv); float m = max(c.r, max(c.g, c.b)); if (!(m >= 0.)) c.rgb = vec3(0.); else if (m > 5.) c.rgb = min(c.rgb, vec3(5.)); gl_FragColor = c; }' }));
         fx.addPass(new UnrealBloomPass(new THREE.Vector2(width / 2, height / 2), ...(b.bloom || [0.22, 0.45, 0.95]) as [number, number, number]));
         if (b.exposure) r.toneMappingExposure = b.exposure;
         if (b.dof) { bokeh = new BokehPass(b.scene, b.camera, { focus: 6, aperture: 0.004, maxblur: 0.012 }); fx.addPass(bokeh); }
