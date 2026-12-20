@@ -42,9 +42,9 @@ def recent():
     return "\n".join(out[-25:]) or "(none yet)"
 
 
-SLOTS = {  # world family, post time (UTC, next day): US lunch, US after-school, US evening
-    "a": ("Someone everyone fears or envies (a king, a general, a champion, a celebrity, a judge, a wizard, a principal) uses his rule against ordinary people, until it hits the farmer.", "17:00"),
-    "b": ("A town with a strange power system or rule (everyone has a power level, a ranking, a magic stat, a strength test, a shop that sells powers) where the hero or the farmer looks weakest. No titans as the villain in this one.", "23:30"),
+SLOTS = {  # world family, post time (UTC, next day): 13:00 = 14:00 Tunis = US 8 AM ET, 19:00 = 20:00 Tunis = US 2 PM ET
+    "a": ("Someone everyone fears or envies (a king, a general, a champion, a celebrity, a judge, a wizard, a principal) uses his rule against ordinary people, until it hits the farmer.", "13:00"),
+    "b": ("A town with a strange power system or rule (everyone has a power level, a ranking, a magic stat, a strength test, a shop that sells powers) where the hero or the farmer looks weakest. No titans as the villain in this one.", "19:00"),
     "c": ("A place with a twist (school, arena, bakery, train station, market, fair) where a loud show-off rules, until the hero shows up.", "20:00"),
 }
 
