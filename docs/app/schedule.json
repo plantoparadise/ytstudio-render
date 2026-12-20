@@ -10,7 +10,18 @@
    "status": "ready",
    "rendered": "2026-12-20T15:52+00:00",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/33c1f35e47e06d4412d6a788230ef7d71d03ef2f/hx20261220b.mp4"
+  },
+  {
+   "jid": "hx20261220a",
+   "title": "In this town, nobody looks the Titans in the eye",
+   "format": "short",
+   "postAt": "2026-12-21T17:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261220a/video.mp4",
+   "duration": 42.092,
+   "status": "ready",
+   "rendered": "2026-12-20T15:54+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/b050224886885e3dd11ba5e68f3278de8469ee37/hx20261220a.mp4"
   }
  ],
- "updated": "2026-12-20T15:52+00:00"
+ "updated": "2026-12-20T15:54+00:00"
 }
