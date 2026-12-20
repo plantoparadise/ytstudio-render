@@ -20,7 +20,10 @@ Working directory = the render repo root. Your job id is given in the prompt as 
 - **The farmer** (`createFarmer(avatarKit, THREE, RoundedBoxGeometry)` from `../story/friend.js`): his PERMANENT best friend, in every Short. Poor, kind, straw hat, patched overalls, pitchfork.
   He is SHY and SCARED first (worried face, trembling, hiding behind Hussly, small shaky voice), and only finds his courage because Hussly stands by him. Sweet, never cocky: his "cool" lines are said shyly. Never change his look, never replace him with another friend.
 - **The power changes every night.** Not always giants. Rotate: a king, a champion, a rich celebrity, a judge, a gatekeeper, a teacher, a machine that measures aura, a whole crowd, a dragon, a train... Build what the story needs in three.js.
-  Titans stay available for nights that need them (as guards, as a crowd, as the villain, at most every second Short): `K.titan()`: black sculpted giants with neon lines and a crown of light. `.face('angry'|'shock'|'talk'|'closed')`, `.walk`, `.stand`, `.bow`, `.j`.
+  Titans stay available for nights that need them (as guards, as a crowd, as the villain, at most every second Short): `K.titan()`: black sculpted giants with neon lines and a crown of light. `.face('angry'|'shock'|'closed', mouth(t, i), t)`, `.walk`, `.stand`, `.bow`, `.j`.
+- **Talking (owner's rule, never break it):** one expression per line, only the mouth moves. `import { makeMouth, talkFace } from '../story/talk.js'`, `const mouth = makeMouth(timings)`, then each frame
+  `king.face('angry', mouth(t, i), t)` for titans and `a.setFace(talkFace('worried', mouth(t, i)))` for the farmer and townsfolk (i = segment). NEVER alternate `setFace('talk')` / `.face('talk')` with another face: the eyes jump and it looks broken.
+  New characters you build need the same thing: separate eyes and mouth, mouth driven by `mouth(t, i)`. Add a tiny head move while they talk. Hussly wears a mask: he only moves his head.
 - Townsfolk: `avatarKit.createAvatar(...)` + `K.fabric(a)`, as in the references.
 
 ## Story formula: 36-42 seconds, 5-7 spoken lines, the rest is pictures and music

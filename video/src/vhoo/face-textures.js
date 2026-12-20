@@ -78,6 +78,7 @@ export const FACE_EXPRESSIONS = [
 
 export function makeFaceTexture(skinHex = '#f6d2aa', faceName = 'neutral', aniso = 16) {
   const fn = (faceName || 'neutral').toLowerCase();
+  const [expr, level] = fn.split('@'); // 'worried@3' = worried eyes + talking mouth, level 0..5
   return cached(`face|${skinHex}|${fn}`, () => {
     const S = 256;
     const cv = document.createElement('canvas');
@@ -201,7 +202,7 @@ export function makeFaceTexture(skinHex = '#f6d2aa', faceName = 'neutral', aniso
       }
     };
 
-    switch (fn) {
+    switch (expr) {
       case 'happy':
         ovalEye(lx, ey, 11.5, 18);
         ovalEye(rx, ey, 11.5, 18);
@@ -527,6 +528,19 @@ export function makeFaceTexture(skinHex = '#f6d2aa', faceName = 'neutral', aniso
         ovalEye(rx, ey, 11, 17);
         smile(150, 32, 20, 9);
         break;
+    }
+
+    if (level !== undefined) { // talking: same eyes and brows, only the mouth area is redrawn
+      const o = Math.min(5, Number(level) || 0) / 5, up = ['happy', 'joy', 'grin', 'love', 'blushing', 'smug', 'neutral'].includes(expr) ? 1 : -1;
+      ctx.clearRect(78, 139, 100, 70);
+      const w = 25 - 5 * o, y = 163 - up * 3, h = 3 + 27 * o; // corners stay, the jaw drops
+      ctx.fillStyle = ink; ctx.strokeStyle = ink; ctx.lineWidth = 7;
+      ctx.beginPath(); ctx.moveTo(128 - w, y - up * 4);
+      ctx.quadraticCurveTo(128, y + up * 6, 128 + w, y - up * 4);
+      ctx.quadraticCurveTo(128 + w * 0.8, y + h, 128, y + h);
+      ctx.quadraticCurveTo(128 - w * 0.8, y + h, 128 - w, y - up * 4);
+      ctx.closePath(); if (o > 0) ctx.fill(); ctx.stroke();
+      if (o > 0.5) { ctx.fillStyle = '#fb7185'; ctx.beginPath(); ctx.ellipse(128, y + h * 0.8, w * 0.5, h * 0.2, 0, 0, Math.PI * 2); ctx.fill(); }
     }
     return finalize(cv, { repeat: false, aniso });
   });

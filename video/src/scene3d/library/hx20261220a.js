@@ -5,6 +5,7 @@ import { createHusslyGLB } from '../story/hero.js';
 import { ease, seg, lerp, clamp01, shake, noise1 } from '../story/fx.js';
 import { createFarmer } from '../story/friend.js';
 import { makeAuraKit } from '../story/aura_kit.js';
+import { makeMouth } from '../story/talk.js';
 
 export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width, height, timings }) {
   const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(38, width / height, 0.05, 500);
@@ -13,6 +14,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
   const wordT = (re, i, fb) => { for (let k = 0; k < W.length; k++) if (WT[k][0] >= S(i).t0 - 0.01 && WT[k][0] < S(i).t1 && re.test(W[k])) return WT[k][0]; return fb; };
   const speaking = (t, i) => WT.some(([a, b]) => a >= S(i).t0 - 0.01 && a < S(i).t1 && t >= a && t <= b + 0.03);
 
+  const mouth = makeMouth(timings);
   const K = makeAuraKit(THREE, RoundedBoxGeometry, scene);
   const L = K.night(), floor = K.floor({ w: 24, z0: -30, z1: 22 }); K.street({ z0: -30, z1: 22, x: 11 }); K.castle(-36);
 
@@ -84,7 +86,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
     } else if (t < S(9).t0) { // ---- 7/8: giant's face, then the stare
       const g = T[0]; g.root.visible = true; g.root.position.set(0, 0, -7.2); g.root.rotation.y = Math.PI * 0; g.stand(t); crowd = 0; const eye = [0, 9.45, -6.4];
       const b = t > tDOWN ? ease.out(clamp01((t - tDOWN) / 0.25)) : 0, u = seg(t, S(7).t0, S(8).t0);
-      if (t < S(8).t0) { g.face(speaking(t, 7) ? 'talk' : 'angry'); g.j.head.rotation.x = 0.12; cam(t, [lerp(0.5, 0.2, u), 9.2, eye[2] + lerp(4.6, 3.9, u) - b * 0.7], [0, 9.3, eye[2]], 40, 0.6); L.key.intensity = 0.9; L.rim.intensity = 2.2; ember.position.set(4.5, 6.5, -5); ember.intensity = 12; post.ca = b * Math.max(0, 1 - (t - tDOWN) * 2.5) * 0.8; post.capY = 0.82; }
+      if (t < S(8).t0) { g.face('angry', mouth(t, 7), t); g.j.head.rotation.x = 0.12; cam(t, [lerp(0.5, 0.2, u), 9.2, eye[2] + lerp(4.6, 3.9, u) - b * 0.7], [0, 9.3, eye[2]], 40, 0.6); L.key.intensity = 0.9; L.rim.intensity = 2.2; ember.position.set(4.5, 6.5, -5); ember.intensity = 12; post.ca = b * Math.max(0, 1 - (t - tDOWN) * 2.5) * 0.8; post.capY = 0.82; }
       else { g.root.visible = false; hz = 0; still(hero, 0, hz, t, 0.1); power = 0.2; crowd = 1; cam(t, [0.1, 1.5, 2.6], [0.02, 1.42, 0], 36); post.aperture = 0.004; }
     } else if (t < tEnd) { // ---- 9: "You blinked first."
       const u = seg(t, S(9).t0, tEnd); hz = 0; still(hero, 0, hz, t, 0.1); hero.joints.head.rotation.x = -0.1; power = 0.25 + 0.4 * u; cam(t, mix([0.1, 1.5, 2.5], [0.05, 1.5, 1.9], ease.inOut(u)), [0.02, 1.45, 0], 36); post.aperture = 0.004; const gl = t - (tEnd - 0.4); if (gl > 0) { glint.visible = true; glint.position.set(0.17, 1.58, 0.75); glint.scale.setScalar(0.55 * Math.sin(Math.min(1, gl / 0.4) * Math.PI)); }

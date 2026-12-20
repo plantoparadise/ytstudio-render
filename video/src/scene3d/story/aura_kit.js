@@ -3,7 +3,7 @@
 //   K.night()                                   sky, env reflections, lights  -> { key, rim, fill, sky }
 //   K.floor({ w, z0, z1 })                      real stone slabs; floor.lift(t, x, z, power) makes them float around a point
 //   K.street({ z0, z1, x })                     timber houses on both sides;  K.castle(z) wall + towers at the end
-//   K.titan({ lod, hue })                       sculpted giant, 10 m: .root .j{} .face('angry'|'shock'|'calm') .walk(p) .bow(u) .stand(t)
+//   K.titan({ lod, hue })                       sculpted giant, 10 m: .root .j{} .face('angry'|'shock'|'closed', mouth, t) .walk(p) .bow(u) .stand(t)
 //   K.fabric(avatar)                            knit / leather relief on an avatarKit character
 //   K.rocks(n) K.trails(n) K.motes(n) K.galaxy() K.bolts() K.groundBolt()   each has .update(...)
 // Deterministic: no Math.random.
@@ -214,13 +214,19 @@ export function makeAuraKit(THREE, RoundedBoxGeometry, scene) {
     const almond = (s, open) => { const q = new THREE.Shape(); q.moveTo(s * 0.07, -0.09); q.quadraticCurveTo(s * 0.25, 0.02 + open, s * 0.53, 0.14 + open * 0.4); q.quadraticCurveTo(s * 0.42, -0.14 - open * 0.3, s * 0.07, -0.09); return q; };
     const ovl = (x, y, a, b) => { const q = new THREE.Shape(); q.absellipse(x, y, a, b, 0, Math.PI * 2); return q; };
     const line = (pts, r, m) => { const b = buf(); tube(b, new THREE.CatmullRomCurve3(pts.map((p) => V(...p))).getPoints(20), r, 6, (u) => 0.35 + 0.65 * Math.sin(Math.PI * u)); return new THREE.Mesh(geo(b), m); };
-    const ang = mk('angry'); for (const s of [-1, 1]) { ang.add(flat(almond(s, 0.05), TM.eye), flat(ovl(s * 0.29, 0.0, 0.035, 0.06), glow('#fffbe0', 1.4), 0.006), line([[s * 0.04, 0.02, 0.01], [s * 0.3, 0.19, 0.03], [s * 0.6, 0.32, 0]], 0.045, TM.ink)); }
-    ang.add(line([[-0.3, -0.42, 0], [0, -0.34, 0.02], [0.3, -0.42, 0]], 0.022, TM.lip));
-    const sh = mk('shock'); for (const s of [-1, 1]) { sh.add(flat(ovl(s * 0.3, 0.04, 0.21, 0.19), TM.eye), flat(ovl(s * 0.27, 0.03, 0.045, 0.06), new THREE.MeshBasicMaterial({ color: '#4a3a10' }), 0.006), line([[s * 0.1, 0.36, 0.01], [s * 0.3, 0.36, 0.02], [s * 0.55, 0.22, 0]], 0.03, TM.ink)); }
-    const mo = new THREE.Shape(); mo.moveTo(-0.22, -0.5); mo.quadraticCurveTo(0, -0.12, 0.22, -0.5); mo.quadraticCurveTo(0, -0.44, -0.22, -0.5); sh.add(flat(mo, TM.ink), line([[-0.22, -0.5, 0], [-0.12, -0.33, 0.01], [0, -0.28, 0.01], [0.12, -0.33, 0.01], [0.22, -0.5, 0]], 0.016, TM.lip));
-    const talk = mk('talk'); for (const s of [-1, 1]) talk.add(flat(almond(s, 0.08), TM.eye), flat(ovl(s * 0.29, 0.01, 0.035, 0.065), glow('#fffbe0', 1.4), 0.006), line([[s * 0.04, 0.0, 0.01], [s * 0.3, 0.2, 0.03], [s * 0.6, 0.34, 0]], 0.048, TM.ink));
-    const mt = new THREE.Shape(); mt.moveTo(-0.32, -0.42); mt.quadraticCurveTo(0, -0.24, 0.32, -0.42); mt.quadraticCurveTo(0, -0.6, -0.32, -0.42); talk.add(flat(mt, TM.ink), line([[-0.32, -0.42, 0], [0, -0.31, 0.01], [0.32, -0.42, 0]], 0.018, TM.lip), line([[-0.32, -0.42, 0], [0, -0.53, 0.01], [0.32, -0.42, 0]], 0.018, TM.lip));
+    const part = (g, k) => (g.userData[k] ||= (() => { const q = new THREE.Group(); g.add(q); return q; })()); // eyes (blink) and mouth (talks) move apart from the brows
+    const ang = mk('angry'); for (const s of [-1, 1]) { part(ang, 'eyes').add(flat(almond(s, 0.05), TM.eye), flat(ovl(s * 0.29, 0.0, 0.035, 0.06), glow('#fffbe0', 1.4), 0.006)); ang.add(line([[s * 0.04, 0.02, 0.01], [s * 0.3, 0.19, 0.03], [s * 0.6, 0.32, 0]], 0.045, TM.ink)); }
+    part(ang, 'mouth').add(line([[-0.3, -0.42, 0], [0, -0.34, 0.02], [0.3, -0.42, 0]], 0.022, TM.lip));
+    const sh = mk('shock'); for (const s of [-1, 1]) { part(sh, 'eyes').add(flat(ovl(s * 0.3, 0.04, 0.21, 0.19), TM.eye), flat(ovl(s * 0.27, 0.03, 0.045, 0.06), new THREE.MeshBasicMaterial({ color: '#4a3a10' }), 0.006)); sh.add(line([[s * 0.1, 0.36, 0.01], [s * 0.3, 0.36, 0.02], [s * 0.55, 0.22, 0]], 0.03, TM.ink)); }
+    const mo = new THREE.Shape(); mo.moveTo(-0.22, -0.5); mo.quadraticCurveTo(0, -0.12, 0.22, -0.5); mo.quadraticCurveTo(0, -0.44, -0.22, -0.5); part(sh, 'mouth').add(flat(mo, TM.ink), line([[-0.22, -0.5, 0], [-0.12, -0.33, 0.01], [0, -0.28, 0.01], [0.12, -0.33, 0.01], [0.22, -0.5, 0]], 0.016, TM.lip));
     const cl = mk('closed'); for (const s of [-1, 1]) cl.add(line([[s * 0.1, 0.02, 0], [s * 0.3, -0.05, 0.01], [s * 0.52, 0.04, 0]], 0.02, TM.eye)); cl.add(line([[-0.2, -0.42, 0], [0, -0.38, 0], [0.2, -0.42, 0]], 0.016, TM.lip));
+    // talking mouths: 6 steps from closed lips to wide open, shared by every expression. corners stay put, the jaw drops
+    F.say = Array.from({ length: 6 }, (_, k) => { const o = k / 5, w = 0.27 - 0.05 * o, y = -0.4, up = 0.035 + 0.05 * o, dn = k ? 0.03 + 0.18 * o : -0.02, g = new THREE.Group(), q = new THREE.Shape();
+      q.moveTo(-w, y - 0.03); q.quadraticCurveTo(0, y + up * 2, w, y - 0.03); q.quadraticCurveTo(w * 0.75, y - dn * 1.35, 0, y - dn * 1.35); q.quadraticCurveTo(-w * 0.75, y - dn * 1.35, -w, y - 0.03);
+      if (k) { g.add(flat(q, TM.ink)); if (k > 2) g.add(flat(ovl(0, y - dn * 1.02, w * 0.48, dn * 0.26), new THREE.MeshBasicMaterial({ color: '#5a1408' }), 0.003)); }
+      g.add(line([[-w, y - 0.03, 0], [-w * 0.5, y + up * 0.62, 0.01], [0, y + up * 0.97, 0.01], [w * 0.5, y + up * 0.62, 0.01], [w, y - 0.03, 0]], 0.02, TM.lip));
+      if (k) g.add(line([[-w, y - 0.03, 0], [-w * 0.66, y - dn * 1.05, 0.01], [0, y - dn * 1.35, 0.01], [w * 0.66, y - dn * 1.05, 0.01], [w, y - 0.03, 0]], 0.02, TM.lip));
+      return g; });
     return F;
   }
   function titan({ lod = 'hi', scale = 1 } = {}) {
@@ -237,13 +243,16 @@ export function makeAuraKit(THREE, RoundedBoxGeometry, scene) {
     j.head = new THREE.Group(); j.head.position.set(0, 3.75, 0.1); j.spine.add(j.head);
     const hd = new THREE.Mesh(new RoundedBoxGeometry(1.5, 1.4, 1.35, 5, 0.3), TM.skin); hd.position.y = 0.62; hd.castShadow = true; j.head.add(hd);
     const hair = new THREE.Group(); hair.position.y = 0.72; hair.add(new THREE.Mesh(G.hair.skin, TM.hair), new THREE.Mesh(G.hair.a, TM.a)); j.head.add(hair);
-    const F = titanFace(); for (const f of Object.values(F)) { f.position.set(0, 0.68, 0.69); j.head.add(f); }
+    const F = titanFace(), say = F.say; delete F.say; for (const f of [...Object.values(F), ...say]) { f.position.set(0, 0.68, 0.69); j.head.add(f); }
     // crown of light: thin ring + long rays (our giants' mark)
     const crown = new THREE.Group(); crown.position.set(0, 1.75, -0.35); crown.rotation.x = -0.25; const cb = buf(), ring = []; for (let i = 0; i <= 72; i++) ring.push(V(Math.cos(i / 72 * Math.PI * 2) * 1.45, 0, Math.sin(i / 72 * Math.PI * 2) * 1.45)); tube(cb, ring, 0.035, 5, () => 1);
     for (let i = 0; i < 11; i++) { const a = (i / 11) * Math.PI * 2 + 0.28, c = Math.cos(a), s = Math.sin(a), h = i % 2 ? 0.75 : 1.35; tube(cb, [0, 0.33, 0.66, 1].map((q) => V(c * (1.45 + q * 0.22), -0.2 + q * h, s * (1.45 + q * 0.22))), 0.05, 4); }
     crown.add(new THREE.Mesh(geo(cb), TM.gold)); j.head.add(crown); j.crown = crown;
     const T = { root, j, F, height: 10 * scale };
-    T.face = (n) => { for (const k in F) F[k].visible = k === n; }; T.face('angry');
+    T.face = (n, open = -1, t = -1) => { // expression, mouth 0..1 (-1 = not talking), time (blink). one expression per line: never switch it to 'talk'
+      if (n === 'talk') { n = 'angry'; open = 0.6; }
+      for (const k in F) { F[k].visible = k === n; const u = F[k].userData; if (u.mouth) u.mouth.visible = open < 0; if (u.eyes) { const b = t < 0 ? 9 : (t * 0.31) % 1 * 3.2; u.eyes.scale.y = b < 0.16 ? Math.max(0.08, Math.abs(b - 0.08) / 0.08) : 1; } }
+      say.forEach((g, k) => { g.visible = open >= 0 && k === Math.round(clamp01(open) * 5); }); }; T.face('angry');
     T.reset = () => { for (const k in j) if (k !== 'crown') j[k].rotation.set(0, 0, 0); j.hips.position.y = 4.75; crown.rotation.set(-0.25, 0, 0); for (const [L, s] of [['l', 1], ['r', -1]]) { j[L + 'Arm'].rotation.set(0.08, 0, s * 0.3); j[L + 'Fore'].rotation.set(-0.45, 0, -s * 0.12); j[L + 'Leg'].rotation.z = s * 0.1; j[L + 'Knee'].rotation.z = -s * 0.1; } };
     T.stand = (t, k = 0) => { T.reset(); const b = Math.sin(t * 1.5 + k); j.spine.rotation.x = 0.04 + b * 0.015; j.lArm.rotation.z += b * 0.02; j.rArm.rotation.z -= b * 0.02; crown.rotation.y = t * 0.5; };
     T.walk = (t, speed = 2.6) => { T.reset(); const s = Math.sin(t * speed), c = Math.cos(t * speed); j.lLeg.rotation.x = -s * 0.42; j.rLeg.rotation.x = s * 0.42; j.lKnee.rotation.x = Math.max(0, c) * 0.7; j.rKnee.rotation.x = Math.max(0, -c) * 0.7; j.lArm.rotation.x = s * 0.45; j.rArm.rotation.x = -s * 0.45; j.hips.position.y = 4.75 - Math.abs(s) * 0.28; j.spine.rotation.set(0.12, s * 0.12, c * 0.04); j.hips.rotation.y = -s * 0.1; crown.rotation.y = t * 0.5; };
