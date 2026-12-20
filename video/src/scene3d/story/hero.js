@@ -133,8 +133,8 @@ function collarAndHood(a, THREE, put, hm, red, topY, label) {
   const mask = (th, v, off = 0) => {
     const c = Math.cos(th), s = Math.sin(th), w = Math.min(1, v), [, rx, rz, cz] = mixv(M, w), f = Math.max(0, c), A = Math.abs(Math.atan2(s, c));
     const nose = 0.085 * gs(A, 0.26) * gs(w - 0.90, 0.13), chin = 0.035 * gs(A, 0.38) * gs(w - 0.63, 0.07), mouth = -0.018 * gs(A, 0.45) * gs(w - 0.755, 0.05);
-    const pull = 0.007 * sm(0.45, 0.9, A) * sm(2.4, 1.7, A) * Math.sin(w * 34 - A * 7) * sm(0.5, 0.62, w) * sm(1.0, 0.9, w); // cloth pulled from the nose to the ears
-    const neck = 0.02 * sm(0.58, 0.48, w) * Math.sin(w * 62 + 1.1 * Math.sin(th * 2 + 0.6)); // gathers on the neck
+    const pull = 0.013 * sm(0.45, 0.9, A) * sm(2.4, 1.7, A) * Math.sin(w * 34 - A * 7) * sm(0.5, 0.62, w) * sm(1.0, 0.9, w); // cloth pulled from the nose to the ears
+    const neck = 0.03 * sm(0.58, 0.48, w) * Math.sin(w * 62 + 1.1 * Math.sin(th * 2 + 0.6)); // gathers on the neck
     const q = 1 + nose + chin + mouth + pull + neck + off - (v > 1 ? (v - 1) * 0.9 : 0);
     const edge = 0.04 * gs(A, 0.17) + 0.13 * sm(0.62, 1.35, A); // top line: up on the nose, low under the eyes, up to the ears
     return [s * rx * q, top - mh * (1 - w) + edge * sm(0.6, 1, w) - (v > 1 ? (v - 1) * 0.7 : 0), cz + c * rz * q];
@@ -143,12 +143,12 @@ function collarAndHood(a, THREE, put, hm, red, topY, label) {
   const hemLine = Array.from({ length: 72 }, (_, i) => new THREE.Vector3(...mask((i / 72) * Math.PI * 2, 0.955, 0.001))); // sewn hem, same black
   put(a.joints.head, new THREE.TubeGeometry(new THREE.CatmullRomCurve3(hemLine, true), 160, 0.007, 6, true), hm, 0, 0, 0);
   // the hood: one roll of cloth, thick and pointed on the back, coming over the shoulders and crossing in a V on the chest
-  const SP = Math.PI + 0.07, hood = (u, v) => {
-    const ph = (u * 2 - 1) * SP, P = Math.abs(ph), e = Math.pow(0.5 + 0.5 * Math.cos(Math.min(P, Math.PI)), 0.8), fr = sm(0.9, 3.0, P), end = 1 - 0.5 * sm(SP - 0.06, SP, P);
-    const size = (0.215 + 0.205 * e) * end, an = v * Math.PI * 2, back = gs(ph, 0.75), c = Math.cos(an), s = Math.sin(an), V = Math.max(0, 1 - Math.abs(Math.PI - P) / 1.5);
-    const crease = 1 - 0.3 * gs(Math.atan2(Math.sin(an - 1.75), Math.cos(an - 1.75)), 0.4) * e, wr = 1, d = 0.74 + 0.14 * e + size * (0.8 - 0.22 * fr) * c * crease * wr;
-    const y = 2.0 - 0.035 * P + 0.19 * fr - 0.25 * Math.pow(V, 1.5) + size * 1.02 * s * crease * wr - (0.16 * back + 0.34 * gs(ph, 0.36)) * Math.max(0, -s) * (0.6 + 0.4 * c) - 0.05 * e * gs(Math.atan2(Math.sin(an - 0.75), Math.cos(an - 0.75)), 0.22);
-    return [-Math.sin(ph) * d * (1.04 - 0.1 * fr), y, 0.02 - Math.cos(ph) * d * (0.84 - 0.02 * fr) + (ph > 0 ? 0.012 * sm(2.6, 3.0, P) : 0)];
+  const SP = Math.PI + 0.16, hood = (u, v) => {
+    const ph = (u * 2 - 1) * SP, P = Math.abs(ph), e = Math.pow(Math.max(0, Math.cos((Math.min(P, 2.25) / 2.25) * Math.PI / 2)), 0.65), fr = sm(1.5, 2.7, P), end = 1 - 0.5 * sm(SP - 0.14, SP, P);
+    const size = (0.17 + 0.24 * e) * end, an = v * Math.PI * 2, back = gs(ph, 0.75), c = Math.cos(an), s = Math.sin(an), V = Math.max(0, 1 - Math.abs(Math.PI - P) / 1.15);
+    const crease = 1 - 0.3 * gs(Math.atan2(Math.sin(an - 1.75), Math.cos(an - 1.75)), 0.4) * e, wr = 1 + 0.03 * Math.sin(ph * 5 + an * 2) * e + 0.05 * fr * Math.sin(an * 3 + ph * 3), d = 0.74 + 0.14 * e + size * (0.8 - 0.22 * fr) * c * crease * wr;
+    const y = 2.0 - 0.035 * P + 0.19 * fr - 0.25 * Math.pow(V, 1.25) + size * 1.02 * s * crease * wr - (0.16 * back + 0.34 * gs(ph, 0.36)) * Math.max(0, -s) * (0.6 + 0.4 * c) - 0.05 * e * gs(Math.atan2(Math.sin(an - 0.75), Math.cos(an - 0.75)), 0.22);
+    return [-Math.sin(ph) * d * (1.04 - 0.1 * fr), y, 0.02 - Math.cos(ph) * d * (0.84 - 0.02 * fr) + (ph > 0 ? 0.035 * sm(2.6, 3.0, P) : 0)];
   };
   put(T, loft(THREE, 160, 48, hood, false), hm, 0, 0, 0);
   const seam = Array.from({ length: 16 }, (_, i) => { const p = hood(0.5, 0.2 - i * 0.026); return new THREE.Vector3(p[0], p[1], p[2] - 0.004); }); // sewn middle seam
@@ -159,7 +159,7 @@ function collarAndHood(a, THREE, put, hm, red, topY, label) {
   // drawstrings out of two eyelets on the hood's edge
   const cord = new THREE.MeshStandardMaterial({ color: '#a9adba', roughness: 0.8 });
   for (const sx of [-1, 1]) {
-    const E = hood(0.5 - sx * (Math.PI - 0.40) / SP / 2, 0.955), z1 = 0.80, x = E[0];
+    const E = hood(0.5 - sx * (Math.PI - 0.40) / SP / 2, 0.955), z1 = 0.69, x = E[0];
     const eye = put(T, new THREE.TorusGeometry(0.034, 0.012, 8, 18), red, E[0], E[1], E[2] + 0.006); eye.rotation.set(0.25, sx * 0.35, 0);
     const pts = [[x, E[1], E[2] - 0.01], [x, E[1] - 0.05, E[2] + 0.03], [x * 0.98, E[1] - 0.2, Math.max(z1, E[2] - 0.01)], [x * 0.96, 1.36, z1 - 0.01], [x * 0.97, 1.14, z1 - 0.025]].map((p) => new THREE.Vector3(...p));
     put(T, new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 32, 0.021, 8), cord, 0, 0, 0); put(T, new THREE.CylinderGeometry(0.029, 0.029, 0.09, 10), red, pts[4].x, pts[4].y - 0.03, pts[4].z);
@@ -175,32 +175,29 @@ export function softBody(a, THREE, o = {}) {
   for (const k of ['leftLeg', 'rightLeg']) hideIn(a.joints[k]);
   const T = a.joints.torso;
   const sm0 = () => new THREE.MeshStandardMaterial({ color: shoe, roughness: 0.5 });
-  const hm = o.topY ? new THREE.MeshPhysicalMaterial({ color: o.hoodie || '#0f0f14', roughness: 0.72, bumpMap: knitTex(THREE), bumpScale: 0.25, sheen: 1, sheenRoughness: 0.42, sheenColor: new THREE.Color('#2b2e42') }) : cloth(hoodie), dark = o.topY ? hm : cloth('#111115'), red = new THREE.MeshStandardMaterial({ color: accent, roughness: 0.5, emissive: accent, emissiveIntensity: 0.25 });
+  const hm = cloth(hoodie), dark = o.topY ? hm : cloth('#111115'), red = new THREE.MeshStandardMaterial({ color: accent, roughness: 0.5, emissive: accent, emissiveIntensity: 0.25 });
 
   // ---- hoodie body: lathe, then sculpted: sloped shoulders, flatter front/back, slight chest, loose hem
   const prof = [[0, -0.36], [0.9, -0.38], [0.97, -0.3], [0.95, -0.16], [0.9, -0.04], [0.86, 0.35], [0.86, 0.8], [0.92, 1.25], [0.97, 1.58], [0.95, 1.8], [0.8, 1.96], [0.5, 2.06], [0, 2.1]].map(([r, y]) => new THREE.Vector2(r, y));
-  // puffy version: smooth spline profile, full chest, cloth falling over the hem
-  const smooth = (pts, n) => new THREE.SplineCurve(pts.map(([r, y]) => new THREE.Vector2(r, y))).getPoints(n).map((q) => (q.x = Math.max(0, q.x), q));
-  const puff = o.topY && smooth([[0, -0.36], [0.5, -0.37], [0.86, -0.35], [0.93, -0.22], [1.0, -0.06], [1.01, 0.14], [0.97, 0.45], [0.95, 0.8], [0.97, 1.15], [0.99, 1.45], [0.95, 1.72], [0.8, 1.94], [0.48, 2.07], [0, 2.1]], 72);
-  const g = new THREE.LatheGeometry(puff || prof, puff ? 72 : 48, puff ? Math.PI : 0);
+  const g = new THREE.LatheGeometry(prof, 48);
   const p = g.attributes.position;
   for (let i = 0; i < p.count; i++) {
     let x = p.getX(i), y = p.getY(i), z = p.getZ(i);
-    z *= puff ? 0.74 + 0.05 * Math.exp(-Math.pow((y - 1.15) / 0.5, 2)) : 0.7;                                                   // oval section
+    z *= 0.7;                                                   // oval section
     if (y > 1.45) y -= Math.pow(Math.abs(x) / 0.95, 2) * (y - 1.45) * 0.55; // shoulder slope
-    if (z > 0 && !puff) z *= 1 - 0.12 * Math.max(0, 1 - Math.abs(y - 1.2)); // flatter chest plane
+    if (z > 0) z *= 1 - 0.12 * Math.max(0, 1 - Math.abs(y - 1.2)); // flatter chest plane
     p.setXYZ(i, x, y, z);
   }
   g.computeVertexNormals();
   put(T, g, hm, 0, 0, 0);
-  put(T, new THREE.TorusGeometry(0.92, 0.08, 10, 48), dark, 0, -0.3, 0, 1, 0.755, 1).rotation.x = Math.PI / 2; // hem rib
-  put(T, new THREE.TorusGeometry(0.925, 0.02, 6, 48), red, 0, o.topY ? -0.2 : -0.16, 0, 1.03, o.topY ? 0.775 : 0.745, 1).rotation.x = Math.PI / 2;  // red piping
+  put(T, new THREE.TorusGeometry(0.92, 0.08, 10, 48), dark, 0, -0.3, 0, 1, 0.72, 1).rotation.x = Math.PI / 2; // hem rib
+  put(T, new THREE.TorusGeometry(0.925, 0.02, 6, 48), red, 0, -0.16, 0, 1.03, 0.745, 1).rotation.x = Math.PI / 2;  // red piping
   // kangaroo pocket: trapezoid with rounded corners, sits on the belly
   const sh = new THREE.Shape(); const w1 = 0.62, w2 = 0.44, h = 0.5, rr = 0.08;
   sh.moveTo(-w1 + rr, 0); sh.lineTo(w1 - rr, 0); sh.quadraticCurveTo(w1, 0, w1 - 0.02, rr); sh.lineTo(w2, h - rr); sh.quadraticCurveTo(w2 - 0.02, h, w2 - rr, h);
   sh.lineTo(-w2 + rr, h); sh.quadraticCurveTo(-w2 + 0.02, h, -w2, h - rr); sh.lineTo(-w1 + 0.02, rr); sh.quadraticCurveTo(-w1, 0, -w1 + rr, 0);
-  const pg = new THREE.ExtrudeGeometry(sh, { depth: 0.03, bevelEnabled: true, bevelThickness: o.topY ? 0.07 : 0.03, bevelSize: o.topY ? 0.06 : 0.03, bevelSegments: o.topY ? 10 : 3, curveSegments: 6 });
-  const pocket = put(T, pg, hm, 0, puff ? 0.1 : 0.0, puff ? 0.70 : 0.6); pocket.rotation.x = -0.08;
+  const pg = new THREE.ExtrudeGeometry(sh, { depth: 0.03, bevelEnabled: true, bevelThickness: 0.03, bevelSize: 0.03, bevelSegments: 3, curveSegments: 6 });
+  const pocket = put(T, pg, hm, 0, 0.0, 0.6); pocket.rotation.x = -0.08;
   // neckband + strings (the hood itself is part of the logo head)
   if (o.topY) collarAndHood(a, THREE, put, hm, red, o.topY, o.label);
   else put(T, new THREE.TorusGeometry(0.42, 0.09, 10, 28), dark, 0, 2.0, 0.02, 1, 1, 0.85).rotation.x = Math.PI / 2;
@@ -213,16 +210,15 @@ export function softBody(a, THREE, o = {}) {
   // ---- sleeves: tapered lathe tube from inside the shoulder to a ribbed cuff, with a soft elbow fold
   const sp = [[0, 0.32], [0.33, 0.3], [0.37, 0.1], [0.35, -0.35], [0.33, -0.62], [0.34, -0.7], [0.31, -0.78], [0.29, -1.12], [0, -1.16]].reverse().map(([r, y]) => new THREE.Vector2(r, y));
   // points must run bottom -> top: the other way the faces point inward and you see through the sleeve into the cuff
-  const slg = puff ? new THREE.LatheGeometry(smooth([[0, 0.47], [0.2, 0.44], [0.36, 0.31], [0.425, 0.08], [0.42, -0.22], [0.385, -0.5], [0.375, -0.74], [0.385, -0.92], [0.35, -1.05], [0.27, -1.12], [0, -1.14]].reverse(), 60), 40) : new THREE.LatheGeometry(sp, 28);
+  const slg = new THREE.LatheGeometry(sp, 28);
   const handM = new THREE.MeshStandardMaterial({ color: skin, roughness: 0.55 });
   for (const [k, sx] of [['leftArm', 1], ['rightArm', -1]]) {
     const j = a.joints[k];
     hideIn(j);
     const sl = put(j, slg, hm, sx * 0.1, -0.08, 0, 1, 1, 0.95); sl.rotation.z = sx * 0.12;
-    if (puff) put(j, new THREE.SphereGeometry(0.43, 36, 24), hm, sx * -0.16, 0.06, 0, 1.25, 0.96, 0.96).rotation.z = sx * -0.35; // shoulder melts into the body
-    else put(j, new THREE.SphereGeometry(0.42, 22, 16), hm, sx * -0.05, 0.12, 0, 1.15, 0.85, 0.9); // shoulder cap melts into the body
+    put(j, new THREE.SphereGeometry(0.42, 22, 16), hm, sx * -0.05, 0.12, 0, 1.15, 0.85, 0.9); // shoulder cap melts into the body
     put(j, new THREE.CylinderGeometry(0.29, 0.27, 0.17, 20), dark, sx * 0.24, -1.22, 0); // cuff
-    put(j, new THREE.TorusGeometry(puff ? 0.325 : 0.3, 0.02, 8, 40), red, sx * (puff ? 0.225 : 0.235), puff ? -1.165 : -1.14, 0).rotation.x = Math.PI / 2;
+    put(j, new THREE.TorusGeometry(0.3, 0.02, 8, 32), red, sx * 0.235, -1.14, 0).rotation.x = Math.PI / 2;
     // cartoon "C" hand: puffy palm, fat fused fingers curling into a C toward the leg, thumb closing the C
     const hand = new THREE.Group(); hand.position.set(sx * 0.24, -1.5, 0.02); hand.scale.setScalar(1.6); j.add(hand);
     put(hand, new THREE.SphereGeometry(0.21, 24, 18), handM, 0, -0.02, 0, 0.7, 1.0, 1.15);             // palm
