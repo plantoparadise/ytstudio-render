@@ -33,7 +33,18 @@
    "status": "ready",
    "rendered": "2026-12-20T23:12+00:00",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/3c422147691a904e6cbe722a508d6b5238cfe8aa/hx20261220a_2.mp4"
+  },
+  {
+   "jid": "hx20261220b_2",
+   "title": "In this town, you need level 100 to pass the gate",
+   "format": "short",
+   "postAt": "2026-12-21T19:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261220b_2/video.mp4",
+   "duration": 42.362,
+   "status": "ready",
+   "rendered": "2026-12-20T23:41+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/c85f7e798e9d3cb8431ace24b9e313785c410487/hx20261220b_2.mp4"
   }
  ],
- "updated": "2026-12-20T23:20+00:00"
+ "updated": "2026-12-20T23:41+00:00"
 }
