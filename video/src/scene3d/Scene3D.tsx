@@ -186,7 +186,7 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
   const canvas = useRef<HTMLCanvasElement>(null);
   const ref = useRef<{ r: THREE.WebGLRenderer; b: Built; fx?: EffectComposer; anime?: ShaderPass; bokeh?: BokehPass } | null>(null);
   const [ready, setReady] = useState(false);
-  const [handle] = useState(() => delayRender('scene3d init', { timeoutInMilliseconds: 120000 }));
+  const [handle] = useState(() => delayRender('scene3d init', { timeoutInMilliseconds: 400000 }));
 
   useEffect(() => {
     let dead = false;
