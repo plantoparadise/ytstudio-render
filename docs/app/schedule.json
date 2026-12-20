@@ -19,9 +19,10 @@
    "postAt": "2026-12-20T23:30:00Z",
    "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261220b/video.mp4",
    "duration": 42.002,
-   "status": "ready",
+   "status": "posting",
    "rendered": "2026-12-20T18:32+00:00",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/57820da382ab5db5b7d517457d9b834c4cdeb226/hx20261220b.mp4"
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/57820da382ab5db5b7d517457d9b834c4cdeb226/hx20261220b.mp4",
+   "postedAt": "2026-12-20T23:58+00:00"
   },
   {
    "jid": "hx20261220a_2",
@@ -46,5 +47,5 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/c85f7e798e9d3cb8431ace24b9e313785c410487/hx20261220b_2.mp4"
   }
  ],
- "updated": "2026-12-20T23:41+00:00"
+ "updated": "2026-12-20T23:58+00:00"
 }
