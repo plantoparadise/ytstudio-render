@@ -5,6 +5,7 @@ Usage: python tools/mixaudio.py <props.json> <out.wav> <frames> [fps]
 import json, os, subprocess, sys
 import numpy as np
 import soundfile as sf
+from scipy import signal
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUB = os.path.join(ROOT, "video", "public")
@@ -36,6 +37,32 @@ def talk_level(ph, ts):  # talkLevel(): ramp in 0.25 s before a phrase, out 0.35
     return v
 
 
+def speech(x):  # level of the range that carries words, in dB
+    y = signal.sosfilt(signal.butter(4, [300, 5000], "band", fs=SR, output="sos"), x.mean(1))
+    return 20 * np.log10(float(y.std()) + 1e-9)
+
+
+def lines(tm, n):  # sample ranges of every spoken line
+    out = []
+    for s in tm.get("segments", []):
+        ts = [t for t in tm.get("times", []) if s["t0"] - 0.01 <= t[0] < s["t1"]]
+        if ts:
+            out.append((max(0, int((ts[0][0] - 0.05) * SR)), min(n, int((ts[-1][1] + 0.12) * SR))))
+    return out
+
+
+def curve(n, spans, vals, rest, ramp):  # piecewise gain with smooth ramps before and after each line
+    g = np.full(n, rest, np.float32); r = int(ramp * SR)
+    for (a, b), v in zip(spans, vals):
+        g[a:b] = v
+        k = a - max(0, a - r); g[a - k:a] = np.linspace(g[a - k - 1] if a > k else v, v, k)
+        k = min(n, b + r) - b; g[b:b + k] = np.linspace(v, rest, k)
+    return g
+
+
+VOICE_DB, MARGIN_DB = -19.0, 11.0  # every line equally loud; words at least this far above the melody
+
+
 def main():
     props = json.load(open(sys.argv[1], encoding="utf-8"))
     out, frames = sys.argv[2], int(sys.argv[3])
@@ -44,6 +71,9 @@ def main():
     mix = np.zeros((n, 2), np.float32)
     if props.get("audio"):
         vo = load(os.path.join(PUB, props["audio"]))[:n]
+        spans = lines(props.get("timings", {}), len(vo)) if "loud" in props else []
+        if spans:
+            vo = vo * curve(len(vo), spans, [10 ** (np.clip(VOICE_DB - speech(vo[a:b]), -6, 12) / 20) for a, b in spans], 1.0, 0.04)[:, None]
         mix[:len(vo)] += vo
     if props.get("music"):
         mu = load(os.path.join(PUB, props["music"]), props.get("musicFrom", 0))[:n]
@@ -62,7 +92,12 @@ def main():
             else:
                 dull = np.stack([np.convolve(mu[:, c], np.ones(64) / 64, "same") for c in (0, 1)], 1)
                 mu = mu * (1 - w[:, None]) + dull * w[:, None] * 1.4
-        mix[:len(mu)] += mu * g[:, None]
+        mu = mu * g[:, None]
+        if "loud" in props and props.get("audio") and spans:  # strong beat: while someone talks the bass stays, only the melody range dips
+            bass = signal.sosfiltfilt(signal.butter(2, 180, "low", fs=SR, output="sos"), mu, axis=0).astype(np.float32); top = mu - bass
+            dip = [10 ** (min(0.0, VOICE_DB - MARGIN_DB - speech(mu[a:b])) / 20) for a, b in spans if b <= len(mu)]
+            mu = bass + top * curve(len(mu), [x for x in spans if x[1] <= len(mu)], dip, 1.0, 0.18)[:, None]
+        mix[:len(mu)] += mu
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     if props.get("ambience"):  # night-town bed (wind + distant murmur), ~-30 dB under the voice
         import hussly_sfx as _hs
