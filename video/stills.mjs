@@ -20,8 +20,10 @@ let labels = [];
 if (!frames) {
   const segs = props.timings?.segments || [];
   const beats = []; for (const s of segs) if (s.kind === 'say') beats.push([s.t0, s.t1]); else if (beats.length) beats[beats.length - 1][1] = s.t1;
-  frames = beats.map(([a, b]) => Math.round(((a + b) / 2) * 30));
-  labels = beats.map((_, i) => `beat ${i}`);
+  // long wordless moments hold several shots: one still every ~2.5 s
+  const picks = beats.flatMap(([a, b], i) => { const n = Math.max(1, Math.round((b - a) / 2.5)); return Array.from({ length: n }, (_, k) => [a + ((k + 0.5) / n) * (b - a), `beat ${i}${n > 1 ? ' ' + (k + 1) : ''}`]); });
+  frames = picks.map(([t]) => Math.round(t * 30));
+  labels = picks.map(([, l]) => l);
 }
 labels = frames.map((f, i) => `${labels[i] || 'f' + f} @${(f / 30).toFixed(1)}s`);
 
@@ -35,7 +37,7 @@ for (let i = 0; i < frames.length; i++) {
   const out = path.join(outDir, `s${String(i).padStart(3, '0')}.png`);
   if (process.argv.includes('--reuse') && fs.existsSync(out)) { files.push([out, labels[i]]); continue; }
   try {
-    await renderStill({ composition, serveUrl, output: out, frame: f, inputProps: props, scale, puppeteerInstance: browser, chromiumOptions: { gl }, logLevel: 'error' });
+    await renderStill({ composition, serveUrl, output: out, frame: f, inputProps: props, scale, puppeteerInstance: browser, chromiumOptions: { gl }, timeoutInMilliseconds: 420000, logLevel: 'error' });
     files.push([out, labels[i]]);
   } catch (e) { console.error(`still ${labels[i]} failed: ${String(e.message || e).split('\n')[0]}`); }
 }
