@@ -11,6 +11,7 @@ import { WhatIf, whatIfLength, WhatIfProps } from './toy/WhatIf';
 import { Explainer, explainerLength, ExplainerProps } from './toy/Explainer';
 import { Scene3D, scene3dLength, Scene3DProps } from './scene3d/Scene3D';
 import { ToonDemo } from './toon/Demo';
+import { Avatar, Banner } from './toon/Brand';
 import { ToonThumb } from './toon/Thumb';
 import { ToonFilm, ToonPlayer, toonLength } from './toon/Player';
 import { THEMES, Theme, hexA, fMono } from './theme';
@@ -130,6 +131,8 @@ export const Root: React.FC = () => (
       calculateMetadata={({ props }) => ({ durationInFrames: scene3dLength(props) })} />
     <Composition id="Toon" component={ToonPlayer} width={1920} height={1080} fps={30} durationInFrames={300} defaultProps={{ beats: [{ say: '', dur: 60, cam: [960, 540, 1], cast: [] }] } as ToonFilm}
       calculateMetadata={({ props }) => ({ durationInFrames: toonLength(props.beats) })} />
+    <Still id="Avatar" component={Avatar} width={1024} height={1024} />
+    <Still id="Banner" component={Banner} width={2560} height={1440} />
     <Still id="ToonThumb" component={ToonThumb} width={1280} height={720} defaultProps={{ a: '“who paused', b: 'her?!”' }} />
     <Still id="ToonDemo" component={ToonDemo} width={1920} height={1080} defaultProps={{ view: 'sheet' }} />
     <Still id="Thumb" component={Thumb} width={1280} height={720} defaultProps={{ channel: 'business', text: 'The bank that *vanished*', big: '$40B', tag: 'IN 72 HOURS' }} />
