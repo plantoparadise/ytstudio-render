@@ -167,7 +167,7 @@ export const Toon: React.FC<ToonProps> = ({ who, fit = {}, x = 0, y = 0, s = 1, 
         {B && <path d="M-70,52 A91,87 0 0 1 -89,12" fill="none" stroke="#fff" strokeWidth={5} strokeLinecap="round" opacity={0.28} />}
         {H && <>
           <path d="M-97,24 Q-92,-10 -72,-36 Q-66,-46 -64,-58 Q-50,-38 -28,-32 Q-34,-48 -30,-62 Q-8,-38 18,-30 Q12,-48 16,-62 Q36,-42 58,-38 Q56,-50 58,-60 Q88,-30 97,24 Q106,-66 54,-92 Q0,-110 -54,-92 Q-106,-66 -97,24Z" fill={hair} stroke={hair} strokeWidth={6} strokeLinejoin="round" />
-          <path d="M-28,-32 Q-50,-38 -64,-58 Q-62,-80 -44,-96 Q-50,-58 -28,-32Z M58,-38 Q36,-42 16,-62 Q16,-84 30,-100 Q30,-62 58,-38Z" fill={RED} />
+          {!N && <path d="M-28,-32 Q-50,-38 -64,-58 Q-62,-80 -44,-96 Q-50,-58 -28,-32Z M58,-38 Q36,-42 16,-62 Q16,-84 30,-100 Q30,-62 58,-38Z" fill={RED} />}
           <path d="M-97,24 Q-92,-10 -72,-36 Q-66,-46 -64,-58 Q-50,-38 -28,-32 Q-34,-48 -30,-62 Q-8,-38 18,-30 Q12,-48 16,-62 Q36,-42 58,-38 Q56,-50 58,-60 Q88,-30 97,24" fill="none" {...out} />
           <path d="M-62,-74 Q-20,-98 26,-92" stroke="#fff" opacity={0.16} strokeWidth={7} strokeLinecap="round" fill="none" />
         </>}

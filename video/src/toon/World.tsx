@@ -11,7 +11,7 @@ export const Rod = ({ f = 0 }) => <g fill="none" strokeLinecap="round"><path d="
 
 const Tower: React.FC<{ x: number; w: number; top: number; c: string; lit: string; k: number; night: boolean }> = ({ x, w, top, c, lit, k, night }) => <g transform={`translate(${x},0)`}>
   <rect y={top} width={w} height={760 - top} fill={c} /><rect x={w * 0.72} y={top} width={w * 0.28} height={760 - top} fill="#120c36" opacity={0.25} />
-  {k % 2 ? <path d={`M${w * 0.3},${top} v-46 M${w * 0.3 - 18},${top - 52} l18,14 l18,-14`} stroke={c} strokeWidth={6} /> : <rect x={w * 0.2} y={top - 26} width={w * 0.34} height={28} fill={c} />}
+  {k % 2 ? <path d={`M${w * 0.3},${top} v-46 M${w * 0.3 - 18},${top - 52} l18,14 l18,-14`} fill="none" stroke={c} strokeWidth={6} /> : <rect x={w * 0.2} y={top - 26} width={w * 0.34} height={28} fill={c} />}
   {Array.from({ length: Math.floor((690 - top) / 52) * 4 }, (_, i) => <rect key={i} x={16 + (i % 4) * ((w - 28) / 4)} y={top + 24 + Math.floor(i / 4) * 52} width={(w - 28) / 4 - 12} height={28} rx={2} fill={(i * 7 + k * 3) % (night ? 9 : 5) < 2 ? lit : '#2c2860'} opacity={0.8} />)}</g>;
 const FAR = [[60, 120, 430], [420, 140, 500], [760, 110, 455], [1190, 130, 400], [1500, 120, 520], [1800, 130, 450], [2080, 110, 480]];
 const NEAR = [[230, 190, 300], [560, 130, 540], [1430, 230, 250], [1900, 170, 420], [2260, 150, 520]];
