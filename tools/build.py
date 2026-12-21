@@ -58,6 +58,7 @@ def story(channel, job, plan):
         b["dur"] = int((sec + float(b.pop("hold", 0))) * FPS) + 2
         for s in b.get("sfx", []) if plan["kind"] == "toon" else []:
             if isinstance(s["at"], float): s["at"] = int(s["at"] * b["dur"])
+        if b.get("still") and beats: b["still"] = beats[-1]["dur"]  # paused copy of the shot before
         at += b["dur"]; beats.append(b)
     print(f"duration {at / FPS:.1f}s")
     pp = os.path.join(job, "props.json")

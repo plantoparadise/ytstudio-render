@@ -8,7 +8,7 @@ import { PEOPLE, random } from './People';
 import { INK, Pitchfork, Raft, Rod, Swimmer, World } from './World';
 
 export type Actor = { who: 'hussly' | 'hero' | 'farmer' | 'person' | 'item' | 'shark' | 'fish'; x: number; y: number; s?: number; mood?: Mood; act?: string; turn?: number; look?: [number, number]; tilt?: number; to?: [number, number]; at?: number; raft?: boolean; c?: string; mood2?: Mood; when?: number; name?: string; text?: string; free?: boolean; top?: boolean; hold?: string; holdT?: string; rot?: number };
-export type ToonBeat = { say: string; dur: number; audio?: string; amp?: number[]; by?: string; cam: number[]; cast: Actor[]; night?: boolean; roof?: boolean; speed?: number; raft?: { x: number; y: number; s?: number; rope?: [number, number] }; eye?: boolean; day?: string; bubble?: { text: string; x: number; y: number; tail?: number }; shake?: boolean; place?: string; freeze?: number; thaw?: number; mute?: boolean; sfx?: { n: string; at?: number; v?: number }[] };
+export type ToonBeat = { say: string; dur: number; audio?: string; amp?: number[]; by?: string; cam: number[]; cast: Actor[]; night?: boolean; roof?: boolean; speed?: number; raft?: { x: number; y: number; s?: number; rope?: [number, number] }; eye?: boolean; day?: string; bubble?: { text: string; x: number; y: number; tail?: number }; shake?: boolean; place?: string; freeze?: number; still?: number; thaw?: number; mute?: boolean; sfx?: { n: string; at?: number; v?: number }[] };
 export type ToonFilm = { beats: ToonBeat[]; music?: string };
 loadFont('normal', { weights: ['700'], subsets: ['latin'] });
 const cl = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
@@ -53,7 +53,7 @@ const Sound: React.FC<{ b: ToonBeat }> = ({ b }) => <>
 
 const Shot: React.FC<{ b: ToonBeat; g: number }> = ({ b, g }) => {
   const f = useCurrentFrame(), t = g + f, fz = b.freeze === undefined ? 1e9 : b.freeze * b.dur, th = b.thaw === undefined ? 1e9 : b.thaw * b.dur;
-  const frozen = f >= fz && f < th, wf = f < fz ? f : f < th ? fz : fz + f - th, wt = (b.freeze === 0 ? 0 : g) + wf; // world clock stops while the hero keeps moving
+  const frozen = !!b.still || (f >= fz && f < th), wf = b.still ? b.still - 1 : f < fz ? f : f < th ? fz : fz + f - th, wt = b.still ? g - 1 : (b.freeze === 0 ? 0 : g) + wf; // world clock stops while the hero keeps moving
   const e = interpolate(f, [0, b.dur], [0, 1], { ...cl, easing: Easing.inOut(Easing.sin) });
   const [x1, y1, z1, x2 = x1, y2 = y1, z2 = z1 * 1.05] = b.cam, z = z1 + (z2 - z1) * e;
   const sh = b.shake ? 7 * Math.exp(-f / 40) : 0, cx = x1 + (x2 - x1) * e + sh * Math.sin(f * 2.1), cy = y1 + (y2 - y1) * e + sh * Math.cos(f * 2.7);

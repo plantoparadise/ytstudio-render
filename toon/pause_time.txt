@@ -178,6 +178,3 @@ HERO: Why did you stop? | c1120 | #chair@800,960 grandma@800,960:happy:sit:.4! h
 GRANDMA: Your mother was born. I didn't want to miss it. | c800 | | F mute H.8
 She snaps. And the snow comes down again. | w | #chair@800,960 grandma@800,960:happy:snap:.3! sister@560:happy:snap:.3 hero@1120:happy:idle:-.4 mom@1420:happy:idle:-.4 #jar@1560,700 #snow@960,540^ | T.35 H.7
 So, would you want to pause time? | c1120 | #chair@800,960 grandma@800,960:happy:sit:.4 hero@1120:smug:snap | H.5
-Tell us in the comments. | c1120 | #chair@800,960 grandma@800,960:happy:sit:.4 hero@1120:happy:hips:-.1 | H.2
-=street
-And subscribe, so you don't miss the next one. | w | crowd:9@60-1860,850:happy hero@760,985*1.1:smug/happy:snap:.3 farmer@1190,985*1.1:happy:cheer:-.3 sister@980,985:happy:cheer #subscribe@960,250*1.15^ | H4.5 Swhoosh.1 CTA

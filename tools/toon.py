@@ -85,6 +85,14 @@ def main(src, job):
             q = [x, h + 95, 1.5, x, h + 85, 1.62] if cam[0] == "m" else [x, h + 14, 2.35, x, h + 8, 2.55]
         if len(beats) % 3 == 2: q = q[3:] + q[:3]  # some shots pull out instead of pushing in
         b["cam"] = q; beats.append(b)
+    # every video ends the same way: the last shot is paused, SUBSCRIBE appears on it and the narrator says it
+    last = json.loads(json.dumps(beats[-1])); x, y, z = last["cam"][3:]
+    for a in last["cast"]:
+        a.pop("free", None); a["mood"] = a.pop("mood2", a.get("mood", "neutral"))
+    for k in ("by", "freeze", "thaw", "sfx", "shake"): last.pop(k, None)
+    last["cast"].append(dict(who="item", name="subscribe", x=round(x), y=round(y + 300 / z), s=round(1.5 / z, 3), free=True))
+    last.update(say="Subscribe for the next one.", still=1, hold=2.2, cam=[x, y, z, x, y, z], sfx=[dict(n="pop", at=48, v=.35), dict(n="ding", at=52, v=.3)])
+    beats.append(last)
     meta.update(channel="toon", kind="toon", beats=beats, cfg=dict(voice="am_michael", speed=meta.pop("speed", 1.12), cast=VOICES))
     json.dump(meta, open(f"queue/{job}.json", "w", encoding="utf-8"), indent=0, ensure_ascii=False)
     print(job, len(beats), "shots", sum(len(b["say"].split()) for b in beats), "words")
