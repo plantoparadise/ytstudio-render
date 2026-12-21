@@ -1,0 +1,111 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261221b",
+ "format": "short",
+ "music": "titan",
+ "voices": "gemini",
+ "seed": 221,
+ "chunk": 72,
+ "title": "In this town, if you're weak, you go UP",
+ "caption": "In this town, if you're weak, you go up. My friend went up... so I went to get him. Who would jump up there for you?",
+ "description": "In this town, if you're weak, you go up. My friend went up... so I went to get him. Who would jump up there for you?",
+ "hashtags": [
+  "#inthistown",
+  "#aura",
+  "#animation",
+  "#friendship",
+  "#shorts"
+ ],
+ "segments": [
+  {
+   "say": "In this town, if you're weak, you go UP.",
+   "who": "hero"
+  },
+  {
+   "say": "Stay up there, little FARMER.",
+   "who": "king",
+   "style": "a huge, booming, arrogant champion strongman, mocking and amused"
+  },
+  {
+   "say": "He's with ME.",
+   "who": "hero"
+  },
+  {
+   "pause": 5.2
+  },
+  {
+   "say": "Pile it ALL on my side!",
+   "who": "king",
+   "style": "a huge booming champion strongman, furious, shouting"
+  },
+  {
+   "pause": 9.2
+  },
+  {
+   "say": "Please don't leave me.",
+   "who": "farmer",
+   "style": "a shy, gentle young farmer, nervous and a little scared, voice soft and slightly shaky"
+  },
+  {
+   "say": "You don't need me.",
+   "who": "hero",
+   "style": "calm, quiet, warm, slow"
+  },
+  {
+   "pause": 9.6
+  }
+ ],
+ "captionStyle": "aura",
+ "ambience": 0.04,
+ "drop": "s3+3.1",
+ "musicMap": {
+  "drop": "s3+3.1",
+  "quiet": "s4-0.1",
+  "drop2": "s8+4.9"
+ },
+ "tail": 0.5,
+ "sfx": [
+  [
+   "s3+2.3",
+   "reverse",
+   0.4
+  ],
+  [
+   "s3+3.1",
+   "wall",
+   0.85
+  ],
+  [
+   "s5+0.8",
+   "impact",
+   0.5
+  ],
+  [
+   "s5+2.2",
+   "impact",
+   0.6
+  ],
+  [
+   "s8+1.3",
+   "step",
+   0.5
+  ],
+  [
+   "s8+4.9",
+   "wall",
+   0.85
+  ],
+  [
+   "s8+6.6",
+   "impact",
+   0.55
+  ],
+  [
+   "s8+8.7",
+   "pop",
+   0.35
+  ]
+ ],
+ "postAt": "2026-12-22T19:00:00Z"
+}
