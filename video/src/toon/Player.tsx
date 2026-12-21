@@ -14,7 +14,7 @@ loadFont('normal', { weights: ['700'], subsets: ['latin'] });
 const cl = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
 type Pose = { armL?: Limb; armR?: Limb; legL?: Limb; legR?: Limb; dy?: number; lean?: number; holdL?: React.ReactNode; holdR?: React.ReactNode };
-const pose = (act: string, f: number): Pose => {
+export const pose = (act: string, f: number): Pose => {
   const b = Math.sin(f / 15), q = Math.sin(f * 0.85), w = Math.sin(f * 0.42);
   switch (act) {
     case 'hips': return { armL: [38 + b, -34], armR: [16 + 2 * b, 8], lean: b * 0.6 };

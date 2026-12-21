@@ -6,12 +6,23 @@ Cast:   name@x[,y][*size][:mood[/mood2]][:act][:turn][+heldItem[=text]][>x2] ; !
         #item[=text]@x,y[*size][~angle] ; crowd:N@x1-x2[,y][:mood]      (_ = space)
 Flags:  F[.4] freeze from 40% of the shot, T[.5] unfreeze, H0.6 extra silence, S<sfx>[.3], shake, mute
 """
-import json, re, sys
+import json, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 KID = {"hero": .82, "friend": .82, "bully": .9, "sister": .62, "girl": .82}
 MOODS = "neutral chill smug happy shock scared angry sad".split()
 VOICES = {"friend": ["am_puck", 1.12], "bully": ["am_fenrir", 1.1], "mom": ["af_sarah", 1.08], "sister": ["af_sky", 1.12], "grandma": ["bf_emma", .95],
-          "teacher": ["af_kore", 1.08], "doctor": ["bm_george", 1.0], "hero": ["am_echo", 1.08], "news": ["af_bella", 1.12]}
+          "teacher": ["af_kore", 1.08], "doctor": ["bm_george", 1.0], "farmer": ["am_puck", 1.2], "shark": ["am_onyx", 1.0], "fish": ["af_nicole", 1.0], "mayor": ["bm_lewis", 1.05], "cop": ["am_adam", 1.08], "girl": ["af_heart", 1.12], "driver": ["am_eric", 1.05], "shopkeeper": ["am_liam", 1.08], "hero": ["am_echo", 1.08], "news": ["af_bella", 1.12]}
+
+
+def known():
+    rd = lambda f: open(os.path.join(ROOT, "video", "src", "toon", f), encoding="utf-8").read()
+    pl = rd("Places.tsx"); cut = pl.index("export const Item")
+    return {"places": re.findall(r"case '(\w+)'", pl[:cut]) + ["street"], "items": re.findall(r"case '(\w+)'", pl[cut:]),
+            "people": ["hero", "farmer", "shark (swims, y 870)", "fish (swims, y 800)"] + re.findall(r"^  (\w+): \{", rd("People.ts"), re.M),
+            "acts": sorted(set(re.findall(r"case '(\w+)': return", rd("Player.tsx")))), "moods": MOODS, "voices (NAME: text)": sorted(VOICES),
+            "sounds (S<name><volume>)": "whoosh pop ding boom splash rumble siren buzz tick creak paper stamp riser poof snap timestop jet".split()}
 
 
 def main(src, job):
@@ -37,7 +48,7 @@ def main(src, job):
             hold = re.search(r"\+(\w+)(?:=([^:>]*))?", t)
             if hold: t = t.replace(hold.group(0), "")
             p = t.split(":"); n, x, y, s = re.match(r"(\w+)@(-?\d+)(?:,(-?\d+))?(?:\*([\d.]+))?$", p[0]).groups()
-            d = dict(who=n if n in ("hero", "farmer") else "person", x=int(x), y=int(y or feet()), s=float(s or (grow if n == "hero" else KID.get(n, .98))), **a)
+            d = dict(who=n if n in ("hero", "farmer", "shark", "fish") else "person", x=int(x), y=int(y or (870 if n == "shark" else 800 if n == "fish" else feet())), s=float(s or (grow if n == "hero" else KID.get(n, .98))), **a)
             if d["who"] == "person": d["name"] = n
             for q in p[1:]:
                 if re.match(r"-?[\d.]+$", q): d["turn"] = float(q); d["look"] = [float(q) * 1.3, 0]
@@ -49,7 +60,12 @@ def main(src, job):
         if m: d["to"] = [int(m.group(1)), d["y"]]; d["at"] = 6
         return [d]
 
-    for ln in body.splitlines():
+    K, bad = known(), []
+    thumb = meta.get("thumb")
+    if thumb and isinstance(thumb.get("cast"), str):
+        thumb["cast"] = [d for i, t in enumerate(thumb["cast"].split()) for d in tok(t, i)]
+    for no, ln in enumerate(body.splitlines(), head.count("\n") + 3):
+      try:
         ln = ln.strip()
         if not ln or ln.startswith("//"): continue
         if ln.startswith("!grow"): grow = float(ln.split()[1]); continue
@@ -57,7 +73,7 @@ def main(src, job):
             p = ln[1:].split(); place = p[0]; night = "night" in p; cast = []
             day = next((q[4:].replace("_", " ") for q in p if q.startswith("day=")), None); continue
         f = [x.strip() for x in ln.split("|")] + [""] * 3
-        by = re.match(r"([A-Z]{3,8}): ", f[0]); say = f[0][by.end():] if by else f[0]
+        by = re.match(r"([A-Z]{3,10}): ", f[0]); say = f[0][by.end():] if by else f[0]
         if f[2]: cast = [d for i, t in enumerate(f[2].split()) for d in tok(t, i)]
         c = [dict(a) for a in cast]; b = dict(say=say, place=place, cast=c)
         if by: b["by"] = by.group(1).lower()
@@ -85,6 +101,17 @@ def main(src, job):
             q = [x, h + 95, 1.5, x, h + 85, 1.62] if cam[0] == "m" else [x, h + 14, 2.35, x, h + 8, 2.55]
         if len(beats) % 3 == 2: q = q[3:] + q[:3]  # some shots pull out instead of pushing in
         b["cam"] = q; beats.append(b)
+        if place not in K["places"]: bad.append(f"line {no}: unknown place {place}")
+        for a in c:
+            if a["who"] == "item" and a["name"] not in K["items"]: bad.append(f"line {no}: unknown item #{a['name']}")
+            if a["who"] == "person" and a["name"] not in K["people"] and not a["name"].isdigit(): bad.append(f"line {no}: unknown person {a['name']}")
+            if a.get("act") and a["act"] not in K["acts"] + ["idle"]: bad.append(f"line {no}: unknown act or mood {a['act']}")
+        if by and by.group(1).lower() not in VOICES: bad.append(f"line {no}: no voice for {by.group(1)}")
+        if len(say.split()) > 26: bad.append(f"line {no}: too long for one shot, split it: {say[:50]}")
+      except Exception as e:
+        bad.append(f"line {no}: cannot read ({type(e).__name__}: {e}) {ln[:90]}")
+    if bad:
+        print("\n".join(dict.fromkeys(bad))); raise SystemExit(f"{len(bad)} problems")
     # every video ends the same way: the last shot is paused, SUBSCRIBE appears on it and the narrator says it
     last = json.loads(json.dumps(beats[-1])); x, y, z = last["cam"][3:]
     for a in last["cast"]:
@@ -94,8 +121,12 @@ def main(src, job):
     last.update(say="Subscribe for the next one.", still=1, hold=2.2, cam=[x, y, z, x, y, z], sfx=[dict(n="pop", at=48, v=.35), dict(n="ding", at=52, v=.3)])
     beats.append(last)
     meta.update(channel="toon", kind="toon", beats=beats, cfg=dict(voice="am_michael", speed=meta.pop("speed", 1.12), cast=VOICES))
-    json.dump(meta, open(f"queue/{job}.json", "w", encoding="utf-8"), indent=0, ensure_ascii=False)
+    json.dump(meta, open(os.path.join(ROOT, "queue", job + ".json"), "w", encoding="utf-8"), indent=0, ensure_ascii=False)
     print(job, len(beats), "shots", sum(len(b["say"].split()) for b in beats), "words")
 
 
-main(*sys.argv[1:3])
+if __name__ == "__main__":
+    if sys.argv[1] == "--list":
+        for k, v in known().items(): print(f"{k}: {' '.join(dict.fromkeys(v))}")
+    else:
+        main(*sys.argv[1:3])

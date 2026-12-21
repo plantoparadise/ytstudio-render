@@ -76,7 +76,10 @@ def story(channel, job, plan):
     else:
         npx("render", "Story", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
     desc = plan.get("description", "").strip() + "\n\n" + " ".join(plan.get("hashtags", ["#shorts"]))
-    json.dump({"title": plan["title"][:100], "description": desc[:4900], "tags": plan.get("tags", [])[:15], "categoryId": "27", "ai": plan["kind"] != "toon", "duration": at / FPS},
+    if plan["kind"] == "toon":
+        tp = os.path.join(job, "thumb_props.json"); json.dump(plan.get("thumb") or {}, open(tp, "w", encoding="utf-8"))
+        npx("still", "ToonThumb", os.path.join(job, "thumb.jpg"), f"--props={tp}", "--image-format=jpeg", "--jpeg-quality=92")
+    json.dump({"title": plan["title"][:100], "format": "long" if plan["kind"] == "toon" else "short", "toon": plan["kind"] == "toon", "description": desc[:4900], "tags": plan.get("tags", [])[:15], "categoryId": "27", "ai": plan["kind"] != "toon", "duration": at / FPS},
               open(os.path.join(job, "meta.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print("done:", job)
 

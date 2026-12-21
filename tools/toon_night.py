@@ -1,0 +1,83 @@
+"""Nightly 2D "What if you..." long video (toon.yml). No PC needed.
+  write [--test] [--script=toon/x.txt]   Claude writes toon/<jid>.txt (brief: TOON.md), it is checked, committed; prints jid for the render job
+  stills <jid>                           tiny contact sheets of every shot + thumbnail in out/<jid>/ (no voices needed)
+A run that was cut (usage limit) keeps its half-written script; the later run the same morning continues it.
+"""
+import datetime as dt, glob, json, os, re, shutil, subprocess, sys, time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+from director import REPO, notify, sh  # noqa: E402
+
+POST = (10, 45)  # UTC = 11:45 Tunis
+Q = lambda j: os.path.join(ROOT, "queue", j + ".json")
+
+
+def stills(jid):
+    plan = json.load(open(Q(jid), encoding="utf-8")); out = os.path.join(ROOT, "out", jid); shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
+    for b in plan["beats"]:
+        b["dur"] = 90; b.pop("sfx", None)
+        if b.get("still"): b["still"] = 90
+    json.dump({"beats": plan["beats"]}, open(os.path.join(out, "p.json"), "w", encoding="utf-8")); n = len(plan["beats"])
+    v = os.path.join(ROOT, "video")
+    json.dump(plan.get("thumb") or {}, open(os.path.join(out, "t.json"), "w", encoding="utf-8"))
+    subprocess.run(["node", "stills.mjs", f"../out/{jid}/p.json", f"../out/{jid}/s", ",".join(str(i * 90 + 62) for i in range(n)), "--comp=Toon", "--scale=0.12", "--jpg", "--nosheet", "--jobs=4",
+                    f"--also=ToonThumb,../out/{jid}/t.json,../out/{jid}/thumb.jpg"], cwd=v, check=True, stdout=subprocess.DEVNULL)
+    per = 132
+    for k in range(0, n, per):
+        m = min(per, n - k)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-start_number", str(k), "-i", os.path.join(out, "s", "s%03d.jpg"), "-frames:v", "1", "-vf", f"trim=end_frame={m},scale=170:-1,tile=11x{-(-m // 11)}:padding=3", os.path.join(out, "abcdef"[k // per] + ".jpg")], check=True)
+    print(f"look at out/{jid}/: " + " ".join(sorted(os.path.basename(f) for f in glob.glob(os.path.join(out, "*.jpg")))) + " (shots left to right, 11 per row, 132 per picture)")
+
+
+def git_push(msg, *files):
+    sh("git", "config", "user.name", "hussly-director"); sh("git", "config", "user.email", "hussly-director@users.noreply.github.com")
+    files = [f for f in files if os.path.exists(os.path.join(ROOT, f))]
+    if not files: return
+    sh("git", "add", *files)
+    if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode == 0: return
+    sh("git", "commit", "-qm", msg)
+    for i in range(8):
+        if subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT).returncode == 0 and subprocess.run(["git", "push", "-q"], cwd=ROOT).returncode == 0: return
+        time.sleep(5 + i * 5)
+    raise SystemExit("push failed")
+
+
+def give(jid):
+    print("render:", jid or "(nothing to do)")
+    if os.environ.get("GITHUB_OUTPUT"): open(os.environ["GITHUB_OUTPUT"], "a").write(f"jid={jid}\n")
+
+
+def write():
+    test = "--test" in sys.argv; given = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--script=")), "")
+    now = dt.datetime.now(dt.timezone.utc); jid = ("test_tn" if test else "tn") + now.strftime("%Y%m%d"); src = f"toon/{jid}.txt"
+    if os.path.exists(Q(jid)) and not test:  # script finished earlier today
+        done = subprocess.run(["gh", "release", "view", jid, "-R", REPO], capture_output=True).returncode == 0
+        return give("" if done else jid)
+    if given:
+        shutil.copy(os.path.join(ROOT, given), os.path.join(ROOT, src))
+    else:
+        old = [json.load(open(f, encoding="utf-8")).get("title", "") for f in sorted(glob.glob(os.path.join(ROOT, "queue", "tn*.json")))[-60:]]
+        brief = open(os.path.join(ROOT, "TOON.md"), encoding="utf-8").read().replace("JID", jid)
+        r = subprocess.run([shutil.which("claude"), "-p", "--output-format", "text", "--max-turns", "45", "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
+                           input=f"{brief}\n\n---\nJID = {jid}\nRecent videos (never repeat their idea):\n" + "\n".join("- " + t for t in ["What If You Could Pause Time Whenever You Wanted?"] + old) + "\n\nGo.",
+                           cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=110 * 60)
+        print((r.stdout or "")[-2500:]); print((r.stderr or "")[-1000:])
+        if f"TOON_DONE {jid}" not in (r.stdout or ""):
+            git_push(f"toon: {jid} unfinished script", src, "video/src/toon/Places.tsx")
+            why = re.search(r"TOON_FAIL \S+ (.*)", r.stdout or "")
+            notify(f"2D long video not finished: {why.group(1)[:140] if why else 'the writer stopped (Claude usage limit?)'}. The 08:00 UTC run tries once more.")
+            raise SystemExit("writer did not finish")
+    sh(sys.executable, "tools/toon.py", src, jid)
+    plan = json.load(open(Q(jid), encoding="utf-8")); words = sum(len(b["say"].split()) for b in plan["beats"])
+    if not given and words < 2400:
+        os.remove(Q(jid)); git_push(f"toon: {jid} short script", src); notify(f"2D long video: the script was too short ({words} words). Nothing was posted."); raise SystemExit("too short")
+    if not (plan.get("thumb") or {}).get("cast") or not plan.get("description"): raise SystemExit("thumbnail or description missing")
+    at = now.replace(hour=POST[0], minute=POST[1], second=0, microsecond=0)
+    if at < now + dt.timedelta(minutes=70): at += dt.timedelta(days=1)
+    plan["postAt"] = at.strftime("%Y-%m-%dT%H:%M:00Z"); json.dump(plan, open(Q(jid), "w", encoding="utf-8"), ensure_ascii=False)
+    git_push(f"toon: {jid} {plan['title']}", src, f"queue/{jid}.json", "video/src/toon/Places.tsx"); give(jid)
+
+
+if __name__ == "__main__":
+    stills(sys.argv[2]) if sys.argv[1] == "stills" else write()

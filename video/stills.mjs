@@ -31,19 +31,34 @@ const needRender = !(process.argv.includes('--reuse') && frames.every((_, i) => 
 const serveUrl = needRender ? await bundle({ entryPoint: path.resolve('src/index.ts'), webpackOverride: (c) => c }) : null;
 const browser = needRender ? await openBrowser('chrome', { chromiumOptions: { gl } }) : null;
 const composition = needRender ? await selectComposition({ serveUrl, id: comp, inputProps: props, puppeteerInstance: browser, chromiumOptions: { gl } }) : { durationInFrames: 1e9 };
-const files = [];
-for (let i = 0; i < frames.length; i++) {
-  const f = Math.min(frames[i], composition.durationInFrames - 1);
-  const out = path.join(outDir, `s${String(i).padStart(3, '0')}.png`);
-  if (process.argv.includes('--reuse') && fs.existsSync(out)) { files.push([out, labels[i]]); continue; }
-  try {
-    await renderStill({ composition, serveUrl, output: out, frame: f, inputProps: props, scale, puppeteerInstance: browser, chromiumOptions: { gl }, timeoutInMilliseconds: 420000, logLevel: 'error' });
-    files.push([out, labels[i]]);
-  } catch (e) { console.error(`still ${labels[i]} failed: ${String(e.message || e).split('\n')[0]}`); }
-}
+const jpg = process.argv.includes('--jpg'), ext = jpg ? 'jpg' : 'png'; // --jpg: every still has the same pixel format
+const done = new Array(frames.length).fill(null);
+let next = 0;
+const worker = async () => {
+  for (let i = next++; i < frames.length; i = next++) {
+    const f = Math.min(frames[i], composition.durationInFrames - 1);
+    const out = path.join(outDir, `s${String(i).padStart(3, '0')}.${ext}`);
+    if (process.argv.includes('--reuse') && fs.existsSync(out)) { done[i] = [out, labels[i]]; continue; }
+    try {
+      await renderStill({ composition, serveUrl, output: out, frame: f, inputProps: props, scale, imageFormat: jpg ? 'jpeg' : 'png', puppeteerInstance: browser, chromiumOptions: { gl }, timeoutInMilliseconds: 420000, logLevel: 'error' });
+      done[i] = [out, labels[i]];
+    } catch (e) { console.error(`still ${labels[i]} failed: ${String(e.message || e).split('\n')[0]}`); }
+  }
+};
+// --also=Comp,props.json,out.jpg : one extra still (thumbnail) from the same bundle
+const also = opt('also', '');
+const extra = async () => {
+  if (!also) return;
+  const [id, p, output] = also.split(','), inputProps = JSON.parse(fs.readFileSync(p, 'utf8'));
+  const c = await selectComposition({ serveUrl, id, inputProps, puppeteerInstance: browser, chromiumOptions: { gl } });
+  await renderStill({ composition: c, serveUrl, output, inputProps, scale: 0.5, imageFormat: 'jpeg', puppeteerInstance: browser, chromiumOptions: { gl }, logLevel: 'error' });
+};
+await Promise.all([...Array.from({ length: Number(opt('jobs', '1')) }, worker), extra()]);
+const files = done.filter(Boolean);
 if (browser) await browser.close({ silent: true });
 
 // contact sheets: 4 per row, 8 per sheet, beat label burned in (ffmpeg drawtext)
+if (process.argv.includes('--nosheet')) { console.log(`${files.length}/${frames.length} stills ok`); process.exit(files.length === frames.length ? 0 : 1); }
 const per = 8;
 const font = process.platform === 'win32' ? ":fontfile='C\\:/Windows/Fonts/arialbd.ttf'" : '';
 for (let s = 0; s * per < files.length; s++) {

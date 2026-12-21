@@ -1,5 +1,6 @@
 // Rooms, streets and props. A place is only the background; everything the hero uses is an Item in the cast list.
 import React from 'react';
+import { World } from './World';
 export const INK = '#15131a';
 const o = { stroke: INK, strokeWidth: 5, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const };
 const R = (x: number, y: number, w: number, h: number, fill: string, rx = 0, line = true) => <rect key={`${x},${y},${w}`} x={x} y={y} width={w} height={h} rx={rx} fill={fill} {...(line ? o : {})} />;
@@ -32,6 +33,8 @@ export const Place: React.FC<{ name: string; f: number; night?: boolean }> = ({ 
     case 'fire': return <><Street f={f} night /><g>{R(620, 60, 680, 684, '#8c4238')}{Array.from({ length: 12 }, (_, i) => { const x = 670 + (i % 4) * 152, y = 110 + Math.floor(i / 4) * 170; return <g key={i}>{R(x, y, 100, 110, '#ffcf4a', 4)}<Flame x={x + 50} y={y + 110} s={0.9 + (i % 3) * 0.2} f={f + i * 9} /></g>; })}</g></>;
     case 'bridge': return <><rect x={-900} y={-700} width={3800} height={2300} fill="#f6b27a" /><circle cx={1350} cy={260} r={110} fill="#fff0b8" /><path d="M-900,760 L-200,360 L300,620 L820,300 L1330,640 L1900,340 L2900,760 V1600 H-900Z" fill="#c9785f" /><path d="M-900,1060 Q200,1000 960,1060 T2900,1060 V1700 H-900Z" fill="#3f8fa6" />{[-300, 120, 540].map((x) => R(x, 700, 60, 700, '#6a4a4a'))}{[1500, 1920].map((x) => R(x, 700, 60, 700, '#6a4a4a'))}<path d="M-900,660 H980 l-40,30 50,16 -60,16 H-900Z M2900,660 H1400 l40,24 -50,20 70,18 H2900Z" fill="#8a5f56" {...o} /></>;
     case 'beach': return <><rect x={-900} y={-700} width={3800} height={1300} fill="#9fe0f5" /><circle cx={1500} cy={170} r={90} fill="#fff0b8" /><rect x={-900} y={520} width={3800} height={270} fill="#2f9fbf" />{Array.from({ length: 16 }, (_, i) => <path key={i} d={`M${(i * 263) % 2000 - 60 + 14 * Math.sin(f / 20 + i)},${548 + (i * 37) % 170} q40,-14 80,0`} stroke="#fff" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.7} />)}<path d="M-900,770 Q-400,740 100,772 T1100,772 T2900,770 V1700 H-900Z" fill="#f5dca0" stroke="#fff" strokeWidth={16} /></>;
+    case 'flood': return <World f={f} night={night} roof />;
+    case 'sea': return <World f={f} night={night} />;
     case 'news': return <Room wall="#1d2550" low="#141a3c" floor="#0f1430">{R(560, 60, 800, 470, '#3d56b8', 16)}{T(960, 470, 40, 'CHANNEL 8 NEWS', '#ffffff90')}</Room>;
     default: return <Street f={f} night={night} />;
   }
@@ -41,6 +44,7 @@ export const Flame: React.FC<{ x: number; y: number; s: number; f: number }> = (
 /** props: origin = bottom centre for furniture, centre for small things */
 export const Item: React.FC<{ n: string; f: number; text?: string; lf?: number }> = ({ n, f, text = '', lf = 0 }) => {
   switch (n) {
+    case 'pause': return <><circle r={92} fill="#ff3df0" stroke="#fff" strokeWidth={10} />{R(-38, -48, 26, 96, '#fff', 8, false)}{R(12, -48, 26, 96, '#fff', 8, false)}</>;
     case 'subscribe': { const hit = 50, on = lf >= hit, k = lf - hit, p = Math.min(1, lf / 9), pop = (1 - (1 - p) ** 3) * (on && k < 8 ? 0.88 + k * 0.015 : 1 + 0.02 * Math.sin(lf / 6)), ring = on ? 24 * Math.sin(k * 0.8) * Math.exp(-k / 38) : 0; return <g transform={`scale(${pop})`}>
       <rect x={-330} y={-68} width={660} height={136} rx={68} fill={on ? '#4a4d5c' : '#ff1f2d'} stroke="#fff" strokeWidth={11} />
       <text x={-52} y={27} textAnchor="middle" fontFamily="Fredoka, Arial" fontWeight={700} fontSize={on ? 70 : 78} fill="#fff" letterSpacing={2}>{on ? 'SUBSCRIBED' : 'SUBSCRIBE'}</text>
