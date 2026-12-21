@@ -27,11 +27,7 @@ export const Banner: React.FC = () => {
       <Toon who="hero" x={775} y={1088} s={1.05} mood="smug" turn={0.35} look={[0.6, 0]} armL={[38, -34]} armR={[62, 160]} />
       <Toon who="farmer" x={1745} y={1082} s={0.98} mood="shock" turn={-0.45} look={[-0.6, 0]} armL={[128, 165]} armR={[128, 165]} />
     </g>
-    <g fontFamily="Fredoka, Arial" fontWeight={700} textAnchor="middle" strokeLinejoin="round" paintOrder="stroke" stroke="#000">
-      <text x={1255} y={655} fontSize={156} strokeWidth={30} fill="#fff" letterSpacing={6}>HUSSLY</text>
-      <text x={1255} y={748} fontSize={70} strokeWidth={20} fill="#ffee1f">WHAT IF YOU...?</text>
-    </g>
-    <g transform="translate(1255,848)" style={{ filter: 'drop-shadow(0 8px 0 rgba(0,0,0,0.45))' }}>
+    <g transform="translate(1262,720) scale(1.22)" style={{ filter: 'drop-shadow(0 8px 0 rgba(0,0,0,0.45))' }}>
       <rect x={-285} y={-58} width={570} height={116} rx={58} fill="#ff1f2d" stroke="#fff" strokeWidth={9} />
       <text x={-42} y={24} textAnchor="middle" fontFamily="Fredoka, Arial" fontWeight={700} fontSize={68} fill="#fff" letterSpacing={2}>SUBSCRIBE</text>
       <g transform="translate(220,0) rotate(12)" stroke="#15131a" strokeWidth={5} strokeLinejoin="round"><circle cy={31} r={10} fill="#ffcf3d" /><path d="M-33,24 Q-23,14 -23,-8 Q-23,-34 0,-36 Q23,-34 23,-8 Q23,14 33,24Z" fill="#ffcf3d" /><circle cy={-39} r={6} fill="#ffcf3d" /></g>
