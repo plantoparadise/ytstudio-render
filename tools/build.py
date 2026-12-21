@@ -64,6 +64,8 @@ def story(channel, job, plan):
         return
     if plan["kind"] == "toon":
         npx("render", "Toon", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
+        v, raw = os.path.join(job, "video.mp4"), os.path.join(job, "raw.mp4"); os.replace(v, raw)  # YouTube loudness
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", v], check=True); os.remove(raw)
     elif plan["kind"] == "explainer":
         npx("render", "Explainer", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
     elif plan["kind"] in ("toy", "whatif"):  # WebGL: software GL on the CI runner
