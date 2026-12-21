@@ -59,8 +59,64 @@ def gemini_tts(model, voice, prompt, out_wav):
         w = wave.open(out_wav, "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(raw); w.close()
 
 
+NUM = {"1": "one", "2": "two", "3": "three", "4": "four", "5": "five", "6": "six", "7": "seven", "8": "eight", "9": "nine", "10": "ten", "100": "hundred"}
+
+
 def norm(s):
-    return re.sub(r"[^a-z0-9 ]", "", re.sub(r"[\s\-]+", " ", s.lower())).split()
+    return [NUM.get(w, w) for w in re.sub(r"[^a-z0-9 ]", "", re.sub(r"[\s\-]+", " ", s.lower())).split()]
+
+
+HOP = 0.005
+CUT_DB = -20  # a line whose last 30 ms are louder than this (against its own peak) was chopped mid-word
+
+
+def levels(wav):
+    """Loudness curve in dB against the loudest moment, one value per 5 ms."""
+    a, sr = sf.read(wav, dtype="float32")
+    if a.ndim > 1:
+        a = a.mean(1)
+    n = int(sr * HOP); k = len(a) // n
+    e = np.sqrt((a[:k * n].reshape(k, n) ** 2).mean(1) + 1e-12)
+    return 20 * np.log10(e / e.max())
+
+
+def silence(lv, lo, hi, need=0.1):
+    """Longest real silence between lo and hi seconds -> (start, end) or None."""
+    best, run = None, None
+    i0, i1 = max(0, int(lo / HOP)), min(len(lv), int(hi / HOP))
+    for i in range(i0, i1 + 1):
+        if i < i1 and lv[i] < -35:
+            run = i if run is None else run
+        elif run is not None:
+            if best is None or i - run > best[1] - best[0]:
+                best = (run, i)
+            run = None
+    return (best[0] * HOP, best[1] * HOP) if best and (best[1] - best[0]) * HOP >= need else None
+
+
+def tidy(raw, wav):
+    """Mono take without the empty start/end, but with the full natural ending of the last word.
+    Returns False when the recording itself stops in the middle of a word."""
+    ev.to_wav(raw, wav)
+    lv = levels(wav); loud = np.where(lv > -40)[0]
+    whole = tail_db(lv) < CUT_DB
+    a, b = max(0.0, loud[0] * HOP - 0.05), loud[-1] * HOP + 0.15
+    slice_wav(wav, a, b, wav + ".t.wav"); os.replace(wav + ".t.wav", wav)
+    return whole
+
+
+def tail_db(lv):
+    return float(lv[-6:].max())
+
+
+def line_ok(text, wav):
+    """The cut line on its own: does it end in silence, and is every word still there?"""
+    db = tail_db(levels(wav))
+    heard, want = norm(" ".join(h[0] for h in align(wav))), norm(text)
+    r = difflib.SequenceMatcher(None, " ".join(want), " ".join(heard)).ratio()
+    ok = db < CUT_DB and r >= 0.8
+    print(f"  line {text!r}: end {db:.0f} dB, match {r:.2f} {'ok' if ok else 'BAD -> new take'}")
+    return ok
 
 
 def align(wav):
@@ -114,7 +170,7 @@ def say_gemini(s, wav, tmp, i):
             try:
                 raw = os.path.join(tmp, f"{i}_g.wav")
                 gemini_tts(model, voice, prompt, raw)
-                ev.to_wav(raw, wav, trim=True)
+                whole = tidy(raw, wav)
                 heard = align(wav)
                 if model in READS_PROMPT:  # drop the spoken direction: cut just before the script's first words
                     hn = [" ".join(norm(h[0])) for h in heard]
@@ -123,12 +179,15 @@ def say_gemini(s, wav, tmp, i):
                     if k is None or best < 0.6:
                         raise ValueError("script start not found in take")
                     if k > 0:
-                        cut = max(0.0, heard[k][1] - 0.06)
+                        gap = silence(levels(wav), heard[k - 1][1] + 0.05, heard[k][2])
+                        cut = gap[1] - 0.05 if gap else max(0.0, heard[k][1] - 0.06)
                         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{cut:.3f}", "-i", wav, wav + ".c.wav"], check=True)
                         os.replace(wav + ".c.wav", wav)
                         heard = align(wav)
                 ratio = difflib.SequenceMatcher(None, want, norm(" ".join(h[0] for h in heard))).ratio()
                 print(f"  [{who}/{voice}/{model}] heard: {' '.join(h[0] for h in heard)!r} match={ratio:.2f}")
+                if not whole and n == 1:  # in a group only the last line is redone
+                    print("  take stops mid-word, retry"); continue
                 if ratio >= (0.85 if len(want) > 4 else 0.6):  # Whisper mishears very short lines
                     return map_words(s["say"], heard)
             except Exception as e:
@@ -183,6 +242,17 @@ def kokoro_line(s, wav):
 def synth_all(segs, tmp, by_cast):
     """-> {segment index: (wav, [(word, t0, t1)])} for every say line."""
     res = {}
+
+    def alone(k, gemini=True):  # one line at a time: Gemini, then Edge, then Kokoro (local, never fails)
+        w = os.path.join(tmp, f"{k}.wav")
+        lw = say_gemini(segs[k], w, tmp, k) if gemini else None
+        if lw is None:
+            try:
+                lw = edge_line(segs[k], w, tmp, k); print("  -> edge", k)
+            except Exception as e:
+                print("  edge failed:", type(e).__name__); lw = kokoro_line(segs[k], w); print("  -> kokoro", k)
+        res[k] = (w, lw)
+
     groups = cast_groups(segs) if by_cast else [[i] for i, s in enumerate(segs) if "say" in s]
     for g in groups:
         first = segs[g[0]]
@@ -190,27 +260,26 @@ def synth_all(segs, tmp, by_cast):
         gw = os.path.join(tmp, f"g{g[0]}.wav")
         ws = say_gemini(merged, gw, tmp, f"g{g[0]}")
         if ws is None:
-            for k in g:  # one line at a time: Gemini, then Edge, then Kokoro (local, never fails)
-                w = os.path.join(tmp, f"{k}.wav")
-                lw = say_gemini(segs[k], w, tmp, k) if len(g) > 1 else None
-                if lw is None:
-                    try:
-                        lw = edge_line(segs[k], w, tmp, k); print("  -> edge", k)
-                    except Exception as e:
-                        print("  edge failed:", type(e).__name__); lw = kokoro_line(segs[k], w); print("  -> kokoro", k)
-                res[k] = (w, lw)
+            for k in g:
+                alone(k, len(g) > 1)
             continue
         if len(g) == 1:
             res[g[0]] = (gw, ws); continue
-        d, n = ev.dur(gw), 0
+        d, n, lv = ev.dur(gw), 0, levels(gw)
         spans = []
         for k in g:
             m = len(segs[k]["say"].split()); spans.append((k, ws[n:n + m])); n += m
-        for j, (k, w) in enumerate(spans):  # cut each line out of the character's take
-            a = max(0.0, w[0][1] - 0.06)
-            b = min(d, w[-1][2] + 0.18) if j == len(spans) - 1 else min(w[-1][2] + 0.18, spans[j + 1][1][0][1] - 0.03)
+        # Whisper's word times are only a guess (up to 0.3 s off): cut in the real silence between two lines, never at a word time
+        gaps = [silence(lv, spans[j][1][-1][1] + 0.05, spans[j + 1][1][0][2]) for j in range(len(spans) - 1)]
+        for j, (k, w) in enumerate(spans):
+            before, after = (gaps[j - 1] if j else (0, 0)), (gaps[j] if j < len(gaps) else (d, d))
+            if before is None or after is None:
+                print(f"  no silence around line {k}, new take"); alone(k); continue
+            a, b = max(before[0], before[1] - 0.05), min(after[1], after[0] + 0.15)
             out = os.path.join(tmp, f"{k}.wav"); slice_wav(gw, a, b, out)
-            res[k] = (out, [(x, max(0.0, t0 - a), max(0.0, t1 - a)) for x, t0, t1 in w])
+            if not line_ok(segs[k]["say"], out):
+                alone(k); continue
+            res[k] = (out, [(x, min(b - a, max(0.0, t0 - a)), min(b - a, max(0.0, t1 - a))) for x, t0, t1 in w])
     return res
 
 

@@ -17,6 +17,8 @@ fs.mkdirSync(outDir, { recursive: true });
 // default: middle of every spoken beat (say segments), so every shot of the story gets looked at
 let frames = framesArg && !framesArg.startsWith('--') ? framesArg.split(',').map(Number) : null;
 let labels = [];
+const every = Number(opt('every', '0')); // --every=1: one still per second of the whole video
+if (!frames && every) frames = Array.from({ length: Math.floor((props.timings.duration || 1) / every) }, (_, i) => Math.round((i + 0.5) * every * 30));
 if (!frames) {
   const segs = props.timings?.segments || [];
   const beats = []; for (const s of segs) if (s.kind === 'say') beats.push([s.t0, s.t1]); else if (beats.length) beats[beats.length - 1][1] = s.t1;

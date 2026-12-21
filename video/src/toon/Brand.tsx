@@ -8,11 +8,11 @@ import { Limb, Mood, Toon } from './Toon';
 loadFont('normal', { weights: ['700'], subsets: ['latin'] });
 const cold = 'saturate(0.35) brightness(0.62) sepia(0.3) hue-rotate(185deg)';
 
-export const Avatar: React.FC = () => <AbsoluteFill><svg viewBox="0 0 1024 1024">
-  <defs><radialGradient id="av" cx="0.5" cy="0.42" r="0.7"><stop offset="0" stopColor="#ffe14a" /><stop offset="0.6" stopColor="#ffb31f" /><stop offset="1" stopColor="#f0701a" /></radialGradient></defs>
+const BG = { red: ['#ff3b45', '#8d0b1c', '#16040a'], violet: ['#9a5bff', '#4a1fae', '#120632'], white: ['#ffffff', '#e9ebf2', '#b9bfd0'] };
+export const Avatar: React.FC<{ bg?: keyof typeof BG }> = ({ bg = 'red' }) => <AbsoluteFill><svg viewBox="0 0 1024 1024">
+  <defs><radialGradient id="av" cx="0.5" cy="0.44" r="0.72"><stop offset="0" stopColor={BG[bg][0]} /><stop offset="0.5" stopColor={BG[bg][1]} /><stop offset="1" stopColor={BG[bg][2]} /></radialGradient></defs>
   <rect width={1024} height={1024} fill="url(#av)" />
-  {Array.from({ length: 12 }, (_, i) => <path key={i} d="M0,0 L-70,-900 L70,-900Z" transform={`translate(512,470) rotate(${i * 30})`} fill="#fff" opacity={0.13} />)}
-  <g style={{ filter: 'drop-shadow(0 10px 0 rgba(90,20,0,0.35))' }}><Toon who="hero" x={512} y={1580} s={2.85} mood="smug" turn={0.22} look={[0.35, 0]} shadow={false} /></g>
+  <g style={{ filter: bg === 'white' ? 'drop-shadow(0 10px 0 rgba(20,20,40,0.25))' : 'drop-shadow(0 0 5px #fff) drop-shadow(0 0 4px #fff)' }}><Toon who="hero" x={512} y={1580} s={2.85} mood="smug" turn={0.22} look={[0.35, 0]} shadow={false} /></g>
 </svg></AbsoluteFill>;
 
 export const Banner: React.FC = () => {

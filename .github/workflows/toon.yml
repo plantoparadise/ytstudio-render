@@ -1,6 +1,6 @@
 name: toon
 # Every night: one 18-20 min 2D "What if you..." video. Claude writes the script (1 session), GitHub draws it,
-# publish.yml posts it on YouTube at 10:45 UTC (11:45 Tunis). Until then it waits in the phone app (Schedule page).
+# publish.yml posts it on YouTube + Facebook at 10:45 UTC (11:45 Tunis). Until then it waits in the phone app (Schedule page).
 on:
   schedule:
     - cron: "30 4 * * *"   # after the Shorts, in a fresh Claude usage window
