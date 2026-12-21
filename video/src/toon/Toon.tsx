@@ -1,0 +1,171 @@
+// 2D cartoon puppets (Hussly + farmer). Feet at (0,0), up is -y, ~500 units tall.
+// Everything is a prop so the same puppet can be animated later: limb angles, mood, look, turn, blink.
+import React from 'react';
+
+export type Mood = 'chill' | 'neutral' | 'happy' | 'shock' | 'scared' | 'angry' | 'sad' | 'smug';
+/** [upper, fore] in degrees: 0 = down, 90 = outward, 180 = up, negative = across the body */
+export type Limb = [number, number];
+export type ToonProps = {
+  who: 'hussly' | 'farmer'; x?: number; y?: number; s?: number; flip?: boolean;
+  mood?: Mood; look?: [number, number]; turn?: number; tilt?: number; lean?: number; blink?: number; talk?: number;
+  armL?: Limb; armR?: Limb; legL?: Limb; legR?: Limb; holdL?: React.ReactNode; holdR?: React.ReactNode; shadow?: boolean;
+};
+
+const INK = '#15131a', RED = '#ff2b3a';
+const M: Record<Mood, { open: number; pupil: number; lid: number; brow: number; by: number; mouth: string }> = {
+  //         eye size   pupil      upper lid  brow tilt  brow lift
+  neutral: { open: 1, pupil: 1, lid: 0.08, brow: 0, by: 0, mouth: 'line' },
+  chill: { open: 0.95, pupil: 1, lid: 0.44, brow: 2, by: 5, mouth: 'line' },
+  smug: { open: 0.95, pupil: 1, lid: 0.36, brow: 14, by: 3, mouth: 'smirk' },
+  happy: { open: 1.03, pupil: 1.2, lid: 0, brow: -8, by: -7, mouth: 'grin' },
+  shock: { open: 1.26, pupil: 0.55, lid: 0, brow: -10, by: -19, mouth: 'scream' },
+  scared: { open: 1.16, pupil: 0.6, lid: 0, brow: -22, by: -10, mouth: 'teeth' },
+  angry: { open: 0.95, pupil: 0.9, lid: 0.22, brow: 24, by: 8, mouth: 'grit' },
+  sad: { open: 1.02, pupil: 1.25, lid: 0.2, brow: -24, by: -2, mouth: 'frown' },
+};
+const rad = (d: number) => (d * Math.PI) / 180;
+const joints = (x: number, y: number, side: number, [a, b]: Limb, l1: number, l2: number) => {
+  const ex = x + side * l1 * Math.sin(rad(a)), ey = y + l1 * Math.cos(rad(a));
+  return { ex, ey, hx: ex + side * l2 * Math.sin(rad(b)), hy: ey + l2 * Math.cos(rad(b)) };
+};
+
+const Eyes: React.FC<{ id: string; mood: Mood; look: [number, number]; turn: number; blink: number; skin: string; y: number; brow: string }> = ({ id, mood, look, turn, blink, skin, y, brow }) => {
+  const m = M[mood];
+  return <>{[-1, 1].map((k) => {
+    const far = 1 - Math.max(0, k * turn) * 0.24;
+    const cx = k * 33 * (1 - Math.abs(turn) * 0.12) + turn * 30, rx = 27 * m.open * far, ry = 33 * m.open;
+    const lid = Math.max(m.lid, blink), top = y - ry - 4, edge = top + lid * (2 * ry + 8);
+    return <g key={k}>
+      <clipPath id={`${id}e${k}`}><ellipse cx={cx} cy={y} rx={rx} ry={ry} /></clipPath>
+      <ellipse cx={cx} cy={y} rx={rx} ry={ry} fill="#fff" />
+      <g clipPath={`url(#${id}e${k})`}>
+        <circle cx={cx + look[0] * 11} cy={y + look[1] * 13 + lid * 9} r={14.5 * m.pupil} fill={INK} />
+        <circle cx={cx + look[0] * 11 - 5 * m.pupil} cy={y + look[1] * 13 + lid * 9 - 5 * m.pupil} r={4.6 * m.pupil} fill="#fff" />
+        <ellipse cx={cx} cy={y - ry} rx={rx * 1.2} ry={12} fill="#2b2350" opacity={0.16} />
+        {lid > 0.03 && <path d={`M${cx - 45},${top - 9} H${cx + 45} V${edge - k * m.brow * 0.3} Q${cx},${edge + 5} ${cx - 45},${edge + k * m.brow * 0.3}Z`} fill={skin} stroke={INK} strokeWidth={5} />}
+      </g>
+      <ellipse cx={cx} cy={y} rx={rx} ry={ry} fill="none" stroke={INK} strokeWidth={5} />
+      <path d="M-22,3 Q0,-9 22,3" transform={`translate(${cx},${y - 43 + m.by}) rotate(${-k * m.brow}) scale(${far},1)`} stroke={brow} strokeWidth={9} strokeLinecap="round" fill="none" />
+    </g>;
+  })}</>;
+};
+
+const Mouth: React.FC<{ id: string; kind: string; x: number; y: number; talk: number }> = ({ id, kind, x, y, talk }) => {
+  const line = { fill: 'none', stroke: INK, strokeWidth: 6, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const };
+  const open = (d: string, teeth: number, tongue: number) => <>
+    <clipPath id={id + 'm'}><path d={d} /></clipPath>
+    <path d={d} fill="#5a1222" /><g clipPath={`url(#${id}m)`}>
+      <rect x={-50} y={-30} width={100} height={teeth} fill="#fff" /><ellipse cx={0} cy={tongue} rx={22} ry={15} fill="#f0647a" /></g>
+    <path d={d} {...line} strokeWidth={5} /></>;
+  let c: React.ReactNode;
+  if (talk > 0.05 && kind !== 'scream') c = open(`M-20,0 Q0,-7 20,0 Q18,${10 + talk * 30} 0,${10 + talk * 32} Q-18,${10 + talk * 30} -20,0Z`, 34, 16 + talk * 26);
+  else if (kind === 'grin') c = open('M-38,-8 Q0,4 38,-8 Q34,34 0,35 Q-34,34 -38,-8Z', 35, 34);
+  else if (kind === 'scream') c = open('M-24,2 Q-22,-20 0,-20 Q22,-20 24,2 Q30,47 0,48 Q-30,47 -24,2Z', 20, 44);
+  else if (kind === 'teeth' || kind === 'grit') c = <><path d="M-34,8 Q-34,-9 0,-9 Q34,-9 34,8 Q34,23 0,21 Q-34,23 -34,8Z" fill="#fff" stroke={INK} strokeWidth={5} /><path d="M-32,7 L-20,4 L-10,9 L0,4 L10,9 L20,4 L32,7 M-17,-7 V20 M0,-8 V20 M17,-7 V20" {...line} strokeWidth={3} /></>;
+  else if (kind === 'frown') c = <path d="M-20,12 Q0,-10 20,12" {...line} />;
+  else if (kind === 'smirk') c = <path d="M-20,5 Q8,12 24,-7" {...line} />;
+  else c = <path d="M-16,3 Q0,7 16,3" {...line} />;
+  return <g transform={`translate(${x},${y})`}>{c}</g>;
+};
+
+export const Toon: React.FC<ToonProps> = ({ who, x = 0, y = 0, s = 1, flip, mood = 'neutral', look = [0, 0], turn = 0, tilt = 0, lean = 0, blink = 0, talk = 0,
+  armL = [14, 6], armR = [14, 6], legL = [3, 1], legR = [3, 1], holdL, holdR, shadow = true }) => {
+  const id = 't' + React.useId().replace(/\W/g, '');
+  const H = who === 'hussly', skin = H ? '#f3cfa6' : '#e9ac78';
+  const top = H ? '#2b2b34' : `url(#${id}pl)`, pants = H ? '#1d1d25' : '#3f659c';
+  const out = { stroke: INK, strokeWidth: 5, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const };
+  const arm = (k: number, l: Limb, hold?: React.ReactNode) => {
+    const j = joints(k * 47, -262, k, l, 62, 60), d = `M${k * 47},-262 L${j.ex},${j.ey} L${j.hx},${j.hy}`;
+    const cx = j.hx - j.ex, cy = j.hy - j.ey, n = Math.hypot(cx, cy), ux = cx / n, uy = cy / n;
+    const cuff = (o: number) => `M${j.hx - ux * o - uy * 12},${j.hy - uy * o + ux * 12} L${j.hx - ux * o + uy * 12},${j.hy - uy * o - ux * 12}`;
+    return <g key={k}>
+      {hold && <g transform={`translate(${j.hx + ux * 14},${j.hy + uy * 14})`}>{hold}</g>}
+      <circle cx={j.hx + ux * 13} cy={j.hy + uy * 13} r={16} fill={skin} {...out} />
+      <path d={d} fill="none" {...out} strokeWidth={35} strokeLinecap="butt" />
+      <circle cx={k * 47} cy={-262} r={17.5} fill={INK} />
+      <path d={d} fill="none" stroke={top} strokeWidth={25} strokeLinejoin="round" />
+      <circle cx={k * 47} cy={-262} r={12.5} fill={top} />
+      <path d={d} fill="none" stroke="#fff" opacity={0.1} strokeWidth={7} strokeLinejoin="round" transform="translate(-5,-3)" />
+      <path d={cuff(-1)} {...out} strokeWidth={5} />
+      <path d={cuff(11)} stroke={H ? RED : '#f2d7a8'} strokeWidth={H ? 4 : 7} />
+    </g>;
+  };
+  const leg = (k: number, l: Limb) => {
+    const j = joints(k * 23, -140, k, l, 62, 58), d = `M${k * 23},-140 L${j.ex},${j.ey} L${j.hx},${j.hy}`;
+    return <g key={k}>
+      <path d={`M${j.hx - 19},${j.hy + 17} Q${j.hx - 21},${j.hy - 9} ${j.hx},${j.hy - 9} Q${j.hx + k * 12 + 20},${j.hy - 4} ${j.hx + k * 9 + 24},${j.hy + 17}Z`} fill={H ? '#f6f6fa' : '#7a4a2a'} {...out} />
+      <path d={`M${j.hx - 18},${j.hy + 12} H${j.hx + k * 9 + 21}`} stroke={H ? RED : '#4d2c18'} strokeWidth={4} />
+      <path d={d} fill="none" {...out} strokeWidth={37} strokeLinecap="butt" /><path d={d} fill="none" stroke={pants} strokeWidth={27} strokeLinejoin="round" />
+      <path d={d} fill="none" stroke="#fff" opacity={0.09} strokeWidth={7} transform="translate(-6,0)" />
+    </g>;
+  };
+  const tx = turn * 30;
+  return <g transform={`translate(${x},${y}) scale(${flip ? -s : s},${s})`}>
+    <defs>
+      <pattern id={id + 'pl'} width={26} height={26} patternUnits="userSpaceOnUse"><rect width={26} height={26} fill="#c8412f" /><rect width={9} height={26} fill="#7d1f1f" opacity={0.6} /><rect width={26} height={9} fill="#7d1f1f" opacity={0.6} /><path d="M17,0V26M0,17H26" stroke="#f6c667" strokeWidth={2} /></pattern>
+      <radialGradient id={id + 'sh'} cx="0.36" cy="0.28" r="0.85"><stop offset="0" stopColor="#fff" stopOpacity={0.35} /><stop offset="0.45" stopColor="#fff" stopOpacity={0} /><stop offset="1" stopColor="#3a1030" stopOpacity={0.34} /></radialGradient>
+      <linearGradient id={id + 'bd'}><stop offset="0" stopColor="#fff" stopOpacity={0.13} /><stop offset="0.5" stopColor="#fff" stopOpacity={0} /><stop offset="1" stopColor="#000" stopOpacity={0.32} /></linearGradient>
+      <clipPath id={id + 'hd'}><ellipse rx={95} ry={91} /></clipPath>
+      <path id={id + 'arc'} d={`M${tx * 0.75 - 62},50 Q${tx * 0.75},70 ${tx * 0.75 + 62},50`} />
+    </defs>
+    {shadow && <ellipse cy={4} rx={82} ry={13} fill="#120a20" opacity={0.3} />}
+    {leg(-1, legL)}{leg(1, legR)}
+    <g transform={`rotate(${lean},0,-140)`}>
+      {H && <path d="M-60,-270 Q-72,-308 0,-312 Q72,-308 60,-270Z" fill="#1c1c23" {...out} />}
+      <path d="M-46,-284 Q0,-296 46,-284 Q58,-215 58,-134 Q0,-122 -58,-134 Q-58,-215 -46,-284Z" fill={top} {...out} />
+      {H ? <>
+        <path d="M-27,-292 L0,-240 L27,-292Z" fill="#101015" stroke={RED} strokeWidth={5} strokeLinejoin="round" />
+        <path d="M-15,-262 V-226 M15,-262 V-222" stroke="#fff" strokeWidth={4} strokeLinecap="round" />
+        <path d="M-31,-146 L-24,-190 H24 L31,-146" fill="#222229" stroke={RED} strokeWidth={3.5} strokeLinejoin="round" />
+        <path d="M-56,-146 Q0,-134 56,-146" fill="none" stroke={RED} strokeWidth={4.5} />
+      </> : <>
+        <path d="M-33,-234 H33 L36,-190 L57,-184 V-134 Q0,-122 -57,-134 V-184 L-36,-190Z" fill={pants} {...out} />
+        <path d="M-27,-232 L-34,-288 M27,-232 L34,-288" stroke={INK} strokeWidth={18} /><path d="M-27,-229 L-34,-287 M27,-229 L34,-287" stroke={pants} strokeWidth={10} />
+        <circle cx={-26} cy={-226} r={6} fill="#ffd15c" stroke={INK} strokeWidth={3} /><circle cx={26} cy={-226} r={6} fill="#ffd15c" stroke={INK} strokeWidth={3} />
+        <path d="M-18,-212 H18 V-190 Q0,-180 -18,-190Z" fill="none" stroke="#f2d7a8" strokeWidth={3} strokeDasharray="6 4" />
+        <rect x={20} y={-166} width={24} height={24} rx={3} transform="rotate(8,32,-154)" fill="#e0a13a" stroke="#fff1c9" strokeWidth={3} strokeDasharray="5 4" />
+        <path d="M-57,-178 Q0,-168 57,-178" stroke="#d9b36a" strokeWidth={8} fill="none" />
+      </>}
+      <path d="M-46,-284 Q0,-296 46,-284 Q58,-215 58,-134 Q0,-122 -58,-134 Q-58,-215 -46,-284Z" fill={`url(#${id}bd)`} />
+      {arm(-1, armL, holdL)}{arm(1, armR, holdR)}
+      <g transform={`translate(0,-376) rotate(${tilt},0,80)`}>
+        {H && <>
+          <path d="M-94,30 Q-118,28 -132,44 Q-130,10 -112,-6 Q-134,-10 -152,-2 Q-142,-42 -110,-56 Q-130,-72 -146,-72 Q-118,-104 -78,-100 Q-84,-124 -100,-138 Q-52,-142 -24,-116 Q-14,-142 4,-160 Q16,-132 40,-116 Q64,-136 96,-138 Q84,-112 92,-92 Q120,-92 146,-76 Q118,-62 114,-44 Q138,-30 150,-4 Q124,-14 110,-4 Q126,16 126,44 Q110,28 94,30Z" fill="#24222b" {...out} />
+          <path d="M-152,-2 Q-142,-42 -110,-56 Q-122,-28 -152,-2Z M-100,-138 Q-52,-142 -24,-116 Q-62,-120 -100,-138Z M4,-160 Q16,-132 40,-116 Q10,-118 4,-160Z M96,-138 Q84,-112 92,-92 Q70,-110 96,-138Z M150,-4 Q138,-30 114,-44 Q116,-18 150,-4Z" fill={RED} />
+        </>}
+        {!H && [-1, 1].map((k) => <ellipse key={k} cx={k * 94 - turn * 10} cy={10} rx={15} ry={20} fill={skin} {...out} />)}
+        <ellipse rx={95} ry={91} fill={skin} />
+        <g clipPath={`url(#${id}hd)`}>
+          {H && <>
+            <path d={`M-110,8 Q${tx - 50},38 ${tx - 15},29 Q${tx},16 ${tx + 15},29 Q${tx + 50},38 110,8 V110 H-110Z`} fill="#24242c" {...out} />
+            <path d={`M-100,28 Q${tx - 50},50 ${tx - 26},42 M${tx + 26},42 Q${tx + 50},50 100,28`} stroke="#fff" opacity={0.13} strokeWidth={4} fill="none" />
+          </>}
+          {!H && <>
+            <path d={`M-100,-50 V14 Q-78,8 -76,-50Z M100,-50 V14 Q78,8 76,-50Z`} fill="#7b4422" {...out} />
+            {[-1, 1].map((k) => <g key={k} fill="#ef7f5c" opacity={0.55}><ellipse cx={tx + k * 58} cy={35} rx={17} ry={11} /></g>)}
+          </>}
+          <ellipse rx={95} ry={91} fill={`url(#${id}sh)`} />
+        </g>
+        {H && <text fontFamily="Arial Black, Arial" fontWeight={900} fontSize={25} letterSpacing={2} fill={RED} textAnchor="middle"><textPath href={`#${id}arc`} startOffset="50%">HUSSLY</textPath></text>}
+        <ellipse rx={95} ry={91} fill="none" {...out} />
+        {H && <>
+          <path d="M-97,24 Q-92,-10 -72,-36 Q-66,-46 -64,-58 Q-50,-38 -28,-32 Q-34,-48 -30,-62 Q-8,-38 18,-30 Q12,-48 16,-62 Q36,-42 58,-38 Q56,-50 58,-60 Q88,-30 97,24 Q106,-66 54,-92 Q0,-110 -54,-92 Q-106,-66 -97,24Z" fill="#24222b" stroke="#24222b" strokeWidth={6} strokeLinejoin="round" />
+          <path d="M-28,-32 Q-50,-38 -64,-58 Q-62,-80 -44,-96 Q-50,-58 -28,-32Z M58,-38 Q36,-42 16,-62 Q16,-84 30,-100 Q30,-62 58,-38Z" fill={RED} />
+          <path d="M-97,24 Q-92,-10 -72,-36 Q-66,-46 -64,-58 Q-50,-38 -28,-32 Q-34,-48 -30,-62 Q-8,-38 18,-30 Q12,-48 16,-62 Q36,-42 58,-38 Q56,-50 58,-60 Q88,-30 97,24" fill="none" {...out} />
+          <path d="M-62,-74 Q-20,-98 26,-92" stroke="#fff" opacity={0.16} strokeWidth={7} strokeLinecap="round" fill="none" />
+        </>}
+        <Eyes id={id} mood={mood} look={look} turn={turn} blink={blink} skin={skin} y={-7} brow={H ? '#0b0a10' : '#5e3217'} />
+        {!H && <>
+          <ellipse cx={tx * 1.25} cy={27} rx={12} ry={9} fill="#dd8a5c" stroke={INK} strokeWidth={4} />
+          <Mouth id={id} kind={M[mood].mouth} x={tx} y={53} talk={talk} />
+          <g transform={`rotate(${-4 + turn * 4}) translate(0,${mood === 'shock' ? -40 : -24})`}>
+            <path d="M-72,-62 Q-70,-142 -30,-146 Q0,-134 30,-146 Q70,-142 72,-62Z" fill="#f0c462" {...out} />
+            <path d="M-73,-74 Q0,-54 73,-74 L74,-56 Q0,-38 -74,-56Z" fill="#c23b2c" {...out} />
+            <path d="M-150,-52 Q-80,-74 -72,-60 Q0,-42 72,-60 Q80,-74 150,-52 Q90,-22 0,-24 Q-90,-22 -150,-52Z" fill="#f5cf73" {...out} />
+            <path d="M-122,-50 Q0,-22 122,-50 M-50,-124 Q0,-112 50,-124 M-62,-98 Q0,-84 62,-98 M-20,-140 L-26,-82 M20,-140 L26,-82 M-142,-52 l-16,8 M144,-52 l15,10" stroke="#b98526" strokeWidth={3.5} fill="none" strokeLinecap="round" />
+          </g>
+        </>}
+      </g>
+    </g>
+  </g>;
+};
