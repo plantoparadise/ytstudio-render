@@ -1,0 +1,114 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261221a",
+ "format": "short",
+ "music": "titan",
+ "voices": "gemini",
+ "seed": 2112,
+ "chunk": 72,
+ "title": "In this town, nobody stands taller than the King",
+ "caption": "Nobody stands taller than the King. Then my friend grew a sunflower. Who's your friend that would do this?",
+ "description": "Nobody stands taller than the King. Then my friend grew a sunflower. Who's your friend that would do this?",
+ "hashtags": [
+  "#inthistown",
+  "#aura",
+  "#animation",
+  "#sunflower",
+  "#shorts"
+ ],
+ "segments": [
+  {
+   "say": "In this town, nobody stands TALLER than the King.",
+   "who": "hero"
+  },
+  {
+   "say": "Then my friend grew a sunflower.",
+   "who": "hero"
+  },
+  {
+   "pause": 3.7
+  },
+  {
+   "say": "I can CUT it down. It's okay.",
+   "who": "farmer",
+   "style": "a shy, gentle young farmer, nervous and a little scared, voice soft and slightly shaky, embarrassed"
+  },
+  {
+   "say": "Let it GROW.",
+   "who": "hero"
+  },
+  {
+   "pause": 6.8
+  },
+  {
+   "say": "Nothing stands above me. BOW!",
+   "who": "king"
+  },
+  {
+   "say": "Are you sure? He's really HEAVY.",
+   "who": "farmer",
+   "style": "a shy, gentle young farmer, nervous and a little scared, voice soft and slightly shaky, embarrassed"
+  },
+  {
+   "pause": 8.0
+  }
+ ],
+ "captionStyle": "aura",
+ "ambience": 0.04,
+ "tail": 0.5,
+ "drop": "s2+2.2",
+ "musicMap": {
+  "drop": "s2+2.2",
+  "quiet": "s6-0.1",
+  "drop2": "s8+1.3"
+ },
+ "sfx": [
+  [
+   "w:TALLER+0.05",
+   "shing",
+   0.45
+  ],
+  [
+   "w:sunflower-0.05",
+   "pop",
+   0.3
+  ],
+  [
+   "s2+1.4",
+   "reverse",
+   0.4
+  ],
+  [
+   "s2+2.2",
+   "wall",
+   0.8
+  ],
+  [
+   "s5+0.7",
+   "rumble",
+   0.5
+  ],
+  [
+   "s5+5.0",
+   "aura",
+   0.45
+  ],
+  [
+   "s8+0.3",
+   "whoosh",
+   0.45
+  ],
+  [
+   "s8+1.3",
+   "wall",
+   0.85
+  ],
+  [
+   "s8+4.9",
+   "pop",
+   0.3
+  ]
+ ],
+ "postAt": "2026-12-22T13:00:00Z"
+}
