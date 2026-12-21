@@ -3,9 +3,10 @@ import React from 'react';
 import { AbsoluteFill, Audio, Easing, Sequence, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import { Limb, Mood, Toon } from './Toon';
 import { loadFont } from '@remotion/google-fonts/Fredoka';
+import { PEOPLE, random } from './People';
 import { INK, Pitchfork, Raft, Rod, Swimmer, World } from './World';
 
-export type Actor = { who: 'hussly' | 'hero' | 'farmer' | 'shark' | 'fish'; x: number; y: number; s?: number; mood?: Mood; act?: string; turn?: number; look?: [number, number]; tilt?: number; to?: [number, number]; at?: number; raft?: boolean; c?: string; mood2?: Mood; when?: number };
+export type Actor = { who: 'hussly' | 'hero' | 'farmer' | 'person' | 'shark' | 'fish'; x: number; y: number; s?: number; mood?: Mood; act?: string; turn?: number; look?: [number, number]; tilt?: number; to?: [number, number]; at?: number; raft?: boolean; c?: string; mood2?: Mood; when?: number; name?: string };
 export type ToonBeat = { say: string; dur: number; audio?: string; amp?: number[]; by?: string; cam: number[]; cast: Actor[]; night?: boolean; roof?: boolean; speed?: number; raft?: { x: number; y: number; s?: number; rope?: [number, number] }; eye?: boolean; day?: string; bubble?: { text: string; x: number; y: number; tail?: number }; shake?: boolean; sfx?: { n: string; at?: number; v?: number }[] };
 export type ToonFilm = { beats: ToonBeat[]; music?: string };
 loadFont('normal', { weights: ['700'], subsets: ['latin'] });
@@ -44,14 +45,14 @@ const Shot: React.FC<{ b: ToonBeat; g: number }> = ({ b, g }) => {
   const actor = (a: Actor, i: number) => {
     const p = a.to ? interpolate(f, [a.at ?? 0, (a.at ?? 0) + 22], [0, 1], { ...cl, easing: Easing.out(Easing.back(1.3)) }) : 0;
     const x = a.x + (a.to ? (a.to[0] - a.x) * p : 0), y = a.y + (a.to ? (a.to[1] - a.y) * p : 0);
-    const bl = (t + i * 37) % 96, blink = bl < 6 ? 1 - Math.abs(bl - 3) / 3 : 0, talk = b.by === a.who ? b.amp?.[f] ?? 0 : 0;
+    const bl = (t + i * 37) % 96, blink = bl < 6 ? 1 - Math.abs(bl - 3) / 3 : 0, talk = (b.by === a.who || (!!a.name && b.by === a.name)) ? b.amp?.[f] ?? 0 : 0;
     const mood = a.mood2 && f > (a.when ?? 0) * b.dur ? a.mood2 : a.mood ?? 'neutral', look = a.look ?? [0, 0];
     const lk: [number, number] = [look[0] + 0.08 * Math.sin(t / 23 + i), look[1]];
     if (a.who === 'shark' || a.who === 'fish') return <Swimmer key={i} kind={a.who} f={t} x={a.x} y={a.y} rise={a.at === undefined ? 0 : (1 - interpolate(f, [a.at, a.at + 16], [0, 1], { ...cl, easing: Easing.out(Easing.back(1.5)) })) * 390} s={a.s ?? 1} mood={mood} look={lk} turn={a.turn ?? 0} talk={talk} blink={blink} night={b.night} c={a.c} />;
     const { dy = 0, ...ps } = pose(a.act ?? 'idle', t + i * 11);
     // a little pop when the face changes, and a nod while speaking
     const pop = a.mood2 ? 3 * Math.exp(-Math.abs(f - (a.when ?? 0) * b.dur) / 4) : 0;
-    return <Toon key={i} who={a.who} x={x} y={y + dy} s={a.s ?? 1.15} mood={mood} look={lk} turn={a.turn ?? 0} tilt={(a.tilt ?? 0) + 1.4 * Math.sin(t / 19 + i) + talk * 4 - pop} blink={blink} talk={talk} {...ps} />;
+    return <Toon key={i} who={a.who} fit={a.name ? PEOPLE[a.name] ?? random(Number(a.name)) : undefined} x={x} y={y + dy} s={a.s ?? 1.15} mood={mood} look={lk} turn={a.turn ?? 0} tilt={(a.tilt ?? 0) + 1.4 * Math.sin(t / 19 + i) + talk * 4 - pop} blink={blink} talk={talk} {...ps} />;
   };
   return <AbsoluteFill><svg viewBox="0 0 1920 1080">
     <g transform={`translate(960,540) scale(${z}) translate(${-cx},${-cy})`}>

@@ -2,6 +2,7 @@
 import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { Mood, Toon } from './Toon';
+import { PEOPLE, random } from './People';
 import { World } from './World';
 const INK = '#15131a';
 
@@ -44,6 +45,13 @@ const Vig = () => <><defs><radialGradient id="v" r="0.75"><stop offset="0.6" sto
 
 export const ToonDemo: React.FC<{ view: string }> = ({ view }) => <AbsoluteFill><svg viewBox="0 0 1920 1080">
   {view === 'sheet' && <Sheet />}
+  {view === 'cast' && <><rect width={1920} height={1080} fill="#cfe9f5" /><path d="M0,470 H1920 V1080 H0Z" fill="#f4e2bd" /><path d="M0,1010 H1920 V1080 H0Z" fill="#dcc08d" />
+    {['hero', 'farmer', ...Object.keys(PEOPLE)].map((n, i) => { const x = 170 + (i % 6) * 316, y = i < 6 ? 480 : 990, kid = ['hero', 'friend', 'bully', 'girl'].includes(n) ? 0.8 : n === 'sister' ? 0.64 : 0.9; return <g key={n}>
+      <Toon who={n === 'hero' || n === 'farmer' ? n : 'person'} fit={PEOPLE[n]} x={x} y={y} s={kid} mood={(['smug', 'happy', 'happy', 'happy', 'neutral', 'angry', 'neutral', 'smug', 'happy', 'chill', 'happy', 'happy'] as Mood[])[i]} turn={[0.2, 0, 0.3, 0, -0.3, 0.3, 0, -0.2, 0, 0.3, 0, -0.3][i]} armL={i % 3 === 0 ? [38, -34] : [14, 6]} />
+      <text x={x} y={y + 42} textAnchor="middle" fontFamily="Arial" fontWeight={700} fontSize={28} fill={INK}>{n === 'hero' ? 'HUSSLY' : n.toUpperCase()}</text></g>; })}</>}
+  {view === 'crowd' && <><g transform="translate(0,-60)"><World f={40} roof /></g>
+    {Array.from({ length: 27 }, (_, i) => { const row = Math.floor(i / 9); return <Toon key={i} who="person" fit={random(i)} x={110 + (i % 9) * 212 + (row % 2) * 90} y={930 + row * 75} s={0.86 + row * 0.12} mood={(['scared', 'shock', 'sad', 'shock', 'neutral'] as Mood[])[i % 5]} turn={((i * 3) % 5 - 2) / 4} armL={i % 4 === 0 ? [128, 165] : [14, 6]} armR={i % 4 === 0 ? [128, 165] : [14, 6]} />; })}
+    <Toon who="farmer" x={620} y={1230} s={1.45} mood="scared" turn={0.4} look={[0.6, 0]} /><Toon who="hero" x={1060} y={1230} s={1.5} mood="smug" turn={0.1} armL={[22, -72]} armR={[24, -80]} /></>}
   {view === 'duel' && <><g transform="translate(-190,-250) scale(1.2)"><World f={40} night roof /></g>
     <Toon who="hussly" x={560} y={1030} s={1.6} mood="smug" turn={0.25} look={[0.5, 0]} armL={[38, -34]} />
     <Toon who="hero" x={1330} y={1030} s={1.6} mood="smug" turn={-0.25} look={[-0.5, 0]} armR={[38, -34]} />
