@@ -66,6 +66,7 @@ def main(src, job):
         for fl in f[3].split():
             if re.match(r"F(\.\d+)?$", fl): b["freeze"] = float(fl[1:] or 0)
             elif re.match(r"T(\.\d+)?$", fl): b["thaw"] = float(fl[1:] or 0); b.setdefault("freeze", 0)
+            elif fl == "CTA": b.setdefault("sfx", []).extend([dict(n="pop", at=48, v=.35), dict(n="ding", at=52, v=.3)])
             elif fl[0] == "H": b["hold"] = float(fl[1:])
             elif fl[0] == "S": n, v = re.match(r"S([a-z]+)([\d.]*)", fl).groups(); b.setdefault("sfx", []).append(dict(n=n, at=2, v=float(v or .18)))
             else: b[fl] = True

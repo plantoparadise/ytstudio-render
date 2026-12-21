@@ -75,7 +75,7 @@ def story(channel, job, plan):
     else:
         npx("render", "Story", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
     desc = plan.get("description", "").strip() + "\n\n" + " ".join(plan.get("hashtags", ["#shorts"]))
-    json.dump({"title": plan["title"][:100], "description": desc[:4900], "tags": plan.get("tags", [])[:15], "categoryId": "27", "duration": at / FPS},
+    json.dump({"title": plan["title"][:100], "description": desc[:4900], "tags": plan.get("tags", [])[:15], "categoryId": "27", "ai": plan["kind"] != "toon", "duration": at / FPS},
               open(os.path.join(job, "meta.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print("done:", job)
 

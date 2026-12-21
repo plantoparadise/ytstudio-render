@@ -64,7 +64,7 @@ const Shot: React.FC<{ b: ToonBeat; g: number }> = ({ b, g }) => {
     const bl = (t + i * 37) % 96, blink = bl < 6 ? 1 - Math.abs(bl - 3) / 3 : 0, talk = (b.by === a.who || (!!a.name && b.by === a.name)) ? b.amp?.[f] ?? 0 : 0;
     const mood = a.mood2 && f > (a.when ?? 0) * b.dur ? a.mood2 : a.mood ?? 'neutral', look = a.look ?? [0, 0];
     const lk: [number, number] = [look[0] + 0.08 * Math.sin(t / 23 + i), look[1]];
-    if (a.who === 'item') return <g key={i} transform={`translate(${x},${y}) rotate(${a.rot ?? 0}) scale(${a.s ?? 1})`}><Item n={a.name!} f={t} text={a.text} /></g>;
+    if (a.who === 'item') return <g key={i} transform={`translate(${x},${y}) rotate(${a.rot ?? 0}) scale(${a.s ?? 1})`}><Item n={a.name!} f={t} lf={F} text={a.text} /></g>;
     if (a.who === 'shark' || a.who === 'fish') return <Swimmer key={i} kind={a.who} f={t} x={a.x} y={a.y} rise={a.at === undefined ? 0 : (1 - interpolate(f, [a.at, a.at + 16], [0, 1], { ...cl, easing: Easing.out(Easing.back(1.5)) })) * 390} s={a.s ?? 1} mood={mood} look={lk} turn={a.turn ?? 0} talk={talk} blink={blink} night={b.night} c={a.c} />;
     const { dy = 0, ...ps } = pose(a.act ?? 'idle', t + i * 11);
     if (a.hold) ps.holdR = <g transform="scale(0.75)"><Item n={a.hold} f={t} text={a.holdT} /></g>;
