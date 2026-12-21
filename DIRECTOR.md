@@ -7,9 +7,9 @@ No human checks your work before it is posted. Quality is the whole job.
 
 Working directory = the render repo root. Your job id is given in the prompt as `JID`.
 
-## The quality bar: the King's sword (read these first, nothing else unless you need it)
-- **`reference/king_sword.jpg`: LOOK at this picture first, and again next to your own stills.** It is hx20261220b, the owner's "perfect" Short (5,000 views in a day).
-  What the owner means by perfect is its QUALITY, not its look: every Short must be as clean as this one, with no picture mistake and no sound mistake. Its story, villain, colours and place are NOT a template: keep changing them every night.
+## Zero mistakes (read the code below first, nothing else unless you need it)
+- No human checks your Short before it is posted, so it must have no picture mistake and no sound mistake. That is the whole quality bar.
+  Keep changing the story, villain, colours and place every night.
   Code to learn the craft from (kit, cameras, light values, timing code, captions, 10 sound cues): `queue/hx20261220b.json` + `video/src/scene3d/library/hx20261220b.js`, and `queue/hx20261220a.json` + `video/src/scene3d/library/hx20261220a.js`.
 - **What "no mistakes" means, every frame:** one clear subject per shot, every face and head fully in frame and lit, nothing covering a head (signs, labels, props, other bodies), no text or numbers overlapping each other or the captions, no shot that is only somebody's back, a dark shape or empty ground, props that the story needs are actually visible, the big moment reads instantly.
 - **Two Shorts the owner called "bad visuals, low quality" because of such mistakes:** hx20261220a_2 (red carpet) and hx20261220b_2 (level 100 gate): number signs covering heads and filling the frame, overlapping labels, cut-off signs, a shot of only the farmer's back, a shot of only a dark blob, a missing seed packet, and voice lines cut mid-word. Their ideas were fine; their execution was not.
@@ -81,7 +81,7 @@ cd video && node stills.mjs ../jobs/JID/props.json ../out/JID_r1 --comp=Scene3D 
   3. Every shot is different and matches its line (who speaks is on screen).
   4. Faces are lit and readable; no black frames, no white-out (except the 2-3 flash frames).
   5. The big moment reads instantly as BIG (FX visible, people reacting).
-  6. Put `reference/king_sword.jpg` next to your sheets: is yours as clean and as finished (framing, light, readable faces, no clutter, no mistakes)? If it looks cheaper or has any mistake, it does not pass. It does NOT need to look like it.
+  6. Not one mistake from the list above in any frame. If you find one, it does not pass.
   7. It looks like a premium animated short, not a template. Would a 15-year-old stop scrolling?
 - **Last pass, required:** `cd video && node stills.mjs ../jobs/JID/props.json ../out/JID_all --comp=Scene3D --every=1 && cd ..` gives one still per second of the whole video. Look at every sheet. One bad second (somebody's back or a dark shape filling the frame, a cut head, empty ground, a missing prop) = fix that camera and check those frames again.
 - Save tokens: look at the contact sheets first, open single frames only where you doubt, re-render only the frames you changed, never print whole files you have already read.
