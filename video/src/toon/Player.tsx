@@ -5,7 +5,7 @@ import { Limb, Mood, Toon } from './Toon';
 import { loadFont } from '@remotion/google-fonts/Fredoka';
 import { INK, Pitchfork, Raft, Rod, Swimmer, World } from './World';
 
-export type Actor = { who: 'hussly' | 'farmer' | 'shark' | 'fish'; x: number; y: number; s?: number; mood?: Mood; act?: string; turn?: number; look?: [number, number]; tilt?: number; to?: [number, number]; at?: number; raft?: boolean; c?: string; mood2?: Mood; when?: number };
+export type Actor = { who: 'hussly' | 'hero' | 'farmer' | 'shark' | 'fish'; x: number; y: number; s?: number; mood?: Mood; act?: string; turn?: number; look?: [number, number]; tilt?: number; to?: [number, number]; at?: number; raft?: boolean; c?: string; mood2?: Mood; when?: number };
 export type ToonBeat = { say: string; dur: number; audio?: string; amp?: number[]; by?: string; cam: number[]; cast: Actor[]; night?: boolean; roof?: boolean; speed?: number; raft?: { x: number; y: number; s?: number; rope?: [number, number] }; eye?: boolean; day?: string; bubble?: { text: string; x: number; y: number; tail?: number }; shake?: boolean; sfx?: { n: string; at?: number; v?: number }[] };
 export type ToonFilm = { beats: ToonBeat[]; music?: string };
 loadFont('normal', { weights: ['700'], subsets: ['latin'] });

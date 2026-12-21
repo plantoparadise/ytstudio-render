@@ -2,6 +2,7 @@
 import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { Mood, Toon } from './Toon';
+import { World } from './World';
 const INK = '#15131a';
 
 const Pitchfork = () => <g transform="rotate(-4)" fill="none" strokeLinecap="round"><path d="M0,205 V-120" stroke={INK} strokeWidth={17} /><path d="M0,205 V-120" stroke="#a8713c" strokeWidth={8} />
@@ -43,6 +44,16 @@ const Vig = () => <><defs><radialGradient id="v" r="0.75"><stop offset="0.6" sto
 
 export const ToonDemo: React.FC<{ view: string }> = ({ view }) => <AbsoluteFill><svg viewBox="0 0 1920 1080">
   {view === 'sheet' && <Sheet />}
+  {view === 'duel' && <><g transform="translate(-190,-250) scale(1.2)"><World f={40} night roof /></g>
+    <Toon who="hussly" x={560} y={1030} s={1.6} mood="smug" turn={0.25} look={[0.5, 0]} armL={[38, -34]} />
+    <Toon who="hero" x={1330} y={1030} s={1.6} mood="smug" turn={-0.25} look={[-0.5, 0]} armR={[38, -34]} />
+    {[['NOW (SHORTS)', 560], ['NEW (LONG VIDEOS)', 1330]].map(([t, x]) => <text key={t} x={x} y={90} textAnchor="middle" fontFamily="Arial Black" fontSize={52} fill="#fff">{t}</text>)}</>}
+  {view === 'faces' && <><rect width={1920} height={1080} fill="#fff7e6" />{(['neutral', 'smug', 'happy', 'shock', 'angry', 'sad', 'scared', 'chill'] as Mood[]).map((m, i) => <g key={m} transform={`translate(${40 + (i % 4) * 465},${30 + Math.floor(i / 4) * 520})`}>
+    <clipPath id={'f' + i}><rect width={445} height={500} rx={30} /></clipPath><rect width={445} height={500} rx={30} fill={['#ffb43d', '#54c6b4', '#7ccf6b', '#5cb7ee', '#ffd95a', '#a48be8', '#8fd3f4', '#f7b2c4'][i]} />
+    <g clipPath={`url(#f${i})`}><Toon who="hero" x={222} y={790} s={1.36} mood={m} turn={[0, 0.4, 0, 0, -0.4, 0.3, 0, -0.3][i]} shadow={false} /></g></g>)}</>}
+  {view === 'day' && <><World f={40} roof />
+    <Toon who="farmer" x={600} y={1010} s={1.18} mood="shock" turn={0.7} look={[0.8, 0.1]} lean={-7} armL={[82, 160]} armR={[72, 84]} legL={[16, 4]} legR={[12, -4]} />
+    <Toon who="hero" x={1060} y={1015} s={1.18} mood="smug" turn={0.45} look={[0.7, 0.25]} armL={[34, -30]} armR={[44, 82]} holdR={<Rod />} /></>}
   {view === 'scene' && <><Flood />
     <Toon who="farmer" x={600} y={1010} s={1.18} mood="shock" turn={0.7} look={[0.8, 0.1]} lean={-7} armL={[82, 160]} armR={[72, 84]} legL={[16, 4]} legR={[12, -4]} />
     <Toon who="hussly" x={1060} y={1015} s={1.18} mood="chill" turn={0.45} look={[0.7, 0.25]} armL={[34, -30]} armR={[44, 82]} holdR={<Rod />} /></>}
