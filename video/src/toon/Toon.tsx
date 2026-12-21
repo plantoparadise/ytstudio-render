@@ -12,7 +12,7 @@ export type ToonProps = {
 };
 
 const INK = '#15131a', RED = '#ff2b3a';
-const M: Record<Mood, { open: number; pupil: number; lid: number; brow: number; by: number; mouth: string }> = {
+export const M: Record<Mood, { open: number; pupil: number; lid: number; brow: number; by: number; mouth: string }> = {
   //         eye size   pupil      upper lid  brow tilt  brow lift
   neutral: { open: 1, pupil: 1, lid: 0.08, brow: 0, by: 0, mouth: 'line' },
   chill: { open: 0.95, pupil: 1, lid: 0.44, brow: 2, by: 5, mouth: 'line' },
@@ -29,7 +29,7 @@ const joints = (x: number, y: number, side: number, [a, b]: Limb, l1: number, l2
   return { ex, ey, hx: ex + side * l2 * Math.sin(rad(b)), hy: ey + l2 * Math.cos(rad(b)) };
 };
 
-const Eyes: React.FC<{ id: string; mood: Mood; look: [number, number]; turn: number; blink: number; skin: string; y: number; brow: string }> = ({ id, mood, look, turn, blink, skin, y, brow }) => {
+export const Eyes: React.FC<{ id: string; mood: Mood; look: [number, number]; turn: number; blink: number; skin: string; y: number; brow: string }> = ({ id, mood, look, turn, blink, skin, y, brow }) => {
   const m = M[mood];
   return <>{[-1, 1].map((k) => {
     const far = 1 - Math.max(0, k * turn) * 0.24;
@@ -50,7 +50,7 @@ const Eyes: React.FC<{ id: string; mood: Mood; look: [number, number]; turn: num
   })}</>;
 };
 
-const Mouth: React.FC<{ id: string; kind: string; x: number; y: number; talk: number }> = ({ id, kind, x, y, talk }) => {
+export const Mouth: React.FC<{ id: string; kind: string; x: number; y: number; talk: number }> = ({ id, kind, x, y, talk }) => {
   const line = { fill: 'none', stroke: INK, strokeWidth: 6, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const };
   const open = (d: string, teeth: number, tongue: number) => <>
     <clipPath id={id + 'm'}><path d={d} /></clipPath>

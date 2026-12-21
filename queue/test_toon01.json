@@ -1,0 +1,705 @@
+{
+ "channel": "toon",
+ "kind": "toon",
+ "title": "What If You Could Talk to Animals When the City Flooded?",
+ "cfg": {
+  "voice": "am_michael",
+  "speed": 1.1,
+  "cast": {
+   "farmer": [
+    "am_puck",
+    1.2
+   ],
+   "shark": [
+    "am_onyx",
+    1.0
+   ],
+   "fish": [
+    "af_nicole",
+    1.0
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "You wake up, and your entire city is underwater.",
+   "roof": true,
+   "cam": [
+    1150,
+    640,
+    2.0,
+    960,
+    540,
+    1.0
+   ],
+   "cast": [
+    {
+     "who": "farmer",
+     "x": 600,
+     "y": 1010,
+     "s": 1.18,
+     "act": "idle",
+     "mood": "shock",
+     "turn": 0.6,
+     "look": [
+      0.8,
+      0
+     ]
+    },
+    {
+     "who": "hussly",
+     "x": 1060,
+     "y": 1015,
+     "s": 1.18,
+     "mood": "sad",
+     "mood2": "neutral",
+     "when": 0.35,
+     "act": "idle",
+     "turn": 0.3,
+     "look": [
+      0.6,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": 0,
+     "v": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Everyone else is panicking.",
+   "roof": true,
+   "cam": [
+    640,
+    640,
+    1.5,
+    620,
+    630,
+    1.65
+   ],
+   "cast": [
+    {
+     "who": "farmer",
+     "x": 600,
+     "y": 1010,
+     "s": 1.18,
+     "act": "panic",
+     "mood": "shock"
+    },
+    {
+     "who": "hussly",
+     "x": 1060,
+     "y": 1015,
+     "s": 1.18,
+     "act": "idle",
+     "mood": "chill",
+     "turn": -0.5,
+     "look": [
+      -0.8,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But you have one power. You can talk to every animal on Earth.",
+   "roof": true,
+   "cam": [
+    1060,
+    600,
+    1.9,
+    1060,
+    590,
+    2.25
+   ],
+   "cast": [
+    {
+     "who": "farmer",
+     "x": 600,
+     "y": 1010,
+     "s": 1.18,
+     "act": "panic",
+     "mood": "scared"
+    },
+    {
+     "who": "hussly",
+     "x": 1060,
+     "y": 1015,
+     "s": 1.18,
+     "act": "hips",
+     "mood": "chill",
+     "mood2": "smug",
+     "when": 0.5,
+     "turn": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "n": "ding",
+     "at": 42,
+     "v": 0.12
+    }
+   ]
+  },
+  {
+   "say": "Shark! We're gonna die!",
+   "by": "farmer",
+   "roof": true,
+   "cam": [
+    1080,
+    560,
+    1.05,
+    1130,
+    560,
+    1.12
+   ],
+   "shake": true,
+   "bubble": {
+    "text": "SHARK!!\nWE'RE GONNA DIE!",
+    "x": 690,
+    "y": 170,
+    "tail": -70
+   },
+   "cast": [
+    {
+     "who": "farmer",
+     "x": 600,
+     "y": 1010,
+     "s": 1.18,
+     "act": "point",
+     "mood": "shock",
+     "turn": 0.7,
+     "look": [
+      0.9,
+      0.1
+     ]
+    },
+    {
+     "who": "hussly",
+     "x": 1060,
+     "y": 1015,
+     "s": 1.18,
+     "act": "idle",
+     "mood": "chill",
+     "turn": 0.6,
+     "look": [
+      0.9,
+      0.1
+     ]
+    },
+    {
+     "who": "shark",
+     "x": 1610,
+     "y": 870,
+     "s": 1.05,
+     "mood": "sad",
+     "turn": -0.5,
+     "look": [
+      -0.8,
+      0
+     ],
+     "at": 3
+    }
+   ],
+   "sfx": [
+    {
+     "n": "splash",
+     "at": 4,
+     "v": 0.28
+    }
+   ]
+  },
+  {
+   "say": "You just ask him what's wrong.",
+   "roof": true,
+   "cam": [
+    1300,
+    620,
+    1.45,
+    1330,
+    620,
+    1.5
+   ],
+   "cast": [
+    {
+     "who": "farmer",
+     "x": 600,
+     "y": 1010,
+     "s": 1.18,
+     "act": "idle",
+     "mood": "scared",
+     "turn": 0.7
+    },
+    {
+     "who": "hussly",
+     "x": 1060,
+     "y": 1015,
+     "s": 1.18,
+     "act": "wave",
+     "mood": "chill",
+     "turn": 0.7,
+     "look": [
+      0.9,
+      0.2
+     ]
+    },
+    {
+     "who": "shark",
+     "x": 1610,
+     "y": 870,
+     "s": 1.05,
+     "mood": "sad",
+     "turn": -0.5,
+     "look": [
+      -0.9,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Honestly? I'm lost. Yesterday, this was a parking lot.",
+   "by": "shark",
+   "hold": 0.35,
+   "roof": true,
+   "cam": [
+    1600,
+    740,
+    1.9,
+    1600,
+    735,
+    2.05
+   ],
+   "bubble": {
+    "text": "I'm lost, bro.\nThis was a parking lot.",
+    "x": 960,
+    "y": 120,
+    "tail": 60
+   },
+   "cast": [
+    {
+     "who": "shark",
+     "x": 1610,
+     "y": 870,
+     "s": 1.05,
+     "mood": "sad",
+     "turn": -0.35,
+     "look": [
+      -0.5,
+      -0.1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "n": "pop",
+     "at": 2,
+     "v": 0.2
+    }
+   ]
+  },
+  {
+   "say": "So you make him a deal.",
+   "roof": true,
+   "cam": [
+    1060,
+    600,
+    2.1,
+    1070,
+    600,
+    2.25
+   ],
+   "cast": [
+    {
+     "who": "hussly",
+     "x": 1060,
+     "y": 1015,
+     "s": 1.18,
+     "act": "cross",
+     "mood": "smug",
+     "turn": 0.5,
+     "look": [
+      0.9,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "say": "By day three, you're not surviving the flood. You own it.",
+   "day": "DAY 3",
+   "speed": 9,
+   "raft": {
+    "x": 700,
+    "y": 880,
+    "s": 1.1,
+    "rope": [
+     640,
+     -40
+    ]
+   },
+   "cam": [
+    1000,
+    600,
+    1.25,
+    940,
+    560,
+    1.02
+   ],
+   "cast": [
+    {
+     "who": "farmer",
+     "x": -150,
+     "y": 6,
+     "s": 0.86,
+     "raft": true,
+     "act": "cheer",
+     "mood": "happy",
+     "turn": 0.4
+    },
+    {
+     "who": "hussly",
+     "x": 130,
+     "y": 6,
+     "s": 0.86,
+     "raft": true,
+     "act": "cross",
+     "mood": "chill",
+     "turn": 0.6,
+     "look": [
+      0.7,
+      0
+     ]
+    },
+    {
+     "who": "shark",
+     "x": 1500,
+     "y": 880,
+     "s": 1.0,
+     "mood": "happy",
+     "turn": 0.55,
+     "look": [
+      0.8,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "n": "whoosh",
+     "at": 0,
+     "v": 0.2
+    },
+    {
+     "n": "splash",
+     "at": 5,
+     "v": 0.15
+    }
+   ]
+  },
+  {
+   "say": "Shark taxi! Five fish a ride!",
+   "by": "farmer",
+   "speed": 9,
+   "raft": {
+    "x": 700,
+    "y": 880,
+    "s": 1.1,
+    "rope": [
+     640,
+     -40
+    ]
+   },
+   "cam": [
+    640,
+    620,
+    1.7,
+    660,
+    620,
+    1.8
+   ],
+   "bubble": {
+    "text": "SHARK TAXI!\n5 FISH A RIDE!",
+    "x": 330,
+    "y": 190,
+    "tail": 90
+   },
+   "cast": [
+    {
+     "who": "farmer",
+     "x": -150,
+     "y": 6,
+     "s": 0.86,
+     "raft": true,
+     "act": "wave",
+     "mood": "happy",
+     "turn": 0.3
+    },
+    {
+     "who": "hussly",
+     "x": 130,
+     "y": 6,
+     "s": 0.86,
+     "raft": true,
+     "act": "cross",
+     "mood": "chill",
+     "turn": 0.3,
+     "look": [
+      -0.8,
+      0
+     ]
+    },
+    {
+     "who": "shark",
+     "x": 1500,
+     "y": 880,
+     "s": 1.0,
+     "mood": "happy",
+     "turn": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "n": "pop",
+     "at": 2,
+     "v": 0.2
+    }
+   ]
+  },
+  {
+   "say": "But on day nine, every fish in the city comes up at once.",
+   "day": "DAY 9",
+   "night": true,
+   "raft": {
+    "x": 960,
+    "y": 850,
+    "s": 1.0
+   },
+   "cam": [
+    960,
+    560,
+    1.2,
+    960,
+    560,
+    1.0
+   ],
+   "cast": [
+    {
+     "who": "fish",
+     "x": 330,
+     "y": 800,
+     "s": 0.8,
+     "mood": "scared",
+     "turn": 0.6,
+     "look": [
+      0.6,
+      0
+     ],
+     "at": 26,
+     "c": "#ff8a3d"
+    },
+    {
+     "who": "fish",
+     "x": 1590,
+     "y": 810,
+     "s": 0.85,
+     "mood": "scared",
+     "turn": -0.6,
+     "look": [
+      -0.6,
+      0
+     ],
+     "at": 32,
+     "c": "#ff6f91"
+    },
+    {
+     "who": "fish",
+     "x": 150,
+     "y": 960,
+     "s": 1.15,
+     "mood": "scared",
+     "turn": 0.7,
+     "look": [
+      0.7,
+      0
+     ],
+     "at": 38,
+     "c": "#4fc3a1"
+    },
+    {
+     "who": "fish",
+     "x": 1780,
+     "y": 970,
+     "s": 1.2,
+     "mood": "scared",
+     "turn": -0.7,
+     "look": [
+      -0.7,
+      0
+     ],
+     "at": 44,
+     "c": "#ffc93d"
+    },
+    {
+     "who": "farmer",
+     "x": -150,
+     "y": 6,
+     "s": 0.86,
+     "raft": true,
+     "act": "idle",
+     "mood": "scared",
+     "turn": -0.5,
+     "look": [
+      -0.8,
+      0
+     ]
+    },
+    {
+     "who": "hussly",
+     "x": 130,
+     "y": 6,
+     "s": 0.86,
+     "raft": true,
+     "act": "idle",
+     "mood": "chill",
+     "mood2": "neutral",
+     "when": 0.6,
+     "turn": 0.4,
+     "look": [
+      0.7,
+      0.2
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "n": "splash",
+     "at": 26,
+     "v": 0.15
+    },
+    {
+     "n": "splash",
+     "at": 38,
+     "v": 0.15
+    }
+   ]
+  },
+  {
+   "say": "And they all say the same thing.",
+   "night": true,
+   "raft": {
+    "x": 960,
+    "y": 850,
+    "s": 1.0
+   },
+   "cam": [
+    1080,
+    560,
+    2.0,
+    1080,
+    555,
+    2.2
+   ],
+   "cast": [
+    {
+     "who": "farmer",
+     "x": -150,
+     "y": 6,
+     "s": 0.86,
+     "raft": true,
+     "act": "idle",
+     "mood": "scared",
+     "turn": 0.5
+    },
+    {
+     "who": "hussly",
+     "x": 130,
+     "y": 6,
+     "s": 0.86,
+     "raft": true,
+     "act": "idle",
+     "mood": "neutral",
+     "turn": 0.2,
+     "look": [
+      0,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Get out of the water. It's awake.",
+   "by": "fish",
+   "hold": 1.7,
+   "night": true,
+   "eye": true,
+   "shake": true,
+   "raft": {
+    "x": 960,
+    "y": 800,
+    "s": 0.62
+   },
+   "cam": [
+    960,
+    700,
+    1.45,
+    960,
+    600,
+    1.0
+   ],
+   "cast": [
+    {
+     "who": "farmer",
+     "x": -150,
+     "y": 6,
+     "s": 0.86,
+     "raft": true,
+     "act": "panic",
+     "mood": "shock"
+    },
+    {
+     "who": "hussly",
+     "x": 130,
+     "y": 6,
+     "s": 0.86,
+     "raft": true,
+     "act": "idle",
+     "mood": "shock",
+     "look": [
+      0,
+      1
+     ]
+    },
+    {
+     "who": "fish",
+     "x": 250,
+     "y": 790,
+     "s": 0.8,
+     "mood": "scared",
+     "turn": 0.5,
+     "c": "#ff8a3d"
+    },
+    {
+     "who": "fish",
+     "x": 1680,
+     "y": 790,
+     "s": 0.8,
+     "mood": "scared",
+     "turn": -0.5,
+     "c": "#ff6f91"
+    }
+   ],
+   "sfx": [
+    {
+     "n": "rumble",
+     "at": 14,
+     "v": 0.3
+    }
+   ]
+  }
+ ]
+}

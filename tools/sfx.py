@@ -60,6 +60,8 @@ def fx():
     tt = t(0.25); o["tick"] = env(np.sin(2 * np.pi * 1800 * tt), d=0.01)
     x = sweep_noise(1.2, 100, 5000); o["riser"] = x * np.linspace(0, 1, len(x)) ** 2
     tt = t(0.9); o["boom"] = env(np.sin(2 * np.pi * (60 - 25 * tt) * tt), d=0.35) + env(lp(rng.standard_normal(len(tt)), 0.05), d=0.2) * 0.8
+    x = lp(rng.standard_normal(int(SR * 0.8)), 0.25); o["splash"] = env(x, a=0.02, d=0.2)
+    tt = t(2.6); o["rumble"] = (np.sin(2 * np.pi * (46 - 5 * tt) * tt) + 0.5 * lp(rng.standard_normal(len(tt)), 0.01) * 6) * np.sin(np.pi * tt / 2.6)
     return o
 
 

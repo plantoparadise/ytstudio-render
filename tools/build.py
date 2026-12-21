@@ -26,6 +26,15 @@ def ts(sec):
     return f"{sec // 60}:{sec % 60:02d}"
 
 
+def mouth(wav):
+    """Loudness per video frame, 0..1: opens the speaker's mouth."""
+    import numpy as np, soundfile as sf
+    x, sr = sf.read(wav); n = sr // FPS
+    r = np.array([np.sqrt(np.mean(x[i:i + n] ** 2)) for i in range(0, len(x), n)])
+    r = np.clip(r / (np.percentile(r, 92) + 1e-6), 0, 1)
+    return [round(float(v), 2) if v > 0.12 else 0 for v in r]
+
+
 def story(channel, job, plan):
     """Cartoon story Short: voice each beat tight (no long pads), render the Story composition."""
     jid = os.path.basename(job); ch = plan["cfg"]
@@ -36,18 +45,26 @@ def story(channel, job, plan):
     music = os.path.join(ROOT, "video", "public", "music", f"{channel}.wav")
     if not os.path.exists(music):
         os.makedirs(os.path.dirname(music), exist_ok=True)
-        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "music.py"), channel, music], check=True)
+        cmd = ["lofi.py", music, "60"] if plan["kind"] == "toon" else ["music.py", channel, music]
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", cmd[0]), *cmd[1:]], check=True)
     beats, at = [], 0
     for i, b in enumerate(plan["beats"]):
         b = dict(b); wav = os.path.join(pub, f"{i:03d}.wav")
-        sec = voice.say(b["say"], ch["voice"], ch.get("speed", 1.15), wav, lead=0.04, tail=0.12, trim=True)
+        vo, sp = ch.get("cast", {}).get(b.get("by"), (ch["voice"], ch.get("speed", 1.15)))
+        sec = voice.say(b["say"], vo, sp, wav, lead=0.04, tail=0.12, trim=True)
+        if plan["kind"] == "toon" and b.get("by"):
+            b["amp"] = mouth(wav)
         b["audio"] = f"jobs/{jid}/{i:03d}.wav"
         b["dur"] = int((sec + float(b.pop("hold", 0))) * FPS) + 2
         at += b["dur"]; beats.append(b)
     print(f"duration {at / FPS:.1f}s")
     pp = os.path.join(job, "props.json")
     json.dump({"channel": channel, "cast": plan.get("cast", {}), "beats": beats, "music": f"music/{channel}.wav"}, open(pp, "w", encoding="utf-8"))
-    if plan["kind"] == "explainer":
+    if "--prepare" in sys.argv:
+        return
+    if plan["kind"] == "toon":
+        npx("render", "Toon", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
+    elif plan["kind"] == "explainer":
         npx("render", "Explainer", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
     elif plan["kind"] in ("toy", "whatif"):  # WebGL: software GL on the CI runner
         npx("render", "ToyStory" if plan["kind"] == "toy" else "WhatIf", os.path.join(job, "video.mp4"), f"--props={pp}", "--gl=swangle", "--concurrency=2")
@@ -262,7 +279,7 @@ def main():
         return hussly(job, plan, frames, out)
     if plan.get("kind") == "scene3d":
         return scene3d(channel, job, plan)
-    if plan.get("kind") in ("story", "toy", "whatif", "explainer"):
+    if plan.get("kind") in ("story", "toy", "whatif", "explainer", "toon"):
         return story(channel, job, plan)
     ch = plan["cfg"]  # voice, speed (sent by the brain repo)
     jid = os.path.basename(job)
