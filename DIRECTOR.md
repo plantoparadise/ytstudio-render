@@ -7,18 +7,12 @@ No human checks your work before it is posted. Quality is the whole job.
 
 Working directory = the render repo root. Your job id is given in the prompt as `JID`.
 
-## The reference: the King's sword (read these first, nothing else unless you need it)
-- **`reference/king_sword.jpg`: LOOK at this picture first, and again next to your own stills.** It is hx20261220b, the owner's "perfect" Short (5,000 views in a day, 2-3x the others).
-  Every Short must look like it came from the same film. Its code: `queue/hx20261220b.json` + `video/src/scene3d/library/hx20261220b.js`. Copy its craft: kit, titan, light values, camera distances, timing code, captions, 10 sound cues.
-  Never copy its story, its object or its big moment.
-- **What made it work, required every night:**
-  1. The powerful one is a black neon TITAN (`K.titan()`), many times taller than the people, never a normal avatar scaled up or in a costume.
-  2. ONE giant glowing object (there: the sword) that fills the height of the frame, is on screen in the first frame and carries the whole story.
-  3. Deep night, near-black sky, violet and crimson light, gold only on the object. No teal, green, cyan or pink worlds, no bright flat floors or carpets.
-  4. The story is told by objects and size, not by text: no level numbers, meters, signs, name tags or floating labels.
-  5. Few people, clean silhouettes, one subject per shot, wide shots with the titans towering behind, and huge titan face close-ups when he speaks.
-- **Two failures the owner called "bad visuals, low quality", never make them again:** hx20261220a_2 (red carpet) and hx20261220b_2 (level 100 gate).
-  They had a human-size villain in a costume, number signs covering heads and filling the frame, a teal sky, a shot that was only the farmer's back, a shot that was only a dark blob, overlapping text, cut-off signs, and an empty street at the big moment.
+## The quality bar: the King's sword (read these first, nothing else unless you need it)
+- **`reference/king_sword.jpg`: LOOK at this picture first, and again next to your own stills.** It is hx20261220b, the owner's "perfect" Short (5,000 views in a day).
+  What the owner means by perfect is its QUALITY, not its look: every Short must be as clean as this one, with no picture mistake and no sound mistake. Its story, villain, colours and place are NOT a template: keep changing them every night.
+  Code to learn the craft from (kit, cameras, light values, timing code, captions, 10 sound cues): `queue/hx20261220b.json` + `video/src/scene3d/library/hx20261220b.js`, and `queue/hx20261220a.json` + `video/src/scene3d/library/hx20261220a.js`.
+- **What "no mistakes" means, every frame:** one clear subject per shot, every face and head fully in frame and lit, nothing covering a head (signs, labels, props, other bodies), no text or numbers overlapping each other or the captions, no shot that is only somebody's back, a dark shape or empty ground, props that the story needs are actually visible, the big moment reads instantly.
+- **Two Shorts the owner called "bad visuals, low quality" because of such mistakes:** hx20261220a_2 (red carpet) and hx20261220b_2 (level 100 gate): number signs covering heads and filling the frame, overlapping labels, cut-off signs, a shot of only the farmer's back, a shot of only a dark blob, a missing seed packet, and voice lines cut mid-word. Their ideas were fine; their execution was not.
 - `video/src/scene3d/story/aura_kit.js`: the header lists every part (night, floor, street, castle, titan, fabric, rocks, trails, motes, galaxy, groundBolt, bolts). ALWAYS build with this kit.
 - `STORY_FORMULA.md` is background on why these stories work. Where it disagrees with this file (length, number of lines), this file wins.
 
@@ -26,8 +20,8 @@ Working directory = the render repo root. Your job id is given in the prompt as 
 - **Hussly** (`await createHusslyGLB(avatarKit, THREE, { name: 'hussly' })`): one-piece black hoodie (hood folded on his back) with a fitted black HUSSLY mask over mouth and neck, red aura. Do not restyle him. The most powerful person in town and it means nothing to him. Slow heavy walk, never hurried, never shouts.
 - **The farmer** (`createFarmer(avatarKit, THREE, RoundedBoxGeometry)` from `../story/friend.js`): his PERMANENT best friend, in every Short. Poor, kind, straw hat, patched overalls, pitchfork.
   He is SHY and SCARED first (worried face, trembling, hiding behind Hussly, small shaky voice), and only finds his courage because Hussly stands by him. Sweet, never cocky: his "cool" lines are said shyly. Never change his look, never replace him with another friend.
-- **The powerful one is always a titan** (king, guard, judge, champion, gatekeeper, a crowd of them). What changes every night is his rule, his giant object, the place and the ending.
-  `K.titan()`: black sculpted giants with neon lines and a crown of light. `.face('angry'|'shock'|'closed', mouth(t, i), t)`, `.walk`, `.stand`, `.bow`, `.j`.
+- **The power changes every night.** Not always giants. Rotate: a king, a champion, a rich celebrity, a judge, a gatekeeper, a teacher, a machine that measures aura, a whole crowd, a dragon, a train... Build what the story needs in three.js.
+  Titans stay available for nights that need them (as guards, as a crowd, as the villain, at most every second Short): `K.titan()`: black sculpted giants with neon lines and a crown of light. `.face('angry'|'shock'|'closed', mouth(t, i), t)`, `.walk`, `.stand`, `.bow`, `.j`.
 - **Talking (owner's rule, never break it):** one expression per line, only the mouth moves. `import { makeMouth, talkFace } from '../story/talk.js'`, `const mouth = makeMouth(timings)`, then each frame
   `king.face('angry', mouth(t, i), t)` for titans and `a.setFace(talkFace('worried', mouth(t, i)))` for the farmer and townsfolk (i = segment). NEVER alternate `setFace('talk')` / `.face('talk')` with another face: the eyes jump and it looks broken.
   New characters you build need the same thing: separate eyes and mouth, mouth driven by `mouth(t, i)`. Add a tiny head move while they talk. Hussly wears a mask: he only moves his head.
@@ -44,9 +38,9 @@ Working directory = the render repo root. Your job id is given in the prompt as 
 
 Rules:
 - Lines are under 10 words. Simple English a 12-year-old gets with the sound off. One logical idea: rule -> broken -> consequence -> payoff. No random jokes.
-- **Never the same Short twice.** Read the recent list and the last 4 scenes' headers: tonight needs a different giant object, a different rule, a different big picture and above all a DIFFERENT ENDING. The place may change (arena, bridge, throne hall, mountain gate, harbour), the look may not: always the night, titans and light of the reference.
+- **Never the same Short twice.** Read the recent list and the last 4 scenes' headers: tonight needs a different place (not always the castle street: red carpet, arena, market, school, train, snow gate, harbour, sky bridge, desert...), a different colour mood, a different villain, a different big picture and above all a DIFFERENT ENDING.
   Already used, do not reuse: everybody kneels row by row + the friends walk toward the camera (hx20261220a); giants hang their crowns on the sword (hx20261220b); a level meter that breaks (hx20261220a_2, hx20261220b_2).
-  Good engines: the farmer uses a sacred object for something ordinary, the farmer is refused or humiliated and Hussly makes it his own problem, the rule is turned against the one who made it, a poor man's ordinary object beats a royal one.
+  Good engines: the farmer is refused or humiliated and Hussly makes it his own problem, the rule is turned against the one who made it, a poor man's ordinary object beats a royal one.
 - The payoff must follow from the rule. Someone watching once must be able to say what happened.
 - Dialogue lines carry `"who"`: `hero` (also narrates, first person), `farmer`, `king`, and if really needed scared, kid, woman, guard, captain. `"style": "..."` directs a line.
 - ONE word per line may be ALL CAPS (big gold caption and cue anchor).
@@ -87,7 +81,7 @@ cd video && node stills.mjs ../jobs/JID/props.json ../out/JID_r1 --comp=Scene3D 
   3. Every shot is different and matches its line (who speaks is on screen).
   4. Faces are lit and readable; no black frames, no white-out (except the 2-3 flash frames).
   5. The big moment reads instantly as BIG (FX visible, people reacting).
-  6. Put `reference/king_sword.jpg` next to your sheets: same darkness, same neon titans, same size contrast, same clean framing? If yours looks cheaper, it does not pass.
+  6. Put `reference/king_sword.jpg` next to your sheets: is yours as clean and as finished (framing, light, readable faces, no clutter, no mistakes)? If it looks cheaper or has any mistake, it does not pass. It does NOT need to look like it.
   7. It looks like a premium animated short, not a template. Would a 15-year-old stop scrolling?
 - **Last pass, required:** `cd video && node stills.mjs ../jobs/JID/props.json ../out/JID_all --comp=Scene3D --every=1 && cd ..` gives one still per second of the whole video. Look at every sheet. One bad second (somebody's back or a dark shape filling the frame, a cut head, empty ground, a missing prop) = fix that camera and check those frames again.
 - Save tokens: look at the contact sheets first, open single frames only where you doubt, re-render only the frames you changed, never print whole files you have already read.
