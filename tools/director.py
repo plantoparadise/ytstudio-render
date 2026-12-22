@@ -88,24 +88,30 @@ def owner_idea(slot):
     return next((l for l in lines if l.startswith("- ")), None)
 
 
+T0 = time.time()
+minutes = lambda: (time.time() - T0) / 60
+
+
 def draft(jid):
-    """Small 3-pictures-per-second version of the Short with its real soundtrack -> path (about 3 min on GitHub)."""
+    """Small 2-pictures-per-second version of the Short with its real soundtrack -> path (about 16 min on GitHub for 40 s)."""
     job, out = os.path.join(ROOT, "jobs", jid), os.path.join(ROOT, "out", jid + "_draft")
     shutil.rmtree(out, ignore_errors=True); os.makedirs(job, exist_ok=True)
     shutil.copy(os.path.join(ROOT, "queue", jid + ".json"), os.path.join(job, "plan.json"))
     sh(sys.executable, "tools/build.py", "hussly", f"jobs/{jid}", "--prepare", stdout=subprocess.DEVNULL)
     frames = json.load(open(os.path.join(job, "render.json")))["frames"]
-    subprocess.run(["node", "stills.mjs", f"../jobs/{jid}/props.json", f"../out/{jid}_draft", ",".join(str(f) for f in range(5, frames, 10)), "--comp=Scene3D", "--scale=0.4", "--jpg", "--nosheet", "--jobs=3"],
-                   cwd=os.path.join(ROOT, "video"), check=True, timeout=25 * 60)
+    subprocess.run(["node", "stills.mjs", f"../jobs/{jid}/props.json", f"../out/{jid}_draft", ",".join(str(f) for f in range(7, frames, 15)), "--comp=Scene3D", "--scale=0.4", "--jpg", "--nosheet", "--jobs=3"],
+                   cwd=os.path.join(ROOT, "video"), check=True, timeout=30 * 60)
     sh(sys.executable, "tools/mixaudio.py", f"jobs/{jid}/props.json", os.path.join(out, "a.wav"), str(frames))
     mp4 = os.path.join(out, "draft.mp4")
-    sh("ffmpeg", "-v", "error", "-y", "-framerate", "3", "-i", os.path.join(out, "s%03d.jpg"), "-i", os.path.join(out, "a.wav"), "-c:v", "libx264", "-pix_fmt", "yuv420p", "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2", "-c:a", "aac", "-shortest", mp4)
+    sh("ffmpeg", "-v", "error", "-y", "-framerate", "2", "-i", os.path.join(out, "s%03d.jpg"), "-i", os.path.join(out, "a.wav"), "-c:v", "libx264", "-pix_fmt", "yuv420p", "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2", "-c:a", "aac", "-shortest", mp4)
     return mp4
 
 
 def polish(exe, jid, q, lib):
     """A viewer with ears (Gemini) watches the draft, the same Claude session fixes the real mistakes, once.
     Anything that goes wrong here keeps the version Claude had already finished."""
+    if minutes() > 95:  # the finished Short is worth more than one more look
+        print("polish: no time left tonight, keeping the finished version"); return
     pub = os.path.join(ROOT, "video", "public", "jobs", jid)
     keep = tempfile.mkdtemp()
     try:
@@ -120,7 +126,7 @@ def polish(exe, jid, q, lib):
             return
         shutil.copy(q, os.path.join(keep, "q")); shutil.copy(lib, os.path.join(keep, "lib")); shutil.copytree(pub, os.path.join(keep, "pub"))
         r = subprocess.run([exe, "-p", "--continue", "--output-format", "text", "--max-turns", "60", "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
-                           input=f"""A viewer who can hear and see movement watched the draft of {jid} (3 pictures per second, real sound) without knowing your intentions:
+                           input=f"""A viewer who can hear and see movement watched the draft of {jid} (2 pictures per second, real sound) without knowing your intentions:
 
 {watch.report(w)}
 
@@ -131,7 +137,7 @@ Work small: no redesign, no new exploring, re-render only the frames you touched
         print((r.stdout or "")[-2500:], flush=True)
         if f"POLISH_DONE {jid}" not in (r.stdout or ""):
             raise RuntimeError("polish did not finish")
-        w2 = see()
+        w2 = see() if minutes() < 135 else None
         if w2:
             print("after the fixes:\n" + watch.report(w2), flush=True)
             if weight(w2) > weight(w) + 2:

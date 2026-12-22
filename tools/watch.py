@@ -25,7 +25,7 @@ Return JSON only:
 {"understood": "the story in one sentence as a first-time viewer", "mistakes": [{"t": 12.5, "kind": "picture|sound|story", "severity": 1, "what": "..."}],
  "hook": 1-10, "script": 1-10, "ending": 1-10, "ending_why": "did you see it coming? does it pay off the first line? what would make it unforgettable?", "best_line": "...", "weakest_line": "..."}"""
 
-DRAFT = "\n\nThis file is a small draft with only 3 pictures per second: choppy movement, low resolution and very short flashes that are missing are NOT mistakes."
+DRAFT = "\n\nThis file is a small draft with only 2 pictures per second: choppy movement, low resolution and very short flashes that are missing are NOT mistakes."
 
 
 def lines(plan):
