@@ -27,7 +27,8 @@ CAST = {  # who -> (Gemini voice, acting direction)
     "king": ("Orus", "a huge, resonant, authoritative king"),
     "farmer": ("Zubenelgenubi", "a humble, easy-going young farmer, warm and a bit slow, completely unbothered, deadpan"),
     "announcer": ("Achird", "a normal friendly young man casually and quickly saying it in his everyday speaking voice, relaxed low-to-medium pitch, even and clear, no shouting, no drama, no game show voice, falling tone at the end"),
-    "react": ("Zubenelgenubi", "a goofy cartoon farmer reacting to what happens, very expressive, exaggerated comedy voice acting, short"),
+    "say": ("Achird", "a funny likeable cartoon guy, always the same natural medium-pitched young male voice, playful intonation that goes up and then down inside each short line, quick and clear, about one second per line, like showing something to a friend, never shouting, never squeaky, never dragging the words. Moods follow the story: the first line cheerful, the middle ones curious or smug, the last one tired and dry"),  # the farmer shows a thing and says the step himself
+    "react": ("Achird", "a funny likeable cartoon guy, always the same natural medium-pitched young male voice, playful intonation that goes up and then down inside each short line, quick and clear, about one second per line, like showing something to a friend, never shouting, never squeaky, never dragging the words. Real emotion in every line: delighted, disgusted, burned, in heaven, panic, heartbroken, amazed, offended, whatever the words say"),
     "storyteller": ("Charon", "an engaging, slightly dramatic storyteller talking directly to the viewer (\"you\"), natural conversational pace, tension in the voice on cliffhangers"),
 }
 EDGE_FALLBACK = {"guard": ("en-US-ChristopherNeural", "-6Hz"), "captain": ("en-US-GuyNeural", "-12Hz"), "scared": ("en-US-ChristopherNeural", "-2Hz")}

@@ -90,7 +90,7 @@ def fx_mix(props, n):
     mu = load(os.path.join(PUB, props["music"]))[:n]
     e = np.sqrt((phone(mu)[:len(mu) // 4800 * 4800].mean(1).reshape(-1, 4800) ** 2).mean(1) + 1e-12); hole = float((e < np.median(e[e > e.max() * 0.05]) * 0.06).mean())
     if hole > 0.1: raise SystemExit(f"the song is silent {hole:.0%} of the time: choose another one")
-    end = np.clip((n / SR - ts) / 0.5, 0, 1); mix[:len(mu)] += mu * db(props.get("musicDb", -21.0) - active(phone(mu))) * (duck * end)[:len(mu), None]
+    end = np.clip((n / SR - ts) / 0.5, 0, 1); mix[:len(mu)] += mu * db(props.get("musicDb", -22.5) - active(phone(mu))) * (duck * end)[:len(mu), None]
     if props.get("ambience"): amb = hussly_sfx.ambience(n / SR)[:n]; mix[:len(amb)] += amb * float(props["ambience"])
     mix *= db(-3.0); k = 0.75; over = np.abs(mix) > k; mix[over] = np.sign(mix[over]) * (k + (0.95 - k) * np.tanh((np.abs(mix[over]) - k) / (0.95 - k)))
     return mix

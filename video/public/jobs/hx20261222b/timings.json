@@ -1,12 +1,12 @@
 {
  "words": [],
  "times": [],
- "duration": 28.322,
+ "duration": 40.322,
  "segments": [
   {
    "kind": "pause",
    "t0": 0.0,
-   "t1": 28.3
+   "t1": 40.3
   }
  ],
  "hussBeats": []

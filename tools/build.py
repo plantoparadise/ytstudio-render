@@ -199,9 +199,9 @@ def scene_prepare(job, plan):
                 print("announcer sounds strange:", odd)
                 if i < 2: os.remove(ct)
         props["callsFile"] = f"jobs/{jid}/calls/vo.mp3"
-        props["calls"] = [[round(_anchor(c[0], tm), 3), s["t0"], s["t1"], "narrator" if s["who"] == "announcer" else "reaction"] for c, s in zip(plan["calls"], json.load(open(ct, encoding="utf-8"))["segments"])]
-    if plan.get("music") in ("fun", "song") and len([c for c in cues if c[1] not in ("cut", "muffle")]) > 20:
-        raise SystemExit(f"too many sound effects ({len(cues)}): keep 20 at most, one per visible action")
+        props["calls"] = [[round(_anchor(c[0], tm), 3), s["t0"], s["t1"], "narrator" if s["who"] in ("announcer", "say") else "reaction"] for c, s in zip(plan["calls"], json.load(open(ct, encoding="utf-8"))["segments"])]
+    if plan.get("music") in ("fun", "song") and len([c for c in cues if c[1] not in ("cut", "muffle")]) > max(20, tm["duration"] * 0.8):
+        raise SystemExit(f"too many sound effects ({len(cues)}): keep 20 at most (longer Shorts: 0.8 per second), one per visible action")
     props["sfx"] = cues
     missing = [c[1] for c in cues if c[1].startswith("real/") and not os.path.exists(os.path.join(ROOT, "video", "public", "sfx", c[1] + ".mp3"))]
     if missing: raise SystemExit(f"these sounds do not exist: {missing}")

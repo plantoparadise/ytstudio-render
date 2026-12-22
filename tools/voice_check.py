@@ -27,14 +27,15 @@ def odd_calls(d):
     tm = json.load(open(os.path.join(d, "timings.json"), encoding="utf-8")); out = []
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(d, "vo.mp3"), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
     a = np.frombuffer(raw, "f4")
-    for s in [s for s in tm["segments"] if s["kind"] == "say" and s.get("who") == "announcer"]:
+    for s in [s for s in tm["segments"] if s["kind"] == "say" and s.get("who") in ("announcer", "say")]:
         x = a[int(s["t0"] * SR):int(s["t1"] * SR)]; e = np.sqrt((x[:len(x) // 160 * 160].reshape(-1, 160) ** 2).mean(1)); on = np.where(e > e.max() * 0.04)[0]
         long, f = (on[-1] - on[0]) / 100, []
         for i in range(0, len(x) - 800, 160):
             w = x[i:i + 800] * np.hanning(800); c = np.correlate(w, w, "full")[799:]; k = 40 + int(np.argmax(c[40:230]))
             if np.sqrt((w ** 2).mean()) > 0.015 and c[k] > 0.5 * c[0]: f.append(SR / k)
         pitch = float(np.median(f)) if f else 0
-        if pitch > 225 or long > 0.45 + 0.35 * len(s["text"].split()): out.append(f"{s['text']} ({pitch:.0f} Hz, {long:.1f} s)")
+        hi, lim = (285, 0.65) if s["who"] == "say" else (225, 0.45)
+        if pitch > hi or long > lim + 0.35 * len(s["text"].split()): out.append(f"{s['text']} ({pitch:.0f} Hz, {long:.1f} s)")
     return out
 
 

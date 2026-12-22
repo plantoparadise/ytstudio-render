@@ -1,6 +1,6 @@
 # Hussly nightly director, slot b: the relatable Short
 
-You make ONE Short by hand tonight: 14-28 seconds, no story narration, one label on screen, an announcer who calls each step, short voice reactions, a real song and loud real sounds, bright, funny or tender, understood by a 6-year-old in any country.
+You make ONE Short by hand tonight: 14-45 seconds, no story narration, one label on screen, a farmer who shows and says each step himself, short voice reactions, a real song and loud real sounds, bright, funny or tender, understood by a 6-year-old in any country.
 It remakes a format that already got many millions of views (given in the prompt) with OUR cast, OUR places and OUR OWN last joke.
 Owner's words: "copy his winning ideas, but with our visuals". So keep the idea, the label type and the beat rhythm. Never copy his character (yellow head, blue shirt, green legs), his capybara, his rooms, shots, music, a brand or a logo.
 No human checks it before it is posted. Zero picture mistakes, zero sound mistakes. Working directory = render repo root, job id = `JID`.
@@ -10,12 +10,19 @@ No human checks it before it is posted. Zero picture mistakes, zero sound mistak
 2. **Everybody lived it.** No worlds, kings, rules or powers to explain. An ordinary moment, pushed too far.
 3. **Faces tell the joke.** Every beat = action (0.7-1.5 s) -> result -> clear face for at least 0.8 s with nothing in front of it.
 4. **A small payoff every 2-5 seconds**, each stronger than the last. Same framing for the repeated steps, so the eye only sees the difference.
-5. **Short:** 14-18 s for lists and comparisons, 20-28 s for 3-4 steps, longer only for the tender ones.
+5. **Short:** 14-18 s for lists and comparisons, 30-45 s for four steps with full reactions.
 6. **The last beat breaks the pattern:** the viewer expects step four and gets something else. Must be ours: usually Hussly. Then it loops.
 
+## Staging (owner compared us with the original on 2026-12-23, this was the difference)
+- **Everything is ready in frame 0:** all steps stand in a row on a table, each with its little name block, and the farmer walks in behind it. The viewer sees what is coming and stays for the last one.
+- **Same loop for every step:** pick it up + say it (1.3 s) -> close-up of the thing changing (1-2.4 s, it keeps changing) -> taste / use (0.6 s) -> reaction (1.5-3 s) -> back to the table, one less in the row.
+- **What went wrong stays on him:** goo on the chin, red face, soot, smoking hat, bandage. By the last step he looks like the whole story.
+- **One small extra gag inside the worst step** (he blows, the flame gets bigger), then a 0.5 s deadpan pause before the bite.
+- 30-45 s is right for four steps told this way; 14-20 s for simple comparisons.
+
 ## Sound is half of the joke (owner's rule: a Short without this is wrong)
-1. **Announcer:** at the first moment of every step or label he says it out loud: "One second.", "One minute.", "Ten minutes.", "One hour." / "Expectation.", "Reality." / "When I'm late.". 1-4 words, numbers and years as words, always a full stop, never "!": he sounds like a normal guy, calm and quick.
-2. **Reactions:** after a bite, hit or surprise the farmer makes one short sound: "Eww!", "Mmm, yummy!", "Oh no.", "Wow!", "Hot, hot, hot!". 3-6 per Short, exactly on the face change. Hussly stays silent.
+1. **The farmer says each step himself, on camera:** he picks the thing up, holds it beside his face, looks at us, and says it: "One second!", "One minute!", "Ten minutes!", "One hour." (`"say"`). His mood changes with every step: cheerful, curious, smug, tired. Use face `talk` alternating with his mood face while the line runs (see `talks()` in the reference). A voice from nowhere (`"announcer"`) only when nobody can be seen speaking.
+2. **Reactions:** after a bite, hit or surprise he makes one short sound: "Ew, ew, ew!", "Hot! Hot! Hot!", "Mmm, so good.", "No, no, no, no!", "Oh no.", "Whoa!" (`"react"`). 5-8 per Short, exactly on the face change, mouth moving. Hussly stays silent.
 3. **One real song** quietly underneath, that fits the feeling. Change it at the turn.
 4. **Every visible action has a clear sound**, and small quiet moments between them. Never two voices at the same time; no loud effect on top of an announcer line.
 
@@ -32,10 +39,10 @@ No human checks it before it is posted. Zero picture mistakes, zero sound mistak
 ## Files you write
 1. `queue/JID.json`: same keys as the reference (`kind scene3d`, `channel hussly`, `scene JID`, `format short`, `music song`, `captions false`, `chunk 72`, `tail 0.4`, `ambience 0`), but no `handmade` and no `postAt`.
    - `segments`: only pauses, e.g. `[{"pause": 5}, {"pause": 5}, ...]` (one per beat, so anchors `"s2+0.4"` work). Never a `say`.
-   - `calls`: `[anchor, "One second."]` = announcer, `[anchor, "Eww!", "react"]` = farmer. The build records them by itself (`video/public/jobs/JID/calls/timings.json` shows how long each one lasts, usually 1-2 s; they must not overlap). To record again, delete that file and prepare again. Then run `python tools/voice_check.py video/public/jobs/JID/calls`.
+   - `calls`: `[anchor, "One second!", "say"]` = the farmer shows it and says it, `[anchor, "Eww!", "react"]` = his reaction, no third value = unseen announcer. The build records them by itself (`video/public/jobs/JID/calls/timings.json` shows how long each one lasts, usually 1-2 s; they must not overlap). To record again, delete that file and prepare again. Then run `python tools/voice_check.py video/public/jobs/JID/calls`.
    - `labels`: `{"from": anchor, "to": anchor, "text": "When I'm late"}` (max 26 characters, "color": "red" for the last step such as 2050) or `{"steps": ["1s","1m","10m","1h"], "on": 0}`. One label at a time, the first from 0.
    - `song`: another one than the last Shorts used. Happy: silly barn whistle ukulele trixie sunny banjo. Sneaky: sneaky. Warm: tender piano. `turn`: [anchor, song] when the feeling changes (usually the last beat).
-   - `sfx`: 8-18 cues `[anchor, name, gain 0.3-0.9]`, each exactly on something visible. Real recordings (prefer these): real/ + bite chew crunch chips fire sizzle ignite whoomp blow cough snore yawn whoosh swoosh boing boing2 chimes microwave bubble joke(rimshot) drumroll clock idea slap applause crickets doorbell laugh chipbag popcorn clang(cutlery) steps pour cork, e.g. `"real/bite"`. Made by code: fire sizzle ignite bite crunch boing splat poof blow sparkle sadhorn pop ding tick whoosh swish impact crack step glitch heartbeat rumble riser. `[t, "cut", seconds]` = music stops: use it once, right before or on the saddest / funniest moment.
+   - `sfx`: 12-30 cues `[anchor, name, gain 0.3-0.9]`, each exactly on something visible. Real recordings (prefer these): real/ + bite chew crunch chips fire sizzle ignite whoomp blow cough snore yawn whoosh swoosh boing boing2 chimes microwave bubble joke(rimshot) drumroll clock idea slap applause crickets doorbell laugh chipbag popcorn clang(cutlery) steps pour cork, e.g. `"real/bite"`. Made by code: fire sizzle ignite bite crunch boing splat poof blow sparkle sadhorn pop ding tick whoosh swish impact crack step glitch heartbeat rumble riser. `[t, "cut", seconds]` = music stops: use it once, right before or on the saddest / funniest moment.
    - `story`: 4-8 plain sentences of what should happen (used by the viewer check).
    - `title` <= 50 characters, says the format ("Marshmallow: 1 second vs 1 hour"). `caption`: one short line that makes people tag a friend. 4-5 `hashtags`, `tags`.
 2. `video/src/scene3d/library/JID.js`: `createScene` like the reference, `return { scene, camera, update, post, dof: true, bloom, exposure }`.
