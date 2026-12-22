@@ -214,6 +214,14 @@ def main():
         json.dump(json.load(open(q, encoding="utf-8"))["segments"], open(os.path.join(ROOT, "jobs", jid, "segments.json"), "w", encoding="utf-8"))
         sh(sys.executable, "tools/gemini_voice.py", f"jobs/{jid}/segments.json", pub, "--cast")
     sh(sys.executable, "tools/build.py", "hussly", f"jobs/{jid}", "--prepare")
+    calls = os.path.join(pub, "calls")
+    for i in range(3 if os.path.isdir(calls) else 0):  # same for the announcer and the reactions
+        if subprocess.run([sys.executable, "tools/voice_check.py", calls], cwd=ROOT).returncode == 0:
+            break
+        if i == 2:
+            notify(f"Short {jid} was stopped before posting: an announcer line is cut. Nothing was posted.")
+            raise SystemExit("announcer is cut")
+        os.remove(os.path.join(calls, "timings.json")); sh(sys.executable, "tools/build.py", "hussly", f"jobs/{jid}", "--prepare")
     frames = json.load(open(os.path.join(ROOT, "jobs", jid, "render.json")))["frames"]
     subprocess.run(["node", "stills.mjs", f"../jobs/{jid}/props.json", f"../out/{jid}_final", f"0,{frames // 2},{frames - 5}", "--comp=Scene3D"],
                    cwd=os.path.join(ROOT, "video"), check=True)
@@ -225,7 +233,7 @@ def main():
         left = open(idea_file(slot), encoding="utf-8").read().replace(idea + "\n", "", 1)
         open(idea_file(slot), "w", encoding="utf-8", newline="\n").write(left); sh("git", "add", idea_file(slot))
     sh("git", "add", q, lib, "shorts_log.md", "video/src/scene3d/story/home_kit.js")
-    sh("git", "add", "-f", f"video/public/jobs/{jid}/vo.mp3", f"video/public/jobs/{jid}/timings.json")
+    sh("git", "add", "-f", f"video/public/jobs/{jid}/vo.mp3", f"video/public/jobs/{jid}/timings.json", *([f"video/public/jobs/{jid}/calls"] if os.path.isdir(calls) else []))
     sh("git", "commit", "-qm", f"director: {jid} {plan.get('title', '')}")
     for i in range(8):
         if subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT).returncode == 0 and subprocess.run(["git", "push", "-q"], cwd=ROOT).returncode == 0:

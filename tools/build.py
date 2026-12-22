@@ -162,6 +162,13 @@ def scene_prepare(job, plan):
         turn = plan.get("turn")
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "fun_beat.py"), mus, str(tm["duration"] + 4), str(seed), plan.get("mood", "fun")] + ([str(_anchor(turn[0], tm)), turn[1]] if turn else []), check=True)
         lo, hi = 0.2, 0.5
+    elif plan.get("music") == "song":  # wordless Shorts: a real public-domain song (video/public/songs), optional "turn": [anchor, other song]
+        song = lambda s: os.path.join(ROOT, "video", "public", "songs", s + ".mp3")
+        end, turn = tm["duration"] + 4, plan.get("turn"); at = _anchor(turn[0], tm) if turn else end
+        cmd = ["ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-i", song(plan["song"])] + (["-stream_loop", "-1", "-i", song(turn[1])] if turn else [])
+        flt = f"[0]atrim=0:{at:.3f},afade=t=out:st={max(0, at - 0.15):.3f}:d=0.15[a]" + (f";[1]atrim=0:{end - at:.3f},asetpts=N/SR/TB[b];[a][b]concat=n=2:v=0:a=1[o]" if turn else ";[a]anull[o]")
+        subprocess.run(cmd + ["-filter_complex", flt, "-map", "[o]", "-ar", "48000", mus], check=True)
+        lo, hi = 0.1, 0.1; props["mix"] = "fx"
     else:
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "phonk.py"), mus, str(tm["duration"] + 4), str(seed)], check=True)
         lo, hi = 0.03, 0.06
@@ -179,9 +186,19 @@ def scene_prepare(job, plan):
         props["labels"] = [{**l, "t0": round(_anchor(l.get("from", 0), tm), 3), "t1": round(_anchor(l["to"], tm) if "to" in l else end + 1, 3)} for l in plan["labels"]]
     if plan.get("format") == "short" and plan.get("channel") == "hussly" and plan.get("cta", True):  # owner rule 2026-12-22: every Short ends with a subscribe button (over the moving picture, so it still loops)
         props["cta"] = round(tm["duration"] + props["tail"] - float(plan.get("ctaSeconds", 1.9)), 3); cues.append([round(props["cta"] + 0.95, 3), "ding", 0.3])
-    if plan.get("music") == "fun" and len([c for c in cues if c[1] not in ("cut", "muffle")]) > 20:
+    if plan.get("calls"):  # announcer + reactions over the picture: [[anchor, "One second!", who?], ...] -> <pub>/calls/{vo.mp3,timings.json}
+        cd = os.path.join(pub, "calls"); cs = [{"say": c[1], "who": c[2] if len(c) > 2 else "announcer"} for c in plan["calls"]]
+        ct = os.path.join(cd, "timings.json"); have = [(s["text"], s.get("who")) for s in json.load(open(ct, encoding="utf-8"))["segments"]] if os.path.exists(ct) else None
+        if have != [(c["say"], c["who"]) for c in cs]:
+            cp = os.path.join(job, "calls.json"); json.dump(cs, open(cp, "w", encoding="utf-8"))
+            subprocess.run([sys.executable, os.path.join(ROOT, "tools", "gemini_voice.py"), cp, cd, "--cast"], check=True)
+        props["callsFile"] = f"jobs/{jid}/calls/vo.mp3"
+        props["calls"] = [[round(_anchor(c[0], tm), 3), s["t0"], s["t1"], "narrator" if s["who"] == "announcer" else "reaction"] for c, s in zip(plan["calls"], json.load(open(ct, encoding="utf-8"))["segments"])]
+    if plan.get("music") in ("fun", "song") and len([c for c in cues if c[1] not in ("cut", "muffle")]) > 20:
         raise SystemExit(f"too many sound effects ({len(cues)}): keep 20 at most, one per visible action")
     props["sfx"] = cues
+    missing = [c[1] for c in cues if c[1].startswith("real/") and not os.path.exists(os.path.join(ROOT, "video", "public", "sfx", c[1] + ".mp3"))]
+    if missing: raise SystemExit(f"these sounds do not exist: {missing}")
     props["ambience"] = plan.get("ambience", 0.05)
     pp = os.path.join(job, "props.json")
     json.dump(props, open(pp, "w", encoding="utf-8"))

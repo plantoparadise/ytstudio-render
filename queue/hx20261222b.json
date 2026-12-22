@@ -1,18 +1,235 @@
 {
- "kind": "scene3d", "channel": "hussly", "scene": "hx20261222b", "format": "short", "series": {},
- "music": "fun", "mood": "fun", "turn": [19.0, "tender"], "seed": 23, "chunk": 72, "tail": 0.4, "ambience": 0.03, "captions": false, "handmade": true, "postAt": "2026-12-23T19:00:00Z",
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261222b",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "turn": [
+  19.0,
+  "tender"
+ ],
+ "seed": 23,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "handmade": true,
+ "postAt": "2026-12-23T19:00:00Z",
  "title": "Marshmallow: 1 second vs 1 hour",
  "caption": "1 second, 1 minute, 10 minutes or 1 hour? Send this to the friend who burns everything.",
  "description": "1 second, 1 minute, 10 minutes or 1 hour? Send this to the friend who burns everything.",
- "hashtags": ["#marshmallow", "#animation", "#funny", "#hussly", "#shorts"],
- "tags": ["hussly", "marshmallow", "1s vs 1h", "funny animation", "roblox animation"],
- "segments": [{"pause": 28.3}],
- "story": ["1s: a farmer toasts a marshmallow for one second and bites it: raw, disappointing", "1m: golden, delicious", "10m: it burns, he blows it out, bites it anyway, smoke comes out of his mouth", "1h: he fell asleep, it is charcoal and crumbles to dust, he is sad", "Ending: his masked friend Hussly holds out a giant perfect golden marshmallow. The farmer shares a piece; the piece vanishes although Hussly's mask never moved."],
- "labels": [
-  {"from": 0, "to": 5, "steps": ["1s", "1m", "10m", "1h"], "on": 0},
-  {"from": 5, "to": 10, "steps": ["1s", "1m", "10m", "1h"], "on": 1},
-  {"from": 10, "to": 15.6, "steps": ["1s", "1m", "10m", "1h"], "on": 2},
-  {"from": 15.6, "to": 20.6, "steps": ["1s", "1m", "10m", "1h"], "on": 3}
+ "hashtags": [
+  "#marshmallow",
+  "#animation",
+  "#funny",
+  "#hussly",
+  "#shorts"
  ],
- "sfx": [[0.1, "fire", 0.5], [2.1, "bite", 0.8], [5.1, "sizzle", 0.45], [7.6, "bite", 0.8], [8.0, "sparkle", 0.6], [10.1, "fire", 0.5], [11.1, "ignite", 0.9], [12.45, "blow", 0.7], [13.9, "crunch", 0.9], [14.6, "poof", 0.6], [17.2, "pop", 0.6], [18.25, "poof", 0.9], [18.25, "cut", 0.75], [20.6, "boing", 0.45], [22.2, "sparkle", 0.45], [23.9, "bite", 0.7], [26.15, "pop", 0.9]]
+ "tags": [
+  "hussly",
+  "marshmallow",
+  "1s vs 1h",
+  "funny animation",
+  "roblox animation"
+ ],
+ "segments": [
+  {
+   "pause": 28.3
+  }
+ ],
+ "story": [
+  "1s: a farmer toasts a marshmallow for one second and bites it: raw, disappointing",
+  "1m: golden, delicious",
+  "10m: it burns, he blows it out, bites it anyway, smoke comes out of his mouth",
+  "1h: he fell asleep, it is charcoal and crumbles to dust, he is sad",
+  "Ending: his masked friend Hussly holds out a giant perfect golden marshmallow. The farmer shares a piece; the piece vanishes although Hussly's mask never moved."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 5,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 0
+  },
+  {
+   "from": 5,
+   "to": 10,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 1
+  },
+  {
+   "from": 10,
+   "to": 15.6,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 2
+  },
+  {
+   "from": 15.6,
+   "to": 20.6,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 3
+  }
+ ],
+ "sfx": [
+  [
+   0.0,
+   "real/fire",
+   0.3
+  ],
+  [
+   1.0,
+   "real/whoosh",
+   0.4
+  ],
+  [
+   2.1,
+   "real/chew",
+   0.9
+  ],
+  [
+   5.9,
+   "real/sizzle",
+   0.55
+  ],
+  [
+   7.6,
+   "real/bite",
+   0.9
+  ],
+  [
+   9.5,
+   "real/chimes",
+   0.55
+  ],
+  [
+   10.9,
+   "real/fire",
+   0.5
+  ],
+  [
+   11.1,
+   "ignite",
+   0.9
+  ],
+  [
+   12.5,
+   "real/blow",
+   0.9
+  ],
+  [
+   13.88,
+   "real/crunch",
+   1.0
+  ],
+  [
+   14.65,
+   "real/cough",
+   0.8
+  ],
+  [
+   16.5,
+   "real/snore",
+   0.7
+  ],
+  [
+   18.25,
+   "poof",
+   0.9
+  ],
+  [
+   18.25,
+   "cut",
+   0.75
+  ],
+  [
+   20.6,
+   "real/boing2",
+   0.5
+  ],
+  [
+   22.6,
+   "real/chimes",
+   0.4
+  ],
+  [
+   23.9,
+   "real/bite",
+   0.8
+  ],
+  [
+   26.15,
+   "real/chew",
+   0.8
+  ],
+  [
+   26.15,
+   "cut",
+   0.5
+  ]
+ ],
+ "song": "pizzicato",
+ "calls": [
+  [
+   0.05,
+   "One second!"
+  ],
+  [
+   5.0,
+   "One minute!"
+  ],
+  [
+   10.0,
+   "Ten minutes!"
+  ],
+  [
+   15.6,
+   "One hour!"
+  ],
+  [
+   3.45,
+   "Eww!",
+   "react"
+  ],
+  [
+   7.9,
+   "Mmm, yummy!",
+   "react"
+  ],
+  [
+   11.5,
+   "Hot, hot, hot!",
+   "react"
+  ],
+  [
+   19.1,
+   "Oh no.",
+   "react"
+  ],
+  [
+   21.35,
+   "Wow!",
+   "react"
+  ]
+ ]
 }

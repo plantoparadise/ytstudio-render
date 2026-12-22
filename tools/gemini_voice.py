@@ -26,6 +26,8 @@ CAST = {  # who -> (Gemini voice, acting direction)
     "woman": ("Kore", "a shocked townswoman whispering"),
     "king": ("Orus", "a huge, resonant, authoritative king"),
     "farmer": ("Zubenelgenubi", "a humble, easy-going young farmer, warm and a bit slow, completely unbothered, deadpan"),
+    "announcer": ("Puck", "an energetic, clear male announcer calling out rounds in a funny game show, short, punchy, confident, big smile"),
+    "react": ("Zubenelgenubi", "a goofy cartoon farmer reacting to what happens, very expressive, exaggerated comedy voice acting, short"),
     "storyteller": ("Charon", "an engaging, slightly dramatic storyteller talking directly to the viewer (\"you\"), natural conversational pace, tension in the voice on cliffhangers"),
 }
 EDGE_FALLBACK = {"guard": ("en-US-ChristopherNeural", "-6Hz"), "captain": ("en-US-GuyNeural", "-12Hz"), "scared": ("en-US-ChristopherNeural", "-2Hz")}

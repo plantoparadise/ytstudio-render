@@ -181,9 +181,17 @@ def aura(d=4.5):  # sustained choir-like minor chord with vibrato (the "aura" mo
 SFX.update(impact=impact, drop=drop, reverse=reverse, swish=swish, rumble=rumble, aura=aura)
 
 
+REAL = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "video", "public", "sfx", "real")  # real recordings (CC0), used as "real/bite"
+
+
 def get(name):
     if name not in _cache:
-        _cache[name] = SFX[name]()
+        if name.startswith("real/"):
+            import subprocess
+            raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(REAL, name[5:] + ".mp3"), "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+            _cache[name] = np.frombuffer(raw, np.float32).reshape(-1, 2).copy()
+        else:
+            _cache[name] = SFX[name]()
     return _cache[name]
 
 

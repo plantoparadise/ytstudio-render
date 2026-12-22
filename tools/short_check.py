@@ -5,7 +5,7 @@ import difflib, json, os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 
-def check(video, frames, timings):
+def check(video, frames, timings, calls=()):
     bad = []
     pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-show_entries", "stream=codec_type,width,height,nb_read_packets,duration", "-of", "json", video], capture_output=True, text=True, check=True).stdout)["streams"]
     v = next(s for s in pr if s["codec_type"] == "video"); a = next((s for s in pr if s["codec_type"] == "audio"), None)
@@ -21,18 +21,21 @@ def check(video, frames, timings):
     if float(re.search(r"mean_volume: (-?[\d.]+)", log).group(1)) < -26: bad.append("much too quiet")
     from gemini_voice import align, norm  # every line must be understandable in the final mix, music included
     import tempfile
-    for s in [s for s in timings["segments"] if s["kind"] == "say"]:
+    for s in [s for s in timings["segments"] if s["kind"] == "say"] + list(calls):
         w = os.path.join(tempfile.mkdtemp(), "l.wav")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(max(0, s["t0"] - 0.15)), "-to", str(s["t1"] + 0.15), "-i", video, "-vn", "-af", "highpass=f=150", w], check=True)
         heard = " ".join(norm(" ".join(x[0] for x in align(w)))); want = " ".join(norm(s["text"])); r = difflib.SequenceMatcher(None, want, heard).ratio()
         print(f"  {r:.2f} {s['text']!r} heard {heard!r}", flush=True)
-        if r < 0.45: bad.append(f"line not understandable: {s['text']}")
+        if r < 0.45 and not s.get("soft"): bad.append(f"line not understandable: {s['text']}")
     return bad
 
 
 if __name__ == "__main__":
     jid = sys.argv[1]; rd = lambda *p: json.load(open(os.path.join(ROOT, *p), encoding="utf-8"))
-    bad = check(os.path.join(ROOT, "jobs", jid, "video.mp4"), rd("jobs", jid, "render.json")["frames"], rd("jobs", jid, "props.json")["timings"])
+    pr = rd("jobs", jid, "props.json"); calls = []
+    if pr.get("calls"):  # announcer must be understood; short reactions ("Eww!") are only listed
+        calls = [{"t0": t, "t1": t + b - a, "text": s["text"], "soft": k != "narrator"} for (t, a, b, k), s in zip(pr["calls"], rd("video", "public", "jobs", jid, "calls", "timings.json")["segments"])]
+    bad = check(os.path.join(ROOT, "jobs", jid, "video.mp4"), rd("jobs", jid, "render.json")["frames"], pr["timings"], calls)
     print("problems:", bad or "none")
     if bad:
         from director import notify

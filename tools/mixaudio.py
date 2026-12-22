@@ -60,6 +60,35 @@ def curve(n, spans, vals, rest, ramp):  # piecewise gain with smooth ramps befor
     return g
 
 
+def active(x):  # loudness of the parts that sound, in dB
+    e = np.sqrt((x[:len(x) // 2400 * 2400].mean(1).reshape(-1, 2400) ** 2).mean(1) + 1e-12); return 20 * np.log10(np.sqrt((e[e > e.max() * 0.12] ** 2).mean()) + 1e-9)
+
+
+def fx_mix(props, n):
+    """Wordless Shorts: soft song underneath, announcer + reactions on top, loud clear effects. Keeps real quiet and loud moments (no squashing)."""
+    import hussly_sfx
+    mix = np.zeros((n, 2), np.float32); ts = np.arange(n) / SR; duck = np.ones(n, np.float32); db = lambda v: 10 ** (v / 20)
+    def dip(a, b, g):  # music goes down for a moment
+        nonlocal duck; duck = np.minimum(duck, 1 - (1 - g) * np.clip(np.minimum((ts - a + 0.12) / 0.12, (b + 0.3 - ts) / 0.3), 0, 1))
+    def lay(x, t0, level):
+        a = int(max(0, t0) * SR)
+        if a < n: x = x[:n - a]; mix[a:a + len(x)] += x * db(level - active(x))
+    if props.get("calls"):
+        vo = load(os.path.join(PUB, props["callsFile"]))
+        for t0, a, b, kind in props["calls"]:
+            x = vo[int(a * SR):int(b * SR)].copy(); lay(x, t0, -13.0 if kind == "narrator" else -15.0); dip(t0, t0 + b - a, 0.45)
+    for t0, name, gain in props.get("sfx") or []:
+        if name == "cut": duck *= 1 - np.clip(np.minimum((ts - t0) / 0.03, (t0 + gain - ts) / 0.1), 0, 1)
+        elif name != "muffle":
+            lay(hussly_sfx.get(name), t0, -17.0 + 20 * np.log10(max(0.05, gain) / 0.7))
+            if gain >= 0.7: dip(t0, t0 + 0.3, 0.6)
+    mu = load(os.path.join(PUB, props["music"]))[:n]
+    end = np.clip((n / SR - ts) / 0.5, 0, 1); mix[:len(mu)] += mu * db(props.get("musicDb", -23.0) - active(mu)) * (duck * end)[:len(mu), None]
+    if props.get("ambience"): amb = hussly_sfx.ambience(n / SR)[:n]; mix[:len(amb)] += amb * float(props["ambience"])
+    mix *= db(-3.0); k = 0.75; over = np.abs(mix) > k; mix[over] = np.sign(mix[over]) * (k + (0.95 - k) * np.tanh((np.abs(mix[over]) - k) / (0.95 - k)))
+    return mix
+
+
 VOICE_DB, MARGIN_DB = -19.0, 11.0  # every line equally loud; words at least this far above the melody
 
 
@@ -68,6 +97,9 @@ def main():
     out, frames = sys.argv[2], int(sys.argv[3])
     fps = float(sys.argv[4]) if len(sys.argv) > 4 else 30.0
     n = int(round(frames / fps * SR))
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    if props.get("mix") == "fx":
+        sf.write(out, fx_mix(props, n), SR); print(f"mixed (fx) {n / SR:.1f}s -> {out}"); return
     mix = np.zeros((n, 2), np.float32)
     if props.get("audio"):
         vo = load(os.path.join(PUB, props["audio"]))[:n]

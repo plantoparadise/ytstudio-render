@@ -30,7 +30,7 @@ DRAFT = "\n\nThis file is a small draft with only 2 pictures per second: choppy 
 
 def lines(plan):
     if plan.get("story"):  # wordless Short: nobody speaks, a label stays on screen
-        return "NOBODY SPEAKS IN THIS SHORT, that is on purpose. One text label stays at the top on purpose. What should happen:\n" + "\n".join(plan["story"])
+        return "NO STORY NARRATION IN THIS SHORT, that is on purpose. An announcer calls the steps and the character makes short reactions: " + " / ".join(c[1] for c in plan.get("calls", [])) + ". A missing, unclear or badly timed one is a mistake, and so is an action without a sound or music that covers them. One text label stays at the top on purpose. What should happen:\n" + "\n".join(plan["story"])
     return "\n".join(f"{s.get('who', 'narrator')}: {s['say']}" if "say" in s else f"[pause {s.get('pause')} s]" for s in plan["segments"])
 
 
