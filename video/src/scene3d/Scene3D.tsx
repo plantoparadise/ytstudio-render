@@ -28,7 +28,8 @@ export type Timings = {
   segments: { kind: string; t0: number; t1: number; text?: string; clip?: string; hits?: [number, number][] }[];
   hussBeats: { kind: string; t0: number; t1: number; hits: [number, number][] }[];
 };
-export type Scene3DProps = { timings: Timings; audio?: string; music?: string; musicFrom?: number; musicLow?: number; musicHigh?: number; tail?: number; captions?: boolean; captionStyle?: 'pop' | 'serif' | 'aura'; qaStrict?: boolean; plan?: any; endCard?: string; endCardSub?: string; thumbText?: string };
+export type Scene3DProps = { timings: Timings; audio?: string; music?: string; musicFrom?: number; musicLow?: number; musicHigh?: number; tail?: number; captions?: boolean; captionStyle?: 'pop' | 'serif' | 'aura'; qaStrict?: boolean; plan?: any; endCard?: string; endCardSub?: string; thumbText?: string; labels?: Label[]; cta?: number };
+export type Label = { t0: number; t1: number; text?: string; color?: string; steps?: string[]; on?: number };
 
 export const scene3dLength = (p: Scene3DProps) => Math.ceil(((p.timings?.duration || 10) + (p.tail ?? 0.6)) * 30);
 
@@ -120,6 +121,35 @@ const AuraCaptions: React.FC<{ t: number; timings: Timings; land?: boolean; y?: 
   );
 };
 
+// Wordless Shorts: one label that stays on screen ("When I'm late", "2000", "1s 1m 10m 1h" with the active step in green)
+const Labels: React.FC<{ t: number; labels: Label[] }> = ({ t, labels }) => {
+  const l = labels.find((x) => t >= x.t0 && t < x.t1);
+  if (!l) return null;
+  const pop = l.t0 < 0.05 ? 1 : 1 + 0.16 * Math.exp(-(t - l.t0) * 9) * Math.cos((t - l.t0) * 26); // already there in the first frame
+  const css: React.CSSProperties = { fontFamily, fontWeight: 700, color: '#fff', WebkitTextStroke: '14px #111', paintOrder: 'stroke fill', textShadow: '0 7px 0 rgba(0,0,0,0.35)', lineHeight: 1.08 };
+  const col = (c?: string) => (({ red: '#ff3b30', green: '#4dff6a', gold: '#ffd83c' } as Record<string, string>)[c || ''] || c || '#fff');
+  return (
+    <div style={{ position: 'absolute', top: '13.5%', left: 70, right: 70, textAlign: 'center', transform: `translateY(-50%) scale(${pop})` }}>
+      {l.steps ? l.steps.map((s, i) => <span key={i} style={{ ...css, fontSize: i === l.on ? 124 : 88, margin: '0 20px', color: i === l.on ? '#4dff6a' : '#ffffff', opacity: i === l.on ? 1 : 0.8 }}>{s}</span>)
+        : <span style={{ ...css, fontSize: (l.text || '').length > 26 ? 76 : (l.text || '').length > 14 ? 88 : 120, color: col(l.color) }}>{l.text}</span>}
+    </div>
+  );
+};
+
+// Subscribe button in the last seconds: pops in at the top, gets pressed, turns into SUBSCRIBED. The scene keeps moving under it.
+const Cta: React.FC<{ t: number; start: number }> = ({ t, start }) => {
+  if (t < start) return null;
+  const d = t - start, u = Math.min(1, d / 0.3), pop = 1 + 2.7 * Math.pow(u - 1, 3) + 1.7 * Math.pow(u - 1, 2), on = d > 0.95, press = Math.max(0, 1 - Math.abs(d - 0.95) / 0.12);
+  return (
+    <div style={{ position: 'absolute', top: '13.5%', left: 0, right: 0, textAlign: 'center', transform: `translateY(-50%) scale(${pop * (1 - 0.12 * press)})` }}>
+      <span style={{ display: 'inline-flex', alignItems: 'center', gap: 22, fontFamily, fontWeight: 700, fontSize: 76, lineHeight: 1, color: '#fff', background: on ? '#3a3d45' : '#ff0033', padding: '30px 56px', borderRadius: 999, border: '7px solid #fff', boxShadow: '0 12px 0 rgba(0,0,0,.35)' }}>
+        {on ? 'SUBSCRIBED' : 'SUBSCRIBE'}
+        <svg width="66" height="66" viewBox="0 0 24 24" fill="#fff" style={{ transform: `rotate(${on ? Math.sin((d - 0.95) * 34) * 20 * Math.exp(-(d - 0.95) * 3) : 0}deg)`, transformOrigin: '50% 10%' }}><path d="M12 2a1.6 1.6 0 0 0-1.6 1.6v.6A6.5 6.5 0 0 0 5.5 10.500v4.300L3.600 17.200c-.4.500 0 1.300.700 1.300h15.400c.7 0 1.100-.8.700-1.300l-1.900-2.400v-4.300a6.500 6.500 0 0 0-4.900-6.300v-.6A1.600 1.600 0 0 0 12 2zM9.500 19.700a2.600 2.600 0 0 0 5 0z" /></svg>
+      </span>
+    </div>
+  );
+};
+
 // End card: 'FOLLOW FOR PART 2' over the last seconds (tail)
 const EndCard: React.FC<{ t: number; start: number; text: string; sub?: string; land: boolean }> = ({ t, start, text, sub, land }) => {
   if (t < start) return null;
@@ -180,7 +210,7 @@ function talkLevel(ph: [number, number][], ts: number) {
 }
 const lerpVol = (hi: number, lo: number, k: number) => hi + (lo - hi) * k;
 
-export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3', music, musicFrom = 0, musicLow = 0.14, musicHigh = 0.3, captions = true, captionStyle, qaStrict = false, plan, endCard, endCardSub, thumbText }) => {
+export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3', music, musicFrom = 0, musicLow = 0.14, musicHigh = 0.3, captions = true, captionStyle, qaStrict = false, plan, endCard, endCardSub, thumbText, labels, cta }) => {
   const frame = useCurrentFrame();
   const { width, height, fps, durationInFrames } = useVideoConfig();
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -247,6 +277,8 @@ export const Scene3D: React.FC<Scene3DProps> = ({ timings, audio = 'job/vo.mp3',
       {captions && t < (timings.duration || 0) + 0.2 && (captionStyle === 'aura' ? <AuraCaptions t={t} timings={timings} land={width > height} y={ref.current?.b.post?.capY} /> : captionStyle === 'serif'
         ? <SerifCaptions t={t} timings={timings} land={width > height} />
         : <Captions t={t} timings={timings} land={width > height} />)}
+      {cta !== undefined && <Cta t={t} start={cta} />}
+      {labels && <Labels t={t} labels={labels} />}
       {thumbText && <div style={{ position: 'absolute', left: 50, right: 50, top: 40, fontFamily, fontWeight: 700, fontSize: width > height ? 150 : 170, lineHeight: 0.95,
         color: '#ffe14d', WebkitTextStroke: '18px #111', paintOrder: 'stroke fill', textShadow: '0 12px 0 rgba(0,0,0,0.45)', transform: 'rotate(-3deg)' }}>{thumbText.toUpperCase()}</div>}
       {endCard && <EndCard t={t} start={(timings.duration || 0) + 0.25} text={endCard} sub={endCardSub} land={width > height} />}

@@ -37,7 +37,7 @@ def recent():
     for f in sorted(f for f in glob.glob(os.path.join(ROOT, "queue", "hx*.json")))[-14:]:
         try:
             p = json.load(open(f, encoding="utf-8"))
-            out.append(f"- {p.get('title')}: " + " / ".join(s["say"] for s in p.get("segments", []) if s.get("say")))
+            out.append(f"- {p.get('title')}: " + " / ".join(p.get("story") or [s["say"] for s in p.get("segments", []) if s.get("say")]))
         except Exception:
             pass
     return "\n".join(out) or "(none yet)"
@@ -83,8 +83,15 @@ def world(slot, day):
 IDEAS = os.path.join(ROOT, "OWNER_IDEAS.md")  # one idea per "- " line; slot a takes the first one each night and removes it
 
 
+WINNERS = os.path.join(ROOT, "winners.md")  # proven formats: slot b (wordless relatable Short, RELATE.md) takes the first one each night and removes it
+
+
+def idea_file(slot): return WINNERS if slot == "b" else IDEAS
+
+
 def owner_idea(slot):
-    lines = open(IDEAS, encoding="utf-8").read().splitlines() if slot == "a" and os.path.exists(IDEAS) else []
+    f = idea_file(slot)
+    lines = open(f, encoding="utf-8").read().splitlines() if slot in "ab" and os.path.exists(f) else []
     return next((l for l in lines if l.startswith("- ")), None)
 
 
@@ -163,6 +170,7 @@ def main():
     idea = owner_idea(slot)
     now = dt.datetime.now(dt.timezone.utc)
     day = now.strftime("%Y%m%d")
+    relate = slot == "b"
     theme = f"THE OWNER'S OWN IDEA, build exactly this premise and make it great: {idea[2:]}" if idea else world(slot, now)
     slot_t = now.replace(hour=int(hhmm[:2]), minute=int(hhmm[3:]), second=0, microsecond=0)
     if slot_t < now + dt.timedelta(hours=2):  # not enough time to render: same slot tomorrow
@@ -172,8 +180,12 @@ def main():
     n = 2
     while os.path.exists(os.path.join(ROOT, "queue", jid + ".json")):
         jid = re.sub(r"_\d+$", "", jid) + f"_{n}"; n += 1
-    brief = open(os.path.join(ROOT, "DIRECTOR.md"), encoding="utf-8").read()
-    prompt = (f"{brief}\n\n---\nJID = {jid}\nToday is {day}.\nTonight's world family for this Short: {theme}\nRecent Shorts, all their lines (do NOT repeat premises, jokes or endings):\n{recent()}\n\nHow our Shorts did:\n{results()}\n\n"
+    if not test and any(p.get("handmade") and p.get("postAt") == post_at for p in (json.load(open(f, encoding="utf-8")) for f in glob.glob(os.path.join(ROOT, "queue", "hx*.json")))):
+        print("this post time already has a hand-made Short: nothing to do"); return
+    if relate:
+        theme = f"THE PROVEN FORMAT TO REMAKE (views of the original | the idea): {idea[2:]}" if idea else "The list of proven formats is empty: invent a new one of the same kind (steps, A / B, 'When I...', 'How X works inside'), not done before."
+    brief = open(os.path.join(ROOT, "RELATE.md" if relate else "DIRECTOR.md"), encoding="utf-8").read()
+    prompt = (f"{brief}\n\n---\nJID = {jid}\nToday is {day}.\n{'' if relate else 'World family for this Short: '}{theme}\nRecent Shorts, all their lines (do NOT repeat premises, jokes or endings):\n{recent()}\n\nHow our Shorts did:\n{results()}\n\n"
               f"Go. Make tonight's Short {jid} now, following every step above.")
     exe = shutil.which("claude")
     r = subprocess.run([exe, "-p", "--output-format", "text", "--max-turns", "160",
@@ -210,9 +222,9 @@ def main():
     json.dump(plan, open(q, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     sh("git", "config", "user.name", "hussly-director"); sh("git", "config", "user.email", "hussly-director@users.noreply.github.com")
     if idea and not test:
-        left = open(IDEAS, encoding="utf-8").read().replace(idea + "\n", "", 1)
-        open(IDEAS, "w", encoding="utf-8", newline="\n").write(left); sh("git", "add", IDEAS)
-    sh("git", "add", q, lib, "shorts_log.md")
+        left = open(idea_file(slot), encoding="utf-8").read().replace(idea + "\n", "", 1)
+        open(idea_file(slot), "w", encoding="utf-8", newline="\n").write(left); sh("git", "add", idea_file(slot))
+    sh("git", "add", q, lib, "shorts_log.md", "video/src/scene3d/story/home_kit.js")
     sh("git", "add", "-f", f"video/public/jobs/{jid}/vo.mp3", f"video/public/jobs/{jid}/timings.json")
     sh("git", "commit", "-qm", f"director: {jid} {plan.get('title', '')}")
     for i in range(8):

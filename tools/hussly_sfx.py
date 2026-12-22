@@ -234,6 +234,70 @@ def step(d=0.22):  # cobblestone footstep: soft thud + small stone clack
 SFX.update(crack=crack, step=step)
 
 
+# ---- everyday sounds for the wordless Shorts ----
+def _norm(x, g, w=0.006): return _st(x / (np.abs(x).max() + 1e-9) * g, w)
+
+
+def _crackle(t, rate, lo, hi, dec):
+    x = np.zeros(len(t))
+    for _ in range(int(rate * len(t) / SR)):
+        a = int(rng.integers(0, len(t))); ln = int(rng.uniform(lo, hi) * SR)
+        if a + ln < len(t): g = np.diff(rng.standard_normal(ln + 1)); x[a:a + ln] += g * np.exp(-np.arange(ln) / ln * dec) * rng.uniform(0.2, 1)
+    return x
+
+
+def fire(d=3.0):  # campfire: soft roar + crackles
+    t = _t(d); return _norm((_box(rng.standard_normal(len(t)), 30) * 2.2 + _crackle(t, 16, 0.002, 0.012, 5) * 0.8) * _env(len(t), 0.2, 0.6), 0.4)
+
+
+def sizzle(d=2.2):  # food on something hot
+    t = _t(d); n = np.diff(rng.standard_normal(len(t) + 1)); return _norm((n * 0.35 * (1 + 0.3 * np.sin(2 * np.pi * 7 * t)) + _crackle(t, 60, 0.001, 0.005, 4)) * _env(len(t), 0.02, 1.2), 0.4)
+
+
+def ignite(d=1.0):  # it catches fire: whoomp
+    t = _t(d); n = _box(rng.standard_normal(len(t)), 14); return _norm(n * np.exp(-((t - 0.16) / 0.17) ** 2) * 3 + np.sin(2 * np.pi * (60 + 50 * np.exp(-t * 9)) * t) * np.exp(-t * 6) * 0.8 + _crackle(t, 20, 0.002, 0.01, 5) * 0.3, 0.8)
+
+
+def bite(d=0.3):  # soft bite
+    t = _t(d); return _norm(_box(_crackle(t, 70, 0.004, 0.02, 4), 3) * np.exp(-t * 14) + np.sin(2 * np.pi * 160 * t) * np.exp(-t * 40) * 0.5, 0.6)
+
+
+def crunch(d=0.45):  # burnt / crispy bite
+    t = _t(d); return _norm(_crackle(t, 260, 0.002, 0.012, 4) * (np.exp(-t * 16) + 0.7 * np.exp(-np.maximum(0, t - 0.14) * 18) * (t > 0.14)), 0.8)
+
+
+def boing(d=0.6):
+    t = _t(d); f = 190 + 120 * np.sin(2 * np.pi * 9 * t) * np.exp(-t * 5); p = 2 * np.pi * np.cumsum(f) / SR; return _norm((np.sin(p) + 0.4 * np.sin(2 * p)) * np.exp(-t * 6) * _env(len(t), 0.004, 0.1), 0.6)
+
+
+def splat(d=0.35):
+    t = _t(d); return _norm(_box(rng.standard_normal(len(t)), 7) * np.exp(-t * 18) + np.sin(2 * np.pi * (240 * np.exp(-t * 22) + 70) * t) * np.exp(-t * 18), 0.7)
+
+
+def poof(d=0.6):  # crumbles to dust
+    t = _t(d); return _norm(_box(rng.standard_normal(len(t)), 9) * np.minimum(1, t / 0.02) * np.exp(-t * 7), 0.55)
+
+
+def blow(d=0.7):  # blowing air
+    t = _t(d); n = rng.standard_normal(len(t)); return _norm((_box(n, 5) - _box(n, 26)) * np.sin(np.pi * t / d) ** 1.3, 0.45)
+
+
+def sparkle(d=1.3):  # magic / "delicious"
+    t = _t(d); x = np.zeros(len(t))
+    for i, f in enumerate((1568, 1976, 2349, 3136, 3951)):
+        a = int(i * 0.07 * SR); q = t[:len(t) - a]; x[a:] += np.sin(2 * np.pi * f * q) * np.exp(-q * 5)
+    return _norm(x, 0.4, 0.011)
+
+
+def sadhorn(d=1.5):  # two falling notes: it went wrong
+    t = _t(d); f = np.where(t < 0.42, 233, 185 - 14 * np.clip((t - 0.6) / 0.8, 0, 1)) * (1 + 0.012 * np.sin(2 * np.pi * 5.5 * t)); p = 2 * np.pi * np.cumsum(f) / SR
+    e = np.where(t < 0.42, np.minimum(1, t / 0.03) * np.clip((0.4 - t) / 0.05, 0, 1), np.minimum(1, np.maximum(0, t - 0.42) / 0.03) * np.exp(-np.maximum(0, t - 0.7) * 3))
+    return _norm(sum(np.sin(k * p) / k ** 1.3 for k in range(1, 7)) * e, 0.45)
+
+
+SFX.update(fire=fire, sizzle=sizzle, ignite=ignite, bite=bite, crunch=crunch, boing=boing, splat=splat, poof=poof, blow=blow, sparkle=sparkle, sadhorn=sadhorn)
+
+
 def ambience(dur, seed=4):  # quiet night-town bed: wind + distant murmur, very low under everything
     r = np.random.default_rng(seed); n = int(dur * SR); t = np.arange(n) / SR
     wind = _box(_box(r.standard_normal(n), 60), 60) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.13 * t + 1))

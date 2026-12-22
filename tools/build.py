@@ -158,6 +158,10 @@ def scene_prepare(job, plan):
             at[0] = _anchor(plan.get("drop", "end-6"), tm)
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "titan_beat.py"), mus, str(tm["duration"] + 4), str(seed)] + [str(v) for v in at], check=True)
         lo, hi = 0.36, 1.0; props["loud"] = plan.get("loud", -10.0)  # the beat IS the video: loud master
+    elif plan.get("music") == "fun":  # wordless relatable Shorts: light beat, "mood", optional "turn": [anchor, mood]
+        turn = plan.get("turn")
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "fun_beat.py"), mus, str(tm["duration"] + 4), str(seed), plan.get("mood", "fun")] + ([str(_anchor(turn[0], tm)), turn[1]] if turn else []), check=True)
+        lo, hi = 0.2, 0.5
     else:
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "phonk.py"), mus, str(tm["duration"] + 4), str(seed)], check=True)
         lo, hi = 0.03, 0.06
@@ -170,6 +174,13 @@ def scene_prepare(job, plan):
         cues.append([round(t0, 3), name, g])
     if plan.get("music") == "titan" and len([c for c in cues if c[1] not in ("cut", "muffle")]) > 12:  # owner rule: few sounds, the right ones
         raise SystemExit(f"too many sound effects ({len(cues)}): keep the 10 best, one per visible action")
+    if plan.get("labels"):  # text that stays on screen: [{"from": anchor, "to": anchor, "text": "...", "color": "red"} or {"steps": [...], "on": 1}]
+        end = tm["duration"] + plan.get("tail", 0.8)
+        props["labels"] = [{**l, "t0": round(_anchor(l.get("from", 0), tm), 3), "t1": round(_anchor(l["to"], tm) if "to" in l else end + 1, 3)} for l in plan["labels"]]
+    if plan.get("format") == "short" and plan.get("channel") == "hussly" and plan.get("cta", True):  # owner rule 2026-12-22: every Short ends with a subscribe button (over the moving picture, so it still loops)
+        props["cta"] = round(tm["duration"] + props["tail"] - float(plan.get("ctaSeconds", 1.9)), 3); cues.append([round(props["cta"] + 0.95, 3), "ding", 0.3])
+    if plan.get("music") == "fun" and len([c for c in cues if c[1] not in ("cut", "muffle")]) > 20:
+        raise SystemExit(f"too many sound effects ({len(cues)}): keep 20 at most, one per visible action")
     props["sfx"] = cues
     props["ambience"] = plan.get("ambience", 0.05)
     pp = os.path.join(job, "props.json")

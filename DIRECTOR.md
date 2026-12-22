@@ -68,6 +68,7 @@ Nothing is built until the script is great. Do this in order, in short notes:
 - Under 10 words, simple English a 12-year-old gets. One logical line: rule -> broken -> consequence -> turn. No random jokes.
 
 Rules:
+- **Subscribe button (owner's rule):** the build puts it at the top of the picture (9-18% from the top) in the last 1.9 s by itself. Do not build your own; keep heads and the button joke out of that strip, and let the payoff land before it.
 - **Never the same Short twice.** Read `shorts_log.md`. Tonight needs another place, colour mood, villain, big picture and ending type. Look at "how our Shorts did" in the prompt: few numbers, so only a hint, never a reason to copy the winner.
 - Someone watching once must be able to say what happened.
 - Dialogue lines carry `"who"`: `hero` (also narrates, first person), `farmer`, `king`, and if really needed scared, kid, woman, guard, captain. `"style": "..."` directs a line.
