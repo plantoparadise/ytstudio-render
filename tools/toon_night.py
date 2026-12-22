@@ -60,7 +60,7 @@ def write():
         old = [json.load(open(f, encoding="utf-8")).get("title", "") for f in sorted(glob.glob(os.path.join(ROOT, "queue", "tn*.json")))[-60:]]
         brief = open(os.path.join(ROOT, "TOON.md"), encoding="utf-8").read().replace("JID", jid)
         r = subprocess.run([shutil.which("claude"), "-p", "--output-format", "text", "--max-turns", "45", "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
-                           input=f"{brief}\n\n---\nJID = {jid}\nRecent videos (never repeat their idea):\n" + "\n".join("- " + t for t in ["What If You Could Pause Time Whenever You Wanted?"] + old) + "\n\nGo.",
+                           input=f"{brief}\n\n---\nJID = {jid}\nRecent videos (never repeat their idea):\n" + "\n".join("- " + t for t in ["What If You Could Pause Time Whenever You Wanted?", "What If You Controlled the Weather With Your Feelings?"] + old) + "\n\nGo.",
                            cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=110 * 60)
         print((r.stdout or "")[-2500:]); print((r.stderr or "")[-1000:])
         if f"TOON_DONE {jid}" not in (r.stdout or ""):
@@ -76,7 +76,7 @@ def write():
     at = now.replace(hour=POST[0], minute=POST[1], second=0, microsecond=0)
     if at < now + dt.timedelta(minutes=70): at += dt.timedelta(days=1)
     plan["postAt"] = at.strftime("%Y-%m-%dT%H:%M:00Z"); json.dump(plan, open(Q(jid), "w", encoding="utf-8"), ensure_ascii=False)
-    git_push(f"toon: {jid} {plan['title']}", src, f"queue/{jid}.json", "video/src/toon/Places.tsx"); give(jid)
+    git_push(f"toon: {jid} {plan['title']}", src, f"queue/{jid}.json", "video/src/toon/Places.tsx", "toon/episodes.md"); give(jid)
 
 
 if __name__ == "__main__":

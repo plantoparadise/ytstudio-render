@@ -1,19 +1,51 @@
 # Nightly 2D "What if you..." video: brief for the writer
-You write ONE complete cartoon story as a text file. The computer draws it. Work cheaply: read only this file and toon/pause_time.txt (the reference: quality, rhythm, format). Do not explore the repo.
+You write ONE complete cartoon story as a text file. The computer draws it. Work cheaply: read only this file, toon/episodes.md, and toon/pause_time.txt for the FORMAT and rhythm only (never its story shape, cast or lines). Do not explore the repo.
 
-## Concept
-- Title: "What If You ...?" = YOU get one power or one strange rule, often inside a special place (school, island, prison, storm, hospital, train, king's palace...). Instantly clear, funny, a little dangerous. Nothing with real people, brands, games, violence, romance or money advice.
-- It must be NEW: different from the recent list you are given and from these known ones: infinite IQ, every language, 500 charisma, infinite aura, infinite money, hearing thoughts, best chef, $1 per lie, reborn as a baby, stuck in parents' year, never-declined card, time loops, infinite luck, breathe underwater, pause time.
-- Choose what our places and props can show well. The story, jokes, names and ending must be your own. Never the same plot with another power: change the family member who matters, the kind of cost, the big scene and the final surprise every time.
+## Be creative: this is the job
+Owner, 2026-12-22, about "Weather With Your Feelings": "it looked exactly like the other video, just another power, 0 creativity". A new power with the same story is a FAIL.
+Read `toon/episodes.md` (one line per earlier episode). Tonight must differ from the last 5 in ALL of: premise engine, story shape, the 2-3 people who matter, first place, hook type, low point, ending.
+
+### Step 0: brainstorm before writing (short notes, not an essay)
+Write 10 one-line premises from at least 5 different engines below. Score each 1-5 on: (a) clickable from the title alone, (b) one frame tells it (thumbnail), (c) nothing like our episodes or the known list, (d) escalates by itself, (e) has a heart. Take the best total, never your first idea. Then pick the shape, then test 5 titles and keep the one that makes a picture in your head.
+
+Premise engines (rotate):
+1. A power with a stupid catch (you can fly, but only while embarrassed).
+2. The world's rule changes for everyone (everybody's age floats over their head; gravity is off every Tuesday).
+3. You swap with / become something (you swap bodies with your teacher; you are the last kid in a city of adults turned into toddlers).
+4. Extreme situation + one small advantage (the only person awake in a sleeping city, with a bike).
+5. Doubling and numbers (every day you get twice as strong / tall / rich in sweets; day 1 to day 30).
+6. Inverted (everyone has a power except you; you are the only one who can't lie).
+7. An object (a remote that pauses your family; a backpack with no bottom; a map that shows where everyone will be in 10 minutes).
+Known ideas to avoid: infinite IQ, every language, 500 charisma, infinite aura, infinite money, hearing thoughts, best chef, $1 per lie, reborn as a baby, stuck in parents' year, never-declined card, time loops, infinite luck, breathe underwater, pause time, weather with feelings.
+
+Story shapes (never one used in the last 3 episodes):
+1. Rise and fall: wins, bigger, cost, countdown, warm ending. At most once every 4 episodes.
+2. Day counter: DAY 1 ... DAY 100 tags; every day a new problem, and the days speed up.
+3. Mystery: why do you have it? Clues planted from minute 1; the reveal changes how the start looks.
+4. Rules: you learn the 5 rules of the power one by one; rule 5 is the twist.
+5. Tournament: rounds, a rival with the same power or the opposite one, a final.
+6. Mission or heist: a plan, a small team, the plan goes wrong at 60%.
+7. Countdown from the first minute: "You have 72 hours before ...".
+8. Two worlds: what you do vs what it does to everyone else, cut between both.
+
+### Hooks and retention (from our skills yt-script, yt-hook-scripter, youtube-retention: applied to stories)
+- First 15 s: the first sentence confirms the title AND opens a question that is only answered at the end. A flash-forward is allowed ("By Friday, the whole school will be floating. And it's your fault.").
+- Show the power working within 15 s; the first problem within 30 s.
+- Open loops: every 60-90 s plant a promise ("Remember that pencil. It matters later." / "That was mistake number one.") and close it later. Never 2 minutes without a new question, reveal or reversal.
+- Re-hook at every change of section, one short line ("But that's not the weird part.").
+- At 45-55%: a reversal nobody can guess (someone else has the power too; the power was never yours; the villain needs your help).
+- Stakes grow in exact numbers. The ending pays off exactly what the first line promised.
+- Rotate humour: literal absurd consequences, deadpan narrator, cut-to reveals, a running gag that changes meaning at the end.
+
+### Banned: these are what made the last episode a copy
+- The lines "At first, it's amazing." and "Then it gets bigger." and any section opener used in an earlier episode.
+- The full default lineup (mom, sister, friend, bully, teacher) in one video. Pick 2-3 people who matter, give each a goal and a personality of their own, and change which one matters most every episode. Others appear only as a crowd or a one-off.
+- A copied low point or ending: no bad dream causing the disaster, no "you decide to never use it again", no warm family scene on the beach if one of the last 3 ended that way.
+- Starting in the street or class if one of the last 3 started there. Use at least 6 places. If the story needs a new place, add one (see below).
 
 ## Story (3,300 to 3,600 words, about 380 shots, 18-20 minutes)
-1. Cold open, 30-45 s: start inside a small problem. The power solves it in a clever, funny way. Then name the power in one short line.
-2. "At first, it's amazing.": 8-10 small wins of 15-25 s at school, home, lunch, sport, with mom, sister, friend, bully, teacher. Every one has its own joke. Plant 3 small things that come back at the end.
-3. "Then it gets bigger.": street, city, country, world. 2 true science or history facts, said simply. Only facts you are certain of.
-4. The cost (from about 40%): the power hurts someone the hero loves, step by step. Real feelings, quiet moments, still some jokes.
-5. The lowest point, then one long tense scene with a clear countdown or choice. The power alone is not enough; the hero tells the truth and people help.
-6. Warm ending: the planted things pay off, one last surprise. Last line: "So, would you want ...?" Nothing after it (the subscribe ending is added automatically).
-Style: "you", present tense, very short sentences, simple words, exact numbers and names. Characters talk (15-20% of the lines). A joke, surprise or question every 10-15 s. Never explain a joke. Suitable for kids: no gore, no swearing, nobody dies on screen.
+Use the chosen shape. Style: "you", present tense, very short sentences, simple words, exact numbers and names. Characters talk (15-20% of the lines). A joke, surprise or question every 10-15 s. Never explain a joke. 2 true science or history facts said simply, only facts you are certain of. Suitable for kids: no gore, no swearing, nobody dies on screen. Nothing with real people, brands, games, violence, romance or money advice.
+Last line: "So, would you want ...?" Nothing after it (the subscribe ending is added automatically).
 
 ## Picture rules
 - One line = one shot = 2 to 4 seconds. Split long sentences over two shots. Change camera and pose every line; close-ups of objects often.
@@ -31,8 +63,9 @@ If the story really needs it, add at most 1 new place and 4 new props to video/s
 Floor: rooms have feet at y=930; street 850 (road about 985). Adults are ~490 px tall, kids ~410. Tables: `#table@x,980`. Small held things: `+pizza`. Keep people at least 180 px apart.
 
 ## Steps
-1. Decide title, cost, big scene, 3 planted things, surprise (think briefly, do not write an essay).
+1. Step 0 above: brainstorm, score, pick premise + shape + title; decide the open loops, the reversal and the ending.
 2. Write toon/JID.txt in THREE parts of about 125 shots, appending each part to the file as soon as it is written. If the file already exists, a former run was cut: continue it.
 3. `python tools/toon.py toon/JID.txt JID` must pass. Fix what it reports.
 4. `python tools/toon_night.py stills JID` makes out/JID/a.jpg, b.jpg, c.jpg (all shots, tiny) and thumb.jpg. Look at these pictures ONCE, fix real problems only (cut heads, wrong or missing thing, floating props, people on top of each other), compile again.
-5. Print exactly `TOON_DONE JID` on the last line (or `TOON_FAIL JID reason`).
+5. Add one line to `toon/episodes.md`: `JID | title | engine | shape | people who matter | first place | hook type | low point | ending`.
+6. Print exactly `TOON_DONE JID` on the last line (or `TOON_FAIL JID reason`).
