@@ -88,69 +88,69 @@
    12.88
   ]
  ],
- "duration": 13.862,
+ "duration": 10.265,
  "segments": [
   {
    "kind": "say",
-   "text": "One second!",
+   "text": "One second.",
    "t0": 0.0,
-   "t1": 1.855,
+   "t1": 0.965,
    "who": "announcer"
   },
   {
    "kind": "say",
-   "text": "One minute!",
-   "t0": 1.855,
-   "t1": 3.715,
+   "text": "One minute.",
+   "t0": 0.965,
+   "t1": 1.82,
    "who": "announcer"
   },
   {
    "kind": "say",
-   "text": "Ten minutes!",
-   "t0": 3.715,
-   "t1": 5.44,
+   "text": "Ten minutes.",
+   "t0": 1.82,
+   "t1": 2.82,
    "who": "announcer"
   },
   {
    "kind": "say",
-   "text": "One hour!",
-   "t0": 5.44,
-   "t1": 7.255,
+   "text": "One hour.",
+   "t0": 2.82,
+   "t1": 3.68,
    "who": "announcer"
   },
   {
    "kind": "say",
    "text": "Eww!",
-   "t0": 7.255,
-   "t1": 8.205,
+   "t0": 3.68,
+   "t1": 4.63,
    "who": "react"
   },
   {
    "kind": "say",
    "text": "Mmm, yummy!",
-   "t0": 8.205,
-   "t1": 10.32,
+   "t0": 4.63,
+   "t1": 6.745,
    "who": "react"
   },
   {
    "kind": "say",
    "text": "Hot, hot, hot!",
-   "t0": 10.32,
-   "t1": 11.51,
+   "t0": 6.745,
+   "t1": 7.935,
    "who": "react"
   },
   {
    "kind": "say",
    "text": "Oh no.",
-   "t0": 11.51,
-   "t1": 12.6,
+   "t0": 7.935,
+   "t1": 9.025,
    "who": "react"
   },
   {
    "kind": "say",
    "text": "Wow!",
-   "t0": 12.6,
-   "t1": 13.84,
+   "t0": 9.025,
+   "t1": 10.265,
    "who": "react"
   }
  ],

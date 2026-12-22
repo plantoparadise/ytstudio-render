@@ -64,6 +64,11 @@ def active(x):  # loudness of the parts that sound, in dB
     e = np.sqrt((x[:len(x) // 2400 * 2400].mean(1).reshape(-1, 2400) ** 2).mean(1) + 1e-12); return 20 * np.log10(np.sqrt((e[e > e.max() * 0.12] ** 2).mean()) + 1e-9)
 
 
+def phone(x):  # what a phone speaker plays: no bass
+    from scipy.signal import butter, sosfilt
+    return sosfilt(butter(4, 400, "high", fs=SR, output="sos"), x, axis=0).astype(np.float32)
+
+
 def fx_mix(props, n):
     """Wordless Shorts: soft song underneath, announcer + reactions on top, loud clear effects. Keeps real quiet and loud moments (no squashing)."""
     import hussly_sfx
@@ -76,14 +81,16 @@ def fx_mix(props, n):
     if props.get("calls"):
         vo = load(os.path.join(PUB, props["callsFile"]))
         for t0, a, b, kind in props["calls"]:
-            x = vo[int(a * SR):int(b * SR)].copy(); lay(x, t0, -13.0 if kind == "narrator" else -15.0); dip(t0, t0 + b - a, 0.45)
+            x = vo[int(a * SR):int(b * SR)].copy(); lay(x, t0, -13.0 if kind == "narrator" else -15.0); dip(t0, t0 + b - a, 0.6)
     for t0, name, gain in props.get("sfx") or []:
         if name == "cut": duck *= 1 - np.clip(np.minimum((ts - t0) / 0.03, (t0 + gain - ts) / 0.1), 0, 1)
         elif name != "muffle":
             lay(hussly_sfx.get(name), t0, -17.0 + 20 * np.log10(max(0.05, gain) / 0.7))
-            if gain >= 0.7: dip(t0, t0 + 0.3, 0.6)
+            if gain >= 0.7: dip(t0, t0 + 0.3, 0.75)
     mu = load(os.path.join(PUB, props["music"]))[:n]
-    end = np.clip((n / SR - ts) / 0.5, 0, 1); mix[:len(mu)] += mu * db(props.get("musicDb", -23.0) - active(mu)) * (duck * end)[:len(mu), None]
+    e = np.sqrt((phone(mu)[:len(mu) // 4800 * 4800].mean(1).reshape(-1, 4800) ** 2).mean(1) + 1e-12); hole = float((e < np.median(e[e > e.max() * 0.05]) * 0.06).mean())
+    if hole > 0.1: raise SystemExit(f"the song is silent {hole:.0%} of the time: choose another one")
+    end = np.clip((n / SR - ts) / 0.5, 0, 1); mix[:len(mu)] += mu * db(props.get("musicDb", -21.0) - active(phone(mu))) * (duck * end)[:len(mu), None]
     if props.get("ambience"): amb = hussly_sfx.ambience(n / SR)[:n]; mix[:len(amb)] += amb * float(props["ambience"])
     mix *= db(-3.0); k = 0.75; over = np.abs(mix) > k; mix[over] = np.sign(mix[over]) * (k + (0.95 - k) * np.tanh((np.abs(mix[over]) - k) / (0.95 - k)))
     return mix

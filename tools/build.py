@@ -191,7 +191,13 @@ def scene_prepare(job, plan):
         ct = os.path.join(cd, "timings.json"); have = [(s["text"], s.get("who")) for s in json.load(open(ct, encoding="utf-8"))["segments"]] if os.path.exists(ct) else None
         if have != [(c["say"], c["who"]) for c in cs]:
             cp = os.path.join(job, "calls.json"); json.dump(cs, open(cp, "w", encoding="utf-8"))
-            subprocess.run([sys.executable, os.path.join(ROOT, "tools", "gemini_voice.py"), cp, cd, "--cast"], check=True)
+            from voice_check import odd_calls
+            for i in range(3):  # the announcer talks like a normal person: no falsetto, no stretched words
+                subprocess.run([sys.executable, os.path.join(ROOT, "tools", "gemini_voice.py"), cp, cd, "--cast"], check=True)
+                odd = odd_calls(cd)
+                if not odd: break
+                print("announcer sounds strange:", odd)
+                if i < 2: os.remove(ct)
         props["callsFile"] = f"jobs/{jid}/calls/vo.mp3"
         props["calls"] = [[round(_anchor(c[0], tm), 3), s["t0"], s["t1"], "narrator" if s["who"] == "announcer" else "reaction"] for c, s in zip(plan["calls"], json.load(open(ct, encoding="utf-8"))["segments"])]
     if plan.get("music") in ("fun", "song") and len([c for c in cues if c[1] not in ("cut", "muffle")]) > 20:

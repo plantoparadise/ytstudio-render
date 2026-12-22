@@ -7,7 +7,7 @@
  "music": "song",
  "turn": [
   19.0,
-  "tender"
+  "piano"
  ],
  "seed": 23,
  "chunk": 72,
@@ -160,7 +160,7 @@
   [
    18.25,
    "cut",
-   0.75
+   0.5
   ],
   [
    20.6,
@@ -181,30 +181,25 @@
    26.15,
    "real/chew",
    0.8
-  ],
-  [
-   26.15,
-   "cut",
-   0.5
   ]
  ],
- "song": "pizzicato",
+ "song": "ukulele",
  "calls": [
   [
    0.05,
-   "One second!"
+   "One second."
   ],
   [
    5.0,
-   "One minute!"
+   "One minute."
   ],
   [
    10.0,
-   "Ten minutes!"
+   "Ten minutes."
   ],
   [
    15.6,
-   "One hour!"
+   "One hour."
   ],
   [
    3.45,

@@ -26,7 +26,7 @@ CAST = {  # who -> (Gemini voice, acting direction)
     "woman": ("Kore", "a shocked townswoman whispering"),
     "king": ("Orus", "a huge, resonant, authoritative king"),
     "farmer": ("Zubenelgenubi", "a humble, easy-going young farmer, warm and a bit slow, completely unbothered, deadpan"),
-    "announcer": ("Puck", "an energetic, clear male announcer calling out rounds in a funny game show, short, punchy, confident, big smile"),
+    "announcer": ("Achird", "a normal friendly young man casually and quickly saying it in his everyday speaking voice, relaxed low-to-medium pitch, even and clear, no shouting, no drama, no game show voice, falling tone at the end"),
     "react": ("Zubenelgenubi", "a goofy cartoon farmer reacting to what happens, very expressive, exaggerated comedy voice acting, short"),
     "storyteller": ("Charon", "an engaging, slightly dramatic storyteller talking directly to the viewer (\"you\"), natural conversational pace, tension in the voice on cliffhangers"),
 }

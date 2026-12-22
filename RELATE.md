@@ -14,7 +14,7 @@ No human checks it before it is posted. Zero picture mistakes, zero sound mistak
 6. **The last beat breaks the pattern:** the viewer expects step four and gets something else. Must be ours: usually Hussly. Then it loops.
 
 ## Sound is half of the joke (owner's rule: a Short without this is wrong)
-1. **Announcer:** at the first moment of every step or label he says it out loud: "One second!", "One minute!", "Ten minutes!", "One hour!" / "Expectation!", "Reality!" / "When I'm late!". 1-4 words, say numbers and years as words.
+1. **Announcer:** at the first moment of every step or label he says it out loud: "One second.", "One minute.", "Ten minutes.", "One hour." / "Expectation.", "Reality." / "When I'm late.". 1-4 words, numbers and years as words, always a full stop, never "!": he sounds like a normal guy, calm and quick.
 2. **Reactions:** after a bite, hit or surprise the farmer makes one short sound: "Eww!", "Mmm, yummy!", "Oh no.", "Wow!", "Hot, hot, hot!". 3-6 per Short, exactly on the face change. Hussly stays silent.
 3. **One real song** quietly underneath, that fits the feeling. Change it at the turn.
 4. **Every visible action has a clear sound**, and small quiet moments between them. Never two voices at the same time; no loud effect on top of an announcer line.
@@ -32,9 +32,9 @@ No human checks it before it is posted. Zero picture mistakes, zero sound mistak
 ## Files you write
 1. `queue/JID.json`: same keys as the reference (`kind scene3d`, `channel hussly`, `scene JID`, `format short`, `music song`, `captions false`, `chunk 72`, `tail 0.4`, `ambience 0`), but no `handmade` and no `postAt`.
    - `segments`: only pauses, e.g. `[{"pause": 5}, {"pause": 5}, ...]` (one per beat, so anchors `"s2+0.4"` work). Never a `say`.
-   - `calls`: `[anchor, "One second!"]` = announcer, `[anchor, "Eww!", "react"]` = farmer. The build records them by itself (`video/public/jobs/JID/calls/timings.json` shows how long each one lasts, usually 1-2 s; they must not overlap). To record again, delete that file and prepare again. Then run `python tools/voice_check.py video/public/jobs/JID/calls`.
+   - `calls`: `[anchor, "One second."]` = announcer, `[anchor, "Eww!", "react"]` = farmer. The build records them by itself (`video/public/jobs/JID/calls/timings.json` shows how long each one lasts, usually 1-2 s; they must not overlap). To record again, delete that file and prepare again. Then run `python tools/voice_check.py video/public/jobs/JID/calls`.
    - `labels`: `{"from": anchor, "to": anchor, "text": "When I'm late"}` (max 26 characters, "color": "red" for the last step such as 2050) or `{"steps": ["1s","1m","10m","1h"], "on": 0}`. One label at a time, the first from 0.
-   - `song`: another one than the last Shorts used. Happy: silly barn whistle ukulele trixie sunny stroll banjo intro. Calm, light: pizzicato. Sneaky: sneaky. Warm: tender piano. `turn`: [anchor, song] when the feeling changes (usually the last beat).
+   - `song`: another one than the last Shorts used. Happy: silly barn whistle ukulele trixie sunny banjo. Sneaky: sneaky. Warm: tender piano. `turn`: [anchor, song] when the feeling changes (usually the last beat).
    - `sfx`: 8-18 cues `[anchor, name, gain 0.3-0.9]`, each exactly on something visible. Real recordings (prefer these): real/ + bite chew crunch chips fire sizzle ignite whoomp blow cough snore yawn whoosh swoosh boing boing2 chimes microwave bubble joke(rimshot) drumroll clock idea slap applause crickets doorbell laugh chipbag popcorn clang(cutlery) steps pour cork, e.g. `"real/bite"`. Made by code: fire sizzle ignite bite crunch boing splat poof blow sparkle sadhorn pop ding tick whoosh swish impact crack step glitch heartbeat rumble riser. `[t, "cut", seconds]` = music stops: use it once, right before or on the saddest / funniest moment.
    - `story`: 4-8 plain sentences of what should happen (used by the viewer check).
    - `title` <= 50 characters, says the format ("Marshmallow: 1 second vs 1 hour"). `caption`: one short line that makes people tag a friend. 4-5 `hashtags`, `tags`.
