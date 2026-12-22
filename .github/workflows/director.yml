@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       test: { description: "test run (rendered, never posted)", default: "no" }
+      draft: { description: "free check, no Claude: only watch the draft of this existing job (hx...)", default: "" }
 
 permissions:
   contents: write
@@ -16,11 +17,12 @@ jobs:
     strategy:
       fail-fast: false
       max-parallel: 1   # one Claude session at a time (plan's 5-hour usage limit)
-      matrix: { slot: [a, b] }
+      matrix: { slot: "${{ fromJson(github.event.inputs.draft && '[\"a\"]' || '[\"a\",\"b\"]') }}" }
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 210
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }   # slot b must see the Short slot a just made
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm, cache-dependency-path: video/package-lock.json }
       - uses: actions/setup-python@v5
@@ -43,8 +45,9 @@ jobs:
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DRAFT: ${{ github.event.inputs.draft }}
           GH_TOKEN: ${{ github.token }}
-        run: python tools/director.py --slot=${{ matrix.slot }} ${{ github.event.inputs.test == 'yes' && '--test' || '' }}
+        run: python tools/director.py --slot=${{ matrix.slot }} ${{ github.event.inputs.test == 'yes' && '--test' || '' }} ${DRAFT:+"--draft=$DRAFT"}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -53,3 +56,4 @@ jobs:
           path: |
             out/*/sheet_*.jpg
             out/*_final/*.png
+            out/*_draft/draft.mp4

@@ -16,6 +16,25 @@ VOICES = {"friend": ["am_puck", 1.12], "bully": ["am_fenrir", 1.1], "mom": ["af_
           "teacher": ["af_kore", 1.08], "doctor": ["bm_george", 1.0], "farmer": ["am_puck", 1.2], "shark": ["am_onyx", 1.0], "fish": ["af_nicole", 1.0], "mayor": ["bm_lewis", 1.05], "cop": ["am_adam", 1.08], "girl": ["af_heart", 1.12], "driver": ["am_eric", 1.05], "shopkeeper": ["am_liam", 1.08], "hero": ["am_echo", 1.08], "news": ["af_bella", 1.12]}
 
 
+# thumbnail layouts: name -> working example (all rendered and checked). A layout may not come back within 4 videos.
+THUMB_LAYOUTS = {
+    "duo": dict(a="“who paused", b="her?!”", place="class", cast="hero@430,1700*2.7:smug:snap:.45! teacher@1440,1640*2.5:shock:panic:-.5 #pause@900,690*1.2!"),
+    "split": dict(a="DAY 1", b="DAY 30", place="bedroom", place2="beach", cast="hero@470,1330*2.1:sad:sad", cast2="hero@1450,1330*2.1:smug:cheer #medal@1190,520*1.7"),
+    "tiny": dict(a="it's still", b="growing..", place="street", cast="sister@1250,1500*2.9:happy:hips:-.4 hero@420,900*.85:scared:panic:.8!"),
+    "face": dict(a="day 3..", b="no sleep", color="#5b2bd9", cast="hero@1330,1960*3.7:scared:idle:-.35!"),
+    "object": dict(a="don't", b="press it", color="#ff7a1a", cast="#pause@960,470*3.3 hero@250,1290*1.75:shock:point:.6! farmer@1690,1290*1.75:scared:panic:-.6"),
+    "crowd": dict(a="they all", b="know", place="hall", cast="crowd:9@60-1860,1080:angry crowd:7@200-1720,1230:shock hero@960,1300*1.5:scared:sad!"),
+    "chase": dict(a="RUN", b="FASTER", place="street", cast="bully@1560,1330*2.1:angry:reach:-.6 mayor@1190,930*1.05:angry:panic:-.6 hero@600,1230*1.95:scared:panic:-.7!"),
+    "sign": dict(a="", b="", place="kitchen", cast="#sign=DO_NOT@1330,330*2.7~-3 #sign=OPEN@1330,640*2.7~3 hero@480,1560*2.4:smug:point:.4!"),
+}
+
+
+def old_thumbs(job, n=4):
+    """Thumbnails of the last n long videos (newest first)."""
+    qs = sorted(f for f in os.listdir(os.path.join(ROOT, "queue")) if re.match(r"tn\d{8}\.json$", f) and f[:-5] != job)[-n:]
+    return [json.load(open(os.path.join(ROOT, "queue", f), encoding="utf-8")).get("thumb") or {} for f in reversed(qs)]
+
+
 def known():
     rd = lambda f: open(os.path.join(ROOT, "video", "src", "toon", f), encoding="utf-8").read()
     pl = rd("Places.tsx"); cut = pl.index("export const Item")
@@ -62,8 +81,19 @@ def main(src, job):
 
     K, bad = known(), []
     thumb = meta.get("thumb")
-    if thumb and isinstance(thumb.get("cast"), str):
-        thumb["cast"] = [d for i, t in enumerate(thumb["cast"].split()) for d in tok(t, i)]
+    for k in ("cast", "cast2"):
+        if thumb and isinstance(thumb.get(k), str):
+            thumb[k] = [d for i, t in enumerate(thumb[k].split()) for d in tok(t, i)]
+    if thumb and re.match(r"tn\d{8}$", job):
+        lay, before = thumb.get("layout"), old_thumbs(job)
+        if lay not in THUMB_LAYOUTS: bad.append(f"thumb: layout must be one of {' '.join(THUMB_LAYOUTS)}")
+        used = [t.get("layout", "duo") for t in before]
+        if lay in used: bad.append(f"thumb: layout {lay} was used in one of the last 4 videos ({' '.join(used)}), take another one")
+        if thumb.get("place") and thumb["place"] in [t.get("place") for t in before[:2]] and lay not in ("face", "object"): bad.append(f"thumb: place {thumb['place']} was in one of the last 2 thumbnails")
+        if thumb.get("color") and thumb["color"].lower() in [str(t.get("color")).lower() for t in before]: bad.append("thumb: that background colour was used recently")
+        if lay == "split" and not thumb.get("cast2"): bad.append("thumb: split needs cast2 (right half)")
+        if any(c["who"] in ("shark", "fish") for k in ("cast", "cast2") for c in thumb.get(k) or []): bad.append("thumb: shark and fish cannot be drawn in thumbnails")
+        if len((thumb.get("a", "") + " " + thumb.get("b", "")).split()) > 4: bad.append("thumb: 4 words at most")
     for no, ln in enumerate(body.splitlines(), head.count("\n") + 3):
       try:
         ln = ln.strip()
@@ -128,5 +158,13 @@ def main(src, job):
 if __name__ == "__main__":
     if sys.argv[1] == "--list":
         for k, v in known().items(): print(f"{k}: {' '.join(dict.fromkeys(v))}")
+        print("thumbnail layouts (working examples):")
+        for k, v in THUMB_LAYOUTS.items(): print(" ", json.dumps({"layout": k, **v}, ensure_ascii=False))
+    elif sys.argv[1] == "--thumbs":  # props of every example, to look at them: node thumbs.mjs
+        d = sys.argv[2]; os.makedirs(d, exist_ok=True)
+        for k, v in THUMB_LAYOUTS.items():
+            src = os.path.join(d, k + ".txt"); open(src, "w", encoding="utf-8").write(json.dumps({"title": k, "thumb": {"layout": k, **v}}) + "\n---\nHi. | w | hero@900\n")
+            main(src, "test_thumb"); q = os.path.join(ROOT, "queue", "test_thumb.json")
+            json.dump(json.load(open(q, encoding="utf-8"))["thumb"], open(os.path.join(d, k + ".json"), "w", encoding="utf-8")); os.remove(q); os.remove(src)
     else:
         main(*sys.argv[1:3])

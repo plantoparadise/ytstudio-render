@@ -8,6 +8,7 @@ import datetime as dt, glob, json, os, re, shutil, subprocess, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from director import REPO, notify, sh  # noqa: E402
+from toon import old_thumbs  # noqa: E402
 
 POST = (10, 45)  # UTC = 11:45 Tunis
 Q = lambda j: os.path.join(ROOT, "queue", j + ".json")
@@ -60,7 +61,8 @@ def write():
         old = [json.load(open(f, encoding="utf-8")).get("title", "") for f in sorted(glob.glob(os.path.join(ROOT, "queue", "tn*.json")))[-60:]]
         brief = open(os.path.join(ROOT, "TOON.md"), encoding="utf-8").read().replace("JID", jid)
         r = subprocess.run([shutil.which("claude"), "-p", "--output-format", "text", "--max-turns", "45", "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
-                           input=f"{brief}\n\n---\nJID = {jid}\nRecent videos (never repeat their idea):\n" + "\n".join("- " + t for t in ["What If You Could Pause Time Whenever You Wanted?", "What If You Controlled the Weather With Your Feelings?"] + old) + "\n\nGo.",
+                           input=f"{brief}\n\n---\nJID = {jid}\nRecent videos (never repeat their idea):\n" + "\n".join("- " + t for t in ["What If You Could Pause Time Whenever You Wanted?", "What If You Controlled the Weather With Your Feelings?"] + old)
+                           + "\n\nLast thumbnails, newest first (take another layout, place, colour, pose and face):\n" + "\n".join("- " + json.dumps({k: t.get(k) for k in ("layout", "a", "b", "place", "color") if t.get(k)} | {"cast": [c.get("name", c["who"]) + ":" + str(c.get("mood", "")) for c in t.get("cast", [])][:4]}, ensure_ascii=False) for t in old_thumbs(jid)) + "\n\nGo.",
                            cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=110 * 60)
         print((r.stdout or "")[-2500:]); print((r.stderr or "")[-1000:])
         if f"TOON_DONE {jid}" not in (r.stdout or ""):

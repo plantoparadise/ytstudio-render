@@ -10,11 +10,10 @@ Working directory = the render repo root. Your job id is given in the prompt as 
 ## Zero mistakes (read the code below first, nothing else unless you need it)
 - No human checks your Short before it is posted, so it must have no picture mistake and no sound mistake. That is the whole quality bar.
   Keep changing the story, villain, colours and place every night.
-  Code to learn the craft from (kit, cameras, light values, timing code, captions, 10 sound cues): `queue/hx20261220b.json` + `video/src/scene3d/library/hx20261220b.js`, and `queue/hx20261220a.json` + `video/src/scene3d/library/hx20261220a.js`.
+  Code to learn the craft from (kit, cameras, light values, timing code, captions, 10 sound cues): `queue/hx20261220b.json` + `video/src/scene3d/library/hx20261220b.js`, and `queue/hx20261221a.json` + `video/src/scene3d/library/hx20261221a.js`.
 - **What "no mistakes" means, every frame:** one clear subject per shot, every face and head fully in frame and lit, nothing covering a head (signs, labels, props, other bodies), no text or numbers overlapping each other or the captions, no shot that is only somebody's back, a dark shape or empty ground, props that the story needs are actually visible, the big moment reads instantly.
 - **Two Shorts the owner called "bad visuals, low quality" because of such mistakes:** hx20261220a_2 (red carpet) and hx20261220b_2 (level 100 gate): number signs covering heads and filling the frame, overlapping labels, cut-off signs, a shot of only the farmer's back, a shot of only a dark blob, a missing seed packet, and voice lines cut mid-word. Their ideas were fine; their execution was not.
 - `video/src/scene3d/story/aura_kit.js`: the header lists every part (night, floor, street, castle, titan, fabric, rocks, trails, motes, galaxy, groundBolt, bolts). ALWAYS build with this kit.
-- `STORY_FORMULA.md` is background on why these stories work. Where it disagrees with this file (length, number of lines), this file wins.
 
 ## The cast
 - **Hussly** (`await createHusslyGLB(avatarKit, THREE, { name: 'hussly' })`): one-piece black hoodie (hood folded on his back) with a fitted black HUSSLY mask over mouth and neck, red aura. Do not restyle him. The most powerful person in town and it means nothing to him. Slow heavy walk, never hurried, never shouts.
@@ -27,21 +26,50 @@ Working directory = the render repo root. Your job id is given in the prompt as 
   New characters you build need the same thing: separate eyes and mouth, mouth driven by `mouth(t, i)`. Add a tiny head move while they talk. Hussly wears a mask: he only moves his head.
 - Townsfolk: `avatarKit.createAvatar(...)` + `K.fabric(a)`, as in the references.
 
-## Story formula: 36-42 seconds, 5-7 spoken lines, the rest is pictures and music
-1. **The rule (0-4 s), hero's voice:** "In this town, nobody ___." The scariest picture of the video is already on screen in the FIRST frame.
-2. **The break:** one short line ("Except me." / "My friend needed a place to hang his hat."). The hero or the farmer calmly does the forbidden thing.
-3. **The drop:** a `{"pause": 3.5-5}` on the music drop: the aura walk. Slow motion, stones lifting, light trails, lightning, giants behind.
-4. **The friend beat:** the farmer is scared, or innocently makes it worse; the hero backs him with two or three words. This is the heart of the story: loyalty.
-5. **The second big picture:** a long `{"pause": 8-10}` with 3-4 different shots (galaxy opening in the sky, the farmer doing something impossible, an aerial of the army).
-6. **The powerful one answers:** one booming line (`king`) with one ALL-CAPS word. Silence. One calm comeback from the hero or the farmer.
-7. **The payoff (last pause 8-10 s):** the powerful one loses in a way nobody saw coming and that only fits THIS rule, shown without words; the last image is funny or warm and new every night.
+## The script comes first (owner, 2026-12-22: "today's are good, but they must stand out more in the script and the ending")
+Nothing is built until the script is great. Do this in order, in short notes:
+1. **Eight premises.** Each = a strange, concrete rule + the farmer's innocent reason to break it + how that same rule turns on its owner. Score 1-5: would I send this to a friend / can one frame show it / nothing like `shorts_log.md` / I do not know the end yet. The first idea is never the one.
+2. **Three endings for the best two premises**, each of another type (list below). Take the one that passes every ending test.
+3. **Write the lines, then cut.** Read them once as the only thing you know about the video. Every line that fails the line test is rewritten.
+
+### Shape: 36-42 seconds, 5-7 spoken lines, the rest is pictures and music
+1. **The rule (0-4 s), hero's voice:** "In this town, ...". The rule is visible as a picture in the FIRST frame, with something already happening to somebody. A hit, a cut or a sudden move before 2.0 s: never three seconds of one still picture.
+2. **The innocent break:** the farmer needs something small and human (hang a hat, water a flower, sit down, get home). He is not brave, he just did not think about the rule.
+3. **The drop:** a `{"pause": 3.5-5}` on the music drop: the aura moment. Not always the walk toward the camera: change what the power DOES tonight.
+4. **The friend beat:** the farmer is scared or offers to give up; the hero answers in 2-5 words. The heart of the story: loyalty.
+5. **The second big picture:** a long `{"pause": 6-10}` with 3-4 different shots that raise the stakes. At the end of it the villain looks like the winner, or something nobody planned happens.
+6. **The powerful one answers** with one line that shows WHO he is. Then silence. Then one calm comeback.
+7. **The ending (last pause 8-10 s)** in three steps: **turn** (what we believed flips) -> **payoff** (the villain gets exactly what his own rule deserves) -> **button** (the last 1.5-2 s: one tiny extra joke or tender detail nobody expected). Something still moves in the last frame, and it cuts back to the first frame without a jump, so it loops.
+
+### Ending types (not one of the last 3 in the log)
+- **Hidden meaning:** a line or object from the first 10 seconds comes back and means something else.
+- **The rule read word by word:** he is caught by his own exact words.
+- **Reveal:** why the rule exists, or what the farmer's thing really was all along.
+- **Small object wins:** something poor beats something royal.
+- **Kindness wins:** the farmer helps the villain, and that beats him more than a fight.
+- **Roles reversed:** the villain now does the farmer's job, and turns out to like it.
+- **Bigger one arrives:** the villain's own boss, mother or pet shows up.
+- **It was for somebody else:** what the hero did all along was for a person we saw in the background from the start.
+"Rule hits its maker" was the ending three nights in a row: do not end only on that.
+
+### Ending tests (all must pass)
+- **Cover test:** hide the last 10 seconds. Could a viewer guess them? Then it is not the ending.
+- **Plant test:** what wins at the end was seen in the first 10 seconds, and nobody noticed that it mattered.
+- **Only here:** it could not end any other Short in the log.
+- **Retell test:** a kid can tell it in one sentence with "but then".
+- **Mute test:** it works without words.
+
+### Line tests (every single line)
+- It gives a new fact, a threat, a joke or a turn. If the picture already says it, cut it.
+- Nobody else in no other story could say it. Worn out, never again: "And?", "That's it?", "He's with me.", "Behold", "Impossible!", "Crush them", "Kneel", "BOW!", "His problem is my problem", "You don't need me", "Nice rug".
+- The farmer's best lines are innocent and land like a punch because he does not know it ("It's pretty light." about a sword that took an army). One such line per Short.
+- The hero never explains and never brags. The villain is specific: what he owns, what he is proud of, what he is afraid of.
+- One line of the script is worth quoting in the comments. Know which one.
+- Under 10 words, simple English a 12-year-old gets. One logical line: rule -> broken -> consequence -> turn. No random jokes.
 
 Rules:
-- Lines are under 10 words. Simple English a 12-year-old gets with the sound off. One logical idea: rule -> broken -> consequence -> payoff. No random jokes.
-- **Never the same Short twice.** Read the recent list and the last 4 scenes' headers: tonight needs a different place (not always the castle street: red carpet, arena, market, school, train, snow gate, harbour, sky bridge, desert...), a different colour mood, a different villain, a different big picture and above all a DIFFERENT ENDING.
-  Already used, do not reuse: everybody kneels row by row + the friends walk toward the camera (hx20261220a); giants hang their crowns on the sword (hx20261220b); a level meter that breaks (hx20261220a_2, hx20261220b_2).
-  Good engines: the farmer is refused or humiliated and Hussly makes it his own problem, the rule is turned against the one who made it, a poor man's ordinary object beats a royal one.
-- The payoff must follow from the rule. Someone watching once must be able to say what happened.
+- **Never the same Short twice.** Read `shorts_log.md`. Tonight needs another place, colour mood, villain, big picture and ending type. Look at "how our Shorts did" in the prompt: few numbers, so only a hint, never a reason to copy the winner.
+- Someone watching once must be able to say what happened.
 - Dialogue lines carry `"who"`: `hero` (also narrates, first person), `farmer`, `king`, and if really needed scared, kid, woman, guard, captain. `"style": "..."` directs a line.
 - ONE word per line may be ALL CAPS (big gold caption and cue anchor).
 - Original only: no real brands, people, games, anime, franchises, songs or channel names. Clean: no gore, romance, swearing, politics, religion, real tragedies.
@@ -82,12 +110,16 @@ cd video && node stills.mjs ../jobs/JID/props.json ../out/JID_r1 --comp=Scene3D 
   4. Faces are lit and readable; no black frames, no white-out (except the 2-3 flash frames).
   5. The big moment reads instantly as BIG (FX visible, people reacting).
   6. Not one mistake from the list above in any frame. If you find one, it does not pass.
-  7. It looks like a premium animated short, not a template. Would a 15-year-old stop scrolling?
+  7. The first 2 seconds move, and the last 10 seconds show turn, payoff and button as three clearly different pictures.
+  8. It looks like a premium animated short, not a template. Would a 15-year-old stop scrolling?
 - **Last pass, required:** `cd video && node stills.mjs ../jobs/JID/props.json ../out/JID_all --comp=Scene3D --every=1 && cd ..` gives one still per second of the whole video. Look at every sheet. One bad second (somebody's back or a dark shape filling the frame, a cut head, empty ground, a missing prop) = fix that camera and check those frames again.
+- **Professional finish:** the subject stands out from the background (rim light, darker or lighter behind it), feet touch the ground, nobody stands with dead arms while something big happens (crowd included), the camera eases in and out, a cut lands on the beat or on a word, one accent colour per scene, captions never lie on a face.
+- **Sound:** you cannot hear, so check it on paper: every big visible hit has its cue on that exact frame, no cue without something visible, no cue on top of a spoken word, silence before the turn. After you finish, a viewer with ears watches the draft; you then get the list of mistakes.
 - Save tokens: look at the contact sheets first, open single frames only where you doubt, re-render only the frames you changed, never print whole files you have already read.
 - If a step crashes, read the error, fix your code, rerun.
 
 ## When done
+Add one line to `shorts_log.md` (same columns as the others).
 Print exactly one final line: `DIRECTOR_DONE JID <title>`. Do not commit or push (the wrapper does it).
 `DIRECTOR_DONE` means you know of NO weak spot left. If you would have to write "known weak spot", fix it first. No Short is better than a bad one.
 If you could not make it pass after 4 rounds, print `DIRECTOR_FAIL JID <short reason>`.

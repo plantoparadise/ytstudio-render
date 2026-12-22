@@ -102,6 +102,10 @@ jobs:
           cat out/list.txt
           ffmpeg -loglevel error -y -f concat -safe 0 -i out/list.txt -i out/audio.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest "jobs/$J/video.mp4"
           ffprobe -v error -show_entries format=duration -of csv=p=0 "jobs/$J/video.mp4"
+      - name: safety check (black, frozen, lost frames, sound holes, lines nobody can understand)
+        if: github.event.inputs.part != 'yes'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: pip install -q faster-whisper edge-tts && python tools/short_check.py "${{ github.event.inputs.job }}"
       - name: publish files (public link for Instagram/Facebook)
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |

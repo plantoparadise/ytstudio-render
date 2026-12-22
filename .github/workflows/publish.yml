@@ -1,5 +1,5 @@
 name: publish
-# Timed poster: every 20 min, ready videos whose postAt has passed are sent to the brain repo, which posts them.
+# Timed poster: a run waits for the exact minute of the next video (schedule.py tick). Ready videos whose postAt has passed are sent to the brain repo, which posts them.
 on:
   schedule: [{ cron: "*/20 * * * *" }]
   workflow_dispatch:
@@ -12,7 +12,7 @@ concurrency: { group: publish, cancel-in-progress: false }
 jobs:
   tick:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - env:

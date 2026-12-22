@@ -1,10 +1,11 @@
 """Nightly Hussly director: Claude Code (on GitHub, no PC needed) writes + builds + reviews one hand-made Short,
 then this wrapper verifies it, commits it and starts the render (hussly.yml), which posts it.
 Usage: python tools/director.py [--slot=a|b|c] [--test]   (--test = job id test_*, rendered but never posted)
-Each slot has its own world family (so tonight's 3 Shorts never overlap) and its own post time tomorrow (UTC).
+Each slot gets another world family every night and its own post time tomorrow (UTC).
+Before the render a draft with sound is watched by Gemini (watch.py); the same Claude session then fixes the real mistakes once.
 Needs: claude CLI + CLAUDE_CODE_OAUTH_TOKEN, GEMINI_API_KEY, GH_TOKEN (push + workflow dispatch).
 """
-import base64, datetime as dt, glob, json, os, re, shutil, subprocess, sys, time
+import base64, datetime as dt, glob, json, os, re, shutil, subprocess, sys, tempfile, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.environ.get("GITHUB_REPOSITORY", "plantoparadise/ytstudio-render")
@@ -31,22 +32,52 @@ def notify(text):
 
 
 def recent():
+    """The last posted Shorts, newest last, with every spoken line. (File dates are useless on GitHub: a checkout gives all files the same.)"""
     out = []
-    for f in sorted(glob.glob(os.path.join(ROOT, "queue", "*.json")), key=os.path.getmtime)[-40:]:
+    for f in sorted(f for f in glob.glob(os.path.join(ROOT, "queue", "hx*.json")))[-14:]:
         try:
             p = json.load(open(f, encoding="utf-8"))
-            if p.get("kind") == "scene3d":
-                out.append(f"- {p.get('title')}: {(p.get('segments') or [{}])[0].get('say', '')}")
+            out.append(f"- {p.get('title')}: " + " / ".join(s["say"] for s in p.get("segments", []) if s.get("say")))
         except Exception:
             pass
-    return "\n".join(out[-25:]) or "(none yet)"
+    return "\n".join(out) or "(none yet)"
 
 
-SLOTS = {  # world family, post time (UTC, next day): 13:00 = 14:00 Tunis = US 8 AM ET, 19:00 = 20:00 Tunis = US 2 PM ET
-    "a": ("Someone everyone fears or envies (a king, a general, a champion, a celebrity, a judge, a wizard, a principal) uses his rule against ordinary people, until it hits the farmer.", "13:00"),
-    "b": ("A town with a strange power system or rule (everyone has a power level, a ranking, a magic stat, a strength test, a shop that sells powers) where the hero or the farmer looks weakest. No titans as the villain in this one.", "19:00"),
-    "c": ("A place with a twist (school, arena, bakery, train station, market, fair) where a loud show-off rules, until the hero shows up.", "20:00"),
-}
+def results():
+    """Views of our own Shorts older than a day (stats.json is refreshed every 2 h by the brain repo)."""
+    try:
+        old = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)).isoformat()
+        vs = [v for v in json.load(open(os.path.join(ROOT, "docs", "app", "stats.json"), encoding="utf-8"))["videos"]
+              if (v["id"].startswith(("hx", "hood")) or v.get("format") == "manual") and any(x.get("views") for x in v["platforms"].values()) and (v.get("date") or "9") < old]
+        row = lambda v: "- " + v["title"] + ": " + ", ".join(f"{p} {x.get('views', 0)} views {x.get('likes', 0)} likes" for p, x in v["platforms"].items() if p != "facebook")
+        return "\n".join(row(v) for v in sorted(vs, key=lambda v: -v.get("views", 0))[:12]) or "(no numbers yet)"
+    except Exception as e:
+        return f"(no numbers: {type(e).__name__})"
+
+
+POST_AT = {"a": "13:00", "b": "19:00", "c": "20:00"}  # UTC, next day: 13:00 = 14:00 Tunis = US 8 AM ET, 19:00 = 20:00 Tunis = US 2 PM ET
+WORLDS = [  # a starting point per Short, another one every time (they come back after 8 nights)
+    "A school: a teacher, a headmaster or the best student owns a rule.",
+    "A judge, a court or a police station where one small thing is a crime.",
+    "A market or a shop that sells something you cannot normally buy (luck, years, names, silence).",
+    "A train, a bus or a lift where seats, floors or stops mean something.",
+    "A giant machine that measures, sorts or decides over people.",
+    "A sports arena, a race or a dance floor with an unbeatable champion.",
+    "A restaurant, a bakery or a kitchen with a feared chef.",
+    "A mountain, a desert, snow or a sea where nature itself obeys somebody.",
+    "A celebrity, an influencer or a billionaire who owns something that belongs to everyone (the sun, the only bench, the last tree).",
+    "A dragon, a beast or somebody's enormous pet and the person who thinks they control it.",
+    "A museum, a library or a theatre where touching, reading or clapping is forbidden.",
+    "A town where everyone has a visible magic trait (shadow, balloon, clock, weather cloud) and somebody collects or steals them.",
+    "A king, a general or an army, but with a rule that has nothing to do with strength.",
+    "A hospital, an airport or an office with an absurd queue and somebody who never waits.",
+    "A bridge, a border or a gate, but the guard is not the real villain.",
+    "A fair, a circus or a game show whose games are rigged.",
+]
+
+
+def world(slot, day):
+    return WORLDS[(day.toordinal() * 2 + "abc".index(slot)) % len(WORLDS)]
 
 
 IDEAS = os.path.join(ROOT, "OWNER_IDEAS.md")  # one idea per "- " line; slot a takes the first one each night and removes it
@@ -57,15 +88,76 @@ def owner_idea(slot):
     return next((l for l in lines if l.startswith("- ")), None)
 
 
+def draft(jid):
+    """Small 3-pictures-per-second version of the Short with its real soundtrack -> path (about 3 min on GitHub)."""
+    job, out = os.path.join(ROOT, "jobs", jid), os.path.join(ROOT, "out", jid + "_draft")
+    shutil.rmtree(out, ignore_errors=True); os.makedirs(job, exist_ok=True)
+    shutil.copy(os.path.join(ROOT, "queue", jid + ".json"), os.path.join(job, "plan.json"))
+    sh(sys.executable, "tools/build.py", "hussly", f"jobs/{jid}", "--prepare", stdout=subprocess.DEVNULL)
+    frames = json.load(open(os.path.join(job, "render.json")))["frames"]
+    subprocess.run(["node", "stills.mjs", f"../jobs/{jid}/props.json", f"../out/{jid}_draft", ",".join(str(f) for f in range(5, frames, 10)), "--comp=Scene3D", "--scale=0.4", "--jpg", "--nosheet", "--jobs=3"],
+                   cwd=os.path.join(ROOT, "video"), check=True, timeout=25 * 60)
+    sh(sys.executable, "tools/mixaudio.py", f"jobs/{jid}/props.json", os.path.join(out, "a.wav"), str(frames))
+    mp4 = os.path.join(out, "draft.mp4")
+    sh("ffmpeg", "-v", "error", "-y", "-framerate", "3", "-i", os.path.join(out, "s%03d.jpg"), "-i", os.path.join(out, "a.wav"), "-c:v", "libx264", "-pix_fmt", "yuv420p", "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2", "-c:a", "aac", "-shortest", mp4)
+    return mp4
+
+
+def polish(exe, jid, q, lib):
+    """A viewer with ears (Gemini) watches the draft, the same Claude session fixes the real mistakes, once.
+    Anything that goes wrong here keeps the version Claude had already finished."""
+    pub = os.path.join(ROOT, "video", "public", "jobs", jid)
+    keep = tempfile.mkdtemp()
+    try:
+        import watch
+        see = lambda: watch.watch(draft(jid), json.load(open(q, encoding="utf-8")), draft=True)
+        w = see()
+        if not w:
+            print("no viewer available tonight: keeping the finished version"); return
+        print(watch.report(w), flush=True)
+        weight = lambda w: sum({1: 0, 2: 1, 3: 3}.get(int(x.get("severity") or 1), 1) for x in w["mistakes"])
+        if weight(w) == 0 and min(int(w.get(k) or 0) for k in ("hook", "ending")) >= 8:
+            return
+        shutil.copy(q, os.path.join(keep, "q")); shutil.copy(lib, os.path.join(keep, "lib")); shutil.copytree(pub, os.path.join(keep, "pub"))
+        r = subprocess.run([exe, "-p", "--continue", "--output-format", "text", "--max-turns", "60", "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
+                           input=f"""A viewer who can hear and see movement watched the draft of {jid} (3 pictures per second, real sound) without knowing your intentions:
+
+{watch.report(w)}
+
+They can be wrong. For each mistake look at that second yourself (stills around it) or at the cue list / timings, fix the ones that are real and leave the others.
+If they did not understand the story or saw the ending coming, make the turn, payoff and button clearer or stronger with pictures; change a spoken line only when the line itself is the problem (then delete timings.json, new voice step, voice_check).
+Work small: no redesign, no new exploring, re-render only the frames you touched. Finish with the line: POLISH_DONE {jid}""",
+                           cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=35 * 60)
+        print((r.stdout or "")[-2500:], flush=True)
+        if f"POLISH_DONE {jid}" not in (r.stdout or ""):
+            raise RuntimeError("polish did not finish")
+        w2 = see()
+        if w2:
+            print("after the fixes:\n" + watch.report(w2), flush=True)
+            if weight(w2) > weight(w) + 2:
+                raise RuntimeError("the fixes made it worse")
+            if any(int(x.get("severity") or 1) >= 3 for x in w2["mistakes"]):
+                notify(f"Please look at Short {jid} in Schedule before it posts: the viewer still saw something ({next(x['what'] for x in w2['mistakes'] if int(x.get('severity') or 1) >= 3)[:110]}).")
+    except Exception as e:
+        print(f"polish: {type(e).__name__} {str(e)[:300]}: keeping the finished version", flush=True)
+        if os.path.exists(os.path.join(keep, "pub")):
+            shutil.copy(os.path.join(keep, "q"), q); shutil.copy(os.path.join(keep, "lib"), lib)
+            shutil.rmtree(pub, ignore_errors=True); shutil.copytree(os.path.join(keep, "pub"), pub)
+
+
 def main():
+    only = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--draft=")), "")
+    if only:  # free check of an existing job: draft + viewer, nothing is changed or posted
+        import watch
+        w = watch.watch(draft(only), json.load(open(os.path.join(ROOT, "queue", only + ".json"), encoding="utf-8")), draft=True)
+        print(watch.report(w) if w else "no viewer available"); return
     test = "--test" in sys.argv
     slot = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--slot=")), "a")
-    theme, hhmm = SLOTS[slot]
+    hhmm = POST_AT[slot]
     idea = owner_idea(slot)
-    if idea:
-        theme = f"THE OWNER'S OWN IDEA, build exactly this premise and make it great: {idea[2:]}"
     now = dt.datetime.now(dt.timezone.utc)
     day = now.strftime("%Y%m%d")
+    theme = f"THE OWNER'S OWN IDEA, build exactly this premise and make it great: {idea[2:]}" if idea else world(slot, now)
     slot_t = now.replace(hour=int(hhmm[:2]), minute=int(hhmm[3:]), second=0, microsecond=0)
     if slot_t < now + dt.timedelta(hours=2):  # not enough time to render: same slot tomorrow
         slot_t += dt.timedelta(days=1)
@@ -75,7 +167,7 @@ def main():
     while os.path.exists(os.path.join(ROOT, "queue", jid + ".json")):
         jid = re.sub(r"_\d+$", "", jid) + f"_{n}"; n += 1
     brief = open(os.path.join(ROOT, "DIRECTOR.md"), encoding="utf-8").read()
-    prompt = (f"{brief}\n\n---\nJID = {jid}\nToday is {day}.\nTonight's world family for this Short: {theme}\nRecent stories (do NOT repeat these premises):\n{recent()}\n\n"
+    prompt = (f"{brief}\n\n---\nJID = {jid}\nToday is {day}.\nTonight's world family for this Short: {theme}\nRecent Shorts, all their lines (do NOT repeat premises, jokes or endings):\n{recent()}\n\nHow our Shorts did:\n{results()}\n\n"
               f"Go. Make tonight's Short {jid} now, following every step above.")
     exe = shutil.which("claude")
     r = subprocess.run([exe, "-p", "--output-format", "text", "--max-turns", "160",
@@ -89,6 +181,7 @@ def main():
         why = re.search(r"DIRECTOR_FAIL \S+ (.*)", r.stdout or "")
         notify(f"Tonight's Short was not made: {why.group(1)[:160] if why else 'director stopped (exit %d)' % r.returncode}. Nothing was posted.")
         raise SystemExit("director did not finish")
+    polish(exe, jid, q, lib)
     # wrapper checks: the plan prepares cleanly and the scene renders the first and middle frames
     os.makedirs(os.path.join(ROOT, "jobs", jid), exist_ok=True)
     shutil.copy(q, os.path.join(ROOT, "jobs", jid, "plan.json"))
@@ -113,7 +206,7 @@ def main():
     if idea and not test:
         left = open(IDEAS, encoding="utf-8").read().replace(idea + "\n", "", 1)
         open(IDEAS, "w", encoding="utf-8", newline="\n").write(left); sh("git", "add", IDEAS)
-    sh("git", "add", q, lib)
+    sh("git", "add", q, lib, "shorts_log.md")
     sh("git", "add", "-f", f"video/public/jobs/{jid}/vo.mp3", f"video/public/jobs/{jid}/timings.json")
     sh("git", "commit", "-qm", f"director: {jid} {plan.get('title', '')}")
     for i in range(8):

@@ -73,8 +73,17 @@ def add(jid):
     print(jid, item["status"], at or "")
 
 
+WAIT = 75 * 60  # GitHub starts "every 20 min" crons only about once an hour: a run waits for the next video that is due within this time
+
+
 def tick():
     data, _ = load()
+    left = lambda x: (dt.datetime.fromisoformat(x["postAt"].replace("Z", "+00:00")) - now()).total_seconds()
+    soon = [left(x) for x in data["items"] if x["status"] == "ready" and x.get("postAt")]
+    if soon and 0 < min(soon) <= WAIT:
+        print(f"next video in {min(soon) / 60:.0f} min: waiting", flush=True)
+        time.sleep(min(soon) + 1)
+        data, _ = load()  # it may have changed meanwhile
     due = [x for x in data["items"] if x["status"] == "ready" and x.get("postAt")
            and dt.datetime.fromisoformat(x["postAt"].replace("Z", "+00:00")) <= now()]
     for x in due:
