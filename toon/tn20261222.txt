@@ -1,0 +1,447 @@
+{"title": "What If You Controlled the Weather With Your Feelings?", "speed": 1.04, "thumb": {"a": "“you made it", "b": "snow?!”", "place": "class", "night": false, "cold": false, "cast": "hero@430,1700*2.7:smug:snap:.45! teacher@1440,1640*2.5:shock:panic:-.5 #cloud=zap@930,560*1.1 #snow@960,540^"}, "tags": [], "categoryId": "27", "hashtags": ["#whatif", "#animation", "#weather"], "description": "What if the weather copied your feelings? Your ball is stuck on the school roof, and there isn't a breath of wind. Then you remember who ate your birthday cake last year. You get angry. And the wind gets angry too.\n\nAt first, it's amazing. You make it snow before a math test, you dry all of Mom's laundry in nine seconds, and you give the school bully their very own hailstorm. Then it gets bigger: a whole island, a mayor with a plan, and a TV forecast that is just your face.\n\nThen one bad dream sends a wave at your mom's ferry. So you decide to never feel anything again.\n\nWould you want the weather to copy your feelings? Tell us in the comments.\n\nIs any of this real? The facts in this episode:\n- A bolt of lightning can heat the air to about five times the temperature of the surface of the Sun. Wikipedia, \"Lightning,\" and its references.\n- A small fair weather cloud can hold hundreds of tons of water. US Geological Survey, Water Science School, and Wikipedia, \"Cloud.\"\n- A rainbow is really a full circle. From the ground you usually see only the top part. Wikipedia, \"Rainbow.\""}
+---
+=street
+Your ball is stuck on the school roof. | w | #ball@1180,330 hero@760:sad:idle:.4 friend@450:neutral:idle:.4 | Swhoosh.1
+It's your best ball. And the roof is very, very high. | i1180,330,2.4 | | 
+You jump. You miss by about thirty feet. | w2 | #ball@1180,330 hero@900,900:scared:cheer:.3 friend@450:neutral:idle:.4 | Sboom.08
+FRIEND: We could wait for wind. | c450 | #ball@1180,330 hero@900:sad:idle:-.4 friend@450:neutral:idle:.4
+There is no wind. Not one leaf is moving. | w | #ball@1180,330 hero@900:sad:sad friend@450:sad:sad:.3 | H.3
+So you do something strange. You think about Rudy. | m900 | hero@900:neutral:idle #ball@1180,330
+Rudy, who ate your birthday cake last year. With their hands. | w2 | bully@1100:happy:holdout:-.4+cake=10 hero@700:shock:idle:.5 | Spop
+You get angry. | c900 | hero@900:angry:cross | shake
+And the wind gets very angry too. | w | hero@900:angry:cross #cloud=dark@900,200 friend@450:shock:panic:.3 #ball@1180,330 | Swhoosh.4 shake
+The ball flies off the roof, spins twice, and lands in your arms. | w2 | #ball@1180,330>900 hero@900:shock:carry friend@450:shock:idle:.5 #cloud=dark@900,240 | Sding.15
+FRIEND: Did you just get mad at the sky? | c450 | friend@450:shock:idle:.5 hero@900:shock:holdout:-.4+ball #cloud=dark@900,240
+You think about kittens. | c900 | hero@900:neutral/happy:idle | H.2
+The wind stops. The sun comes out. | w2 | #cloud=sun@1300,300 hero@900:happy:hips friend@450:shock:idle:.4 | Sding.12
+The weather copies your feelings. | w | #cloud=sun@1400,260 hero@900:smug:hips friend@450:shock:idle:.5 | H.6 Sboom.12
+=beach
+At first, it's amazing. | w | #boat@1500,720*.45 #cloud=sun@420,230 hero@900:happy:cheer | Swhoosh.1
+You live on Pebble Island. Four hundred and twelve people, and one ferry. | w | #boat@1300,725*.55 hero@500:happy:wave:.3 sister@800:happy:wave:.3 | 
+Your mom is the captain. The ferry is called the Marigold. | w2 | #boat@1150,760*.75 mom@1000,640*.7:happy:wave:-.3 hero@450:happy:wave:.4 | 
+MOM: Three toots means I'm almost home! | m1000 | #boat@1150,760*.75 mom@1000,640*.7:happy:wave:-.3 hero@450:happy:idle:.4
+Toot. Toot. Toot. You've heard that horn every evening of your life. | w2 | #boat@1150,760*.75 #sign=TOOT_TOOT_TOOT@1150,330 hero@450:happy:idle:.4 | Ssiren.07
+Your little sister Pip is six. She draws the same thing for Mom every morning. | m760 | sister@760:happy:holdout:.3+paper=SUN hero@1150:neutral:idle:-.4
+A big yellow sun, so Mom gets good weather. | i800,720,2.6 | sister@760:happy:holdout:.3+paper=SUN | 
+SISTER: It's never worked. But I'm not quitting. | c760 | sister@760:smug:holdout:.3+paper=SUN hero@1150:neutral:idle:-.4
+Today, you can help. | c1150 | sister@760:happy:idle:.3 hero@1150:smug:snap:-.4 | H.2
+You think about waffles, and the sun appears right over the boat. | w | #boat@1300,725*.55 #cloud=sun@1300,260 sister@760:shock:cheer:.3 hero@1100:happy:hips:-.3 | Sding.12
+Pip thinks the drawing did it. You let her. | c760 | sister@760:happy:cheer:.3 hero@1100:smug:idle:-.4
+=class
+On Monday, there's a math test. | m420 | teacher@420:smug:holdout:.4+paper hero@950:scared:idle:-.4 #desk@950,1010 | Stick.15
+You didn't study. You did, however, watch a video about otters. | c950 | teacher@420:smug:holdout:.4+paper hero@950:scared:idle:-.4 #desk@950,1010
+So you think about snow. Snow days. Sleds. Hot chocolate. | c950 | hero@950:happy:idle #desk@950,1010 | H.2
+You get very, very excited. | m950 | hero@950:happy:cheer #desk@950,1010 teacher@420:neutral:idle:.4
+It's May. | i205,300,2.3 | #snow@960,540 teacher@420:shock:idle:-.5 hero@950:happy:cheer #desk@950,1010 | H.4
+Outside, it is snowing so hard that the principal cancels school. | w | #cloud@205,290*.55 #cloud@1705,290*.55 #snow@960,540 crowd:4@1100-1780,930:happy hero@950:smug:hips teacher@420:shock:idle:-.4 | Sding.15
+TEACHER: It's May. Why is it May and snowing? | c420 | teacher@420:angry:panic:.4 hero@950:chill:idle:-.4 #snow@960,540^
+HERO: Climate is complicated. | c950 | teacher@420:shock:idle:.4 hero@950:smug:idle:-.4 #snow@960,540^
+=cafe
+On Tuesday, Rudy takes your pizza. Like every Tuesday. | w2 | #table@960,980 bully@1150:smug:reach:-.5 hero@760:sad:holdout:.4+pizza friend@450:scared:idle:.4
+BULLY: Thanks, weather kid. Or cloud kid. Whatever you are. | c1150 | #table@960,980 bully@1150:smug:holdout:-.3+pizza hero@760:angry:idle:.4 friend@450:scared:idle:.4
+You get angry. But only a little. Very, very precisely. | c760 | hero@760:angry:cross:.3 bully@1150:smug:holdout:-.3+pizza | H.2
+A tiny cloud floats in through the window. | m1150 | #cloud=dark@1500,330*.5>1150 bully@1150:neutral:holdout:-.3+pizza hero@760:smug:cross:.3 | Swhoosh.12
+It stops above Rudy's head, and it hails. Only on Rudy. | w2 | #cloud=dark@1150,400*.6 #rain=hail@1150,620*.22 bully@1150:shock:panic:-.2 hero@760:smug:cross:.4 friend@450:happy:cheer:.4 #table@960,980 | Sboom.1
+BULLY: Ow! Ow! Why is it personal? | c1150 | #cloud=dark@1150,520*.6 #rain=hail@1150,700*.22 bully@1150:angry:panic:-.2 hero@760:smug:cross:.4
+Then you make it thunder. Once. Just for fun. | w | #cloud=zap@1150,330*.8 bully@1150:scared:idle:-.2 hero@760:smug:hips:.4 friend@450:shock:idle:.4 #table@960,980 | Sboom.3 shake
+Rudy drops everything and dives under the table. | w2 | #table@1150,980 bully@1150,1090:scared:sit:-.2 #pizza@1420,930 hero@700:shock:idle:.4 friend@420:shock:idle:.4 | Spop
+BULLY: I'm not scared! My legs are scared! | c1150 | 
+You remember that. For about a second. | c700 | hero@700:smug/neutral:idle:.4 bully@1150,1090:scared:sit:-.3 #table@1150,980
+=gym
+In gym class, you're losing the soccer game nine to nothing. | w | #ball@960,900 bully@1400:smug:hips:-.4 hero@620:sad:sad:.3 friend@330:sad:sad:.3 #sign=9_-_0@960,330 | Swhoosh.08
+You feel a little bit hopeful. | c620 | hero@620:sad/happy:idle:.3 | H.2
+A friendly breeze gets behind every single kick. | w | #ball@960,760>1560 hero@620:happy:reach:.4 bully@1400:shock:panic:-.4 friend@330:happy:cheer:.3 #sign=9_-_10@960,330 | Swhoosh.3
+The other goalie would like to speak to a grown-up. | c1400 | bully@1400:angry:point:-.5 hero@620:smug:hips:.4
+=hall
+Ms. Okafor is about to give out homework. | w2 | teacher@600:happy:holdout:.3+paper hero@1150:scared:idle:-.4 friend@1400:sad:idle:-.3 | Stick.15
+TEACHER: Tonight, I want you all to read chapter... | c600 | teacher@600:happy:point:.4 hero@1150:neutral/angry:idle:-.4
+Boom. | c1150 | hero@1150:smug:cross:-.3 | Sboom.45 shake H.3
+TEACHER: Chapter... | c600 | teacher@600:scared:idle:.4 hero@1150:angry:cross:-.4
+Boom. | c1150 | hero@1150:smug:hips:-.3 | Sboom.45 shake H.3
+TEACHER: You know what? Just be kind to each other. | c600 | teacher@600:scared:holdout:.4+paper hero@1150:happy:idle:-.4
+Thirty kids look at you like you're a king. | w | crowd:6@200-1700,930:happy hero@960:smug:hips | Sding.15
+=kitchen
+At home, Mom has five loads of wet laundry. | w2 | mom@800:sad:carry:.3 hero@1250:neutral:idle:-.4 #dishes@420,460
+MOM: I'd give anything for a windy day. | c800 | mom@800:sad:idle:.3 hero@1250:neutral:idle:-.4
+You think about Rudy again. | c1250 | mom@800:sad:idle:.3 hero@1250:angry:cross:-.4 | H.2
+Nine seconds later, everything is dry. | w2 | #cloud=dark@790,235*.5 mom@800:shock:idle:.3 hero@1250:smug:hips:-.4 | Swhoosh.4 shake
+Also, one sock is now in another country. | m800 | mom@800:sad:holdout:.3+paper=1_SOCK hero@1250:shock:idle:-.4
+MOM: Was that you? | c800 | mom@800:shock:point:.4 hero@1250:scared:idle:-.4
+HERO: Define "you." | c1250 | mom@800:angry:hips:.4 hero@1250:chill:idle:-.4
+=kitchen
+Dinner is soup, and it is way too hot. | m960 | #table@960,980 #soup@960,790 hero@1300:sad:idle:-.4 mom@550:neutral:idle:.4
+You get mildly annoyed at it. | c1300 | #table@960,980 #soup@960,790 hero@1300:angry:idle:-.4 | H.2
+A polite little breeze comes through the window and blows on your spoon. | w2 | #table@960,980 #soup@960,790 #cloud=dark@790,235*.45 hero@1300:happy:holdout:-.4+soup mom@550:shock:idle:.4 | Swhoosh.15
+MOM: That is the laziest thing I have ever seen. | c550 | mom@550:smug:cross:.4 hero@1300:smug:idle:-.4
+MOM: Do mine. | c550 | mom@550:happy:holdout:.4+soup hero@1300:happy:idle:-.4 | H.3
+=street
+Theo wants to test it properly. He brought a notebook. | w2 | friend@700:happy:holdout:.3+paper=TESTS hero@1150:neutral:idle:-.4 | Spaper.2
+FRIEND: Test one. I tell you a joke, and we measure the breeze. | c700 | friend@700:happy:point:.4 hero@1150:neutral:idle:-.4
+FRIEND: What do you call a sleeping cow? A bulldozer. | c700 | friend@700:smug:hips:.4 hero@1150:neutral:idle:-.4 | H.4
+The breeze is tiny. Theo writes down, needs a better joke. | w | #cloud@1500,230*.6 friend@700:shock:idle:.4 hero@1150:happy:idle:-.4 | Swhoosh.15
+=beach
+It turns out every feeling has a setting. | w | #cloud=sun@1500,250 hero@700:smug:point:.4 friend@1150:happy:idle:-.4 | Swhoosh.08
+Happy is sunshine. Excited is snow. | m700 | #cloud=sun@700,260*.8 hero@700:happy:cheer:.3 friend@1150:happy:idle:-.4
+Angry is wind and thunder. Sad is rain. | m700 | #cloud=zap@700,260*.8 hero@700:angry:cross:.3 friend@1150:shock:idle:-.4 | Sboom.15
+Scared is the big one. You don't test the big one. | c700 | #cloud=dark@700,260*.8 hero@700:scared:idle:.3 friend@1150:neutral:idle:-.4 | H.3
+And embarrassed is fog. | w2 | #cloud=fog@960,540^ hero@700:scared:idle:.3 friend@1150:happy:idle:-.4
+Which is perfect, because when you're embarrassed, nobody can see you. | w2 | #cloud=fog@960,540^ friend@1150:neutral:reach:-.4 hero@300:smug:walk:-.4>200
+FRIEND: Where did you go? I only said your fly was open! | c1150 | #cloud=fog@960,540^ friend@1150:shock:idle:-.5 | 
+The fog gets thicker. | w | #cloud=fog@960,540^ #cloud=fog@960,700^ friend@1150:scared:panic | H.3
+=street
+On Wednesday, Mr. Gill, the farmer, shows up at your door. | w2 | farmer@1100:neutral:fork:-.3 hero@700:scared:idle:.4 | Stick.1
+FARMER: My melons are thirsty. I've got five dollars. Be sad. | c1100 | farmer@1100:neutral:holdout:-.3+paper=$5 hero@700:neutral:idle:.4
+Being sad on purpose is hard. | c700 | hero@700:neutral:idle:.4
+So you think about the movie where the old robot says goodbye. | m700 | hero@700:sad:sad:.3 farmer@1100:neutral:idle:-.3 | H.4
+It rains on exactly one field for one hour. | w | #cloud=dark@960,240*1.4 #rain@960,540^ farmer@1100:happy:cheer:-.3 hero@700:sad:sad:.3 | Ssplash.15
+FARMER: Beautiful! Do the part where he powers down! | c1100 | #rain@960,540^ farmer@1100:happy:cheer:-.3 hero@700:sad:sad:.3
+You have a business now. | c700 | #cloud=sun@700,330*.7 farmer@1100:happy:idle:-.3 hero@700:smug:holdout:.4+paper=$5 | Sding.15
+=beach
+Mr. Bo sells ice cream from a little cart. He hires you to be cheerful. | w2 | shopkeeper@1150:happy:wave:-.3 hero@650:happy:cheer:.4 #cloud=sun@900,270 #table@1150,985*.6
+Twelve straight hours of thinking about puppies. | c650 | shopkeeper@1150:happy:idle:-.3 hero@650:happy:idle:.4 | F0
+By sunset, your face hurts, and Mr. Bo has sold nine hundred ice creams. | w | shopkeeper@1150:happy:cheer:-.3 crowd:7@1300-1850,930:happy hero@650:sad:sad:.4 #cloud=sun@900,270 | Sding.12
+=bedroom night
+That night, Pip can't sleep. | w2 | sister@760:sad:sit:.3 hero@1200:neutral:idle:-.4 | Screak.15
+SISTER: Can you make it do a rainbow? | c760 | sister@760:neutral:sit:.3 hero@1200:neutral:idle:-.4
+A rainbow needs sun and rain together. So you have to be happy and sad at once. | c1200 | hero@1200:neutral:idle:-.4 sister@760:neutral:sit:.3
+You think about the last day of summer. | c1200 | hero@1200:happy/sad:idle:-.4 | H.5
+=beach
+And there it is, stretched over the whole harbor. | w | #rainbow@960,700 #boat@1350,725*.45 sister@700:shock:cheer:.3 hero@1100:happy:idle:-.3 | Sding.2 H.4
+Here's something true. A rainbow is really a full circle. | w | #rainbow@960,620 sister@700:happy:point:.3 hero@1100:smug:idle:-.3
+The ground just gets in the way of the bottom half. | w2 | #rainbow@960,700 sister@700:happy:idle:.3 hero@1100:happy:idle:-.3
+SISTER: You're my favorite weather. | c700 | #rainbow@960,800 sister@700:happy:idle:.4 hero@1100:happy:idle:-.4 | H.6
+=beach
+Theo wants a sled day and a swim day, and he wants them both today. | w2 | friend@700:happy:cheer:.3 hero@1150:neutral:idle:-.4 | Spop
+So you make it snow on the left half of the beach. | w | #snow@20,540^ #cloud@420,220 #cloud=sun@1500,240 friend@420:happy:panic:.3 hero@960:happy:hips | Sding.15
+The right half stays hot. | w | #cloud@420,220 #cloud=sun@1500,240 friend@1500:happy:cheer:-.3 hero@960:smug:hips #snow@20,540^ | H.2
+Theo runs back and forth until he has a cold and a sunburn. | m960 | friend@960:sad:sad hero@1350:shock:idle:-.4 #snow@20,540^ | Spop
+FRIEND: Best day of my life. I can't feel my nose. | c960 | friend@960:happy:idle hero@1350:happy:idle:-.4 | H.3
+=bedroom night
+Even bedtime gets better. | w2 | #bed@900,960 hero@760,1120:happy:lie #blanket@900,960^ | Swhoosh.08
+Too hot? You think one grumpy thought, and there's a breeze. | m760 | #bed@900,960 hero@760,940:angry:idle #blanket@900,960^ #cloud=dark@1370,285*.55 | Swhoosh.2
+Can't sleep? You feel a tiny bit sad, and rain taps on the window. | w2 | #bed@900,960 hero@760,940:sad:idle #blanket@900,960^ #cloud=dark@1370,285*.6 #rain@1370,330*.18 | H.3
+MOM: Are you making it rain so you can sleep? | c1400 | mom@1400:shock:idle:-.4 #bed@900,960 hero@760,940:chill:idle #blanket@900,960^
+HERO: I'm making it rain for the whole street. You're welcome. | c760 | mom@1400:neutral:idle:-.4 #bed@900,960 hero@760,940:smug:idle #blanket@900,960^ | H.3
+=street
+Then it gets bigger. | w | crowd:6@200-800:happy crowd:5@1150-1750:happy hero@960:smug:hips | Swhoosh.2
+By June, all four hundred and twelve people know. | w | crowd:12@120-1800:happy hero@960:shock:idle
+And every single one of them has a request. | m960 | crowd:5@250-700:happy crowd:5@1220-1700:neutral hero@960:scared:idle
+The baker wants dry mornings. The fishing club wants calm water. | w2 | shopkeeper@550:neutral:point:.4 driver@1420:neutral:point:-.4 hero@960:scared:idle | Spop
+Your teacher wants it to stop snowing on test days. | m550 | teacher@550:angry:hips:.4 hero@1100:chill:idle:-.4
+A couple wants sunshine for their picnic. Their neighbor wants rain for his beans. | w2 | girl@420:happy:idle:.3 farmer@1500:angry:fork:-.3 hero@960:scared:panic
+The picnic and the beans are three feet apart. | c960 | hero@960:scared:idle | H.3
+Then Mayor Plum calls you into town hall. | w | mayor@800:happy:wave:.3 #podium@800,930 hero@1250:neutral:idle:-.4 | Stick.15
+MAYOR: Kid, I have good news. You're the new Department of Sunshine. | c800 | mayor@800:happy:point:.4 #podium@800,930 hero@1250:shock:idle:-.4
+MAYOR: The pay is one medal and unlimited soup. | m800 | mayor@800:smug:holdout:.3+medal #podium@800,930 hero@1250:neutral:idle:-.4 #soup@1550,760
+HERO: How unlimited? | c1250 | mayor@800:smug:idle:.4 hero@1250:smug:hips:-.4 | H.2
+MAYOR: Two bowls. | c800 | mayor@800:neutral:idle:.4 hero@1250:sad:idle:-.4 | H.4
+You take the job. | c1250 | mayor@800:happy:reach:.4 hero@1250:happy:holdout:-.4+medal | Sding.15
+Now there's a schedule. | w2 | #sign=MON_SUNNY@620,330 #sign=TUE_RAIN@1300,330 mayor@1500:happy:point:-.5 hero@700:neutral:idle:.4
+Monday, you're happy from nine to five. Tuesday, you're sad for the gardens. | m700 | #cloud=sun@450,330*.7 #cloud=dark@1050,330*.7 hero@700:happy/sad:idle
+You keep a list of sad things in your pocket. Number one is the robot. | i700,720,2.4 | hero@700:sad:holdout+paper=1._ROBOT
+Number two is a dropped sandwich. | c700 | hero@700:sad:sad | H.3
+=news
+The story leaves the island. | w | 3@960:happy:idle #lower=ISLAND_KID_RUNS_THE_SKY@960,900^ | Swhoosh.15
+NEWS: Pebble Island has not had a bad day in seven weeks. | m960 | 3@960:happy:holdout+paper #lower=49_DAYS_OF_SUN@960,900^
+NEWS: Our forecast for tomorrow is this child's face. | w | 3@700:shock:point:.4 hero@1300,900*1.1:shock:idle #lower=TOMORROW:_ASK_THE_KID@960,900^ | Spop
+=beach
+Then there's the summer boat race. Ten sailboats, and one very nervous judge. | w2 | #boat@1500,700*.3 #boat@1150,730*.3 shopkeeper@500:scared:holdout:.3+paper hero@900:neutral:idle | Ssiren.05
+SHOPKEEPER: Same wind for everybody. Please. I'm begging you. | c500 | shopkeeper@500:scared:idle:.4 hero@900:smug:idle:-.4
+You try to feel exactly medium. | c900 | hero@900:neutral:idle | H.3
+Then Rudy sticks their tongue out at you from boat number three. | m1300 | bully@1300:smug:point:-.5 #boat@1400,720*.35 hero@700:angry:idle:.4 | Spop
+Boat number three goes backward for half a mile. | w | #boat@1400,720*.35>2200 bully@1500:shock:panic hero@700:smug:cross:.4 #cloud=dark@1300,230 | Swhoosh.4
+BULLY: I didn't even want to win! Much! | c1500 | bully@1500:angry:panic:-.3 #cloud=dark@1300,230
+=news
+Across the water, the mainland has had no rain in three months. | w | 3@960:sad:holdout+paper #lower=WORST_DRY_SPELL_IN_YEARS@960,900^
+NEWS: The rivers are low, the fields are brown, and the ducks are walking. | m960 | 3@960:sad:idle #lower=DUCKS_FORCED_TO_WALK@960,900^ | H.3
+=beach
+So you stand on the pier, and watch the robot movie three times in a row. | w2 | #boat@1500,720*.45 hero@700:sad:holdout:.3+phone mom@1150:neutral:idle:-.4 | Stick.15
+The third time, you cry so hard that the clouds travel sixty miles. | m700 | #cloud=dark@700,250*1.2 #rain@960,540^ hero@700:sad:sad:.3 mom@1150:shock:idle:-.4 | Ssplash.3
+The rivers fill up. A thousand farmers cheer. A duck goes swimming. | w | crowd:12@150-1750,930:happy #rain@960,540^ | Sding.15
+You've never felt so useful while feeling so terrible. | c700 | hero@700:sad/happy:idle #rain@960,540^ | H.4
+=beach
+Ferries arrive from the mainland, full of tourists. | w | #boat@1300,740*.65 crowd:8@120-900,930:happy | Ssiren.06
+They bring cameras, sunscreen, and very high expectations. | w2 | crowd:6@200-900,930:happy driver@1150:smug:holdout:-.4+phone girl@1450:happy:wave:-.3
+They stand outside your window and try to cheer you up. | m700 | crowd:6@850-1750,930:happy hero@500:scared:idle:.4
+GIRL: Smile, sweetie! I only have the weekend! | c1150 | girl@1150:angry:holdout:-.4+phone hero@700:scared:idle:.4
+You smile. It doesn't count. The sky only listens to what you really feel. | c700 | #cloud=dark@700,260*.8 girl@1150:sad:idle:-.4 hero@700:happy/sad:idle:.4 | H.3
+=class
+In science class, Ms. Okafor tries to explain you. | w2 | teacher@450:neutral:point:.4 hero@1100:neutral:idle:-.4 #desk@1100,1010
+TEACHER: A small white cloud can hold hundreds of tons of water. | m450 | teacher@450:smug:point:.4 #cloud@960,320*.8 #desk@1100,1010 hero@1100:shock:idle:-.4
+Hundreds of tons. Just floating there. Above your head. | w | teacher@450:neutral:idle:.4 #cloud@1100,350 hero@1100:scared:idle #desk@1100,1010 crowd:3@1450-1780,930:scared
+TEACHER: And lightning can heat the air five times hotter than the surface of the Sun. | c450 | teacher@450:smug:point:.4 hero@1100:shock:idle:-.4 #desk@1100,1010 | Sboom.15
+Everybody in the room slowly turns to look at you. | w | teacher@330:scared:idle:.5 crowd:4@1200-1800,930:scared hero@800:scared:idle | H.5
+BULLY: Please don't be in a bad mood. Ever. | c1500 | bully@1500:scared:sit:-.4 hero@800:neutral:idle:.4
+That's the first time anybody says it. | c800 | hero@800:neutral/sad:idle | H.3
+You hear it about forty more times that week. | w2 | friend@520:scared:point:.4 teacher@1350:scared:idle:-.4 hero@960:sad:idle mom@1650:neutral:idle:-.4
+=bedroom
+At night, you practice your face in the mirror. | w2 | hero@900:neutral:idle #sign=MIRROR@900,300 | Stick.1
+Happy, but not too happy. Sad, but only for gardens. | c900 | hero@900:happy/sad:idle
+You're eleven years old, and you're scheduling your own feelings. | m900 | hero@900:sad:sad #note=4:00_cry_(beans)@1400,330*.55 | H.4
+=kitchen
+Don't be sad, there's a wedding. No, a boat race. Don't be excited, the roads will freeze. | w2 | hero@960:sad:idle shopkeeper@500:scared:point:.4 farmer@1420:angry:point:-.4 | Sbuzz.1
+And on Saturday, it's Pip's seventh birthday. A picnic on the beach. | w2 | mom@700:happy:holdout:.3+cake=7 sister@1100:happy:cheer:-.3 hero@1450:happy:idle:-.4 | Sding.12
+MOM: Just have a nice day. That's your whole job. | c700 | mom@700:happy:idle:.4 hero@1450:happy:idle:-.4
+=beach
+And it is a nice day. For one hour and six minutes. | w | #cloud=sun@1500,240 #table@960,985 #cake=7@960,800 sister@640:happy:cheer:.3 mom@1350:happy:idle:-.4 hero@1600:happy:idle:-.4
+Pip has made a special card for Mom. The best sun she has ever drawn. | m640 | sister@640:happy:holdout:.3+paper=SUN mom@1350:happy:reach:-.4 #table@960,985 #cake=7@960,800
+Then Pip borrows your ball without asking. | w2 | sister@900:happy:holdout:.3+ball hero@1300:shock:idle:-.4 | Spop
+Your best ball. The roof ball. | c1300 | sister@900:happy:idle:.3 hero@1300:angry:idle:-.4
+And she kicks it straight into the ocean. | w | #ball@900,900>1500 sister@700:shock:reach:.4 hero@1300:angry:panic:-.4 | Ssplash.3
+It isn't a big thing. You know it isn't a big thing. | c1300 | hero@1300:angry:cross:-.4 | H.2
+HERO: You ruin everything! | c1300 | sister@700:shock:idle:.4 hero@1300:angry:point:-.5 | shake Sboom.3
+The sky goes black. | w | #cloud=zap@960,240*1.5 sister@640:scared:idle:.3 hero@1300:angry:cross:-.4 mom@1550:shock:idle:-.4 #rain=storm@960,540^ | Sboom.4 shake
+The wind takes the blanket, the plates, and all seven candles. | w | #cake=7@700,900>1700 #dishes@1000,900>1800 sister@450:scared:panic mom@1450:scared:panic hero@1150:shock:idle #rain=storm@960,540^ | Swhoosh.4 shake
+Then it takes the card. | i960,500,1.8 | #paper=SUN@960,500*1.4~20 #rain=storm@960,540^ | Swhoosh.2 H.4
+Pip doesn't scream. She just watches it go over the water. | c640 | sister@640:sad:sad:.4 #rain@960,540^ | H.5
+SISTER: That one took me all week. | c640 | | H.6
+You want to say sorry. But now you're sad, so it just rains harder. | c1300 | hero@1300:sad:sad:-.4 #rain=storm@960,540^ | Ssplash.15 H.4
+=beach
+The picnic is over. The cake is in the sand. | w2 | #cake=7@900,900~35 #dishes@1250,930~-20 sister@500:sad:sad:.3 hero@1500:sad:sad:-.3 #rain@960,540^ | H.3
+MOM: Come on, love. We'll draw another one. | c800 | mom@800:sad:reach:-.4 sister@500:sad:idle:.4 #rain@960,540^
+SISTER: It won't be the same one. | c500 | sister@500:sad:idle:.4 mom@800:sad:idle:-.4 #rain@960,540^ | H.5
+=bedroom night
+That night, you knock on Pip's door. | m1200 | sister@700:sad:sit:-.5 hero@1200:sad:reach:-.4 | Screak.15
+HERO: I'm sorry. You don't ruin everything. | c1200 | 
+SISTER: You said it really loud. The whole sky said it. | c700 | sister@700:sad:sit:.3 hero@1200:sad:idle:-.4 | H.5
+You have no answer for that. | c1200 | hero@1200:sad:sad:-.4 | H.4
+=bedroom night day=2:13_AM
+Two nights later, you have a dream. | w2 | #bed@900,960 hero@760,1120:neutral:lie #blanket@900,960^ #clock=2:13@1000,330*.7 | Stick.15
+In the dream, Mom's boat is sinking, and you can't move. | m760 | #bed@900,960 hero@760,1120:scared:lie #blanket@900,960^ #cloud=zap@1370,285*.6 | Sboom.2
+You wake up at two thirteen, with your heart going like a drum. | w2 | #bed@900,960 hero@760,940:scared:panic #blanket@900,960^ #cloud=zap@1370,285*.6 #clock=2:13@1000,330*.7 | shake Sboom.3
+And that is when you remember. Mom is doing the night run. | c760 | hero@760,940:shock:idle #clock=2:13@1000,330*.7 | H.4
+=ocean
+Out on the water, the Marigold is climbing waves as tall as a house. | w | #boat@900,900*1.1 mom@720,715:scared:reach:.3 #cloud=zap@1500,230 #rain=storm@960,540^ | Ssplash.35 shake
+MOM: Come on, old girl. Come on. | c720 | #boat@900,900*1.1 mom@720,715:angry:reach:.3 #rain=storm@960,540^ | Ssplash.2 shake
+The rocks outside the harbor are called the Teeth. | w | #boat=rocks@1500,900*1.1 #cloud=zap@500,230 #rain=storm@960,540^ | Sboom.25
+She misses them by the length of a bicycle. | w2 | #boat=rocks@1500,900 #boat@300,920*.9>950 mom@140,770:shock:panic>790 #rain=storm@960,540^ | Ssplash.4 shake
+=bedroom night
+You're too scared to stop being scared. | c900 | hero@900:scared:idle #rain=storm@960,540^ | H.4
+It's Pip who climbs into your bed. She's scared too, but she holds your foot. | w2 | #bed@900,960 hero@760,940:scared:idle sister@1180,960:scared:reach:-.5 #blanket@900,960^ | H.4
+Very slowly, the wind lets go. | w2 | #bed@900,960 hero@760,940:sad:idle sister@1180,960:neutral:idle:-.5 #blanket@900,960^ #cloud@1370,285*.6 | H.6
+=bedroom night day=6:45_AM
+You don't sleep again. You lie there, counting Pip's snores. | w2 | #bed@900,960 hero@760,940:scared:idle sister@1180,960:chill:sit:-.5 #blanket@900,960^ #clock=6:45@1000,330*.7 | H.3
+At number three hundred and six, you hear a horn. Toot. Toot. Toot. | c760 | hero@760,940:scared/happy:idle #clock=6:45@1000,330*.7 | Ssiren.06 H.5
+=kitchen day=7:00_AM
+Mom comes home at seven, soaked, with a bandage on her wrist. | w2 | mom@800:sad:idle:.3 hero@1300:sad:idle:-.4 sister@1550:scared:idle:-.4 | Screak.15
+MOM: I'm fine. It's a bump. I've had worse from a door. | c800 | mom@800:happy:holdout:.4+paper=OUCH hero@1300:sad:idle:-.4
+HERO: I did that. | c1300 | mom@800:neutral:idle:.4 hero@1300:sad:sad:-.4 | H.5
+MOM: You had a dream. | c800 | mom@800:sad:reach:.4 hero@1300:sad:idle:-.4
+HERO: My dreams have thunder in them. | c1300 | mom@800:sad:idle:.4 hero@1300:scared:idle:-.4 | H.5
+She doesn't argue. That's the worst part. | c800 | mom@800:sad:idle:.4 | H.6
+=beach
+So you sit on the pier and make a decision. | w | hero@800:neutral:sit:.3 #boat@1400,725*.5 | Swhoosh.08
+If feelings make weather, you just won't have any. | c800 | hero@800:sad/neutral:sit:.3 | H.5
+No angry. No sad. No scared. And to be safe, no happy. | m800 | hero@800:neutral:cross:.2 #sign=NO_FEELINGS@800,330 | Spop
+=beach
+You think about Mom's wrist. About Pip's sun, somewhere at the bottom of the sea. | c800 | hero@800:sad:sit:.3 | H.4
+Every big feeling you've had lately broke something. | c800 | hero@800:sad:sad:.3 | H.4
+=bedroom
+You make rules. You write them on your wall. | w2 | #note=1._Breathe./2._Think_about_beige./3._Nothing_is_funny.@700,330*.7 hero@1200:neutral:point:-.4 | Spaper.3
+Rule one, breathe. Rule two, think about beige. Rule three, nothing is funny. | i700,330,1.9 | #note=1._Breathe./2._Think_about_beige./3._Nothing_is_funny.@700,330*.7 | 
+You practice on a bowl of plain oatmeal. You stare at it for an hour. | w2 | #table@960,980 #soup@960,790 hero@1300:neutral:holdout:-.4+paper=BEIGE
+The oatmeal wins. | i960,790,2.6 | #table@960,980 #soup@960,790 | H.4
+=street day=DAY_1
+And it works. | w | #cloud=fog@960,200 hero@960:neutral:walk:.3 | Swhoosh.1
+No thunder. No hail. The sky turns a flat, quiet gray. | w | #cloud=fog@960,540^ hero@960:neutral:idle | H.4
+MAYOR: It's not sunny. But nobody's blowing away! I'll take it! | c600 | #cloud=fog@960,540^ mayor@600:happy:cheer:.3 hero@1200:neutral:idle:-.4
+=cafe day=DAY_4
+At lunch, Theo does his best impression of a walrus. | w2 | #table@960,980 friend@640:happy:panic:.4 hero@1180:neutral:idle:-.4 | Spop
+It is an excellent walrus. It has two carrot teeth. | c640 | friend@640:happy:cheer:.4 | 
+You think about beige. | c1180 | hero@1180:neutral:idle:-.4 friend@640:happy:idle:.4 | H.4
+FRIEND: That was my best one. I practiced. | c640 | friend@640:sad:idle:.4 hero@1180:neutral:idle:-.4
+HERO: Good walrus. | c1180 | | H.5
+Rudy takes your pizza, and you just let them have it. | w2 | #table@960,980 bully@1500:smug:holdout:-.4+pizza hero@960:neutral:idle friend@500:sad:idle:.4
+BULLY: Hit me with a cloud or something. It's weird when you don't. | c1500 | bully@1500:sad:holdout:-.4+pizza hero@960:neutral:idle:.4 | H.3
+=class day=DAY_6
+In class, the hamster escapes, and climbs up Ms. Okafor's leg. | w2 | teacher@600:scared:panic:.3 hero@1150:neutral:idle:-.4 #desk@1150,1010 crowd:3@1450-1800,930:happy | Sboom.1 shake
+Everybody is crying laughing. | w | teacher@600:shock:panic:.3 crowd:6@1100-1800,930:happy hero@850:neutral:idle | H.2
+You're thinking about a beige wall, in a beige house, on a beige day. | c850 | hero@850:neutral:idle | H.4
+TEACHER: Thank you for staying so calm. You're an example to everyone. | m700 | teacher@600:happy:point:.4 hero@950:neutral:idle:-.4 #desk@950,1010
+That feels nice. So you stop that, too. | c950 | hero@950:happy/neutral:idle:-.4 | H.4 Screak.1
+=cafe day=DAY_7
+Your friends try everything to get a feeling out of you. | w2 | friend@560:happy:wave:.3 bully@1400:smug:point:-.4 hero@960:neutral:idle | Spop
+FRIEND: I'm going to tickle you. This is a medical test. | c560 | friend@560:smug:reach:.4 bully@1400:smug:idle:-.4 hero@960:neutral:idle
+Nothing. | c960 | hero@960:neutral:idle | H.6
+BULLY: I ate your birthday cake again. Right now. Look at my face. | c1400 | bully@1400:happy:holdout:-.4+cake=10 hero@960:neutral:idle:.4 friend@560:shock:idle:.4
+HERO: Enjoy. | c960 | bully@1400:shock:idle:-.4 hero@960:neutral:idle:.4 friend@560:sad:idle:.4 | H.5
+BULLY: Okay, now I'm scared. | c1400 | bully@1400:scared:idle:-.4 hero@960:neutral:idle:.4 | H.3
+=beach day=DAY_8
+Mayor Plum brings you a second medal, for Outstanding Gray. | w2 | mayor@700:happy:holdout:.3+medal hero@1150:neutral:idle:-.4 #cloud=fog@960,540^ | Sding.1
+MAYOR: No complaints in eight days! Nobody's feeling anything! | c700 | mayor@700:happy:cheer:.3 hero@1150:neutral:idle:-.4 #cloud=fog@960,540^
+He's right. It's not just you. The whole island has gone quiet. | w | crowd:8@200-1750,930:neutral hero@960:neutral:idle #cloud=fog@960,540^ | H.5
+=beach day=DAY_9
+By day nine, there's no wind at all. | w | #cloud=fog@960,540^ #boat@1350,725*.5 farmer@700:sad:idle:.4 | H.3
+Mr. Gill's melons stop growing. The tourists go home. | w2 | #cloud=fog@960,540^ farmer@700:sad:sad:.3 crowd:4@1300-1800,930:sad
+Mr. Bo sells zero ice creams, and eats several. | w2 | #cloud=fog@960,540^ shopkeeper@960:sad:holdout+paper=0 #table@960,985*.6 | Spop
+=hall day=DAY_11
+Theo stops saving you a seat. Not to be mean. | w2 | friend@700:sad:walk:-.4>500 hero@1200:neutral:idle:-.4 | H.3
+FRIEND: It's like talking to a really polite chair. | c700 | friend@700:sad:idle:.4 hero@1200:neutral:idle:-.4
+HERO: I understand. | c1200 | friend@700:sad:idle:.4 hero@1200:neutral:idle:-.4 | H.4
+FRIEND: No. You're supposed to get mad. | c700 | friend@700:angry/sad:idle:.4 hero@1200:neutral:idle:-.4 | H.4
+=kitchen day=DAY_12
+Mom sings the potato song, the one with the dance. | w2 | mom@750:happy:cheer:.3 sister@450:happy:cheer:.3 hero@1300:neutral:idle:-.4 | Spop
+It has always made you laugh. Since you were two. | c750 | mom@750:happy:panic:.3 hero@1300:neutral:idle:-.4
+You hold your breath and count the tiles. | c1300 | hero@1300:neutral:cross:-.4 mom@750:happy:idle:.4 | H.4
+MOM: Nothing? Not even the big finish? | c750 | mom@750:sad:idle:.4 hero@1300:neutral:idle:-.4
+HERO: It's a good song. | c1300 | mom@750:sad:idle:.4 sister@450:sad:idle:.3 hero@1300:neutral:idle:-.4 | H.5
+Mom stops singing in the middle of a word. | c750 | mom@750:sad:sad:.3 | H.6
+=kitchen day=DAY_14
+On day fourteen, Pip wins the school art prize. | w2 | sister@850:happy:holdout:.4+medal hero@1250:neutral:idle:-.4 mom@450:happy:cheer:.3 | Sding.15
+SISTER: First place! Out of everybody! | c850 | sister@850:happy:cheer:.4 hero@1250:neutral:idle:-.4
+You feel it coming. A big, warm, proud feeling. | c1250 | hero@1250:neutral/happy:idle:-.4 | H.3
+Sunshine would be fine. But what comes after? You're not sure you can stop. | c1250 | hero@1250:scared:idle:-.4
+So you squash it. | c1250 | hero@1250:neutral:cross:-.4 | H.3 Screak.1
+HERO: That's nice. | c1250 | sister@850:happy/sad:holdout:.4+medal hero@1250:neutral:idle:-.4 | H.7
+Pip looks at the medal. Then she puts it in her pocket. | c850 | sister@850:sad:idle:.3 hero@1250:neutral:idle:-.4 | H.5
+=bedroom night day=DAY_17
+Three nights later, you hear her through the wall. | w2 | sister@650:sad:sit:.3 mom@1000:sad:sit:-.3 | 
+SISTER: Did the sky take the real one? | c650 | sister@650:sad:sit:.3 mom@1000:sad:idle:-.3 | H.4
+MOM: The real one of what? | c1000 | 
+SISTER: Of my family. This one doesn't like me. | c650 | sister@650:sad:sad:.3 mom@1000:sad:idle:-.3 | H.7
+You stand in the dark, thinking about beige as hard as you can. | c900 | hero@900:sad:idle | H.5
+Outside, the fog doesn't move. | w | #cloud=fog@960,540^ hero@900:neutral:idle | H.6
+=beach day=DAY_19
+On day nineteen, Mom is bringing the evening boat home. | w | #cloud=fog@960,540^ #boat@300,725*.5>700 hero@1300:neutral:sit:-.3 | Ssiren.05
+She'll be at the dock at six o'clock. | i960,300,2 | #clock=5:30@960,300 | Stick.2
+At half past five, Pip sits down next to you. | w2 | #cloud=fog@960,540^ hero@800:neutral:sit:.3 sister@1150:sad:sit:-.3
+SISTER: I made you something. For being sad on the inside. | c1150 | hero@800:neutral:sit:.3 sister@1150:neutral:holdout:-.4+paper=SUN
+It's a sun. It has your face on it. | i1150,760,2.4 | sister@1150:happy:holdout:-.4+paper=SUN | H.3
+Don't feel it. Don't feel it. Don't feel it. | c800 | hero@800:scared:idle:.3 sister@1150:neutral:holdout:-.4+paper=SUN | F.9
+HERO: I don't want it. | c800 | hero@800:neutral:cross:.3 sister@1150:shock:holdout:-.4+paper=SUN | F0 mute H.8
+She doesn't cry. She tears it in half, puts it down, and walks to the end of the pier. | w | #paper@900,900*.6~40 #paper@990,910*.6~-30 hero@700:neutral:sit:.3 sister@1200:sad:walk:.4>1650 | T0 Spaper.4 H.4
+You pick up one half. It's the half with your smile. | i900,800,2.2 | #paper==)@900,800*1.1~15 | H.6
+And nineteen days of feelings come out all at once. | c900 | hero@900:sad/scared:idle | shake Srumble.4
+=beach
+The fog rips open. | w | #cloud=zap@500,230*1.3 #cloud=dark@1300,230*1.4 hero@900:scared:idle #rain@960,540^ | Sboom.45 shake
+It isn't rain. It's everything. Rain, hail, snow and thunder, in the same minute. | w | #cloud=zap@500,230*1.3 #cloud=zap@1450,230*1.3 hero@900:scared:panic #snow@960,540^ #rain=hail@960,540^ | Sboom.4 shake
+Pip is at the end of the pier, holding on to a post. | w2 | sister@1400:scared:reach:.3 hero@600:shock:walk:.4>900 #rain=storm@960,540^ | Swhoosh.4 shake
+You run. You grab her by the hood and hold on. | m1100 | sister@1200:scared:idle:-.3 hero@1000:scared:reach:.4 #rain=storm@960,540^ | shake
+Then you hear it, far out in the dark. | w | #boat@1500,700*.25 #cloud=zap@500,230 sister@700:scared:idle:.4 hero@950:scared:idle:.4 #rain=storm@960,540^ | Sboom.2
+Toot. | c950 | hero@950:shock:idle #rain=storm@960,540^ | Ssiren.06 H.4
+Just one. Not three. She isn't almost home. She's lost. | c950 | hero@950:scared:idle #rain=storm@960,540^ | H.3
+=ocean day=5:49
+The Marigold has forty-one people on board, and your mom. | w | #boat@900,900*1.1 mom@720,715:scared:reach:.3 crowd:4@900-1250,715:scared #rain=storm@960,540^ | Ssplash.3 shake
+MOM: I can't see the harbor light! | c720 | #boat@900,900*1.1 mom@720,715:scared:idle:.3 #rain=storm@960,540^ | shake
+The engine is pushing, but the waves are pushing harder. Toward the Teeth. | w | #boat=rocks@1600,900*1.1 #boat@450,920*.85>650 #rain=storm@960,540^ | Srumble.3 shake
+The mayor runs down the pier, holding a radio. | w2 | mayor@1000:scared:holdout:-.3+phone hero@700:scared:idle:.4 sister@500:scared:idle:.4 #rain=storm@960,540^
+MAYOR: She'll hit the rocks in eight minutes! Do a sunshine! Now! | c1000 | mayor@1000:angry:point:-.5 hero@700:scared:idle:.4 #rain=storm@960,540^ | Stick.3
+=beach day=8_MINUTES
+So you try. | c900 | hero@900:scared:idle #rain=storm@960,540^ | H.3
+You think about puppies. | c900 | hero@900:happy:idle #rain=storm@960,540^ | Stick.2
+You think about waffles, snow days, and Rudy under the table. | m900 | hero@900:happy:cheer #rain=storm@960,540^ | Stick.2
+One tiny sunbeam appears. It's about as wide as a chair. | w2 | #cloud=sun@900,330*.35 hero@900:happy:idle #rain=storm@960,540^ | Sding.1
+Then a wave hits the pier, and the sunbeam goes out. | w | hero@900:scared:panic mayor@1300:scared:panic:-.3 #rain=storm@960,540^ | Ssplash.45 shake
+=beach day=6_MINUTES
+MAYOR: Try harder! Think about soup! Unlimited soup! | c1000 | mayor@1000:scared:panic:-.3 hero@600:scared:idle:.4 #rain=storm@960,540^ | shake
+HERO: You said two bowls! | c600 | mayor@1000:scared:idle:-.4 hero@600:angry:point:.4 #rain=storm@960,540^
+Lightning hits the flagpole. That one's on the mayor. | w | #cloud=zap@1500,260*1.3 mayor@1200:shock:panic hero@600:angry:cross #rain=storm@960,540^ | Sboom.5 shake
+Toot. It's farther away than before. | c900 | hero@900:scared:idle #rain=storm@960,540^ | Ssiren.04 H.5
+=beach day=7_MINUTES
+You think about your best ball. | i900,700,2 | #ball@900,700 #rain=storm@960,540^ | Stick.2
+You think about the day it flew off the roof and into your arms. | c900 | hero@900:happy/sad:idle #rain=storm@960,540^
+But that was anger. You don't have any happy left on top. | c900 | hero@900:sad:sad #rain=storm@960,540^ | H.4
+It's all buried under nineteen days of nothing. | w2 | hero@900:scared:idle #cloud=zap@500,260 #rain=storm@960,540^ | Sboom.3 shake
+=beach day=5_MINUTES
+FRIEND: Do the robot! No, don't do the robot! | c600 | friend@600:scared:panic:.4 hero@1100:scared:idle:-.4 #rain=storm@960,540^ | shake
+TEACHER: Breathe! Think of something beige! | c1400 | teacher@1400:scared:point:-.4 hero@900:scared:idle:.4 #rain=storm@960,540^
+Half the town is on the pier now, all shouting at you to be happy. | w | crowd:6@120-640:scared hero@960:scared:idle crowd:6@1280-1800:angry #rain=storm@960,540^ | shake
+You smile your biggest smile. It hails. | c960 | hero@960:happy:idle #rain=hail@960,540^ | Sboom.3
+You can't fake it. You never could. | c960 | hero@960:sad:sad #rain=storm@960,540^ | H.5
+So you stop trying to feel something else. And you tell them what you feel. | w2 | crowd:4@120-500:neutral hero@960:scared:idle crowd:4@1420-1800:neutral #rain=storm@960,540^ | mute H.4
+=ocean day=4_MINUTES
+MOM: Everybody, hold on to something that isn't me! | c720 | #boat@900,900*1.1 mom@720,715:angry:reach:.3 crowd:4@900-1250,715:scared #rain=storm@960,540^ | Ssplash.35 shake
+A wave comes over the front, and the radio goes quiet. | w | #boat@900,900*1.1 #cloud=zap@400,230 #rain=storm@960,540^ mom@720,715:shock:idle:.3 | Ssplash.45 shake H.4
+=beach day=4_MINUTES
+On the pier, the mayor shakes the radio. Nothing. | m1100 | mayor@1100:scared:holdout:-.3+phone hero@700:shock:idle:.4 #rain=storm@960,540^ | Sbuzz.2 H.4
+=beach day=3_MINUTES
+HERO: I'm scared. | c960 | hero@960:scared:idle #rain=storm@960,540^ | H.6
+HERO: I'm so scared. I've been faking for nineteen days. | m960 | hero@960:sad:sad #rain@960,540^ | H.4
+HERO: I wasn't calm. I was never calm. I just didn't want to hurt anybody. | c960 | | H.4
+HERO: And I hurt my sister anyway. | c960 | hero@960:sad:idle #rain@960,540^ | H.6
+The hail stops. | w | crowd:4@120-500:shock hero@960:sad:sad crowd:4@1420-1800:shock #rain@960,540^ | H.5
+It's still storming. One person's truth isn't enough. | w | #cloud=dark@600,230*1.2 #cloud=dark@1400,230*1.2 hero@960:scared:idle sister@700:sad:idle:.4 #rain@960,540^
+You want to hide. In your head, you're already reaching for beige. | c960 | hero@960:neutral:idle #cloud=fog@960,540^ #rain@960,540^ | H.3
+But beige is how you got here. | c960 | hero@960:sad/angry:idle #rain@960,540^ | H.4
+Then somebody takes your hand. It's small and very cold. | i900,760,2.2 | hero@960:scared:reach:-.4 sister@780:sad:reach:.4 #rain@960,540^ | H.5
+SISTER: I'm scared too. And I'm still mad at you. | c780 | sister@780:angry:reach:.4 hero@960:sad:idle:-.4 #rain@960,540^
+SISTER: Both. You can do both. | c780 | sister@780:neutral:reach:.4 hero@960:shock:idle:-.4 #rain@960,540^ | H.5
+FRIEND: I'm scared you don't think I'm funny anymore. | c600 | friend@600:sad:idle:.4 sister@900:neutral:idle hero@1100:sad:idle:-.4 #rain@960,540^
+HERO: It was a perfect walrus. | c1100 | friend@600:sad/happy:idle:.4 sister@900:neutral:idle hero@1100:happy/sad:idle:-.4 #rain@960,540^ | H.3
+Theo is standing right behind her, soaked to the socks. | w2 | friend@600:sad:idle:.4 sister@900:neutral:idle hero@1100:shock:idle:-.4 #rain@960,540^
+FRIEND: I thought you were bored of me. | c600 | friend@600:sad:sad:.4 sister@900:neutral:idle hero@1100:sad:idle:-.4 #rain@960,540^
+HERO: I was never bored. I was holding my breath. | c1100 | friend@600:neutral:idle:.4 sister@900:neutral:idle hero@1100:sad:idle:-.4 #rain@960,540^ | H.4
+Then a big shape pushes through the crowd, shaking all over. | w2 | bully@1500:scared:walk:-.4>1300 hero@800:shock:idle:.4 sister@600:neutral:idle:.4 #rain@960,540^ | Sboom.25 shake
+BULLY: I'm scared of thunder. Really scared. Since I was four. | c1300 | bully@1300:sad:sad:-.4 hero@800:neutral:idle:.4 #rain@960,540^ | H.5
+BULLY: And I came out here anyway. So. You're welcome. | c1300 | bully@1300:angry:cross:-.4 hero@800:happy:idle:.4 #rain@960,540^
+And then everybody's doing it. | w | crowd:7@120-700:sad hero@960:shock:idle crowd:7@1220-1800:sad #rain@960,540^ | Swhoosh.1
+FARMER: I'm scared about my melons. | c700 | farmer@700:sad:idle:.4 #rain@960,540^
+TEACHER: I'm scared I'm not very good at teaching. | c1200 | teacher@1200:sad:idle:-.4 #rain@960,540^
+MAYOR: I don't know how to run an island! I just like the hat! | c960 | mayor@960:scared:panic #rain@960,540^ | H.3
+He doesn't have a hat. Nobody mentions it. | c960 | mayor@960:sad:idle #rain@960,540^ | H.4
+MAYOR: I'm scared she won't make it. There. I said the real one. | c960 | mayor@960:scared:sad hero@1400:neutral:idle:-.4 #rain@960,540^ | H.5
+A hundred wet people, holding hands, being scared out loud. | w | crowd:9@120-840:sad sister@960:scared:idle crowd:9@1080-1800:sad hero@1020:neutral:idle #rain@960,540^ | H.5
+It's the strangest thing you've ever seen. And you've seen it snow in May. | c1020 | hero@1020:shock/neutral:idle sister@840:neutral:idle:.3 #rain@960,540^ | H.3
+=beach day=1_MINUTE
+The thunder stops. The wind drops. The waves lie down, one by one. | w | crowd:5@120-640:neutral sister@840:neutral:idle hero@1000:neutral:idle crowd:5@1280-1800:neutral #rain@960,540^ | mute H.6
+You aren't happy. You're just not alone. | c1000 | sister@840:neutral:reach:.4 hero@1000:neutral/happy:idle:-.3 #rain@960,540^ | H.6
+=beach day=1_MINUTE
+And you don't try to stop being scared. You just stay scared, together. | w2 | sister@840:scared:idle:.3 hero@1000:scared:reach:-.3 friend@620:scared:idle:.3 bully@1250:scared:idle:-.3 #rain@960,540^ | H.5
+=ocean day=5:59
+Out on the water, the clouds open just enough to show one star. | w | #boat@900,900*1.1 mom@720,715:shock:idle:.3 #boat=rocks@1700,900 | Sding.12 H.3
+And your mom sees the harbor light. She turns the wheel as hard as she can. | m720 | #boat@900,900*1.1>700 mom@720,715:angry:reach:-.3>520 #boat=rocks@1700,900 | Ssplash.3
+The Marigold slides past the Teeth, so close that somebody loses a hat. | w | #boat=rocks@1500,900 #boat@900,920*.95>350 mom@700,757:shock:panic>190 | Ssplash.35
+=beach day=6:00
+Toot. | w | #boat@1300,725*.55 sister@600:shock:idle:.4 hero@850:shock:idle:.4 #rain@960,540^ | Ssiren.07 H.4
+Toot. | w2 | #boat@1150,750*.7 sister@600:shock:idle:.4 hero@850:shock:idle:.4 | Ssiren.07 H.4
+Toot. | c850 | hero@850:shock/happy:idle | Ssiren.07 H.8
+=beach
+Mom jumps off the boat before it's even tied up. | w2 | #boat@1400,760*.75 mom@1300:scared:walk:-.4>1000 hero@650:happy:idle:.4 sister@450:happy:cheer:.4 | Sboom.1
+She hugs you both so hard that Pip squeaks. | w2 | mom@900:happy:reach:-.2 hero@720:happy:idle:.3 sister@1100:shock:idle:-.3 | Spop
+HERO: I'm sorry. I tried to make it stop. I tried to make me stop. | c720 | mom@900:sad:idle:-.4 hero@720:sad:idle:.4 sister@1100:neutral:idle:-.3
+MOM: Do you know what I do out there, every hour? | c900 | mom@900:neutral:idle:-.4 hero@720:neutral:idle:.4 sister@1100:neutral:idle:-.3
+MOM: I look up. To see how you are. | c900 | mom@900:happy:idle:-.4 hero@720:shock:idle:.4 sister@1100:neutral:idle:-.3 | H.6
+MOM: Sun, you're good. Rain, you need a hug when I get in. | m900 | #cloud=sun@1500,300*.7 mom@900:happy:point:-.4 hero@720:neutral:idle:.4 sister@1100:happy:idle:-.3
+MOM: But nineteen days of gray? That was the worst storm I ever saw. | c900 | mom@900:sad:idle:-.4 hero@720:sad:idle:.4 | H.8
+MOM: I don't need good weather. I need to know where you are. | c900 | mom@900:happy:reach:-.4 hero@720:sad/happy:idle:.4 | H.6
+It rains a little. The nice kind. | w | #cloud=sun@1400,250 #rain@960,540^ mom@900:happy:idle hero@720:happy:idle:.3 sister@1100:happy:idle:-.3 | H.5
+=beach day=6:20
+Then Mom sees something in your hand. It's half of a drawing. | w2 | mom@700:neutral:idle:.4 hero@1050:neutral:holdout:-.4+paper==) sister@1400:sad:idle:-.3 | H.3
+Pip pulls the other half out of her coat. It's very wet. | m1400 | mom@700:neutral:idle:.4 hero@1050:scared:holdout:-.4+paper==) sister@1400:neutral:holdout:-.4+paper=SUN
+HERO: I did want it. I wanted it so much. | c1050 | hero@1050:sad:holdout:.4+paper==) sister@1400:neutral:holdout:-.4+paper=SUN | H.5
+SISTER: I know. Your ears went red. | c1400 | hero@1050:shock:idle:.4 sister@1400:smug:hips:-.4 | H.4
+SISTER: You're still getting me a new cake. | c1400 | hero@1050:happy:idle:.4 sister@1400:angry/happy:cross:-.4 | H.3
+=kitchen day=ONE_WEEK_LATER
+A week later, you have new rules. | w2 | #note=1._Say_it_out_loud./2._Both_is_allowed./3._Walruses_are_funny.@790,330*.7 hero@1300:happy:point:-.4 | Spaper.3
+When you're mad, you say you're mad. It's usually just a breeze after that. | c1300 | #cloud@790,245*.5 sister@850:smug:holdout:.4+ball hero@1300:angry/happy:idle:-.4
+Pip gives you back your best ball. Theo found it. It smells like fish. | w2 | sister@850:happy:holdout:.4+ball hero@1180:shock:idle:-.4 friend@1500:happy:wave:-.3 | Spop
+Then she gives you a new drawing. | m850 | sister@850:happy:holdout:.4+paper=SUN hero@1180:happy:reach:-.4 | H.2
+This time, there's a sun, and right next to it, a big gray cloud. | i960,540,1.5 | #paper=@960,560*3.4 #cloud=sun@850,520*.6 #cloud=dark@1080,590*.6 | H.4
+SISTER: I drew all of you. | c850 | sister@850:happy:idle:.4 hero@1180:happy:idle:-.4 | H.5
+=street
+Now, when somebody asks for sunshine, you tell them the truth. | w2 | farmer@1150:neutral:fork:-.3 hero@700:neutral:idle:.4 | Swhoosh.08
+FARMER: Can you be sad at two o'clock? | c1150 | farmer@1150:happy:holdout:-.3+paper=$5 hero@700:neutral:idle:.4
+HERO: I can't promise. I'm having a really good day. | c700 | farmer@1150:shock:idle:-.3 hero@700:happy:hips:.4 | H.3
+FARMER: Well, that's just terrible for me. | c1150 | farmer@1150:sad:sad:-.3 hero@700:happy:idle:.4 | H.3
+Mr. Gill's melons get the hose. Like everybody else's melons. | w | farmer@1150:sad:holdout:-.3+fishbowl hero@700:happy:wave:.4 #cloud=sun@400,250*.8 | Spop
+=beach
+Mom still sounds the horn every evening. Now you answer. | w2 | #boat@1350,730*.6 hero@550:happy:wave:.3 sister@850:happy:cheer:.3 | Ssiren.07
+A little sunbeam if it was a good day. A little drizzle if it wasn't. | w | #boat@1350,730*.6 #cloud=sun@420,260*.5 #cloud=dark@850,260*.5 hero@550:happy:idle:.3 sister@850:happy:idle:.3
+MOM: Drizzle, huh? Tell me at dinner. | c1100 | mom@1100:happy:wave:-.4 #boat@1350,730*.6 | H.3
+And you do. | c550 | hero@550:happy:idle:.4 | H.5
+=class
+Ms. Okafor gives a new science lesson. It's about you, again. | w2 | teacher@450:happy:point:.4 hero@1100:neutral:idle:-.4 #desk@1100,1010 #cloud@960,320*.6
+TEACHER: Can anybody tell me what we learned from the big storm? | c450 | teacher@450:happy:idle:.4 hero@1100:neutral:idle:-.4 #desk@1100,1010
+BULLY: Don't eat the weather's cake. | c1500 | bully@1500:smug:sit:-.4 hero@800:happy:idle:.4 | H.4
+=cafe
+At lunch, Rudy takes half your pizza. Only half. It's called growth. | w2 | #table@960,980 bully@1180:happy:holdout:-.4+pizza hero@760:happy:holdout:.4+pizza friend@450:happy:cheer:.4
+BULLY: If it thunders, I'm sitting here. Don't make it a thing. | c1180 | #table@960,980 bully@1180:smug:idle:-.4 hero@760:happy:idle:.4 friend@450:happy:idle:.4
+HERO: It's a little bit of a thing. | c760 | #table@960,980 bully@1180:angry/happy:idle:-.4 hero@760:smug:idle:.4 friend@450:happy:cheer:.4 | H.3
+=news
+And then, that evening, you turn on the news. | w | 3@960:scared:holdout+paper #lower=SPECIAL_FORECAST@960,900^ | Sbuzz.15
+NEWS: Pebble Island, stay indoors tomorrow. Expect fog, hail, and screaming. | m960 | 3@960:scared:idle #lower=SEVERE_WARNING@960,900^ | Sboom.15
+=kitchen
+You look at Mom. Mom looks at the calendar. | w2 | mom@700:neutral:holdout:.4+paper hero@1200:neutral:idle:-.4
+MOM: Oh. I may have booked you the dentist. | c700 | mom@700:scared:holdout:.4+paper=9_AM hero@1200:shock:idle:-.4 | H.4
+Somewhere out over the ocean, the first cloud is already forming. | w | #cloud=zap@790,240*.55 mom@700:scared:idle:.4 hero@1200:scared:idle:-.4 | Sboom.35 shake H.3
+So, would you want the weather to copy your feelings? | c1200 | #cloud=zap@790,240*.55 mom@700:happy:idle:.4 hero@1200:smug:snap:-.4 | H.5

@@ -35,6 +35,7 @@ export const Place: React.FC<{ name: string; f: number; night?: boolean }> = ({ 
     case 'beach': return <><rect x={-900} y={-700} width={3800} height={1300} fill="#9fe0f5" /><circle cx={1500} cy={170} r={90} fill="#fff0b8" /><rect x={-900} y={520} width={3800} height={270} fill="#2f9fbf" />{Array.from({ length: 16 }, (_, i) => <path key={i} d={`M${(i * 263) % 2000 - 60 + 14 * Math.sin(f / 20 + i)},${548 + (i * 37) % 170} q40,-14 80,0`} stroke="#fff" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.7} />)}<path d="M-900,770 Q-400,740 100,772 T1100,772 T2900,770 V1700 H-900Z" fill="#f5dca0" stroke="#fff" strokeWidth={16} /></>;
     case 'flood': return <World f={f} night={night} roof />;
     case 'sea': return <World f={f} night={night} />;
+    case 'ocean': return <><rect x={-900} y={-700} width={3800} height={1500} fill="#18234f" />{Array.from({ length: 40 }, (_, i) => <circle key={i} cx={(i * 397) % 1960} cy={(i * 173) % 480} r={1.5 + (i % 3)} fill="#fff" opacity={0.5} />)}<rect x={-900} y={650} width={3800} height={1100} fill="#14496b" />{Array.from({ length: 40 }, (_, i) => { const y = 675 + (i * 53) % 400; return <path key={i} d={`M${(i * 331) % 2000 - 60 + 18 * Math.sin(f / 18 + i)},${y} q60,${-20 - (y - 650) / 14} 120,0`} stroke="#8fd0ee" strokeWidth={5 + (y - 650) / 90} fill="none" strokeLinecap="round" opacity={0.55} />; })}<path d="M1740,650 L1756,520 H1796 L1812,650Z" fill="#e9eef0" {...o} />{R(1752, 490, 48, 34, '#ffe14a', 4)}<circle cx={1776} cy={507} r={50 + 8 * Math.sin(f / 9)} fill="#ffe14a" opacity={0.25} /></>;
     case 'news': return <Room wall="#1d2550" low="#141a3c" floor="#0f1430">{R(560, 60, 800, 470, '#3d56b8', 16)}{T(960, 470, 40, 'CHANNEL 8 NEWS', '#ffffff90')}</Room>;
     default: return <Street f={f} night={night} />;
   }
@@ -78,6 +79,17 @@ export const Item: React.FC<{ n: string; f: number; text?: string; lf?: number }
     case 'sign': { const w = text.length * 34 + 70; return <>{R(-w / 2, -52, w, 104, '#ffd36b', 14)}{T(0, 20, 58, text, INK)}</>; }
     case 'lower': return <>{R(-720, -60, 1440, 120, '#d6293a', 8)}{T(0, 24, 66, text)}</>;
     case 'snow': return <>{Array.from({ length: 46 }, (_, i) => <circle key={i} cx={((i * 211 + f * (0.6 + (i % 3) * 0.3)) % 2000) - 1000} cy={((i * 97 + f * (3 + (i % 4))) % 1160) - 580} r={5 + (i % 4) * 2} fill="#fff" opacity={0.85} />)}</>;
+    case 'cloud': {
+      if (text === 'fog') return <>{[-330, -110, 120, 340].map((y, i) => <rect key={y} x={-1500 + 50 * Math.sin(f / 40 + i * 2)} y={y} width={3000} height={150} rx={75} fill="#c9cfd8" opacity={0.55} />)}</>;
+      const c = text === 'dark' || text === 'zap' ? '#6c7390' : '#fff';
+      return <>{text === 'sun' && <g transform="translate(80,-50)">{Array.from({ length: 10 }, (_, i) => <path key={i} d="M0,-104 V-142" transform={`rotate(${i * 36 + f})`} stroke="#ffcf3d" strokeWidth={16} strokeLinecap="round" />)}<circle r={86} fill="#ffe14a" {...o} /></g>}
+        {text === 'zap' && <path d="M-10,40 L-70,170 H-14 L-50,290 L76,120 H14 L56,40Z" fill="#ffe14a" {...o} opacity={f % 20 < 14 ? 1 : 0.35} />}
+        <g transform={`translate(${12 * Math.sin(f / 30)},0)`}><path d="M-170,56 Q-210,0 -130,-18 Q-120,-96 -30,-70 Q30,-136 96,-64 Q180,-76 164,0 Q214,50 140,58Z" fill={c} {...o} /></g></>; }
+    case 'rain': return <>{text === 'storm' && <rect x={-1500} y={-1000} width={3000} height={2000} fill="#141c46" opacity={0.42} />}{Array.from({ length: 80 }, (_, i) => { const x = ((i * 241) % 2000) - 1000, y = ((i * 131 + f * (26 + (i % 4) * 4)) % 1160) - 580; return text === 'hail' ? <circle key={i} cx={x} cy={y} r={9 + (i % 3) * 3} fill="#eef8ff" {...o} strokeWidth={3} /> : <path key={i} d={`M${x},${y} l-12,42`} stroke="#cdeeff" strokeWidth={6} strokeLinecap="round" opacity={0.75} />; })}</>;
+    case 'rainbow': return <>{['#e23b3b', '#ff9a2e', '#ffd23f', '#3fae4a', '#3f7fc4', '#8f7ae0'].map((c, i) => <path key={c} d={`M${-640 + i * 34},0 A${640 - i * 34},${640 - i * 34} 0 0 1 ${640 - i * 34},0`} fill="none" stroke={c} strokeWidth={36} opacity={0.85} />)}</>;
+    case 'boat': {
+      if (text === 'rocks') return <>{[[-150, 150], [30, 230], [180, 120]].map(([x, h]) => <path key={x} d={`M${x - 110},0 L${x - 30},${-h} L${x + 20},${-h * 0.7} L${x + 110},0Z`} fill="#4b4f63" {...o} />)}<path d="M-290,0 q40,-30 80,0 t80,0 t80,0 t80,0 t80,0 t80,0 t80,0" fill="none" stroke="#fff" strokeWidth={14} /></>;
+      return <g transform={`rotate(${2 * Math.sin(f / 14)})`}>{R(-330, -340, 250, 180, '#fff', 10)}{[0, 1].map((i) => R(-305 + i * 110, -310, 90, 70, '#bfe3f2', 8))}{R(-240, -430, 70, 92, '#e23b3b', 4)}<path d="M-440,-170 H440 L340,0 H-360Z" fill="#2f6fb3" {...o} />{R(-440, -184, 880, 28, '#fff', 6)}{T(40, -68, 66, 'MARIGOLD')}<path d="M-40,-184 V-250 H400 V-184 M110,-250 V-184 M260,-250 V-184" fill="none" {...o} strokeWidth={8} /></g>; }
     default: return null;
   }
 };
