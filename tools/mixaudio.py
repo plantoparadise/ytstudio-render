@@ -82,6 +82,10 @@ def fx_mix(props, n):
         vo = load(os.path.join(PUB, props["callsFile"]))
         for t0, a, b, kind in props["calls"]:
             x = vo[int(a * SR):int(b * SR)].copy(); lay(x, t0, -13.0 if kind == "narrator" else -15.0); dip(t0, t0 + b - a, 0.6)
+    says = [g for g in props["timings"].get("segments", []) if g["kind"] == "say"]
+    if says:  # story lines (slot a) in the same clear mix
+        vo = load(os.path.join(PUB, props["audio"]))
+        for g in says: lay(vo[int(g["t0"] * SR):int(g["t1"] * SR)].copy(), g["t0"], -13.0); dip(g["t0"], g["t1"], 0.55)
     for t0, name, gain in props.get("sfx") or []:
         if name == "cut": duck *= 1 - np.clip(np.minimum((ts - t0) / 0.03, (t0 + gain - ts) / 0.1), 0, 1)
         elif name != "muffle":

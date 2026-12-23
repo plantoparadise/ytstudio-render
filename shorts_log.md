@@ -11,3 +11,4 @@ hx20261221a | nobody stands taller than the King | royal garden at sunset | king
 hx20261221b | if you're weak, you go UP | harbour with a giant scale | rich king | himself | scale tips, gold flies | rule hits its maker | king in the sea, the two friends on the scale
 hx20261222b | marshmallow 1s 1m 10m 1h (slot b, wordless) | campfire at night | - | marshmallow | it burns, turns to dust | kindness wins | the piece vanishes, his mask never moved
 REJECTED by the owner, never posted ("so bad, from script to visuals"): a billionaire owns the sun (wet sock, vault): random premise nobody has lived, flat sun, empty pale street, stiff poses
+hx20261223a | nobody wakes the giant, my friend has the hiccups | night street, sleeping giant in a nightcap | giant | hiccups | the giant catches them, "Boo" cures him | contagion | Hussly hiccups, everybody freezes

@@ -26,6 +26,14 @@ Working directory = the render repo root. Your job id is given in the prompt as 
   New characters you build need the same thing: separate eyes and mouth, mouth driven by `mouth(t, i)`. Add a tiny head move while they talk. Hussly wears a mask: he only moves his head.
 - Townsfolk: `avatarKit.createAvatar(...)` + `K.fabric(a)`, as in the references.
 
+## Before anything: would the viewer recognise it? (owner, 2026-12-23)
+"A billionaire owns the sun" was rejected: "so bad, from script to visuals". Rules from it, they win over everything below:
+- **The problem is a small one everybody has had** (hiccups in a silent room, a sneeze, a squeaky shoe, a full bladder, being late, falling asleep in public). The town rule makes that small problem huge. No abstract premise (owning the sun, buying time).
+- **The picture carries it**: the story must be clear with the sound off. Few lines, big reactions, a full town in the frame, a giant thing next to small people. No flat props in an empty pale street.
+- **The last turn is one nobody guesses**: not simply "the rule hits its maker". Reference: `hx20261223a` (the scare cures the farmer, the giant catches the hiccups, then Hussly gets them).
+- **Sound**: `"music": "song"` with a `song` from `video/public/songs` (see RELATE.md) and real sounds on each action; `cut` the song just before the big moment.
+- **Hands and faces**: a hand never hides a face the viewer must read; everybody who matters is fully inside the frame.
+
 ## The script comes first (owner, 2026-12-22: "today's are good, but they must stand out more in the script and the ending")
 Nothing is built until the script is great. Do this in order, in short notes:
 1. **Eight premises.** Each = a strange, concrete rule + the farmer's innocent reason to break it + how that same rule turns on its owner. Score 1-5: would I send this to a friend / can one frame show it / nothing like `shorts_log.md` / I do not know the end yet. The first idea is never the one.
