@@ -51,27 +51,29 @@ Countries with faces on a true-size map. The engine exists: read video/src/atlas
 - Tools: `python tools/lab_night.py check JID` | `stills JID [first] [last]` (sheets of all shots + thumb.jpg in out/JID/) | `motion JID shot` (12 frames of one shot).
 - Wikipedia: `curl -s "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=..."`. Only trust what you read there or in a source it links to.
 
-## Title and thumbnail: what works for this kind of video (checked 2026-12-23 on channels with 50k-500k typical views)
-- Title: plain and instantly clear, one strong feeling, something people know or use TODAY. Working shapes: "The Shocking Collapse of X", "Why Nobody Wants X Anymore", "How X Almost Killed Y", "X Explained Like You're 5", "He Lived Rent-Free in an Airport for 18 Years". Not clever, not poetic. A person who knows nothing about the story understands it in one second. It must be true; never call a company or a person a scam.
-- Thumbnail: ONE familiar thing, huge, with one clear feeling, and 1-4 words. No detail that only makes sense after watching. Few objects, plain background, strong contrast.
-- First line: pays off the title at once, then opens the question.
-- The goal is watch hours: every chapter must make the next one necessary, and the last third must be as strong as the first.
+## Title and thumbnail: they must make people PRESS (owner, 2026-12-23: "we don't need clear title or simple thumbnails, we need something that makes them press")
+- Together they show a moment that is wrong, unfair, dangerous or impossible, and hide how it ends. The viewer must feel "wait, how?!" or "what did they do?!". Being clear is only the entry ticket; a clear but calm pair is a FAIL.
+- Method: write the 5 most shocking TRUE moments of the story. For each: who is the villain, who is the victim, what is about to happen? Make 3 title + thumbnail pairs for the best ones, look at all 3 small, and keep the one that hurts most not to click.
+- Title shapes: two beats that contradict each other ("Blockbuster Was Killing Netflix. Then It Did Something Stupid."), a cost, a secret, a last chance, a thing nobody should survive. It leaves out the one word everybody wants. Max 70 characters.
+- Thumbnail: the second BEFORE the disaster, big faces with extreme feelings, one acts and one suffers, hot light against dark, 1-4 words that somebody in the picture would scream or whisper. Never a neutral pose, a chart or a label. Title and words never say the same thing.
+- Always true and always paid off in the video. Never call a company or a person a scam or a criminal.
+- First line: throws the viewer into that same moment, then opens the question. The goal is watch hours: every chapter must make the next one necessary, and the last third must be as strong as the first.
 
 # WRITER
 Work in this order. If files already exist, a former run was cut: read them and continue, do not start again.
 1. Research. Write `lab/JID/facts.md`: one line per fact, with number, date and source article. Only then plan the story (premise, opening question, chapters, reversal, ending).
-2. Test 10 titles with the rules above; keep the one a stranger understands fastest and most wants to click, and that is true. Max 60 characters, no all-caps sentence.
+2. Make the title and thumbnail pairs with the rules above and choose, before you write the script: the opening is built on that moment.
 3. Build the drawing pieces and a first scene of about 10 shots. Look at the stills and at the motion of 2 shots. Improve the look until you would be proud to show it: depth, light, character, nothing cheap. Do this BEFORE writing the rest; the style decides everything.
 4. Write the whole script in parts (save after every part), with the shot data. Then `check`, then `stills` for all shots. Look at every sheet and fix: cut heads, overlapping text, floating things, empty or repeated pictures, picture not matching the line.
 5. Check the motion of 4 important shots.
-6. Thumbnail: one moment that makes people ask "wait, what?", big shapes, at most 4 words, readable at 170 px wide, nothing important bottom right. Compare it with what the title already says: they must add up, not repeat.
+6. Draw the chosen thumbnail and look at it at 170 px wide. No tension at that size = draw it again. Words never cover a face or a name; nothing important bottom right.
 7. Description: 2-3 sentences that sell this story, a question for the comments, then "Sources:" with the articles used. Tags 8-12, hashtags 3.
 8. `check` must pass. The last beat says one short line asking to subscribe, with "subscribe": true, and keeps the final picture alive (keep y > 740 in the middle free for the button).
 Print exactly `LAB_DONE JID` on the last line (or `LAB_FAIL JID reason`).
 
 # REVIEWER
 Another person made this video. You decide whether it may be shown to thousands of people. Be hard, then repair what you find yourself, in the files.
-1. Facts: go through `lab/JID/script.json` line by line. Open the sources again yourself (Wikipedia API) and compare every number, date, name, order of events and cause. Do not trust facts.md. Wrong or unsupported: correct or cut the line. Text in the pictures, title, thumbnail and description count too. Nothing may accuse a real person or company of something the source does not say.
+1. Facts: go through `lab/JID/script.json` line by line. Open the sources again yourself (Wikipedia API) and compare every number, date, name, order of events and cause. Do not trust facts.md. Wrong or unsupported: correct or cut the line. Text in the pictures, title, thumbnail and description count too. Then judge title + thumbnail as a tired person on a phone: if you would scroll past, make a stronger true pair. Nothing may accuse a real person or company of something the source does not say.
 2. Story: is the first question answered? Is there a stretch of 30 seconds where a bored viewer leaves? Tighten or rewrite those lines.
 3. Pictures: run `stills` and look at every sheet and at thumb.jpg, then `motion` for 5 shots spread over the film. Fix cut or overlapping things, unreadable text, wrong picture for the line, stiff or empty shots, a shot without movement. Improve the 5 weakest shots.
 4. Run `check` and `stills` again for what you changed.

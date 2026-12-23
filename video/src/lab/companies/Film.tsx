@@ -89,13 +89,14 @@ export const Shot: React.FC<ShotProps> = ({ b, g, i }) => {
   </svg></AbsoluteFill>;
 };
 
-export const Thumb: React.FC<any> = ({ a = 'IT WAS', b = 'WINNING', t = 40 }) => {
-  const cam: Cam = [960, 540, 1], word = (s: string, y: number, size: number, fill: string) => <text x={1430} y={y} textAnchor="middle" fontFamily={FONT} fontSize={size} fill={fill} stroke={INK} strokeWidth={size * 0.2} paintOrder="stroke" strokeLinejoin="round">{s}</text>;
+export const Thumb: React.FC<any> = ({ a = 'PLEASE', b = 'STOP', t = 40 }) => {
+  const cam: Cam = [960, 540, 1], word = (s: string, x: number, y: number, size: number, fill: string) => <text transform={`translate(${x},${y}) rotate(-4)`} textAnchor="middle" fontFamily={FONT} fontSize={size} fill={fill} stroke={INK} strokeWidth={size * 0.2} paintOrder="stroke" strokeLinejoin="round">{s}</text>;
   return <AbsoluteFill><svg viewBox="0 0 1920 1080" width="100%" height="100%">
     <SkyBack sky="dusk" cam={cam} t={t} uid={999} /><Street sky="dusk" cam={cam} t={t} uid={999} />
-    <radialGradient id="thglow" cx="0.7" cy="0.75" r="0.6"><stop offset="0" stopColor="#ffd9a0" stopOpacity={0.75} /><stop offset="1" stopColor="#2a1233" stopOpacity={0.45} /></radialGradient><rect width={1920} height={1080} fill="url(#thglow)" />
-    <g transform="translate(385,1190) rotate(8) scale(1.62)"><Building a={{ c: 'blue', x: 0, mood: 'smug', look: [1, 0.9], hat: 'captain' }} t={t} f={30} dur={60} talk={0} uid={2} /></g>
-    <g transform="translate(1400,1010) rotate(5) scale(1.15)"><Building a={{ c: 'red', x: 0, mood: 'scared', look: [-1, -0.8], sweat: true }} t={t} f={30} dur={60} talk={0} uid={4} /></g>
-    {word(a, 205, 175, '#fff')}{word(b, 400, 196, '#ffe14d')}
+    <radialGradient id="thglow" cx="0.27" cy="0.72" r="0.85"><stop offset="0" stopColor="#ffb347" stopOpacity={0.85} /><stop offset="0.45" stopColor="#e2392f" stopOpacity={0.6} /><stop offset="1" stopColor="#1c0820" stopOpacity={0.85} /></radialGradient><rect width={1920} height={1080} fill="url(#thglow)" />
+    <g transform="translate(1420,1190) rotate(-14) scale(1.76)"><Building a={{ c: 'blue', x: 0, mood: 'angry', look: [-1, 0.9], hat: 'captain' }} t={t} f={30} dur={60} talk={0.75} uid={2} /></g>
+    <g transform="translate(370,1035) rotate(-9) scale(1.35)"><Building a={{ c: 'red', x: 0, mood: 'scared', look: [1, -0.9], sweat: true }} t={t} f={30} dur={60} talk={0.5} uid={4} /></g>
+    <g transform="translate(660,900) rotate(12)"><path d="M0,150 V-250" stroke={INK} strokeWidth={34} strokeLinecap="round" /><path d="M0,150 V-250" stroke="#c98a5a" strokeWidth={18} strokeLinecap="round" /><path d="M6,-250 Q90,-300 170,-250 T330,-250 V-70 Q250,-20 170,-70 T6,-70Z" fill="#fff" stroke={INK} strokeWidth={13} strokeLinejoin="round" /></g>
+    {word(a, 385, 200, 180, '#fff')}{word(b, 385, 400, 215, '#ffe14d')}
   </svg></AbsoluteFill>;
 };
