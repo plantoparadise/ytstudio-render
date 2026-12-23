@@ -11,11 +11,11 @@ B = [
     props=[P("rope", 1010, 790, s=1.0)], year="1994", sfx=[fx("whoosh", 0.1)]),
  room("The price is eight point four billion dollars.", sky="noon", deco="frames", props=[P("money", 960, 620, s=1.7, text="$8.4 BILLION")], sfx=[fx("paper", 0.1, 0.3), fx("ding", 0.6)]),
  st("Blockbuster is now the king of Main Street. It even gets a boss.",
-    BL(960, mood="smug", s=1.15, hat="none"), props=[P("hat-captain", 870, 236, s=0.85, drop=True, at=0.5)], sky="gold", year="1997", cam=[960, 540, 1.05], cam2=[960, 500, 1.2], sfx=[fx("boom", 0.62, 0.2)]),
+    BL(960, mood="smug", s=1.15, hat="none"), props=[P("hat-captain", 870, 188, s=0.85, drop=True, at=0.5)], sky="gold", year="1997", cam=[960, 540, 1.05], cam2=[960, 500, 1.2], sfx=[fx("boom", 0.62, 0.2)]),
  st("His name is John Antioco. We will draw him as this hat.", BL(960, mood="happy", look=[0, -1]), cam=[880, 350, 2.2], cam2=[880, 340, 2.45], sky="gold", sfx=[fx("pop", 0.55)]),
  store("By two thousand four there are more than nine thousand stores.", n=6, song="ukulele", props=[P("board", 960, 560, s=0.9, text="9,000+", sub="STORES WORLDWIDE", drop=True, at=0.2)], sfx=[fx("boom", 0.35, 0.18)]),
  st("And the king has a favourite food.", BL(820, mood="cute", look=[1, -0.3], s=1.1), props=[P("slip", 1420, 520, s=1.1, sub="$$$", at=0.4)], cam=[1020, 540, 1.3], sfx=[fx("paper", 0.45, 0.3)]),
- st("Late fees! I love it when you forget.", BL(960, mood="happy", mood2="cute", when=0.5), by="blue", props=[P("coins", 960, 420, s=1.1)], cam=[960, 530, 1.5], sfx=[fx("ding", 0.5)]),
+ st("Late fees! I love it when you forget.", BL(960, mood="happy", mood2="cute", when=0.5), by="blue", props=[P("coins", 960, 290, s=1.0)], cam=[960, 530, 1.5], sfx=[fx("ding", 0.5)]),
  chart("In the year two thousand alone, late fees bring in eight hundred million dollars.", [["LATE FEES, 2000", 800, "#e5a63a", "$800M"]], props=[P("coins", 1420, 480, s=1.0), P("coins", 500, 480, s=1.0)], sfx=[fx("riser", 0.0, 0.15), fx("ding", 0.7)]),
  store("People pay them. People also hold a small grudge.", n=5, lines=True, props=[P("slip", 420, 430, s=1.0, sub="$6", drop=True, at=0.2)], sfx=[fx("stamp", 0.35, 0.3)]),
 ]

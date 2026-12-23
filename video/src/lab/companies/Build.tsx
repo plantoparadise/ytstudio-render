@@ -93,7 +93,7 @@ export const Building: React.FC<{ a: Who; t: number; f: number; dur: number; tal
     {!!a.crack && <g fill="none" stroke={INK} strokeWidth={8} strokeLinejoin="round" opacity={0.95}><path d={`M${L + 50},${-H} l30,70 l-34,46 l42,62 l-18,50`} />{a.crack > 1 && <path d={`M${-L - 40},${-H} l-24,90 l30,40 l-50,80 l22,50`} />}{a.crack > 2 && <path d={`M${L},-210 l80,20 l-10,44 l62,30 M${-L},-250 l-64,34 l18,40`} />}</g>}
     {board > 0 && <g>{[[-152, -110, -14], [152, -100, 12], [0, -76, -6], [-152, -46, 9], [152, -40, -10], [0, -124, 8]].slice(0, Math.ceil(board * 6)).map(([x, y, r], i) => <g key={i} transform={`translate(${x * w / 500},${y}) rotate(${r})`}><rect x={-92 * w / 500} y={-15} width={184 * w / 500} height={30} fill="#b58455" {...S} strokeWidth={5} /><circle cx={-70 * w / 500} r={4} fill={INK} /><circle cx={70 * w / 500} r={4} fill={INK} /></g>)}
       {board >= 1 && <Sign t="CLOSED" w={210} y={-180} h={62} bg="#f2e2bd" fg="#a22c2c" rot={-7} />}</g>}
-    {a.hat && a.hat !== 'none' && <g transform={`translate(${-w * 0.2},${-H - (a.c === 'blue' ? 88 : a.c === 'red' ? w * 0.3 : 46)}) rotate(${-10 + Math.sin(t / 17) * 2}) scale(${Math.min(1, w / 420)})`}><HatShape h={a.hat} /></g>}
+    {a.hat && a.hat !== 'none' && <g transform={`translate(${-w * 0.2},${-H - (a.c === 'blue' ? (a.hat === 'party' ? 90 : 120) : a.c === 'red' ? w * 0.3 : 46)}) rotate(${-10 + Math.sin(t / 17) * 2}) scale(${Math.min(1, w / 420)})`}><HatShape h={a.hat} /></g>}
     {a.name && <Sign t={a.name} w={Math.max(230, a.name.length * 30)} y={36} h={50} bg="#f2e2bd" fg="#2a1a33" />}
   </g>;
 };

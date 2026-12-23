@@ -1,8 +1,8 @@
 # 7: the fall, the last store, the answer
 B = [
  st("Which is a bad moment to be carrying a creature made of debt.",
-    BL(860, hat="bowler", mood="scared", sweat=True, crack=1, lean=4), debt=D(860, y=336, s=0.95, mood="happy"), sky="storm", year="2009", cam=[900, 500, 1.1], quake=0.7, sfx=[fx("creak", 0.3, 0.3)], wipe=True),
- st("I'm heavier in a recession.", BL(960, hat="bowler", mood="sad", look=[0, -1], crack=1), debt=D(960, y=336, s=0.95, mood="cute"), by="debt", sky="storm", cam=[960, 250, 2.1], cam2=[960, 250, 2.3]),
+    BL(860, hat="bowler", mood="scared", sweat=True, crack=1, lean=4), debt=D(860, y=312, s=0.95, mood="happy"), sky="storm", year="2009", cam=[900, 500, 1.1], quake=0.7, sfx=[fx("creak", 0.3, 0.3)], wipe=True),
+ st("I'm heavier in a recession.", BL(960, hat="bowler", mood="sad", look=[0, -1], crack=1), debt=D(960, y=312, s=0.95, mood="cute"), by="debt", sky="storm", cam=[960, 250, 2.1], cam2=[960, 250, 2.3]),
  st("By two thousand ten, the debt is still nearly one billion dollars.",
     BL(960, hat="bowler", mood="sad", crack=2, look=[0, -1], sink=0.08), debt=D(1500, s=1.25, label="NEARLY $1B"), sky="night", year="2010", sfx=[fx("rumble", 0.2, 0.2)]),
  room("In March, the company's own auditors say they have substantial doubt it can survive.", sky="storm", wall="#4f3a5e",
@@ -11,7 +11,7 @@ B = [
  st("Oh, now you want your old food back.", debt=D(1350, s=1.1, mood="smug", look=[-1, 0]), by="debt", sky="storm",
     ots=dict(c="blue", side="l", s=1.6, hat="bowler"), cam=[1200, 640, 1.4]),
  room("It cannot make an interest payment of forty-two million dollars.", sky="night", deco="frames",
-    props=[P("check", 960, 610, s=1.5, text="$42,400,000", sub="DUE"), P("star", 1500, 440, s=0.75, text="NO", drop=True, at=0.55)], sfx=[fx("buzz", 0.55, 0.2)]),
+    props=[P("check", 960, 610, s=1.5, text="$42,400,000", sub="DUE"), P("stamp", 1150, 700, s=1.3, text="NOT PAID", drop=True, at=0.55)], sfx=[fx("buzz", 0.55, 0.2)]),
  st("On September twenty-third, two thousand ten, Blockbuster files for bankruptcy.",
     BL(960, hat="bowler", mood="sad", crack=3, board=0.5, sleep=False, tilt=-3), debt=D(1520, s=1.0), sky="night", weather="rain", year="2010", cam=[960, 580, 1.15], cam2=[960, 600, 1.35], quake=0.6, sfx=[fx("boom", 0.6, 0.35)], hold=0.7),
  st("That same year, Netflix reaches twenty million subscribers.", RD(960, mood="happy", floors=4, grow=1, look=[0, -0.5]), sky="dawn", year="2010", cam=[960, 540, 1.0], cam2=[960, 450, 1.08], weather="confetti", sfx=[fx("riser", 0.0, 0.18), fx("ding", 0.75)], song="tender"),

@@ -1,4 +1,6 @@
 // Written by tools/lab_night.py: only finished formats are listed, so a half-made one can never break the other videos.
 import type { LabFormat } from './Lab';
+import * as companies from './companies/Film';
 export const FORMATS: Record<string, LabFormat> = {
+  companies: { Shot: companies.Shot, Thumb: companies.Thumb },
 };

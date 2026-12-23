@@ -93,7 +93,7 @@ export const Thumb: React.FC<any> = ({ big = 'OVER A BONUS?!', t = 40 }) => {
   const cam: Cam = [960, 540, 1];
   return <AbsoluteFill><svg viewBox="0 0 1920 1080" width="100%" height="100%">
     <SkyBack sky="dusk" cam={cam} t={t} uid={999} /><Street sky="dusk" cam={cam} t={t} uid={999} />
-    <g transform="translate(590,1050) rotate(10) scale(1.3)"><Building a={{ c: 'blue', x: 0, mood: 'angry', look: [1, 0.6], hat: 'captain' }} t={t} f={30} dur={60} talk={0} uid={2} /></g>
+    <g transform="translate(590,1105) rotate(10) scale(1.3)"><Building a={{ c: 'blue', x: 0, mood: 'angry', look: [1, 0.6], hat: 'captain' }} t={t} f={30} dur={60} talk={0} uid={2} /></g>
     <g transform="translate(1600,975) rotate(7) scale(1.55)"><Building a={{ c: 'red', x: 0, mood: 'scared', look: [-1, -0.4], sweat: true }} t={t} f={30} dur={60} talk={0} uid={4} /></g>
     <g transform="translate(1110,800) rotate(-13) scale(1.05)"><Prop n="check" t={t} text="$7,600,000" sub="BONUS" /></g>
     <text x={960} y={215} textAnchor="middle" fontFamily={FONT} fontSize={220} fill="#ffe14d" stroke={INK} strokeWidth={46} paintOrder="stroke" strokeLinejoin="round">{big}</text>

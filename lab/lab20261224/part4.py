@@ -26,7 +26,7 @@ B = [
  st("Look at me! I'm on the internet!", BL(960, mood="cute", look=[0, -0.5], hop=0.1, walk=2), by="blue", sky="noon", cam=[960, 540, 1.4], cam2=[960, 540, 1.55], weather="confetti"),
  st("This could have been the end of the story. But two months later, something moves in.",
     BL(760, mood="happy", mood2="scared", when=0.65, look=[1, 0.7]), debt=D(2150, to=1330, s=1.1), sky="dusk", year="2004", song="piano", quake=0.75, sfx=[fx("rumble", 0.4, 0.2)]),
- st("Viacom decides it has had enough of video stores, and lets Blockbuster go.",
+ st("Viacom, the owner, decides to let Blockbuster go.",
     W("viacom", 1250, mood="bored", to=2250, t0=0.35), BL(600, mood="happy", mood2="shock", when=0.5, look=[1, -0.6]), sky="dusk", year="2004", sfx=[fx("creak", 0.35, 0.25)]),
  st("Goodbye. I packed you a little something.", W("viacom", 1350, mood="smug", look=[-1, 0.7]), BL(560, mood="happy", look=[1, -1], s=0.95),
     by="viacom", props=[P("box", 960, 800, s=0.55, drop=True, at=0.4, text="TO: YOU")], sky="dusk", sfx=[fx("boom", 0.55, 0.2)]),

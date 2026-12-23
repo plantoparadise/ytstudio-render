@@ -1,6 +1,6 @@
 {
 "title": "Blockbuster Had Netflix Cornered. Then It Blinked",
-"description": "In 2000, Blockbuster could have bought Netflix for fifty million dollars. It laughed. Seven years later Blockbuster was winning so hard that Netflix's boss came over with a truce. So why is only one Blockbuster left on Earth?\n\nWhat was the last thing you rented from a video store?\n\nSources:\nhttps://en.wikipedia.org/wiki/Blockbuster_(retailer)\nhttps://en.wikipedia.org/wiki/Netflix,_Inc.\nhttps://en.wikipedia.org/wiki/Reed_Hastings\nhttps://en.wikipedia.org/wiki/John_Antioco\nhttps://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html\nhttps://www.inc.com/minda-zetlin/netflix-blockbuster-meeting-marc-randolph-reed-hastings-john-antioco.html\nhttps://www.fool.com/investing/general/2013/11/14/how-blockbuster-almost-beat-netfilx.aspx\nhttps://slate.com/culture/2006/01/the-last-days-of-blockbuster.html",
+"description": "In 2000, Blockbuster could have bought Netflix for fifty million dollars. It laughed. Seven years later Blockbuster was winning so hard that Netflix's boss offered a truce. So why is only one Blockbuster left on Earth?\n\nWhat was the last thing you rented from a video store?\n\nSources:\nhttps://en.wikipedia.org/wiki/Blockbuster_(retailer)\nhttps://en.wikipedia.org/wiki/Netflix,_Inc.\nhttps://en.wikipedia.org/wiki/Reed_Hastings\nhttps://en.wikipedia.org/wiki/John_Antioco\nhttps://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html\nhttps://www.inc.com/minda-zetlin/netflix-blockbuster-meeting-marc-randolph-reed-hastings-john-antioco.html\nhttps://www.fool.com/investing/general/2013/11/14/how-blockbuster-almost-beat-netfilx.aspx\nhttps://slate.com/culture/2006/01/the-last-days-of-blockbuster.html",
 "tags": [
 "Blockbuster",
 "Netflix",
@@ -48,7 +48,7 @@
 },
 "beats": [
 {
-"say": "In two thousand seven, the boss of Netflix went to Blockbuster to ask for a truce.",
+"say": "In two thousand seven, the boss of Netflix offered Blockbuster a truce.",
 "k": "street",
 "cast": [
 {
@@ -336,18 +336,18 @@
 "at": 0.5
 },
 {
-"p": "boot",
-"x": 660,
-"y": 520,
-"s": 1.5,
+"p": "cross",
+"x": 640,
+"y": 670,
+"s": 1.2,
 "drop": true,
 "at": 0.25
 },
 {
-"p": "boot",
-"x": 1320,
-"y": 500,
-"s": 1.5,
+"p": "cross",
+"x": 1280,
+"y": 690,
+"s": 1.2,
 "drop": true,
 "at": 0.75
 }
@@ -376,6 +376,7 @@
 "x": 960,
 "y": 640,
 "s": 1.5,
+"text": "$?,???,???",
 "to": [
 960,
 600
@@ -684,7 +685,7 @@
 {
 "p": "hat-captain",
 "x": 870,
-"y": 236,
+"y": 188,
 "s": 0.85,
 "drop": true,
 "at": 0.5
@@ -826,8 +827,8 @@
 {
 "p": "coins",
 "x": 960,
-"y": 420,
-"s": 1.1
+"y": 290,
+"s": 1.0
 }
 ],
 "cam": [
@@ -2097,7 +2098,7 @@
 "song": "piano"
 },
 {
-"say": "The flight home is long and very quiet.",
+"say": "The trip home is long and very quiet.",
 "k": "flight",
 "sky": "dusk",
 "props": [
@@ -2721,7 +2722,7 @@
 ]
 },
 {
-"say": "Viacom decides it has had enough of video stores, and lets Blockbuster go.",
+"say": "Viacom, the owner, decides to let Blockbuster go.",
 "k": "street",
 "cast": [
 {
@@ -3007,7 +3008,7 @@
 ]
 },
 {
-"say": "So the boss mailed Hastings an actual kitchen sink.",
+"say": "So the boss sent Hastings an actual kitchen sink.",
 "k": "street",
 "cast": [
 {
@@ -3309,7 +3310,7 @@
 "song": "piano"
 },
 {
-"say": "A famous investor named Carl Icahn has bought nearly ten million shares.",
+"say": "A famous investor named Carl Icahn has bought nearly a tenth of the company.",
 "k": "street",
 "cast": [
 {
@@ -3571,10 +3572,10 @@
 {
 "c": "blue",
 "x": 720,
+"hat": "none",
 "mood": "scared",
 "sweat": true,
-"s": 1.05,
-"hat": "captain"
+"s": 1.05
 },
 {
 "c": "investor",
@@ -3599,7 +3600,7 @@
 ],
 "debt": {
 "x": 720,
-"y": 336,
+"y": 312,
 "s": 0.7
 },
 "sky": "storm",
@@ -3763,35 +3764,77 @@
 },
 {
 "say": "The plan is called Total Access. Rent online. Return the disc at a store.",
-"k": "room",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 1300,
+"mood": "happy",
+"mood2": "cute",
+"when": 0.75,
+"look": [
+-1,
+0.3
+],
+"hat": "captain"
+}
+],
 "sky": "noon",
+"cam": [
+900,
+560,
+1.12
+],
+"cam2": [
+1060,
+560,
+1.22
+],
 "props": [
 {
-"p": "envelope",
+"p": "laptop",
 "x": 420,
-"y": 660,
-"s": 1.2,
-"to": [
-1350,
-660
-],
-"t0": 0.35,
-"t1": 0.85,
-"arc": 230
+"y": 760,
+"s": 1.0,
+"text": ""
 },
 {
 "p": "board",
-"x": 960,
+"x": 760,
 "y": 330,
-"s": 0.8,
+"s": 0.75,
 "text": "TOTAL ACCESS",
-"drop": true
+"at": 0.05
+},
+{
+"p": "dvd",
+"x": 420,
+"y": 680,
+"s": 0.6,
+"to": [
+1300,
+800
+],
+"t0": 0.4,
+"t1": 0.82,
+"arc": 330,
+"at": 0.35
 }
 ],
 "sfx": [
 {
+"n": "pop",
+"at": 0.1,
+"v": 0.22
+},
+{
 "n": "whoosh",
-"at": 0.4,
+"at": 0.42,
+"v": 0.22
+},
+{
+"n": "ding",
+"at": 0.82,
 "v": 0.22
 }
 ]
@@ -4119,7 +4162,7 @@
 ]
 },
 {
-"say": "And then Netflix's boss goes to visit Blockbuster again.",
+"say": "And then Netflix's boss comes to Blockbuster again.",
 "k": "street",
 "cast": [
 {
@@ -5121,31 +5164,47 @@
 ]
 },
 {
-"say": "That winter, Blockbuster says it is mostly watching Apple and Walmart.",
+"say": "Meanwhile, more rivals move in. Redbox rental machines. Movies on demand.",
 "k": "street",
 "cast": [
 {
 "c": "blue",
-"x": 800,
+"x": 760,
 "hat": "bowler",
 "mood": "smug",
+"mood2": "shock",
+"when": 0.6,
 "look": [
 1,
 0.1
 ]
 },
 {
-"c": "apple",
-"x": 1290,
-"mood": "bored",
-"s": 0.85
+"c": "shop",
+"x": 2150,
+"to": 1290,
+"t1": 0.4,
+"mood": "smug",
+"s": 1.15,
+"sign": "REDBOX",
+"look": [
+-1,
+0
+]
 },
 {
-"c": "walmart",
-"x": 1900,
-"to": 1670,
-"mood": "bored",
-"s": 0.55
+"c": "shop",
+"x": 2350,
+"to": 1680,
+"t0": 0.25,
+"t1": 0.75,
+"mood": "happy",
+"s": 1.15,
+"sign": "ON DEMAND",
+"look": [
+-1,
+0
+]
 },
 {
 "c": "red",
@@ -5155,8 +5214,7 @@
 "look": [
 1,
 0.5
-],
-"to": 330
+]
 }
 ],
 "sky": "snow",
@@ -5166,10 +5224,27 @@
 960,
 540,
 1.0
+],
+"cam2": [
+980,
+540,
+1.08
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.3,
+"v": 0.22
+},
+{
+"n": "pop",
+"at": 0.65,
+"v": 0.22
+}
 ]
 },
 {
-"say": "I'm right here.",
+"say": "Don't forget me.",
 "k": "street",
 "cast": [
 {
@@ -5253,7 +5328,7 @@
 ],
 "debt": {
 "x": 860,
-"y": 336,
+"y": 312,
 "s": 0.95,
 "mood": "happy"
 },
@@ -5292,7 +5367,7 @@
 ],
 "debt": {
 "x": 960,
-"y": 336,
+"y": 312,
 "s": 0.95,
 "mood": "cute"
 },
@@ -5435,11 +5510,11 @@
 "sub": "DUE"
 },
 {
-"p": "star",
-"x": 1500,
-"y": 440,
-"s": 0.75,
-"text": "NO",
+"p": "stamp",
+"x": 1150,
+"y": 700,
+"s": 1.3,
+"text": "NOT PAID",
 "drop": true,
 "at": 0.55
 }

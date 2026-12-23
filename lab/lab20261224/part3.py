@@ -34,7 +34,7 @@ B = [
  st("HA! Ha ha! Oh, you're serious?", BL(960, mood="happy", mood2="shock", when=0.65, hop=0.15), by="blue", sky="noon", quake=0.1, cam=[960, 560, 1.45], props=[P("coins", 960, 380, s=1.0)], sfx=[fx("boom", 0.1, 0.18)]),
  st("Netflix's finance chief later said Blockbuster basically laughed them out of the office.",
     BL(1350, mood="happy", look=[-1, 0.3]), RD(900, to=120, mood="sad", look=[-1, 0.6], t1=1.0), sky="dusk", year="2000", sfx=[fx("creak", 0.2)], song="piano"),
- fly("The flight home is long and very quiet.", sky="dusk", props=[P("plane", 1500, 420, s=1.2, to=[500, 520], t1=1.0)], hold=0.6),
+ fly("The trip home is long and very quiet.", sky="dusk", props=[P("plane", 1500, 420, s=1.2, to=[500, 520], t1=1.0)], hold=0.6),
  st("Fine. If we can't join them...", RD(960, mood="sad", mood2="angry", when=0.55, look=[0, -0.6]), by="red", sky="night", cam=[960, 670, 1.9], cam2=[960, 680, 2.4], ct1=0.9),
  st("...we'll have to beat them.", RD(960, mood="angry", look=[1, -0.5], grow=1), by="red", sky="night", cam=[960, 650, 1.55], punch=0.25, sfx=[fx("boom", 0.25, 0.25)], hold=0.6),
 ]
