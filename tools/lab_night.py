@@ -1,4 +1,4 @@
-"""Nightly trial of ONE new video format on Hussly (lab.yml, brief: LAB.md). Order: ORDER below, one per night, stops when all are done.
+"""Nightly trial of ONE new video format on Hussly (lab.yml, brief: LAB.md). Order: ORDER below, made ahead, one posted per day, stops when all are done.
   write [--test]                     writer session, then a strict reviewer session; commits and prints jid for the render job
   check <jid>                        script rules + TypeScript errors of this format
   stills <jid> [first] [last]        contact sheets of every shot in out/<jid>/ (no voices needed)
@@ -117,13 +117,29 @@ def give(jid):
     if os.environ.get("GITHUB_OUTPUT"): open(os.environ["GITHUB_OUTPUT"], "a").write(f"jid={jid}\n")
 
 
+def pick(at, test=False):
+    """First posting day without a finished script (videos are made ahead: several per day), or an earlier one whose render failed."""
+    while True:
+        jid = ("test_lab" if test else "lab") + at.strftime("%Y%m%d")
+        if not os.path.exists(Q(jid)): return jid
+        made = dt.datetime.fromisoformat(json.load(open(Q(jid), encoding="utf-8")).get("madeAt", "2026-01-01T00:00+00:00"))
+        if now() - made > dt.timedelta(minutes=100) and subprocess.run(["gh", "release", "view", jid, "-R", REPO], capture_output=True).returncode: return jid
+        at += dt.timedelta(days=1)
+
+
+def chain():
+    """After a finished script: start the next format at once, but never in the hours of the other Claude robots (Shorts 22:00, IGStudio 00:00 02:00 04:00, What-if 04:30 UTC)."""
+    left = [f for f in ORDER if f not in {json.load(open(q, encoding="utf-8")).get("lab") for q in glob.glob(Q("lab2*"))}]
+    if left and 6 <= now().hour < 19:
+        subprocess.run(["gh", "workflow", "run", "lab.yml", "-R", REPO], check=True); print("next:", left[0])
+    else: print("no next one now; left:", left)
+
+
 def write():
     test = "--test" in sys.argv; at = now().replace(hour=POST, minute=0, second=0, microsecond=0)
     if at < now() + dt.timedelta(minutes=100): at += dt.timedelta(days=1)
-    jid = ("test_lab" if test else "lab") + at.strftime("%Y%m%d"); d = D(jid)  # named after the day it is posted
-    if os.path.exists(Q(jid)):
-        done = subprocess.run(["gh", "release", "view", jid, "-R", REPO], capture_output=True).returncode == 0
-        return give("" if done else jid)
+    jid = pick(at, test); at = dt.datetime.strptime(jid[-8:], "%Y%m%d").replace(hour=POST, tzinfo=dt.timezone.utc); d = D(jid)  # named after the day it is posted
+    if os.path.exists(Q(jid)): return give(jid)  # written, but its render failed
     if os.path.exists(os.path.join(d, "format.txt")): fmt = fmt_of(jid)
     else:
         used = {json.load(open(f, encoding="utf-8")).get("lab") for f in glob.glob(Q("lab2*"))}
@@ -156,7 +172,7 @@ def write():
     bad = problems(jid)
     if bad: stop("; ".join(bad))
     p = load(jid); p["beats"][-1].update(hold=2.2, sfx=[dict(n="pop", at=48, v=.35), dict(n="ding", at=52, v=.3)])  # button press sounds
-    plan = {**p, "kind": "lab", "lab": fmt, "channel": "toon", "format": "long", "postAt": at.strftime("%Y-%m-%dT%H:%M:00Z"), "cfg": {"voice": p["voice"], "speed": p["speed"], "cast": p.get("cast", {})}}
+    plan = {**p, "kind": "lab", "lab": fmt, "channel": "toon", "format": "long", "madeAt": now().isoformat(timespec="minutes"), "postAt": at.strftime("%Y-%m-%dT%H:%M:00Z"), "cfg": {"voice": p["voice"], "speed": p["speed"], "cast": p.get("cast", {})}}
     for k in ("voice", "speed", "cast"): plan.pop(k, None)
     json.dump(plan, open(Q(jid), "w", encoding="utf-8"), ensure_ascii=False); register(fmt)
     git_push(f"lab: {jid} {plan['title']}", *keep, f"queue/{jid}.json", "video/src/lab/index.ts"); give(jid)
@@ -165,6 +181,7 @@ def write():
 if __name__ == "__main__":
     c = sys.argv[1]
     if c == "write": write()
+    elif c == "next": chain()
     elif c == "check":
         b = problems(sys.argv[2]); print("\n".join(b) or "all rules pass"); raise SystemExit(bool(b))
     elif c == "stills": stills(sys.argv[2], *map(int, sys.argv[3:5]))
