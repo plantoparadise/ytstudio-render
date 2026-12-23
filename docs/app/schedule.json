@@ -134,17 +134,6 @@
    "postedAt": "2026-12-23T10:45+00:00"
   },
   {
-   "jid": "test_ts20261223",
-   "title": "You can pause time. But there's a catch...",
-   "format": "short",
-   "postAt": "2026-12-24T16:00:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/test_ts20261223/video.mp4",
-   "duration": 44.56666666666667,
-   "status": "test",
-   "rendered": "2026-12-23T15:00+00:00",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/b63a3f451c1a67d9e2420a1996e0362b1ab56c93/test_ts20261223.mp4"
-  },
-  {
    "jid": "test_tn20261223",
    "title": "What If You Could Pause Time Whenever You Wanted?",
    "format": "long",
@@ -155,7 +144,18 @@
    "rendered": "2026-12-23T15:16+00:00",
    "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/test_tn20261223/thumb.jpg",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/25dad763046c69eac48e959b72593764c222335f/test_tn20261223.mp4"
+  },
+  {
+   "jid": "ts20261223",
+   "title": "You can pause time. But there's a catch...",
+   "format": "short",
+   "postAt": "2026-12-24T01:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/ts20261223/video.mp4",
+   "duration": 44.56666666666667,
+   "status": "ready",
+   "rendered": "2026-12-23T15:00+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/b63a3f451c1a67d9e2420a1996e0362b1ab56c93/test_ts20261223.mp4"
   }
  ],
- "updated": "2026-12-23T15:16+00:00"
+ "updated": "2026-12-23T15:30+00:00"
 }
