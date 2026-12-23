@@ -1,0 +1,180 @@
+{"title": "What If You Could Pause Time Whenever You Wanted?", "speed": 1.04, "thumb": {"a": "“who paused", "b": "her?!”", "place": "class", "cold": true, "cast": "hero@430,1700*2.7:smug:snap:.45! #pause@900,690*1.2! teacher@1440,1640*2.5:shock:panic:-.5 #paper=F@1770,480*1.35~20 #ball@1010,400*1.2~-14"}, "tags": [], "categoryId": "27", "hashtags": ["#whatif", "#animation", "#pausetime"], "description": "What if you could pause time whenever you wanted? Your best friend steps off the curb, looking at his phone, and the number nine bus does not stop. You snap your fingers. And the whole world stops. The bus is hanging there, four inches from his nose. There's a pigeon stuck in the sky, and somebody's coffee is floating out of its cup.\n\nAt first, it's amazing. You read the whole book in the middle of a surprise quiz, sleep nine extra hours between seven o'clock and seven o'clock, and put eleven hot peppers in the bully's pizza. Then it gets bigger: a burning building, a train on a broken bridge, and a whole country asking who the Blink is.\n\nThen your pants stop fitting. And on a Tuesday in November, a doctor opens his mouth to say something you don't want to hear.\n\nWould you want to pause time? Tell us in the comments.\n\nIs any of this real? The facts in this episode:\n- A blink usually lasts between a tenth and four tenths of a second. Wikipedia, \"Blinking,\" and its references.\n- Doctors can estimate how old your body is from an X-ray of the hand and wrist. Wikipedia, \"Bone age,\" and its references.\n- A human heart beats about a hundred thousand times a day (around 70 beats a minute). Wikipedia, \"Heart rate,\" and its references.", "short": {"title": "You can pause time. But there's a catch...", "hook": "You can pause time. But there's a catch.", "cut": [["Your best friend just stepped", "And the whole world stops"], ["You grab Benny", "You can pause time"], ["The doctor takes an X-ray", "Except you"]]}}
+---
+=street
+Your best friend just stepped off the curb, looking at his phone. | m820 | #bus@-500,1010 friend@820,960:happy:walk:.3+phone hero@1500:neutral:idle:-.4 | Swhoosh.1
+And the number nine bus does not stop. | w | #bus@-500,1010>150 friend@820,960:happy:idle:.3+phone hero@1500:shock:idle:-.5
+You're too far away. | c1500 | | shake
+So you do the only thing you can think of. You snap your fingers. | m1500 | #bus@240,1010 friend@820,960:shock:idle:-.5+phone hero@1500:scared:snap:-.4 | F.72
+And the whole world stops. | w | #bus@240,1010 friend@820,960:shock:panic:-.5+phone #pigeon@1180,330*1.1 #drop@1290,700*.6 crowd:3@1740-1930:shock hero@1560:shock:idle:-.3 | F mute H.5
+The bus is hanging there, four inches from Benny's nose. | i790,680,1.9 | | F mute
+There's a pigeon stuck in the sky. | i1180,330,2.6 | | F mute
+Somebody's coffee is floating out of its cup. | i1290,690,2.6 | | F mute
+You grab Benny by the backpack and drag him to the sidewalk. He weighs about as much as a couch. | w2 | #bus@240,1010 friend@900,960:shock:panic:-.5!>1330 hero@1060,960:angry:carry:.4>1500 #pigeon@1180,330*1.1 | F mute
+Then you snap again. | c1500 | #bus@240,1010>2600 friend@1330:shock:idle:-.3 hero@1500:neutral:snap:-.4 | T.7 mute
+FRIEND: Did you just teleport me? | m1380 | friend@1330:shock:panic:.5 hero@1500:shock/smug:idle:-.5 | Spop
+You can pause time. | c1500 | friend@1330:shock:idle:.5 hero@1500:smug:hips:-.2 | H.5 Sding.12
+=class
+At first, it's amazing. | w | teacher@330:happy:idle:.3 #desk@800,1010 crowd:4@1100-1780,930:happy hero@800,930:happy:idle | Swhoosh.1
+On Monday, Mrs. Palmer hands out a surprise quiz. | m420 | teacher@420:smug:holdout:.4+paper hero@900:shock:idle:-.4 #desk@900,1010
+You didn't read the chapter. | c900 | teacher@420:smug:holdout:.4+paper hero@900:scared:idle:-.4 #desk@900,1010 | F.7
+So you stop the world, walk to the library, and read the whole book. | w2 | teacher@330:smug:holdout:.4+paper hero@900:chill:idle:.2+paper crowd:4@1200-1800:sad #desk@900,1010 | F mute
+You hand in your quiz before she finishes saying the word quiz. | m620 | teacher@480:shock:idle:.5 hero@760:smug:reach:-.4+paper=A+ | T.05
+You even learned it by accident. Which is annoying. | c760 | | 
+=bedroom
+On Tuesday, your alarm rings at seven. | i960,420,2 | #clock=7:00@960,420 | Stick.2
+You stop time, and sleep for nine more hours. | w2 | #bed@900,960 hero@760,1120:chill:lie #blanket@900,960^ #clock=7:00@1000,330*.8 | F mute
+When you get up, it's still seven. | i960,420,2 | #clock=7:00@960,420 | F mute
+You're the first kid in history who's not tired on a school day. | m960 | hero@960:happy:cheer #clock=7:01@620,340*.8
+=cafe
+Every single day, Duke takes your pizza. | w2 | #table@960,980 bully@1120:smug:reach:-.5 hero@760:sad:holdout:.4+pizza friend@520:scared:idle:.4
+Today, his hand is already on it. | i960,760,2 | #pizza@960,790 bully@1120:smug:reach:-.5 hero@760:neutral:idle:.4 | F.6
+You stop time, and add eleven hot peppers under the cheese. | m800 | #table@960,980 bully@1120:smug:reach:-.5 hero@800:smug:holdout:.5+pizza=hot | F mute
+BULLY: Thanks, loser. | c1120 | bully@1120:smug:holdout:-.3+pizza=hot hero@760:chill:cross:.4
+One bite later, he's drinking out of the fish tank. | w2 | bully@1160:shock:panic:.2 #table@1160,980 #fishbowl@1160,770*1.3 hero@700:smug:cross:.5 friend@460:happy:cheer:.4 | Ssplash.2
+=gym
+In gym class, a ball is flying straight at your face. | w | bully@1650:angry:reach:-.5 #ball@1300,560>760 hero@600:shock:idle:.5 crowd:3@180-440,860:shock | F.8
+It stops one inch from your nose. | c600 | hero@600:shock/chill:idle:.4 #ball@712,640 bully@1650:angry:reach:-.5 | F mute
+You pick it out of the air, and turn it around. | m640 | hero@600:smug:reach:.4 #ball@760,640 | F mute
+Duke gets out with his own ball. | w | bully@1500:shock:panic:-.4 #ball@800,560>1420 hero@600:smug:hips:.5 crowd:3@180-440,860:happy | T.02 Sboom.15
+=kitchen
+At home, the sink is full. Mom looks at it and sighs. | w2 | mom@900:sad:idle:-.4 #dishes@620,460*1.1 hero@1360:neutral:idle:-.4 sister@1180:neutral:idle:-.3
+She blinks. | c900 | mom@900:sad:idle:-.2 | F.5
+Every plate is clean. | w2 | mom@900:shock:idle:-.4 hero@1360:chill:idle:-.4 sister@1180:happy:cheer:-.3 | Sding.12
+A blink lasts less than half a second. You can fit a whole afternoon inside one. | m1360 | mom@900:shock:idle:-.4 hero@1360:smug:hips:-.3
+MOM: Okay. Who else thinks this house has a ghost? | c900 | mom@900:scared:idle:.4 hero@1360:chill:idle:-.4 sister@1180:happy:wave
+You learn the piano. That takes you a year. | m960 | hero@960:chill:reach #sign=LA_LA_LA@960,300 mom@400:happy:reach:.3+soup | F mute
+For Mom, it takes one bite of toast. | m400 | hero@1200:happy:hips:-.4 mom@400:shock:idle:.5 | T.02
+Then you read every book in the library. That's another eight months. | w | hero@1000:chill:holdout+paper mom@400:shock:idle:.5 sister@1500:happy:idle:-.4 | F mute
+You don't think about where all that time is coming from. | c1000 | hero@1000:neutral/chill:idle | F mute H.3
+=living
+On Sundays, you visit Grandma Rose. | w | #chair@800,960 grandma@800,960:happy:sit:.3 hero@1240:happy:wave:-.4 #jar@520,700*.9 | Swhoosh.08
+She's the one who taught you how to snap, when you were four. | m800 | #chair@800,960 grandma@800,960:happy:snap:.3 hero@1100:happy:snap:-.4 | Ssnap.3
+Her legs don't work so well anymore. She misses the ocean. | c800 | #chair@800,960 grandma@800,960:sad:sit:.3 hero@1100:sad:idle:-.4
+HERO: I'll get you some water. | m1100 | | 
+You stop time in the hallway. | m1300 | #chair@800,960 grandma@800,960:sad:sit:.3 hero@1300:smug:snap:.3 | F.6
+=beach
+You walk nineteen miles to the beach. | w | hero@400:happy:walk:.4>900 #pigeon@1300,240 | F mute
+You find one perfect shell. | i960,860,2 | #shell@960,860*1.4 | F mute
+And you walk nineteen miles back. | w2 | hero@1100:chill:walk:-.4+shell>700 | F mute
+=living
+GRANDMA: That was quick. | c800 | #chair@800,960 grandma@800,960:happy:sit:.4 hero@1100:happy:holdout:-.4+shell | T.02
+The shell is still dripping. She holds it to her ear for a long time. | m800 | #chair@800,960 grandma@800,960:happy:holdout:.3+shell hero@1100:happy:idle:-.4
+GRANDMA: Stay for dinner? | c800 | #chair@800,960 grandma@800,960:neutral:sit:.4 hero@1100:neutral:idle:-.4
+HERO: Next week. I promise. | c1100 | 
+She puts the shell in a jar, next to the window. | i960,560,2 | #table@960,858 #jar@960,560*1.6 | H.2
+=fire night
+Then it gets bigger. | w | crowd:6@150-560:shock crowd:3@1400-1750:scared hero@1000:shock:idle | shake Ssiren.08
+On Elm Street, a whole building is on fire. Fourteen people are still inside. | m1000 | crowd:4@150-560:scared hero@1000:scared/angry:snap:-.3 | F.75
+Stopped fire looks like orange glass. You can walk right between the flames. | w | crowd:4@150-460:shock hero@1000:chill:walk:.2>1100 | F mute
+You carry out fourteen people, two cats, and one very confused goldfish. | w2 | mom@330:shock:panic crowd:4@60-560:shock hero@1000:neutral:carry:-.4+fishbowl | F mute
+Snap. | c1000 | hero@1000:chill:snap | T.5 mute
+Fourteen people are standing on the grass in their pajamas. Nobody knows how. | w | crowd:9@120-1500:shock #fishbowl@1650,830*1.2 hero@1780:smug:cross:-.5
+=news
+NEWS: Tonight, everybody is asking one question. Who is the Blink? | w | 3@960:shock:idle #lower=WHO_IS_THE_BLINK?@960,900^ | Swhoosh.1
+There are four million videos of you online. | m960 | crowd:7@200-1720:happy #lower=4,000,000_VIDEOS@960,900^
+And in every single one of them, you can't see anything. | w2 | crowd:5@300-1620:neutral #lower=NOTHING_HAPPENS@960,900^ | H.2
+=street
+The mayor gives a medal to an empty podium. | w | crowd:4@120-520:happy mayor@1300:happy:holdout:-.4+medal #podium@900,860 hero@1720:chill:cross:-.4
+He blinks, and the medal is gone. | c1300 | mayor@1300:happy/shock:idle:-.3 | Sding.12
+=bridge
+In October, it's a train. The bridge ahead of it is broken. | w | #train@300,662>620 | shake Ssiren.06
+Two hundred and twelve people are on board. | i620,560,1.6 | #train@620,662 | F.7
+You carry them off, one at a time. It takes eleven days. | w | #train@560,662 crowd:6@1450-1880,662:shock hero@1220,560:neutral:carry:.4 | F mute
+You eat every sandwich in the dining car. | m900 | #train@560,662 hero@900,420:happy:sit | F mute
+For the passengers, it's less than a blink. | w | crowd:8@1380-1900,662:shock #train@560,662 | T.3
+=hall
+!grow 0.96
+Then, one morning, your pants don't fit. | w2 | hero@960:shock:idle friend@600:shock:idle:.5 bully@1380:shock:idle:-.4 | Spop
+=kitchen
+Mom marks your height on the kitchen door. | w2 | #door=JUNE/JULY/OCTOBER@1150,930 hero@960:neutral:idle:.2 mom@620:shock:reach:.4
+MOM: Three inches? Since July? | c620 | mom@620:shock:idle:.4 hero@960:scared:idle:-.4
+=hospital
+The doctor takes an X-ray of your hand. Doctors can tell how old you are from the bones. | w2 | #xray@960,500*1.1 doctor@520:neutral:reach:.4 hero@1400:scared:idle:-.4
+DOCTOR: How old did you say he was? | c520 | doctor@520:shock:idle:.4 mom@1150:scared:idle:-.3 hero@1400:scared:idle:-.4
+MOM: Twelve. | c1150 | 
+DOCTOR: These are the hands of a fourteen-year-old. | i960,500,1.7 | #xray@960,500*1.1 doctor@520:sad:idle:.4 | H.4
+And you finally get it. When you stop time, it stops for everybody. | m1400 | doctor@520:neutral:idle:.4 mom@1150:shock:idle:-.3 hero@1400:sad:idle:-.3 | F.4
+Except you. | c1400 | hero@1400:shock/sad:idle | F mute H.6
+The piano. The library. Eleven days on a train. You spent two years of your life in rooms where nobody could talk to you. | w | hero@960:sad:sad doctor@420:neutral:idle:.4 mom@700:shock:idle:.3 | F mute H.3
+=cafe
+Benny notices it first. | m640 | #table@960,980 friend@640:sad:idle:.5 hero@1120:chill:idle:-.5
+You always know what to say now, because you stop time to think of the perfect answer. | m1120 | friend@640:sad:idle:.5 hero@1120:smug:idle:-.5 | F.4
+FRIEND: You never laugh at my jokes anymore. You just answer them. | c640 | #table@960,980 friend@640:sad:idle:.4 hero@1120:chill:idle:-.5
+You stop time for an hour, looking for the right thing to say. | w2 | #table@960,980 friend@640:sad:idle:.4 hero@1120:scared:hips:.2 | F mute
+HERO: That's a fair point, and I hear you. | c1120 | #table@960,980 friend@640:sad:idle:.4 hero@1120:chill:idle:-.4 | T.02
+FRIEND: See? That. | c640 | #table@960,980 friend@640:angry:idle:.4 hero@1120:shock:idle:-.5
+He takes his tray, and he sits with Duke. | w | bully@1560:neutral:idle:-.2 friend@1340:sad:walk:.4>1400 hero@500:sad:sad:.4 #table@500,980 | H.3
+=bedroom night
+At home, Nia holds up a tooth. | m900 | sister@900:happy:holdout:.3 hero@1240:neutral:idle:-.5
+SISTER: It came out! You missed it! | c900 | 
+HERO: When? | c1240 | sister@900:happy:idle:.4 hero@1240:sad:idle:-.4
+SISTER: Tuesday. I was calling you the whole time. | c900 | sister@900:sad:idle:.4 hero@1240:sad:idle:-.4 | H.2
+You have all the time in the world. And you missed it. | w | sister@700:sad:walk:-.4>500 hero@1240:sad:sad | H.4
+=kitchen day=NOVEMBER
+Then, on a Tuesday in November, the phone rings. | w2 | mom@800:neutral/shock:holdout:.2+phone hero@1240:neutral:idle:-.4 | Sbuzz.15
+You only hear one word. Grandma. | c800 | mom@800:sad:holdout:.2+phone hero@1240:shock:idle:-.4 | H.4
+=corridor day=4:52_PM
+At the hospital, everybody is sitting very still. | w | mom@700:sad:sit sister@900:sad:idle hero@1140:sad:idle #clock=4:52@960,250*.9
+At four fifty-two, the doctor comes out. He isn't smiling. | m420 | doctor@420:sad:idle:.4 mom@800:scared:idle:-.4 hero@1140:scared:idle:-.4 #clock=4:52@960,250*.9
+He looks at Mom. He takes a breath. He opens his mouth. | c420 | doctor@420:sad:reach:.4 | 
+You don't want to hear the next word. | c1140 | doctor@420:sad:idle:.4 mom@800:scared:idle:-.4 hero@1140:shock:snap:-.4 | F.85
+So there isn't one. | w | doctor@420:sad:reach:.4 mom@800:scared:idle:-.4 sister@960:scared:idle:-.4 hero@1240:sad:idle:-.3 #clock=4:52@960,250*.9 | F mute H.9
+=hospital day=DAY_1
+You sit down next to Grandma's bed. Her hand is warm. | w2 | #bed@800,960 grandma@660,1125:sad:lie #blanket@800,960^ hero@1240:sad:idle:-.4 | F mute
+A heart beats about a hundred thousand times a day. Hers doesn't beat once. | i975,255,2.4 | | F mute H.3
+But it doesn't stop, either. As long as you don't snap, nothing bad can happen. | m1240 | | F mute
+=hospital day=DAY_30
+You read her every book she owns. | m1200 | #bed@800,960 grandma@660,1125:sad:lie #blanket@800,960^ hero@1200:neutral:holdout:-.4+paper | F mute
+=beach day=DAY_60
+You walk to the ocean and back, forty times. | w | hero@1100:sad:walk:-.4>600 #pigeon@1300,240 | F mute
+=hospital day=DAY_91
+!grow 1.02
+On day ninety-one, you turn fifteen. | m1200 | #bed@800,960 grandma@660,1125:sad:lie #blanket@800,960^ hero@1200:sad:holdout+cake=15 | F mute
+It's still Tuesday. | i1290,640,2 | | F mute
+You sing to yourself. Nobody else can. | c1200 | #bed@800,960 grandma@660,1125:sad:lie #blanket@800,960^ hero@1200:sad:sad | F mute H.5
+=corridor day=DAY_150
+You go and look at Mom. She has been scared for a hundred and fifty days. | m800 | doctor@420:sad:reach:.4 mom@800:scared:idle:-.4 sister@960:scared:idle:-.4 hero@1240:sad:idle:-.4 | F mute
+You did that. | c1240 | | F mute H.5
+=hospital day=DAY_212
+On day two hundred and twelve, you tell Grandma the best joke you know. | w2 | #bed@800,960 grandma@660,1125:sad:lie #blanket@800,960^ hero@1180:happy:idle:-.4 #jar@1500,700 | F mute
+HERO: What does a clock do when it's still hungry? | c1180 | | F mute
+HERO: It goes back four seconds. | c1180 | | F mute H.7
+You wait for the laugh. | c660 | | F mute H.7
+It can't come. | c1180 | #bed@800,960 grandma@660,1125:sad:lie #blanket@800,960^ hero@1180:happy/sad:sad:-.4 #jar@1500,700 | F mute H.7
+Then you see the jar. She brought it with her. There's a piece of paper under it. | i1500,680,2 | #table@1500,943 #jar@1500,680*1.2 | F mute H.3
+GRANDMA: To my boy with the wet shoes. You think I didn't notice? | i960,540,1.5 | #note=To_my_boy/with_the_wet_shoes.@960,540*1.5 | F mute
+GRANDMA: Stop bringing me oceans. Just stay for dinner. | i960,540,1.5 | #note=Stop_bringing_me_oceans./Just_stay_for_dinner.@960,540*1.5 | F mute H1.0
+You've been here for two hundred and twelve days. And you haven't been with her for one second of it. | w | #bed@800,960 grandma@660,1125:sad:lie #blanket@800,960^ hero@1200:sad:sad:-.4 | F mute H.4
+=corridor
+So you walk back to the hallway. You stand exactly where you were. | w | doctor@420:sad:reach:.4 mom@800:scared:idle:-.4 sister@960:scared:idle:-.4 hero@1500:sad:walk:-.4>1240 #clock=4:52@960,250*.9 | F mute
+You've stopped a bus, a fire, and a train. | m1240 | doctor@420:sad:reach:.4 mom@800:scared:idle:-.4 sister@960:scared:idle:-.4 hero@1240:sad:idle:-.3 | F mute
+This is the hardest thing you've ever done. And it's as small as two fingers. | c1240 | doctor@420:sad:reach:.4 mom@800:scared:idle:-.4 sister@960:scared:idle:-.4 hero@1240:scared:snap:-.3 | F mute H.7
+Snap. | w | doctor@420:sad:reach:.4 mom@800:scared:idle:-.4 sister@960:scared:idle:-.4 hero@1240:scared:snap:-.3 #clock=4:52@960,250*.9 | T.4 mute H.9
+DOCTOR: She's awake. | c420 | doctor@420:sad/happy:idle:.4 mom@800:scared:idle:-.4 hero@1240:scared:idle:-.4 | H.3
+DOCTOR: Her heart is very tired. I can't promise you years. | m420 | doctor@420:sad:idle:.4 mom@800:sad:idle:-.4 hero@1240:sad:idle:-.4
+DOCTOR: But she's asking who's staying for dinner. | c420 | doctor@420:happy:idle:.4 mom@800:happy:idle:-.4 hero@1240:sad/happy:idle:-.4 | H.4
+=hospital
+Hospital soup tastes like warm cardboard. | i1010,700,2 | #table@1010,925 #soup@1010,700*1.4
+It's the best dinner of your life. And you eat it slowly. | w2 | #bed@800,960 grandma@660,1125:happy:lie #blanket@800,960^ hero@1120:happy:holdout:-.4+soup mom@1400:happy:idle:-.4 sister@1610:happy:cheer:-.4
+You tell her the joke again. | c1120 | 
+And Grandma laughs. It lasts about four seconds. | c660 | #bed@800,960 grandma@660,1125:happy:lie #blanket@800,960^ hero@1120:happy:idle:-.4 | H.5
+You don't stop a single one of them. | w2 | #bed@800,960 grandma@660,1125:happy:lie #blanket@800,960^ hero@1120:happy:idle:-.4 mom@1400:happy:idle:-.4 sister@1610:happy:cheer:-.4 | H.4
+=cafe
+At school, you sit down at Benny's table. This time, you don't prepare anything. | w2 | #table@900,980 friend@640:neutral:idle:.4 bully@400:neutral:idle:.4 hero@1140:scared:idle:-.4
+HERO: I, um. I like your. Soup? | c1140 | 
+FRIEND: That was terrible. | c640 | #table@900,980 friend@640:neutral/happy:idle:.4 hero@1140:shock:idle:-.4 | H.2
+FRIEND: You're back! | m900 | #table@900,980 friend@640:happy:cheer:.4 hero@1140:happy:cheer:-.4 | Sding.12
+=bedroom
+When Nia's next tooth gets loose, you wait for it. It takes three whole days. | w2 | sister@820:neutral:idle:.4 hero@1120:chill:sit:-.4 #clock=3:15@1000,330*.7
+SISTER: Did you see it? | c820 | sister@820:happy:holdout:.4 hero@1120:happy:idle:-.4
+HERO: I saw the whole thing. | c1120 | sister@820:happy:cheer:.4 hero@1120:happy:idle:-.4 | H.2
+=living night day=DECEMBER
+At Christmas, Grandma is in her chair by the window. You bring her nothing. You just stay. | w | #chair@800,960 grandma@800,960:happy:sit:.3 hero@1120:happy:idle:-.4 sister@560:happy:cheer:.3 mom@1420:happy:idle:-.4 #jar@1560,700 #snow@960,540^
+Nia wants to learn how to snap. | m600 | #chair@800,960 grandma@800,960:happy:sit:-.3 sister@560:happy:snap:.3 hero@1120:happy:idle:-.4
+Grandma shows her. Slowly. Two fingers. | c800 | #chair@800,960 grandma@800,960:smug:snap:-.3 sister@560:happy:snap:.3 hero@1120:happy:idle:-.4 | Ssnap.4
+And for a moment, the snow outside stops falling. | w | #chair@800,960 grandma@800,960:smug:snap:.3! sister@560:happy:snap:.3 hero@1120:shock:idle:-.4 mom@1420:happy:idle:-.4 #jar@1560,700 #snow@960,540^ | F.3 mute H.6
+GRANDMA: Where did you think you got it from? | c800 | #chair@800,960 grandma@800,960:smug:sit:.4! hero@1120:shock:idle:-.4 | F mute H.4
+HERO: Why did you stop? | c1120 | #chair@800,960 grandma@800,960:happy:sit:.4! hero@1120:shock:idle:-.4 | F mute
+GRANDMA: Your mother was born. I didn't want to miss it. | c800 | | F mute H.8
+She snaps. And the snow comes down again. | w | #chair@800,960 grandma@800,960:happy:snap:.3! sister@560:happy:snap:.3 hero@1120:happy:idle:-.4 mom@1420:happy:idle:-.4 #jar@1560,700 #snow@960,540^ | T.35 H.7
+So, would you want to pause time? | c1120 | #chair@800,960 grandma@800,960:happy:sit:.4 hero@1120:smug:snap | H.5
