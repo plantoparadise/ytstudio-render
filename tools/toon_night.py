@@ -8,9 +8,10 @@ import datetime as dt, glob, json, os, re, shutil, subprocess, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from director import REPO, notify, sh  # noqa: E402
-from toon import old_thumbs  # noqa: E402
+from toon import old_thumbs, short_id  # noqa: E402
 
 POST = (10, 45)  # UTC = 11:45 Tunis
+POST_SHORT = 16  # UTC = 17:00 Tunis, between the two 3D Shorts
 Q = lambda j: os.path.join(ROOT, "queue", j + ".json")
 
 
@@ -45,8 +46,8 @@ def git_push(msg, *files):
 
 
 def give(jid):
-    print("render:", jid or "(nothing to do)")
-    if os.environ.get("GITHUB_OUTPUT"): open(os.environ["GITHUB_OUTPUT"], "a").write(f"jid={jid}\n")
+    print("render:", jid or "(nothing to do)"); sid = short_id(jid) if jid and os.path.exists(Q(short_id(jid))) else ""
+    if os.environ.get("GITHUB_OUTPUT"): open(os.environ["GITHUB_OUTPUT"], "a").write(f"jid={jid}\nsid={sid}\n")
 
 
 def write():
@@ -72,13 +73,16 @@ def write():
             raise SystemExit("writer did not finish")
     sh(sys.executable, "tools/toon.py", src, jid)
     plan = json.load(open(Q(jid), encoding="utf-8")); words = sum(len(b["say"].split()) for b in plan["beats"])
-    if not given and words < 2400:
+    if not given and words < 1250:
         os.remove(Q(jid)); git_push(f"toon: {jid} short script", src); notify(f"2D long video: the script was too short ({words} words). Nothing was posted."); raise SystemExit("too short")
     if not (plan.get("thumb") or {}).get("cast") or not plan.get("description"): raise SystemExit("thumbnail or description missing")
     at = now.replace(hour=POST[0], minute=POST[1], second=0, microsecond=0)
     if at < now + dt.timedelta(minutes=70): at += dt.timedelta(days=1)
     plan["postAt"] = at.strftime("%Y-%m-%dT%H:%M:00Z"); json.dump(plan, open(Q(jid), "w", encoding="utf-8"), ensure_ascii=False)
-    git_push(f"toon: {jid} {plan['title']}", src, f"queue/{jid}.json", "video/src/toon/Places.tsx", "toon/episodes.md"); give(jid)
+    if os.path.exists(Q(short_id(jid))):  # after the long video, so it can be linked to it
+        sp = json.load(open(Q(short_id(jid)), encoding="utf-8")); sp["postAt"] = at.strftime(f"%Y-%m-%dT{POST_SHORT}:00:00Z")
+        json.dump(sp, open(Q(short_id(jid)), "w", encoding="utf-8"), ensure_ascii=False)
+    git_push(f"toon: {jid} {plan['title']}", src, f"queue/{jid}.json", f"queue/{short_id(jid)}.json", "video/src/toon/Places.tsx", "toon/episodes.md"); give(jid)
 
 
 if __name__ == "__main__":

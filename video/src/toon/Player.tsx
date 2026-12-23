@@ -8,7 +8,7 @@ import { PEOPLE, random } from './People';
 import { INK, Pitchfork, Raft, Rod, Swimmer, World } from './World';
 
 export type Actor = { who: 'hussly' | 'hero' | 'farmer' | 'person' | 'item' | 'shark' | 'fish'; x: number; y: number; s?: number; mood?: Mood; act?: string; turn?: number; look?: [number, number]; tilt?: number; to?: [number, number]; at?: number; raft?: boolean; c?: string; mood2?: Mood; when?: number; name?: string; text?: string; free?: boolean; top?: boolean; hold?: string; holdT?: string; rot?: number };
-export type ToonBeat = { say: string; dur: number; audio?: string; amp?: number[]; by?: string; cam: number[]; cast: Actor[]; night?: boolean; roof?: boolean; speed?: number; raft?: { x: number; y: number; s?: number; rope?: [number, number] }; eye?: boolean; day?: string; bubble?: { text: string; x: number; y: number; tail?: number }; shake?: boolean; place?: string; freeze?: number; still?: number; thaw?: number; mute?: boolean; sfx?: { n: string; at?: number; v?: number }[] };
+export type ToonBeat = { say: string; dur: number; audio?: string; amp?: number[]; by?: string; cam: number[]; cast: Actor[]; night?: boolean; roof?: boolean; speed?: number; raft?: { x: number; y: number; s?: number; rope?: [number, number] }; eye?: boolean; day?: string; bubble?: { text: string; x: number; y: number; tail?: number }; shake?: boolean; place?: string; freeze?: number; still?: number; vo?: number; thaw?: number; mute?: boolean; sfx?: { n: string; at?: number; v?: number }[] };
 export type ToonFilm = { beats: ToonBeat[]; music?: string };
 loadFont('normal', { weights: ['700'], subsets: ['latin'] });
 const cl = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
@@ -51,11 +51,26 @@ const Sound: React.FC<{ b: ToonBeat }> = ({ b }) => <>
     {b.sfx?.map((s, i) => <Sequence key={i} from={s.at ?? 0}><Audio src={staticFile(`sfx/${s.n}.wav`)} volume={s.v ?? 0.2} /></Sequence>)}
 </>;
 
-const Shot: React.FC<{ b: ToonBeat; g: number }> = ({ b, g }) => {
+// Vertical Shorts: the picture is a TW wide window of the same 1920x1080 world, so every shot is framed again.
+const TW = 707, clampX = (x: number, z: number) => Math.max(TW / 2 / z, Math.min(1920 - TW / 2 / z, x));
+export const tallCam = (b: ToonBeat): number[] => {
+  const [x1, y1, z1, x2 = x1, y2 = y1, z2 = z1 * 1.05] = b.cam, zm = Math.max(z1, z2);
+  if (zm > 1.45) return [clampX(x1, z1), y1, z1, clampX(x2, z2), y2, z2]; // medium, close and object shots are centred already
+  const at = (a: Actor) => (a.to ? a.to[0] : a.x), seen = b.cast.filter((a) => !a.top && at(a) > 60 && at(a) < 1860), ppl = seen.filter((a) => a.who !== 'item');
+  const main = ppl.find((a) => b.by && (a.who === b.by || a.name === b.by)) ?? ppl.find((a) => a.who === 'hero') ?? ppl[0] ?? seen[0];
+  if (!main) return [x1, 540, 1, x2, 540, 1.05];
+  const xs = (ppl.length ? seen : [main]).map(at), lo = Math.min(...xs) - 150, hi = Math.max(...xs) + 150, z = Math.max(1, Math.min(1.45, TW / (hi - lo))), m = at(main);
+  const cy = (k: number) => Math.max(540, 1000 - 540 / k);
+  if (hi - lo <= TW) return [clampX((lo + hi) / 2, z), cy(z), z, clampX((lo + hi) / 2, z * 1.05), cy(z * 1.05), z * 1.05];
+  const far = m - lo > hi - m ? lo + TW / 2 : hi - TW / 2; // too wide for a phone: travel from the far side to the one who matters
+  return [clampX(far, 1.02), 550, 1.02, clampX(m, 1.02), 550, 1.02];
+};
+
+const Shot: React.FC<{ b: ToonBeat; g: number; tall?: boolean }> = ({ b, g, tall }) => {
   const f = useCurrentFrame(), t = g + f, fz = b.freeze === undefined ? 1e9 : b.freeze * b.dur, th = b.thaw === undefined ? 1e9 : b.thaw * b.dur;
   const frozen = !!b.still || (f >= fz && f < th), wf = b.still ? b.still - 1 : f < fz ? f : f < th ? fz : fz + f - th, wt = b.still ? g - 1 : (b.freeze === 0 ? 0 : g) + wf; // world clock stops while the hero keeps moving
   const e = interpolate(f, [0, b.dur], [0, 1], { ...cl, easing: Easing.inOut(Easing.sin) });
-  const [x1, y1, z1, x2 = x1, y2 = y1, z2 = z1 * 1.05] = b.cam, z = z1 + (z2 - z1) * e;
+  const [x1, y1, z1, x2 = x1, y2 = y1, z2 = z1 * 1.05] = tall ? tallCam(b) : b.cam, z = z1 + (z2 - z1) * e;
   const sh = b.shake ? 7 * Math.exp(-f / 40) : 0, cx = x1 + (x2 - x1) * e + sh * Math.sin(f * 2.1), cy = y1 + (y2 - y1) * e + sh * Math.cos(f * 2.7);
   const actor = (a: Actor, i: number, F = f, t = g + f) => {
     const f = F;
@@ -77,7 +92,7 @@ const Shot: React.FC<{ b: ToonBeat; g: number }> = ({ b, g }) => {
   const cold = frozen ? { filter: 'saturate(0.18) brightness(0.86) sepia(0.25) hue-rotate(175deg)' } : undefined;
   const layer = (k: (a: Actor) => boolean, own: boolean) => b.cast.map((a, i) => [a, i] as const).filter(([a]) => k(a)).map(([a, i]) => own ? actor(a, i) : actor(a, i, wf, wt));
   const ring = [fz, th].filter((x) => f >= x && f < x + 16 && x > 0).map((x) => (f - x) / 16)[0];
-  if (b.place) return <AbsoluteFill><svg viewBox="0 0 1920 1080">
+  if (b.place) return <AbsoluteFill><svg viewBox={tall ? `${960 - TW / 2} 0 ${TW} 1080` : '0 0 1920 1080'} width="100%" height="100%">
     <g transform={`translate(960,540) scale(${z}) translate(${-cx},${-cy})`}>
       <g style={cold}><Place name={b.place} f={wt} night={b.night} />{layer((a) => !a.free && !a.top, false)}</g>
       {layer((a) => !!a.free, true)}
@@ -85,7 +100,7 @@ const Shot: React.FC<{ b: ToonBeat; g: number }> = ({ b, g }) => {
     </g>
     <defs><radialGradient id="vg" r="0.75"><stop offset="0.6" stopOpacity={0} /><stop offset="1" stopColor={frozen ? '#06122e' : '#120620'} stopOpacity={frozen ? 0.62 : 0.42} /></radialGradient></defs><rect width={1920} height={1080} fill="url(#vg)" />
     {ring !== undefined && <circle cx={960} cy={540} r={60 + ring * 1200} fill="none" stroke="#fff" strokeWidth={70 * (1 - ring)} opacity={0.7 * (1 - ring)} />}
-    {b.day && <g transform="translate(56,52)"><rect width={b.day.length * 25 + 48} height={62} rx={12} fill={INK} /><text x={24} y={44} fontFamily="Fredoka, Arial" fontWeight={700} fontSize={38} fill="#fff" letterSpacing={2}>{b.day}</text></g>}
+    {b.day && <g transform={`translate(${tall ? 960 - TW / 2 + 30 : 56},${tall ? 30 : 52})`}><rect width={b.day.length * 25 + 48} height={62} rx={12} fill={INK} /><text x={24} y={44} fontFamily="Fredoka, Arial" fontWeight={700} fontSize={38} fill="#fff" letterSpacing={2}>{b.day}</text></g>}
   </svg><Sound b={b} /></AbsoluteFill>;
   return <AbsoluteFill><svg viewBox="0 0 1920 1080">
     <g transform={`translate(960,540) scale(${z}) translate(${-cx},${-cy})`}>
@@ -112,3 +127,27 @@ export const ToonPlayer: React.FC<ToonFilm> = ({ beats, music }) => {
     {music && <Audio src={staticFile(music)} volume={vol} loop loopVolumeCurveBehavior="extend" />}
   </AbsoluteFill>;
 };
+
+// Related Short of a long video: hook on top, the best scenes framed for a phone, word captions, subscribe button at the end.
+const Caption: React.FC<{ b: ToonBeat }> = ({ b }) => {
+  const f = useCurrentFrame(), words = b.say.split(' '), parts: string[] = [];
+  words.forEach((w) => { const l = parts.length - 1; if (l >= 0 && (parts[l] + ' ' + w).length <= 17 && !/[.!?,]$/.test(parts[l])) parts[l] += ' ' + w; else parts.push(w); });
+  const total = parts.reduce((a, p) => a + p.length + 2, 0), end = b.vo ?? b.dur; let at = 0, k = parts.length - 1, from = 0;
+  for (let i = 0; i < parts.length; i++) { const n = at + ((parts[i].length + 2) / total) * end; if (f < n || i === parts.length - 1) { k = i; from = at; break; } at = n; }
+  const p = interpolate(f - from, [0, 5], [0.82, 1], { ...cl, easing: Easing.out(Easing.back(2)) });
+  return <svg viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0 }}><text transform={`translate(540,1510) scale(${p})`} textAnchor="middle" fontFamily="Fredoka, Arial" fontWeight={700} fontSize={92} fill={b.by ? '#ffee1f' : '#fff'} stroke="#000" strokeWidth={20} strokeLinejoin="round" paintOrder="stroke">{parts[k]}</text></svg>;
+};
+export const ToonShort: React.FC<ToonFilm & { hook?: string }> = ({ beats, music, hook = '' }) => {
+  let at = 0; const rows: string[] = [];
+  hook.split(' ').forEach((w) => { const l = rows.length - 1; if (l >= 0 && (rows[l] + ' ' + w).length <= 22) rows[l] += ' ' + w; else rows.push(w); });
+  const quiet = beats.flatMap((b) => Array(b.dur).fill(b.mute ? 0.25 : 1)) as number[];
+  return <AbsoluteFill style={{ background: '#15131f' }}>
+    <div style={{ position: 'absolute', left: 0, top: 270, width: 1080, height: 1650, overflow: 'hidden' }}>
+      {beats.map((b, i) => { const from = at; at += b.dur; return <Sequence key={i} from={from} durationInFrames={b.dur}><Shot b={b} g={from} tall /></Sequence>; })}
+    </div>
+    {(() => { let t = 0; return beats.map((b, i) => { const from = t; t += b.dur; return <Sequence key={i} from={from} durationInFrames={b.dur}><Caption b={b} />{b.still && <Subscribe />}</Sequence>; }); })()}
+    <svg viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0 }}>{rows.map((r, i) => <text key={i} x={540} y={(rows.length > 1 ? 128 : 170) + i * 88} textAnchor="middle" fontFamily="Fredoka, Arial" fontWeight={700} fontSize={78} fill={i ? '#ffee1f' : '#fff'}>{r}</text>)}</svg>
+    {music && <Audio src={staticFile(music)} volume={(f) => 0.1 * (quiet[f] ?? 1)} loop loopVolumeCurveBehavior="extend" />}
+  </AbsoluteFill>;
+};
+const Subscribe: React.FC = () => { const f = useCurrentFrame(); return <svg viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0 }}><g transform="translate(540,1300) scale(1.5)"><Item n="subscribe" f={f} lf={f} /></g></svg>; };

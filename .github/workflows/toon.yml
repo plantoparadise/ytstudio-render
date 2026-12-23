@@ -1,5 +1,5 @@
 name: toon
-# Every night: one 18-20 min 2D "What if you..." video. Claude writes the script (1 session), GitHub draws it,
+# Every night: one 7-11 min 2D "What if you..." video. Claude writes the script (1 session), GitHub draws it,
 # publish.yml posts it on YouTube + Facebook at 10:45 UTC (11:45 Tunis). Until then it waits in the phone app (Schedule page).
 on:
   schedule:
@@ -20,7 +20,7 @@ jobs:
   write:
     runs-on: ubuntu-latest
     timeout-minutes: 130
-    outputs: { jid: "${{ steps.w.outputs.jid }}" }
+    outputs: { jid: "${{ steps.w.outputs.jid }}", sid: "${{ steps.w.outputs.sid }}" }
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -75,4 +75,39 @@ jobs:
         run: python tools/preview.py "$J"
       - name: park as ready (publish.yml posts it at 10:45 UTC)
         env: { BRAIN_TOKEN: "${{ secrets.BRAIN_TOKEN }}" }
+        run: python tools/schedule.py add "$J"
+
+  # The related vertical Short: same drawings, best scenes. A problem here never touches the long video.
+  short:
+    needs: write
+    if: needs.write.outputs.sid != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: { J: "${{ needs.write.outputs.sid }}", GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: video/package-lock.json }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        with: { path: models, key: kokoro-v1.0 }
+      - name: install
+        run: |
+          bash tools/apt.sh espeak-ng ffmpeg
+          mkdir -p models
+          [ -f models/kokoro-v1.0.onnx ] || curl -sSL --retry 5 -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          [ -f models/voices-v1.0.bin ] || curl -sSL --retry 5 -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+          pip install -q kokoro-onnx soundfile numpy edge-tts
+          cd video && npm ci --no-audit --no-fund
+      - run: mkdir -p "jobs/$J" && cp "queue/$J.json" "jobs/$J/plan.json" && python tools/build.py toon "jobs/$J"
+      - run: python tools/toon_check.py "$J"
+      - name: public release
+        run: |
+          gh release delete "$J" -y --cleanup-tag 2>/dev/null || true
+          gh release create "$J" "jobs/$J/video.mp4" "jobs/$J/meta.json" --title "$J" --notes "2D related Short" --latest=false
+      - continue-on-error: true
+        run: python tools/preview.py "$J"
+      - env: { BRAIN_TOKEN: "${{ secrets.BRAIN_TOKEN }}" }
         run: python tools/schedule.py add "$J"

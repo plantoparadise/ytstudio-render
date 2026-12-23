@@ -44,6 +44,38 @@ def known():
             "sounds (S<name><volume>)": "whoosh pop ding boom splash rumble siren buzz tick creak paper stamp riser poof snap timestop jet".split()}
 
 
+SHORT_LIVE = False  # False = related Shorts are only test renders in the phone app; True = they are posted (owner decides)
+
+
+def short_id(job):
+    s = re.sub(r"tn(?=\d{8})", "ts", job) if re.search(r"tn\d{8}", job) else job + "_s"
+    return s if SHORT_LIVE or s.startswith("test") else "test_" + s
+
+
+def short(meta, beats, job):
+    """The related vertical Short: the scenes named in "short" of the long script -> queue/<short_id>.json (no new drawing, no new writing)."""
+    sh = meta.pop("short", None)
+    if not sh:
+        if re.match(r"tn\d{8}$", job): raise SystemExit('the JSON needs "short" (see TOON.md)')
+        return
+    norm = lambda s: re.sub(r"[^a-z0-9 ]", "", s.lower()).strip(); says = [norm(b["say"]) for b in beats[:-1]]; out, pos = [], 0
+    for a, z in sh["cut"]:
+        i = next((k for k in range(pos, len(says)) if says[k].startswith(norm(a))), None)
+        j = next((k for k in range(i, len(says)) if says[k].startswith(norm(z))), None) if i is not None else None
+        if j is None: raise SystemExit(f"short: cannot find the shots from '{a}' to '{z}' (use the first words of a line, in story order)")
+        out += json.loads(json.dumps(beats[i:j + 1])); pos = j + 1
+    n = sum(len(b["say"].split()) for b in out)
+    if not 70 <= n <= 150: raise SystemExit(f"short: {n} words, it must be 70-150 (25-50 seconds)")
+    if len(sh["hook"]) > 44: raise SystemExit("short: hook is longer than 44 characters")
+    last = json.loads(json.dumps(out[-1]))
+    for k in ("by", "freeze", "thaw", "sfx", "shake"): last.pop(k, None)
+    last.update(say="The rest is in the full video.", still=1, hold=1.2, sfx=[dict(n="pop", at=48, v=.35), dict(n="ding", at=52, v=.3)])
+    q = dict(title=sh["title"][:100], description=f"Full video on the channel: {meta['title']}", hashtags=["#shorts"] + meta.get("hashtags", []), tags=[], channel="toon", kind="toon", format="short", hook=sh["hook"],
+             platforms=["youtube", "facebook"], longJob=job, beats=out + [last], cfg=dict(voice="am_michael", speed=meta.get("speed", 1.12), cast=VOICES))
+    json.dump(q, open(os.path.join(ROOT, "queue", short_id(job) + ".json"), "w", encoding="utf-8"), indent=0, ensure_ascii=False)
+    print("short:", short_id(job), len(out), "shots", n, "words")
+
+
 def main(src, job):
     head, body = open(src, encoding="utf-8").read().split("\n---\n", 1)
     meta = json.loads(head); beats = []; place, night, day, grow, cast = "street", False, None, .82, []
@@ -150,6 +182,9 @@ def main(src, job):
     last["cast"].append(dict(who="item", name="subscribe", x=round(x), y=round(y + 300 / z), s=round(1.5 / z, 3), free=True))
     last.update(say="Subscribe for the next one.", still=1, hold=2.2, cam=[x, y, z, x, y, z], sfx=[dict(n="pop", at=48, v=.35), dict(n="ding", at=52, v=.3)])
     beats.append(last)
+    n = sum(len(b["say"].split()) for b in beats)
+    if re.match(r"tn\d{8}$", job) and not 1250 <= n <= 1950: raise SystemExit(f"{n} words: the video must be 7-11 minutes, so 1,500 to 1,800 words (1,250-1,950 accepted)")
+    short(meta, beats, job)
     meta.update(channel="toon", kind="toon", beats=beats, cfg=dict(voice="am_michael", speed=meta.pop("speed", 1.12), cast=VOICES))
     json.dump(meta, open(os.path.join(ROOT, "queue", job + ".json"), "w", encoding="utf-8"), indent=0, ensure_ascii=False)
     print(job, len(beats), "shots", sum(len(b["say"].split()) for b in beats), "words")

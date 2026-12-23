@@ -6,7 +6,7 @@ Owner, 2026-12-22, about "Weather With Your Feelings": "it looked exactly like t
 Read `toon/episodes.md` (one line per earlier episode). Tonight must differ from the last 5 in ALL of: premise engine, story shape, the 2-3 people who matter, first place, hook type, low point, ending.
 
 ### Step 0: brainstorm before writing (short notes, not an essay)
-Write 10 one-line premises from at least 5 different engines below. Score each 1-5 on: (a) clickable from the title alone, (b) one frame tells it (thumbnail), (c) nothing like our episodes or the known list, (d) escalates by itself, (e) has a heart. Take the best total, never your first idea. Then pick the shape, then test 5 titles and keep the one that makes a picture in your head.
+Write 10 one-line premises from at least 5 different engines below. Score each 1-5 on: (a) clickable from the title alone, (b) one frame tells it (thumbnail), (c) nothing like our episodes or the known list, (d) escalates by itself, (e) has a heart, (f) a 12-year-old has secretly wondered this about their own life. Take the best total, never your first idea. Then pick the shape, then test 5 titles and keep the one that makes a picture in your head.
 
 Premise engines (rotate):
 1. A power with a stupid catch (you can fly, but only while embarrassed).
@@ -16,7 +16,8 @@ Premise engines (rotate):
 5. Doubling and numbers (every day you get twice as strong / tall / rich in sweets; day 1 to day 30).
 6. Inverted (everyone has a power except you; you are the only one who can't lie).
 7. An object (a remote that pauses your family; a backpack with no bottom; a map that shows where everyone will be in 10 minutes).
-Known ideas to avoid: infinite IQ, every language, 500 charisma, infinite aura, infinite money, hearing thoughts, best chef, $1 per lie, reborn as a baby, stuck in parents' year, never-declined card, time loops, infinite luck, breathe underwater, pause time, weather with feelings.
+8. SECRETS PEOPLE HIDE (owner, 2026-12-23: our best chance to be shown; use it in at least 4 of every 7 videos): you suddenly see, hear or count what others think, hide, remember or feel about you. Clear daily-life curiosity, understood from the title alone. Directions, invent your own: how many times people told a story about you; what your friends almost told you; which of your promises people still remember; the last time somebody was proud of you. Every one needs its own rule and its own twist, never "you see X, you get sad, you learn it is fine".
+Known ideas to avoid (also every title of the channel IFNation: faking being your friend, who misses you, funeral, envies you, crush, behind your back): infinite IQ, every language, 500 charisma, infinite aura, infinite money, hearing thoughts, best chef, $1 per lie, reborn as a baby, stuck in parents' year, never-declined card, time loops, infinite luck, breathe underwater, pause time, weather with feelings.
 
 Story shapes (never one used in the last 3 episodes):
 1. Rise and fall: wins, bigger, cost, countdown, warm ending. At most once every 4 episodes.
@@ -43,7 +44,8 @@ Story shapes (never one used in the last 3 episodes):
 - A copied low point or ending: no bad dream causing the disaster, no "you decide to never use it again", no warm family scene on the beach if one of the last 3 ended that way.
 - Starting in the street or class if one of the last 3 started there. Use at least 6 places. If the story needs a new place, add one (see below).
 
-## Story (3,300 to 3,600 words, about 380 shots, 18-20 minutes)
+## Story (1,500 to 1,800 words, about 165-200 shots, 8-10 minutes; the compiler refuses less than 1,250 or more than 1,950)
+Shorter than before (owner, 2026-12-23): no filler, one clear line of story, 4-6 strong scenes instead of 12 small ones.
 Use the chosen shape. Style: "you", present tense, very short sentences, simple words, exact numbers and names. Characters talk (15-20% of the lines). A joke, surprise or question every 10-15 s. Never explain a joke. 2 true science or history facts said simply, only facts you are certain of. Suitable for kids: no gore, no swearing, nobody dies on screen. Nothing with real people, brands, games, violence, romance or money advice.
 Last line: "So, would you want ...?" Nothing after it (the subscribe ending is added automatically).
 
@@ -56,19 +58,27 @@ Last line: "So, would you want ...?" Nothing after it (the subscribe ending is a
 ## Format
 First lines: JSON, then a line with only `---`, then the shots (see the reference and the top of tools/toon.py for the full syntax).
 JSON keys: "title" (max 70 characters), "speed": 1.04, "tags": [], "categoryId": "27", "hashtags": ["#whatif", "#animation", "#oneword"], "description" (first line repeats the question; the opening; then 2-3 sentences that sell THIS story in new words (never the opener of an earlier description); "Would you want X? Tell us in the comments."; "Is any of this real? The facts in this episode:" + a list with sources you are certain exist, e.g. Wikipedia article names), and
+"short": {see "The related Short"}, and
 "thumb": {"layout": "...", "a": "white words", "b": "yellow words", "place": "...", "cast": "..."}
 Thumbnail (owner, 2026-12-22: "thumbnails look so similar"): `python tools/toon.py --list` prints 8 layouts with a working example each. The compiler refuses a layout used in the last 4 videos and a place used in the last 2.
 - duo: two big people, one object | split: before / after (needs cast2, place2) | tiny: a small hero under something huge | face: one enormous face, colour background | object: one giant thing in the middle | crowd: hero alone (`!`), everybody stares | chase: running, tilted | sign: no text on top, the picture itself holds the words.
 - Pick the layout that shows THIS story's strangest second. Start from the example, then change people, faces, poses, object and colour: the hero is not always smug, not always on the left, not always there. `"color": "#hex"` = background of face / object, side light of split.
 - 0 to 4 words, never the title again. Somebody who sees it small on a phone must ask "wait, what?". Picture is 1920x1080, a head is about 330 px wide at size 1.3. Nothing important in the bottom right corner (video length sits there).
+- Show a MOMENT, not a pose (owner, 2026-12-23): one person does something, somebody else reacts to it, in a real place, and the strange thing is visible between them. 3 or more people or a big prop in most thumbnails. Half of the words are what the hero would say ("i just said hi.."), small and awkward is stronger than shouting.
 Places, people, props and moods: run `python tools/toon.py --list`.
 If the story really needs it, add at most 1 new place and 4 new props to video/src/toon/Places.tsx, in the same drawing style (5 px dark outline, flat colours), then run `cd video && npx --no-install tsc --noEmit`.
 Floor: rooms have feet at y=930; street 850 (road about 985). Adults are ~490 px tall, kids ~410. Tables: `#table@x,980`. Small held things: `+pizza`. Keep people at least 180 px apart.
 
+## The related Short (made by the computer from your shots, no new drawing)
+"short": {"title": "max 70 characters, not the long title", "hook": "max 44 characters, stands on top of the picture", "cut": [["first words of the first shot", "first words of the last shot"], ...]}
+- 2 to 4 pieces, in story order, 70-150 words together (aim at 110). Usually: the opening with the power working, then the jump to the moment it turns strange. It must make sense to somebody who never saw the long video.
+- STOP on the strongest unanswered question, never show the answer. The computer adds "The rest is in the full video." and the subscribe button.
+- The phone shows only the middle third of a wide shot: choose shots with 1-2 people or a close object, no `#lower`, no crowds as the point of the shot.
+
 ## Steps
 1. Step 0 above: brainstorm, score, pick premise + shape + title; decide the open loops, the reversal and the ending.
-2. Write toon/JID.txt in THREE parts of about 125 shots, appending each part to the file as soon as it is written. If the file already exists, a former run was cut: continue it.
+2. Write toon/JID.txt in TWO parts of about 90 shots, appending each part to the file as soon as it is written. If the file already exists, a former run was cut: continue it.
 3. `python tools/toon.py toon/JID.txt JID` must pass. Fix what it reports.
-4. `python tools/toon_night.py stills JID` makes out/JID/a.jpg, b.jpg, c.jpg (all shots, tiny) and thumb.jpg. Look at these pictures ONCE, fix real problems only (cut heads, wrong or missing thing, floating props, people on top of each other), compile again.
+4. `python tools/toon_night.py stills JID` makes out/JID/a.jpg, b.jpg (all shots, tiny) and thumb.jpg. Look at these pictures ONCE, fix real problems only (cut heads, wrong or missing thing, floating props, people on top of each other), compile again.
 5. Add one line to `toon/episodes.md`: `JID | title | engine | shape | people who matter | first place | hook type | low point | ending`.
 6. Print exactly `TOON_DONE JID` on the last line (or `TOON_FAIL JID reason`).

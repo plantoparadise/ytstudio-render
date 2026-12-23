@@ -55,6 +55,7 @@ def story(channel, job, plan):
         if plan["kind"] == "toon" and b.get("by"):
             b["amp"] = mouth(wav)
         b["audio"] = f"jobs/{jid}/{i:03d}.wav"
+        b["vo"] = int(sec * FPS)
         b["dur"] = int((sec + float(b.pop("hold", 0))) * FPS) + 2
         for s in b.get("sfx", []) if plan["kind"] == "toon" else []:
             if isinstance(s["at"], float): s["at"] = int(s["at"] * b["dur"])
@@ -62,11 +63,11 @@ def story(channel, job, plan):
         at += b["dur"]; beats.append(b)
     print(f"duration {at / FPS:.1f}s")
     pp = os.path.join(job, "props.json")
-    json.dump({"channel": channel, "cast": plan.get("cast", {}), "beats": beats, "music": f"music/{channel}.wav"}, open(pp, "w", encoding="utf-8"))
+    json.dump({"channel": channel, "cast": plan.get("cast", {}), "beats": beats, "music": f"music/{channel}.wav", **({"hook": plan["hook"]} if plan.get("hook") else {})}, open(pp, "w", encoding="utf-8"))
     if "--prepare" in sys.argv:
         return
     if plan["kind"] == "toon":
-        npx("render", "Toon", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
+        npx("render", "ToonShort" if plan.get("format") == "short" else "Toon", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
         v, raw = os.path.join(job, "video.mp4"), os.path.join(job, "raw.mp4"); os.replace(v, raw)  # YouTube loudness
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", v], check=True); os.remove(raw)
     elif plan["kind"] == "explainer":
@@ -76,10 +77,10 @@ def story(channel, job, plan):
     else:
         npx("render", "Story", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
     desc = plan.get("description", "").strip() + "\n\n" + " ".join(plan.get("hashtags", ["#shorts"]))
-    if plan["kind"] == "toon":
+    if plan["kind"] == "toon" and plan.get("format") != "short":
         tp = os.path.join(job, "thumb_props.json"); json.dump(plan.get("thumb") or {}, open(tp, "w", encoding="utf-8"))
         npx("still", "ToonThumb", os.path.join(job, "thumb.jpg"), f"--props={tp}", "--image-format=jpeg", "--jpeg-quality=92")
-    json.dump({"title": plan["title"][:100], "format": "long" if plan["kind"] == "toon" else "short", "toon": plan["kind"] == "toon", "description": desc[:4900], "tags": plan.get("tags", [])[:15], "categoryId": "27", "ai": plan["kind"] != "toon", "duration": at / FPS},
+    json.dump({"title": plan["title"][:100], "format": plan.get("format") or ("long" if plan["kind"] == "toon" else "short"), "toon": plan["kind"] == "toon", **({"platforms": plan["platforms"]} if plan.get("platforms") else {}), "description": desc[:4900], "tags": plan.get("tags", [])[:15], "categoryId": "27", "ai": plan["kind"] != "toon", "duration": at / FPS},
               open(os.path.join(job, "meta.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print("done:", job)
 

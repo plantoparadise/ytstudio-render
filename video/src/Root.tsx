@@ -13,7 +13,7 @@ import { Scene3D, scene3dLength, Scene3DProps } from './scene3d/Scene3D';
 import { ToonDemo } from './toon/Demo';
 import { Avatar, Banner } from './toon/Brand';
 import { ThumbProps as ToonThumbProps, ToonThumb } from './toon/Thumb';
-import { ToonFilm, ToonPlayer, toonLength } from './toon/Player';
+import { ToonFilm, ToonPlayer, ToonShort, toonLength } from './toon/Player';
 import { THEMES, Theme, hexA, fMono } from './theme';
 
 export type DocProps = { channel: string; scenes: SceneData[]; music?: string; musicVolume?: number };
@@ -130,6 +130,8 @@ export const Root: React.FC = () => (
       defaultProps={{ timings: { words: [], times: [], duration: 10, segments: [], hussBeats: [] } } as Scene3DProps}
       calculateMetadata={({ props }) => ({ durationInFrames: scene3dLength(props) })} />
     <Composition id="Toon" component={ToonPlayer} width={1920} height={1080} fps={30} durationInFrames={300} defaultProps={{ beats: [{ say: '', dur: 60, cam: [960, 540, 1], cast: [] }] } as ToonFilm}
+      calculateMetadata={({ props }) => ({ durationInFrames: toonLength(props.beats) })} />
+    <Composition id="ToonShort" component={ToonShort} width={1080} height={1920} fps={30} durationInFrames={300} defaultProps={{ beats: [{ say: '', dur: 60, cam: [960, 540, 1], cast: [] }] } as ToonFilm}
       calculateMetadata={({ props }) => ({ durationInFrames: toonLength(props.beats) })} />
     <Still id="Avatar" component={Avatar} width={1024} height={1024} />
     <Still id="Banner" component={Banner} width={2560} height={1440} />
