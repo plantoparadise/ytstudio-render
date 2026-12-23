@@ -314,7 +314,7 @@ def hussly(job, plan, frames=None, out=None):
 def main():
     channel, job = sys.argv[1], os.path.abspath(sys.argv[2])
     plan = json.load(open(os.path.join(job, "plan.json"), encoding="utf-8"))
-    if channel == "hussly" or plan.get("format") in ("mystery", "long", "chain", "loop", "rule"):
+    if plan.get("kind") != "lab" and (channel == "hussly" or plan.get("format") in ("mystery", "long", "chain", "loop", "rule")):
         frames = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--frames=")), None)
         out = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--out=")), None)
         if "--prepare" in sys.argv:  # CI: voice + props + meta (+ thumbnail), then chunks render in parallel
