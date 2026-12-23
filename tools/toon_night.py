@@ -11,7 +11,7 @@ from director import REPO, notify, sh  # noqa: E402
 from toon import old_thumbs, short_id  # noqa: E402
 
 POST = (10, 45)  # UTC = 11:45 Tunis
-POST_SHORT = 16  # UTC = 17:00 Tunis, between the two 3D Shorts
+POST_SHORT = 1  # UTC the next night = 02:00 Tunis, evening in the US, far from the two 3D Shorts (13:00 and 19:00 UTC)
 Q = lambda j: os.path.join(ROOT, "queue", j + ".json")
 
 
@@ -80,7 +80,7 @@ def write():
     if at < now + dt.timedelta(minutes=70): at += dt.timedelta(days=1)
     plan["postAt"] = at.strftime("%Y-%m-%dT%H:%M:00Z"); json.dump(plan, open(Q(jid), "w", encoding="utf-8"), ensure_ascii=False)
     if os.path.exists(Q(short_id(jid))):  # after the long video, so it can be linked to it
-        sp = json.load(open(Q(short_id(jid)), encoding="utf-8")); sp["postAt"] = at.strftime(f"%Y-%m-%dT{POST_SHORT}:00:00Z")
+        sp = json.load(open(Q(short_id(jid)), encoding="utf-8")); sp["postAt"] = (at + dt.timedelta(days=1)).strftime(f"%Y-%m-%dT{POST_SHORT:02d}:00:00Z")
         json.dump(sp, open(Q(short_id(jid)), "w", encoding="utf-8"), ensure_ascii=False)
     git_push(f"toon: {jid} {plan['title']}", src, f"queue/{jid}.json", f"queue/{short_id(jid)}.json", "video/src/toon/Places.tsx", "toon/episodes.md"); give(jid)
 

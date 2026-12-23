@@ -6,7 +6,7 @@ Cast:   name@x[,y][*size][:mood[/mood2]][:act][:turn][+heldItem[=text]][>x2] ; !
         #item[=text]@x,y[*size][~angle] ; crowd:N@x1-x2[,y][:mood]      (_ = space)
 Flags:  F[.4] freeze from 40% of the shot, T[.5] unfreeze, H0.6 extra silence, S<sfx>[.3], shake, mute
 """
-import json, os, re, sys
+import datetime as dt, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -44,19 +44,19 @@ def known():
             "sounds (S<name><volume>)": "whoosh pop ding boom splash rumble siren buzz tick creak paper stamp riser poof snap timestop jet".split()}
 
 
-SHORT_LIVE = False  # False = related Shorts are only test renders in the phone app; True = they are posted (owner decides)
+SHORT_DAYS = (0, 2, 4)  # long videos of Monday, Wednesday, Friday get a related Short (owner 2026-12-23: 3 a week, must not hurt the two 3D Shorts). range(7) = daily, () = off
 
 
 def short_id(job):
-    s = re.sub(r"tn(?=\d{8})", "ts", job) if re.search(r"tn\d{8}", job) else job + "_s"
-    return s if SHORT_LIVE or s.startswith("test") else "test_" + s
+    return re.sub(r"tn(?=\d{8})", "ts", job) if re.search(r"tn\d{8}", job) else job + "_s"
 
 
 def short(meta, beats, job):
     """The related vertical Short: the scenes named in "short" of the long script -> queue/<short_id>.json (no new drawing, no new writing)."""
-    sh = meta.pop("short", None)
+    sh = meta.pop("short", None); d = re.match(r"tn(\d{8})$", job)
+    if d and dt.datetime.strptime(d.group(1), "%Y%m%d").weekday() not in SHORT_DAYS: return  # no Short today
     if not sh:
-        if re.match(r"tn\d{8}$", job): raise SystemExit('the JSON needs "short" (see TOON.md)')
+        if d: raise SystemExit('the JSON needs "short" (see TOON.md)')
         return
     norm = lambda s: re.sub(r"[^a-z0-9 ]", "", s.lower()).strip(); says = [norm(b["say"]) for b in beats[:-1]]; out, pos = [], 0
     for a, z in sh["cut"]:
