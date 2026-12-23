@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "jid": "hx20261220a",
-   "title": "In this town, nobody looks the Titans in the eye",
-   "format": "short",
-   "postAt": "2026-12-20T16:30:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261220a/video.mp4",
-   "duration": 42.092,
-   "status": "posting",
-   "rendered": "2026-12-20T16:29+00:00",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/a811ca8192a11b3145fdc5e25844825c17db481b/hx20261220a.mp4",
-   "postedAt": "2026-12-20T16:30+00:00"
-  },
-  {
    "jid": "hx20261220b",
    "title": "In this town, nobody touches the King's sword",
    "format": "short",
@@ -157,5 +145,5 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/b63a3f451c1a67d9e2420a1996e0362b1ab56c93/test_ts20261223.mp4"
   }
  ],
- "updated": "2026-12-23T16:27+00:00"
+ "updated": "2026-12-23T17:25+00:00"
 }
