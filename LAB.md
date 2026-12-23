@@ -51,10 +51,16 @@ Countries with faces on a true-size map. The engine exists: read video/src/atlas
 - Tools: `python tools/lab_night.py check JID` | `stills JID [first] [last]` (sheets of all shots + thumb.jpg in out/JID/) | `motion JID shot` (12 frames of one shot).
 - Wikipedia: `curl -s "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=..."`. Only trust what you read there or in a source it links to.
 
+## Title and thumbnail: what works for this kind of video (checked 2026-12-23 on channels with 50k-500k typical views)
+- Title: plain and instantly clear, one strong feeling, something people know or use TODAY. Working shapes: "The Shocking Collapse of X", "Why Nobody Wants X Anymore", "How X Almost Killed Y", "X Explained Like You're 5", "He Lived Rent-Free in an Airport for 18 Years". Not clever, not poetic. A person who knows nothing about the story understands it in one second. It must be true; never call a company or a person a scam.
+- Thumbnail: ONE familiar thing, huge, with one clear feeling, and 1-4 words. No detail that only makes sense after watching. Few objects, plain background, strong contrast.
+- First line: pays off the title at once, then opens the question.
+- The goal is watch hours: every chapter must make the next one necessary, and the last third must be as strong as the first.
+
 # WRITER
 Work in this order. If files already exist, a former run was cut: read them and continue, do not start again.
 1. Research. Write `lab/JID/facts.md`: one line per fact, with number, date and source article. Only then plan the story (premise, opening question, chapters, reversal, ending).
-2. Test 8 titles; keep the one that makes a picture in the head and is true. Max 70 characters, no lie, no all-caps sentence.
+2. Test 10 titles with the rules above; keep the one a stranger understands fastest and most wants to click, and that is true. Max 60 characters, no all-caps sentence.
 3. Build the drawing pieces and a first scene of about 10 shots. Look at the stills and at the motion of 2 shots. Improve the look until you would be proud to show it: depth, light, character, nothing cheap. Do this BEFORE writing the rest; the style decides everything.
 4. Write the whole script in parts (save after every part), with the shot data. Then `check`, then `stills` for all shots. Look at every sheet and fix: cut heads, overlapping text, floating things, empty or repeated pictures, picture not matching the line.
 5. Check the motion of 4 important shots.

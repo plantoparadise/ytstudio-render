@@ -89,13 +89,13 @@ export const Shot: React.FC<ShotProps> = ({ b, g, i }) => {
   </svg></AbsoluteFill>;
 };
 
-export const Thumb: React.FC<any> = ({ big = 'OVER A BONUS?!', t = 40 }) => {
-  const cam: Cam = [960, 540, 1];
+export const Thumb: React.FC<any> = ({ a = 'IT WAS', b = 'WINNING', t = 40 }) => {
+  const cam: Cam = [960, 540, 1], word = (s: string, y: number, size: number, fill: string) => <text x={1430} y={y} textAnchor="middle" fontFamily={FONT} fontSize={size} fill={fill} stroke={INK} strokeWidth={size * 0.2} paintOrder="stroke" strokeLinejoin="round">{s}</text>;
   return <AbsoluteFill><svg viewBox="0 0 1920 1080" width="100%" height="100%">
     <SkyBack sky="dusk" cam={cam} t={t} uid={999} /><Street sky="dusk" cam={cam} t={t} uid={999} />
-    <g transform="translate(590,1105) rotate(10) scale(1.3)"><Building a={{ c: 'blue', x: 0, mood: 'angry', look: [1, 0.6], hat: 'captain' }} t={t} f={30} dur={60} talk={0} uid={2} /></g>
-    <g transform="translate(1600,975) rotate(7) scale(1.55)"><Building a={{ c: 'red', x: 0, mood: 'scared', look: [-1, -0.4], sweat: true }} t={t} f={30} dur={60} talk={0} uid={4} /></g>
-    <g transform="translate(1110,800) rotate(-13) scale(1.05)"><Prop n="check" t={t} text="$7,600,000" sub="BONUS" /></g>
-    <text x={960} y={215} textAnchor="middle" fontFamily={FONT} fontSize={220} fill="#ffe14d" stroke={INK} strokeWidth={46} paintOrder="stroke" strokeLinejoin="round">{big}</text>
+    <radialGradient id="thglow" cx="0.7" cy="0.75" r="0.6"><stop offset="0" stopColor="#ffd9a0" stopOpacity={0.75} /><stop offset="1" stopColor="#2a1233" stopOpacity={0.45} /></radialGradient><rect width={1920} height={1080} fill="url(#thglow)" />
+    <g transform="translate(385,1190) rotate(8) scale(1.62)"><Building a={{ c: 'blue', x: 0, mood: 'smug', look: [1, 0.9], hat: 'captain' }} t={t} f={30} dur={60} talk={0} uid={2} /></g>
+    <g transform="translate(1400,1010) rotate(5) scale(1.15)"><Building a={{ c: 'red', x: 0, mood: 'scared', look: [-1, -0.8], sweat: true }} t={t} f={30} dur={60} talk={0} uid={4} /></g>
+    {word(a, 205, 175, '#fff')}{word(b, 400, 196, '#ffe14d')}
   </svg></AbsoluteFill>;
 };

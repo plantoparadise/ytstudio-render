@@ -1,1 +1,6284 @@
-{"title": "Blockbuster Had Netflix Cornered. Then It Blinked", "description": "In 2000, Blockbuster could have bought Netflix for fifty million dollars. It laughed. Seven years later Blockbuster was winning so hard that Netflix's boss offered a truce. So why is only one Blockbuster left on Earth?\n\nWhat was the last thing you rented from a video store?\n\nSources:\nhttps://en.wikipedia.org/wiki/Blockbuster_(retailer)\nhttps://en.wikipedia.org/wiki/Netflix,_Inc.\nhttps://en.wikipedia.org/wiki/Reed_Hastings\nhttps://en.wikipedia.org/wiki/John_Antioco\nhttps://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html\nhttps://www.inc.com/minda-zetlin/netflix-blockbuster-meeting-marc-randolph-reed-hastings-john-antioco.html\nhttps://www.fool.com/investing/general/2013/11/14/how-blockbuster-almost-beat-netfilx.aspx\nhttps://slate.com/culture/2006/01/the-last-days-of-blockbuster.html", "tags": ["Blockbuster", "Netflix", "Blockbuster vs Netflix", "what happened to Blockbuster", "last Blockbuster", "business history", "company story", "Netflix history", "video store", "nineties nostalgia"], "hashtags": ["#Netflix", "#Blockbuster", "#BusinessStory"], "song": "sneaky", "thumb": {"big": "OVER A BONUS?!"}, "beats": [{"say": "In two thousand seven, the boss of Netflix offered Blockbuster a truce.", "k": "street", "cast": [{"c": "blue", "x": 1330, "mood": "smug", "look": [-1, 0.3], "s": 1.05, "hat": "captain"}, {"c": "red", "x": 120, "to": 690, "mood": "scared", "look": [1, -0.5], "t1": 0.8}], "year": "2007", "props": [{"p": "flag", "x": 270, "y": 720, "s": 0.7, "to": [840, 720], "t1": 0.8}], "cam": [960, 540, 1], "cam2": [980, 560, 1.12], "sfx": [{"n": "whoosh", "at": 0.0, "v": 0.22}], "hold": 0.2}, {"say": "Netflix was scared. Blockbuster was winning.", "k": "street", "cast": [{"c": "blue", "x": 1180, "mood": "smug", "look": [-1, 0.6], "s": 1.12, "mood2": "happy", "when": 0.6, "hop": 0.6, "hat": "captain"}, {"c": "red", "x": 520, "mood": "scared", "look": [1, -0.8], "sweat": true, "shake": true}], "cam": [850, 500, 1.08], "cam2": [900, 490, 1.14], "sfx": [{"n": "boom", "at": 0.6, "v": 0.2}]}, {"say": "Yes. That Blockbuster.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "cute", "look": [0, 0], "hop": 0.2, "hat": "captain"}], "cam": [960, 500, 1.35], "cam2": [960, 500, 1.55], "sfx": [{"n": "pop", "at": 0.2, "v": 0.22}]}, {"say": "The one with exactly one store left on planet Earth.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "bored", "s": 0.7}], "sky": "night", "cam": [960, 640, 1.6], "cam2": [960, 600, 0.85], "ct1": 0.9, "sfx": [{"n": "whoosh", "at": 0.1, "v": 0.22}], "year": "2026", "cars": false}, {"say": "Today Netflix has three hundred and twenty-five million paid memberships.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "happy", "grow": 4, "look": [0, -0.6]}], "sky": "pink", "weather": "confetti", "people": [{"x": 160, "to": 700}, {"x": 1780, "to": 1220}, {"x": -60, "to": 480}, {"x": 1990, "to": 1450}], "cam": [960, 540, 1], "cam2": [960, 430, 1.05], "sfx": [{"n": "riser", "at": 0.0, "v": 0.15}]}, {"say": "So something saved it.", "k": "street", "cast": [{"c": "red", "x": 700, "mood": "shock", "look": [1, -0.8]}], "sky": "storm", "props": [{"p": "question", "x": 1220, "y": 430, "s": 1.3}], "cam": [900, 560, 1.3], "cam2": [960, 540, 1.45], "sfx": [{"n": "ding", "at": 0.3, "v": 0.22}]}, {"say": "And it was not a better website. It was not streaming either.", "k": "room", "sky": "dusk", "props": [{"p": "laptop", "x": 640, "y": 720, "s": 1.3, "text": ""}, {"p": "tv", "x": 1300, "y": 690, "s": 1.2, "at": 0.5}, {"p": "cross", "x": 640, "y": 670, "s": 1.2, "drop": true, "at": 0.25}, {"p": "cross", "x": 1280, "y": 690, "s": 1.2, "drop": true, "at": 0.75}], "sfx": [{"n": "poof", "at": 0.3, "v": 0.22}, {"n": "poof", "at": 0.8, "v": 0.22}]}, {"say": "Part of the answer fits on a single piece of paper.", "k": "room", "sky": "night", "deco": "frames", "props": [{"p": "check", "x": 960, "y": 640, "s": 1.5, "text": "$?,???,???", "to": [960, 600], "t1": 0.9}, {"p": "question", "x": 1560, "y": 420, "s": 1.1, "at": 0.5}], "zoom": 1.18, "sfx": [{"n": "paper", "at": 0.1, "v": 0.35}, {"n": "riser", "at": 0.4, "v": 0.12}], "hold": 0.4}, {"say": "To see it, go back to nineteen eighty-five. Dallas, Texas.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "happy", "pop": 0.3, "hat": "none"}, {"c": "shop", "x": 330, "mood": "happy", "sign": "DINER"}, {"c": "shop", "x": 1620, "mood": "bored", "sign": "BARBER"}], "year": "1985", "sky": "gold", "song": "sunny", "wipe": true, "cam": [960, 500, 1.0], "cam2": [960, 560, 1.15], "sfx": [{"n": "whoosh", "at": 0.0, "v": 0.22}, {"n": "pop", "at": 0.3, "v": 0.22}]}, {"say": "A man named David Cook opens a video store with eight thousand tapes.", "k": "store", "n": 3, "props": [{"p": "board", "x": 960, "y": 600, "s": 0.9, "text": "8,000 TAPES", "at": 0.45, "drop": true}], "sfx": [{"n": "boom", "at": 0.55, "v": 0.18}]}, {"say": "It works. A rich businessman named Wayne Huizenga buys in.", "k": "street", "cast": [{"c": "blue", "x": 700, "mood": "happy", "hat": "none", "hop": 0.6}, {"c": "shop", "x": 1380, "mood": "shock", "sign": "VIDEO", "look": [-1, -0.5]}], "props": [{"p": "money", "x": 1060, "y": 720, "s": 0.9, "at": 0.3}], "sky": "gold", "year": "1987", "sfx": [{"n": "ding", "at": 0.4, "v": 0.22}]}, {"say": "Soon a new Blockbuster opens every twenty-four hours.", "k": "map", "mode": "grow", "zoom": 1.12, "sfx": [{"n": "pop", "at": 0.1, "v": 0.22}, {"n": "pop", "at": 0.35, "v": 0.22}, {"n": "pop", "at": 0.6, "v": 0.22}, {"n": "pop", "at": 0.85, "v": 0.22}]}, {"say": "The little video shops on the corner do not enjoy this.", "k": "street", "cast": [{"c": "shop", "x": 500, "mood": "scared", "mood2": "sad", "board": 1, "sign": "VIDEO", "when": 0.45}, {"c": "shop", "x": 880, "mood": "scared", "sign": "MOVIES", "sweat": true, "look": [1, -0.7]}, {"c": "blue", "x": 1420, "mood": "happy", "floors": 0, "s": 1.15, "walk": 2, "hat": "none"}], "sky": "dusk", "year": "1990", "quake": 0.45, "cam": [900, 620, 1.25], "sfx": [{"n": "stamp", "at": 0.45, "v": 0.35}]}, {"say": "In nineteen ninety-four, a media giant called Viacom buys Blockbuster.", "k": "street", "cast": [{"c": "viacom", "x": 1350, "mood": "smug", "look": [-1, 0.6]}, {"c": "blue", "x": 560, "mood": "shock", "look": [1, -1], "s": 0.85, "hat": "none", "to": 930}], "props": [{"p": "rope", "x": 1010, "y": 790, "s": 1.0}], "year": "1994", "sfx": [{"n": "whoosh", "at": 0.1, "v": 0.22}]}, {"say": "The price is eight point four billion dollars.", "k": "room", "sky": "noon", "deco": "frames", "props": [{"p": "money", "x": 960, "y": 620, "s": 1.7, "text": "$8.4 BILLION"}], "sfx": [{"n": "paper", "at": 0.1, "v": 0.3}, {"n": "ding", "at": 0.6, "v": 0.22}]}, {"say": "Blockbuster is now the king of Main Street. It even gets a boss.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "smug", "s": 1.15, "hat": "none"}], "props": [{"p": "hat-captain", "x": 870, "y": 188, "s": 0.85, "drop": true, "at": 0.5}], "sky": "gold", "year": "1997", "cam": [960, 540, 1.05], "cam2": [960, 500, 1.2], "sfx": [{"n": "boom", "at": 0.62, "v": 0.2}]}, {"say": "His name is John Antioco. We will draw him as this hat.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "happy", "look": [0, -1], "hat": "captain"}], "cam": [880, 350, 2.2], "cam2": [880, 340, 2.45], "sky": "gold", "sfx": [{"n": "pop", "at": 0.55, "v": 0.22}]}, {"say": "By two thousand four there are more than nine thousand stores.", "k": "store", "n": 6, "song": "ukulele", "props": [{"p": "board", "x": 960, "y": 560, "s": 0.9, "text": "9,000+", "sub": "STORES WORLDWIDE", "drop": true, "at": 0.2}], "sfx": [{"n": "boom", "at": 0.35, "v": 0.18}]}, {"say": "And the king has a favourite food.", "k": "street", "cast": [{"c": "blue", "x": 820, "mood": "cute", "look": [1, -0.3], "s": 1.1, "hat": "captain"}], "props": [{"p": "slip", "x": 1420, "y": 520, "s": 1.1, "sub": "$$$", "at": 0.4}], "cam": [1020, 540, 1.3], "sfx": [{"n": "paper", "at": 0.45, "v": 0.3}]}, {"say": "Late fees! I love it when you forget.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "happy", "mood2": "cute", "when": 0.5, "hat": "captain"}], "by": "blue", "props": [{"p": "coins", "x": 960, "y": 290, "s": 1.0}], "cam": [960, 530, 1.5], "sfx": [{"n": "ding", "at": 0.5, "v": 0.22}]}, {"say": "In the year two thousand alone, late fees bring in eight hundred million dollars.", "k": "chart", "bars": [["LATE FEES, 2000", 800, "#e5a63a", "$800M"]], "props": [{"p": "coins", "x": 1420, "y": 480, "s": 1.0}, {"p": "coins", "x": 500, "y": 480, "s": 1.0}], "sfx": [{"n": "riser", "at": 0.0, "v": 0.15}, {"n": "ding", "at": 0.7, "v": 0.22}]}, {"say": "People pay them. People also hold a small grudge.", "k": "store", "n": 5, "lines": true, "props": [{"p": "slip", "x": 420, "y": 430, "s": 1.0, "sub": "$$$", "drop": true, "at": 0.2}], "sfx": [{"n": "stamp", "at": 0.35, "v": 0.3}]}, {"say": "In nineteen ninety-seven, a very small new neighbour appears in California.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "happy", "pop": 0.35, "look": [0, -0.5]}], "year": "1997", "sky": "dawn", "mountains": true, "song": "trixie", "wipe": true, "cam": [960, 620, 1.2], "cam2": [960, 660, 1.5], "sfx": [{"n": "pop", "at": 0.38, "v": 0.35}]}, {"say": "Marc Randolph and Reed Hastings want to rent out DVDs by mail.", "k": "room", "sky": "dawn", "props": [{"p": "dvd", "x": 700, "y": 640, "s": 1.2}, {"p": "envelope", "x": 1500, "y": 640, "s": 1.1, "to": [1150, 640], "t0": 0.35, "t1": 0.8, "arc": 200}], "sfx": [{"n": "whoosh", "at": 0.4, "v": 0.22}]}, {"say": "First they test it. They mail a disc to Hastings's own house.", "k": "street", "cast": [{"c": "red", "x": 1450, "mood": "scared", "look": [-1, -0.3], "name": "HASTINGS'S HOUSE"}], "sky": "noon", "mountains": true, "props": [{"p": "envelope", "x": 200, "y": 500, "s": 0.8, "to": [1420, 800], "arc": 380, "spin": 6, "t1": 0.85}], "cam": [900, 560, 1.1], "cam2": [1150, 620, 1.3], "sfx": [{"n": "whoosh", "at": 0.0, "v": 0.22}]}, {"say": "It arrives in one piece. That is the whole laboratory.", "k": "room", "sky": "noon", "props": [{"p": "envelope", "x": 650, "y": 690, "s": 1.3, "drop": true}, {"p": "dvd", "x": 1250, "y": 690, "s": 1.25, "at": 0.4}], "zoom": 1.18, "sfx": [{"n": "poof", "at": 0.15, "v": 0.22}, {"n": "ding", "at": 0.5, "v": 0.22}]}, {"say": "Hello! I have thirty people and nine hundred movies!", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "happy", "hop": 0.3, "mood2": "cute", "when": 0.6}], "by": "red", "sky": "dawn", "year": "1998", "cam": [960, 680, 2.0], "cam2": [960, 690, 2.15], "sfx": [{"n": "pop", "at": 0.1, "v": 0.22}]}, {"say": "That's adorable. I have that in the bathroom.", "k": "street", "cast": [{"c": "blue", "x": 1180, "mood": "smug", "look": [-1, 0.8], "s": 1.1, "hat": "captain"}, {"c": "red", "x": 420, "mood": "sad", "look": [1, -0.7], "s": 0.9}], "by": "blue", "year": "1998", "cam": [860, 560, 1.15]}, {"say": "Now, the famous origin story. Hastings returns a film six weeks late.", "k": "store", "n": 1, "props": [{"p": "vhs", "x": 620, "y": 500, "s": 1.3, "text": "APOLLO 13", "to": [960, 640], "arc": 160}, {"p": "calendar", "x": 1480, "y": 520, "s": 1.0, "sub": "WEEKS", "text": "6", "at": 0.45}], "sfx": [{"n": "tick", "at": 0.45, "v": 0.3}]}, {"say": "The film is Apollo thirteen. The fee is forty dollars. A company is born.", "k": "room", "sky": "dusk", "props": [{"p": "slip", "x": 960, "y": 590, "s": 1.7, "sub": "$40", "drop": true}, {"p": "bulb", "x": 1500, "y": 460, "s": 1.1, "at": 0.7}], "sfx": [{"n": "stamp", "at": 0.15, "v": 0.35}, {"n": "ding", "at": 0.72, "v": 0.22}]}, {"say": "Great story. Randolph later said it was invented to explain the business.", "k": "room", "sky": "night", "deco": "frames", "props": [{"p": "slip", "x": 800, "y": 590, "s": 1.5, "sub": "$40", "to": [2200, 500], "t0": 0.55, "t1": 0.85, "spin": 0}, {"p": "question", "x": 1300, "y": 520, "s": 1.2, "at": 0.55}], "sfx": [{"n": "buzz", "at": 0.5, "v": 0.18}, {"n": "whoosh", "at": 0.58, "v": 0.22}]}, {"say": "Either way, the red house ends up with a simple idea.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "smug", "look": [1, -0.3]}], "props": [{"p": "bulb", "x": 1240, "y": 500, "s": 0.9, "at": 0.45}], "sky": "dusk", "year": "1999", "cam": [1040, 640, 1.65], "sfx": [{"n": "ding", "at": 0.45, "v": 0.22}]}, {"say": "One monthly price. No due dates. No late fees.", "k": "street", "cast": [{"c": "red", "x": 520, "mood": "happy", "hop": 0.7}, {"c": "blue", "x": 1430, "mood": "shock", "look": [-1, 0.3], "mood2": "angry", "when": 0.6, "hat": "captain"}], "props": [{"p": "slip", "x": 880, "y": 560, "s": 0.9, "sub": "$0", "at": 0.1, "drop": true}], "year": "1999", "sfx": [{"n": "stamp", "at": 0.2, "v": 0.3}, {"n": "pop", "at": 0.7, "v": 0.22}]}, {"say": "Nice idea. It also loses money. Lots of it.", "k": "room", "sky": "storm", "song": "piano", "props": [{"p": "money", "x": 620, "y": 640, "s": 1.2}, {"p": "money", "x": 1300, "y": 640, "s": 1.2, "at": 0.2}, {"p": "coins", "x": 960, "y": 500, "s": 1.0}], "wall": "#4f3a5e", "zoom": 1.15, "sfx": [{"n": "siren", "at": 0.4, "v": 0.1}]}, {"say": "So the little red house decides to sell itself.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "sad", "look": [0, 0.8]}], "sky": "storm", "weather": "rain", "props": [{"p": "board", "x": 1380, "y": 800, "s": 0.55, "text": "FOR SALE", "drop": true, "at": 0.5}], "year": "2000", "cam": [1060, 660, 1.6], "cam2": [1060, 680, 1.8], "sfx": [{"n": "stamp", "at": 0.62, "v": 0.35}]}, {"say": "Amazon had already offered around fifteen million dollars. Hastings said no.", "k": "street", "cast": [{"c": "amazon", "x": 1380, "mood": "happy", "mood2": "shock", "when": 0.65, "look": [-1, 0.2]}, {"c": "red", "x": 520, "mood": "smug", "look": [1, 0]}], "props": [{"p": "check", "x": 900, "y": 620, "s": 0.6, "to": [1120, 660], "t1": 0.4, "text": "$15,000,000"}], "sky": "dusk", "year": "1998", "song": "sneaky", "wipe": true, "sfx": [{"n": "buzz", "at": 0.65, "v": 0.18}]}, {"say": "Now it is September two thousand, and the internet bubble is popping.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "scared", "sweat": true, "shake": true, "look": [0, -1]}], "sky": "storm", "year": "2000", "props": [{"p": "star", "x": 300, "y": 330, "s": 0.8, "text": ".COM", "to": [360, 900], "t0": 0.3, "spin": 5}, {"p": "star", "x": 1500, "y": 260, "s": 0.9, "text": ".COM", "to": [1400, 900], "t0": 0.5, "spin": -6}, {"p": "star", "x": 1150, "y": 250, "s": 0.6, "text": ".COM", "to": [1250, 900], "t0": 0.15, "spin": 4}], "cam": [960, 560, 1.1], "quake": 0.7, "sfx": [{"n": "poof", "at": 0.35, "v": 0.22}, {"n": "poof", "at": 0.6, "v": 0.22}, {"n": "poof", "at": 0.85, "v": 0.22}]}, {"say": "For months, Netflix has been asking Blockbuster for a meeting.", "k": "room", "sky": "night", "props": [{"p": "phone", "x": 960, "y": 700, "s": 1.7}, {"p": "calendar", "x": 1520, "y": 520, "s": 0.9, "sub": "MONTH", "text": "?", "at": 0.3}], "sfx": [{"n": "ding", "at": 0.2, "v": 0.22}, {"n": "ding", "at": 0.5, "v": 0.22}]}, {"say": "One evening, the answer comes. Dallas. Tomorrow. Eleven thirty.", "k": "room", "sky": "dusk", "props": [{"p": "paper", "x": 960, "y": 530, "s": 1.25, "sub": "MESSAGE", "text": "TOMORROW 11:30"}], "sfx": [{"n": "ding", "at": 0.1, "v": 0.35}, {"n": "paper", "at": 0.3, "v": 0.3}]}, {"say": "The Netflix team is in California. Dallas is rather far from there.", "k": "map", "pins": [[-121.9, 37.0, "NETFLIX"], [-96.8, 32.8, "BLOCKBUSTER"]], "mode": "none", "zoom": 1.14, "sfx": [{"n": "pop", "at": 0.15, "v": 0.22}, {"n": "pop", "at": 0.55, "v": 0.22}]}, {"say": "We can't afford a private plane.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "scared", "look": [1, 0]}], "by": "red", "sky": "night", "cam": [960, 680, 2.1], "cam2": [960, 690, 2.3], "year": "2000"}, {"say": "They charter one anyway, at five in the morning, for about twenty thousand dollars.", "k": "flight", "sky": "dawn", "props": [{"p": "plane", "x": -200, "y": 700, "s": 1.5, "to": [1150, 450], "t1": 0.95}], "sfx": [{"n": "jet", "at": 0.0, "v": 0.25}], "song": "whistle"}, {"say": "Hastings's logic: they're losing fifty million this year. What's twenty thousand more?", "k": "flight", "sky": "gold", "props": [{"p": "plane", "x": 1150, "y": 470, "s": 2.1}, {"p": "coins", "x": 700, "y": 640, "s": 0.9}], "cam": [960, 540, 1], "zoom": 1.15}, {"say": "In Dallas, Blockbuster is very large and very comfortable.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "bored", "s": 1.25, "look": [0, 0.8], "hat": "captain"}], "sky": "noon", "year": "2000", "props": [{"p": "popcorn", "x": 1480, "y": 780, "s": 0.9}], "cam": [960, 660, 1.3], "cam2": [960, 460, 1.0], "sfx": [{"n": "riser", "at": 0.0, "v": 0.14}]}, {"say": "Blockbuster! We should join forces!", "k": "street", "cast": [{"c": "red", "x": 560, "mood": "happy", "look": [1, -1], "hop": 0.3}, {"c": "blue", "x": 1500, "mood": "bored", "s": 1.25, "look": [-1, 1], "hat": "captain"}], "by": "red", "sky": "noon", "cam": [860, 560, 1.15], "sfx": [{"n": "pop", "at": 0.15, "v": 0.22}]}, {"say": "You run the stores. I run the internet part. Everybody wins!", "k": "street", "cast": [{"c": "red", "x": 880, "mood": "cute", "look": [1, -0.6]}], "by": "red", "sky": "noon", "ots": {"c": "blue", "side": "r", "s": 1.7, "hat": "captain"}, "cam": [880, 660, 1.75], "cam2": [900, 660, 1.9], "props": [{"p": "handshake", "x": 880, "y": 500, "s": 0.5, "at": 0.55}], "sfx": [{"n": "ding", "at": 0.55, "v": 0.22}]}, {"say": "And what would this cost me?", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "bored", "mood2": "smug", "look": [-1, 0.5], "hat": "captain"}], "by": "blue", "sky": "noon", "ots": {"c": "red", "side": "l", "s": 2.0}, "cam": [860, 560, 1.5], "cam2": [880, 560, 1.65]}, {"say": "Fifty million dollars.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "scared", "look": [0, -0.8], "sweat": true}], "by": "red", "sky": "noon", "cam": [960, 680, 2.4], "cam2": [960, 690, 2.7], "hold": 0.5, "sfx": [{"n": "riser", "at": 0.0, "v": 0.18}]}, {"say": "Fifty million. Remember, Blockbuster collects sixteen times that in late fees.", "k": "room", "sky": "noon", "props": [{"p": "check", "x": 560, "y": 600, "s": 1.1, "text": "$50,000,000"}, {"p": "money", "x": 1420, "y": 640, "s": 1.5, "text": "$800,000,000", "at": 0.45}], "sfx": [{"n": "paper", "at": 0.1, "v": 0.3}, {"n": "boom", "at": 0.55, "v": 0.2}]}, {"say": "Randolph writes that he watched the boss's face, and saw him struggling not to laugh.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "shock", "mood2": "smug", "when": 0.5, "shake": true, "hat": "captain"}], "sky": "noon", "cam": [960, 530, 1.6], "cam2": [960, 580, 2.3], "hold": 0.3, "sfx": [{"n": "creak", "at": 0.4, "v": 0.3}]}, {"say": "Then came the answer. The dot com hysteria, said the boss, is completely overblown.", "k": "street", "cast": [{"c": "blue", "x": 1200, "mood": "smug", "look": [-1, 0.5], "hat": "captain"}, {"c": "red", "x": 480, "mood": "sad", "look": [1, -0.6]}], "sky": "noon", "year": "2000", "cam": [900, 520, 1.15], "sfx": [{"n": "stamp", "at": 0.7, "v": 0.3}]}, {"say": "HA! Ha ha! Oh, you're serious?", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "happy", "mood2": "shock", "when": 0.65, "hop": 0.15, "hat": "captain"}], "by": "blue", "sky": "noon", "quake": 0.1, "cam": [960, 560, 1.45], "props": [{"p": "coins", "x": 960, "y": 380, "s": 1.0}], "sfx": [{"n": "boom", "at": 0.1, "v": 0.18}]}, {"say": "Netflix's finance chief later said Blockbuster basically laughed them out of the office.", "k": "street", "cast": [{"c": "blue", "x": 1350, "mood": "happy", "look": [-1, 0.3], "hat": "captain"}, {"c": "red", "x": 900, "to": 120, "mood": "sad", "look": [-1, 0.6], "t1": 1.0}], "sky": "dusk", "year": "2000", "sfx": [{"n": "creak", "at": 0.2, "v": 0.22}], "song": "piano"}, {"say": "The trip home is long and very quiet.", "k": "flight", "sky": "dusk", "props": [{"p": "plane", "x": 1500, "y": 420, "s": 1.2, "to": [500, 520], "t1": 1.0}], "hold": 0.6}, {"say": "Fine. If we can't join them...", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "sad", "mood2": "angry", "when": 0.55, "look": [0, -0.6]}], "by": "red", "sky": "night", "cam": [960, 670, 1.9], "cam2": [960, 680, 2.4], "ct1": 0.9}, {"say": "...we'll have to beat them.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "angry", "look": [1, -0.5], "grow": 1}], "by": "red", "sky": "night", "cam": [960, 650, 1.55], "punch": 0.25, "sfx": [{"n": "boom", "at": 0.25, "v": 0.25}], "hold": 0.6}, {"say": "To be fair, Blockbuster did believe in the internet. It picked a partner.", "k": "street", "cast": [{"c": "blue", "x": 620, "mood": "happy", "look": [1, -0.5], "hat": "captain"}, {"c": "enron", "x": 1350, "mood": "happy", "look": [-1, 0.4]}], "props": [{"p": "handshake", "x": 990, "y": 640, "s": 0.55, "at": 0.5}], "sky": "gold", "year": "2000", "song": "silly", "wipe": true, "sfx": [{"n": "ding", "at": 0.55, "v": 0.22}]}, {"say": "The partner was Enron.", "k": "street", "cast": [{"c": "enron", "x": 960, "mood": "smug", "look": [0, 0]}], "sky": "gold", "cam": [960, 500, 1.3], "cam2": [960, 470, 1.5], "punch": 0.45, "hold": 0.5, "sfx": [{"n": "boom", "at": 0.45, "v": 0.2}]}, {"say": "The deal was to last twenty years. It lasted less than one.", "k": "street", "cast": [{"c": "enron", "x": 1350, "mood": "scared", "mood2": "sad", "when": 0.5, "sink": 0.75, "tilt": 9}, {"c": "blue", "x": 560, "mood": "shock", "look": [1, 0.3], "hat": "captain"}], "sky": "storm", "year": "2001", "quake": 0.3, "sfx": [{"n": "rumble", "at": 0.2, "v": 0.25}, {"n": "splash", "at": 0.7, "v": 0.2}]}, {"say": "Netflix is not doing great either. In two thousand one it lays off a third of its staff.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "sad"}], "sky": "storm", "weather": "rain", "year": "2001", "people": [{"x": 900, "to": 420, "sad": true, "hold": "box"}, {"x": 780, "to": 260, "sad": true, "hold": "box", "k": 2}, {"x": 660, "to": 100, "sad": true, "hold": "box", "k": 1}], "cam": [800, 650, 1.35], "sfx": [{"n": "creak", "at": 0.1, "v": 0.22}]}, {"say": "Then, that Christmas, a lot of people unwrap a DVD player.", "k": "room", "sky": "snow", "props": [{"p": "box", "x": 620, "y": 690, "s": 1.0, "text": "DVD PLAYER", "drop": true}, {"p": "box", "x": 1330, "y": 700, "s": 0.85, "text": "DVD PLAYER", "drop": true, "at": 0.25}, {"p": "dvd", "x": 960, "y": 420, "s": 0.9, "at": 0.55}], "sfx": [{"n": "poof", "at": 0.15, "v": 0.22}, {"n": "poof", "at": 0.4, "v": 0.22}, {"n": "ding", "at": 0.6, "v": 0.22}], "song": "sunny"}, {"say": "And they all need something to put in it.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "shock", "mood2": "happy", "when": 0.4, "hop": 0.45}], "sky": "snow", "weather": "snow", "year": "2001", "people": [{"x": -100, "to": 560, "hold": "dvd"}, {"x": 2040, "to": 1360, "hold": "dvd", "k": 1}, {"x": -340, "to": 340, "k": 3}], "sfx": [{"n": "pop", "at": 0.45, "v": 0.22}]}, {"say": "In two thousand three, Netflix makes its first profit. Six and a half million dollars.", "k": "chart", "bars": [["2001", 0.6, "#8d7f86", "LOSS"], ["2002", 0.9, "#8d7f86", "LOSS"], ["2003", 6.5, "#e2463f", "+$6.5M"]], "year": "2003", "sfx": [{"n": "ding", "at": 0.6, "v": 0.22}]}, {"say": "Meanwhile, somebody at Blockbuster finally reads Netflix's numbers.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "bored", "mood2": "shock", "when": 0.55, "look": [0, 0.9], "hat": "captain"}], "props": [{"p": "paper", "x": 960, "y": 800, "s": 0.55, "sub": "NETFLIX REPORT", "text": "UP AGAIN"}], "sky": "dusk", "year": "2002", "cam": [960, 600, 1.4], "sfx": [{"n": "paper", "at": 0.1, "v": 0.3}, {"n": "pop", "at": 0.55, "v": 0.22}], "song": "sneaky"}, {"say": "Who let the little red one get this big?", "k": "street", "cast": [{"c": "blue", "x": 520, "mood": "angry", "look": [1, -0.3], "hat": "captain"}, {"c": "red", "x": 1430, "mood": "happy", "floors": 2, "look": [-1, 0.5]}], "by": "blue", "year": "2002", "sky": "dusk", "cam": [960, 560, 1.1]}, {"say": "Blockbuster buys a tiny online rental company in Arizona for one million dollars.", "k": "store", "n": 0, "dark": true, "props": [{"p": "laptop", "x": 960, "y": 720, "s": 1.5, "text": ""}, {"p": "key", "x": 1500, "y": 560, "s": 1.0, "at": 0.5}], "sfx": [{"n": "ding", "at": 0.55, "v": 0.22}]}, {"say": "A small team gets twenty-five million dollars and one order. Build our own Netflix.", "k": "room", "sky": "night", "wall": "#3f4a70", "props": [{"p": "money", "x": 520, "y": 640, "s": 1.1, "text": "$25 MILLION"}, {"p": "paper", "x": 1300, "y": 540, "s": 0.9, "sub": "ORDER NO. 1", "text": "COPY NETFLIX", "at": 0.4}], "sfx": [{"n": "stamp", "at": 0.45, "v": 0.35}]}, {"say": "It opens in August two thousand four. Nineteen ninety-nine a month.", "k": "street", "cast": [{"c": "blue", "x": 760, "mood": "happy", "hop": 0.5, "hat": "captain"}, {"c": "shop", "x": 1430, "mood": "smug", "sign": "ONLINE", "pop": 0.3}], "props": [{"p": "star", "x": 1100, "y": 450, "s": 0.8, "text": "NEW!", "at": 0.5}], "sky": "noon", "year": "2004", "sfx": [{"n": "pop", "at": 0.3, "v": 0.22}, {"n": "ding", "at": 0.6, "v": 0.22}], "song": "trixie"}, {"say": "Look at me! I'm on the internet!", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "cute", "look": [0, -0.5], "hop": 0.1, "walk": 2, "hat": "captain"}], "by": "blue", "sky": "noon", "cam": [960, 540, 1.4], "cam2": [960, 540, 1.55], "weather": "confetti"}, {"say": "This could have been the end of the story. But two months later, something moves in.", "k": "street", "cast": [{"c": "blue", "x": 760, "mood": "happy", "mood2": "scared", "when": 0.65, "look": [1, 0.7], "hat": "captain"}], "debt": {"x": 2150, "to": 1330, "s": 1.1}, "sky": "dusk", "year": "2004", "song": "piano", "quake": 0.75, "sfx": [{"n": "rumble", "at": 0.4, "v": 0.2}]}, {"say": "Viacom, the owner, decides to let Blockbuster go.", "k": "street", "cast": [{"c": "viacom", "x": 1250, "mood": "bored", "to": 2250, "t0": 0.35}, {"c": "blue", "x": 600, "mood": "happy", "mood2": "shock", "when": 0.5, "look": [1, -0.6], "hat": "captain"}], "sky": "dusk", "year": "2004", "sfx": [{"n": "creak", "at": 0.35, "v": 0.25}]}, {"say": "Goodbye. I packed you a little something.", "k": "street", "cast": [{"c": "viacom", "x": 1350, "mood": "smug", "look": [-1, 0.7]}, {"c": "blue", "x": 560, "mood": "happy", "look": [1, -1], "s": 0.95, "hat": "captain"}], "by": "viacom", "props": [{"p": "box", "x": 960, "y": 800, "s": 0.55, "drop": true, "at": 0.4, "text": "TO: YOU"}], "sky": "dusk", "sfx": [{"n": "boom", "at": 0.55, "v": 0.2}]}, {"say": "Hello. I'm roughly one billion dollars of debt.", "k": "street", "cast": [], "debt": {"x": 960, "y": 870, "s": 1.55, "mood": "happy", "label": "ABOUT $1 BILLION"}, "by": "debt", "sky": "storm", "cam": [960, 640, 1.45], "cam2": [960, 640, 1.65], "sfx": [{"n": "boom", "at": 0.05, "v": 0.3}], "quake": 0.05}, {"say": "I'll be staying.", "k": "street", "cast": [{"c": "blue", "x": 760, "mood": "scared", "sweat": true, "look": [1, 0.6], "hat": "captain"}], "debt": {"x": 1240, "s": 1.3, "mood": "smug", "look": [-1, 0]}, "by": "debt", "sky": "storm", "cam": [960, 600, 1.35], "hold": 0.6}, {"say": "Now the two of them fight for real, on price.", "k": "street", "cast": [{"c": "blue", "x": 1370, "mood": "angry", "look": [-1, 0.3], "to": 1250, "hat": "captain"}, {"c": "red", "x": 520, "mood": "angry", "floors": 1, "look": [1, -0.3], "to": 660}], "year": "2004", "sky": "pink", "song": "banjo", "wipe": true, "debt": {"x": 1760, "s": 0.6}, "quake": 0.8, "sfx": [{"n": "boom", "at": 0.8, "v": 0.22}]}, {"say": "Hastings said Blockbuster had thrown everything but the kitchen sink at them.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "scared", "look": [0, -0.9], "shake": true}], "sky": "pink", "year": "2004", "props": [{"p": "vhs", "x": -150, "y": 300, "s": 0.8, "to": [760, 820], "t1": 0.4, "spin": 14, "arc": 200}, {"p": "popcorn", "x": 2050, "y": 350, "s": 0.8, "to": [1200, 820], "t0": 0.2, "t1": 0.6, "spin": -12, "arc": 200}, {"p": "dvd", "x": -150, "y": 500, "s": 0.8, "to": [640, 840], "t0": 0.4, "t1": 0.8, "arc": 260}, {"p": "boot", "x": 2050, "y": 450, "s": 0.8, "to": [1320, 830], "t0": 0.55, "t1": 0.95, "spin": -10, "arc": 240}], "cam": [960, 620, 1.3], "sfx": [{"n": "whoosh", "at": 0.0, "v": 0.22}, {"n": "poof", "at": 0.4, "v": 0.22}, {"n": "poof", "at": 0.8, "v": 0.22}]}, {"say": "So the boss sent Hastings an actual kitchen sink.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "shock", "look": [0, -1]}], "sky": "pink", "props": [{"p": "sink", "x": 1330, "y": 790, "s": 1.0, "drop": true, "at": 0.45}], "quake": 0.6, "cam": [1100, 660, 1.5], "sfx": [{"n": "whoosh", "at": 0.3, "v": 0.22}, {"n": "boom", "at": 0.6, "v": 0.35}, {"n": "ding", "at": 0.65, "v": 0.22}], "hold": 0.6}, {"say": "Then Blockbuster does the unthinkable. In January two thousand five, it drops late fees.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "sad", "mood2": "happy", "when": 0.7, "hat": "captain"}], "props": [{"p": "slip", "x": 1360, "y": 560, "s": 1.1, "sub": "$$$", "to": [1800, 1150], "t0": 0.55, "t1": 0.95, "spin": 9, "arc": 260}], "sky": "gold", "year": "2005", "sfx": [{"n": "whoosh", "at": 0.6, "v": 0.22}], "song": "sneaky"}, {"say": "No more late fees! I'm a new building!", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "cute", "hop": 0.25, "look": [0, -0.4], "hat": "captain"}], "by": "blue", "props": [{"p": "flag", "x": 1330, "y": 620, "s": 1.2, "text": "NO LATE FEES", "c": "#ffe14d"}], "sky": "gold", "cam": [1050, 540, 1.25], "weather": "confetti", "sfx": [{"n": "pop", "at": 0.25, "v": 0.22}]}, {"say": "There is a catch. Keep a movie a week past its due date, and they charge you to buy it.", "k": "store", "n": 2, "lines": true, "props": [{"p": "calendar", "x": 500, "y": 540, "s": 1.2, "sub": "DAYS LATE", "text": "8", "at": 0.2}, {"p": "slip", "x": 1000, "y": 540, "s": 1.2, "text": "SOLD!", "sub": "TO YOU", "drop": true, "at": 0.55}], "sfx": [{"n": "stamp", "at": 0.65, "v": 0.35}]}, {"say": "Many states object to the advertising. Blockbuster agrees to refunds and a clearer explanation.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "sad", "sweat": true, "look": [0, 0.8], "hat": "captain"}], "sky": "storm", "year": "2005", "people": [{"x": -60, "to": 520, "sad": true, "hold": "slip"}, {"x": -240, "to": 340, "sad": true, "hold": "slip", "k": 1}, {"x": 2000, "to": 1420, "sad": true, "hold": "slip", "k": 2}, {"x": 2200, "to": 1610, "sad": true, "hold": "slip", "k": 3}], "sfx": [{"n": "buzz", "at": 0.5, "v": 0.15}]}, {"say": "So now the online business is expensive, and the favourite food is gone.", "k": "room", "sky": "night", "wall": "#4f3a5e", "props": [{"p": "laptop", "x": 560, "y": 720, "s": 1.2}, {"p": "coins", "x": 560, "y": 450, "s": 0.9}, {"p": "slip", "x": 1350, "y": 620, "s": 1.3, "sub": "$0"}], "zoom": 1.14, "sfx": [{"n": "tick", "at": 0.3, "v": 0.3}]}, {"say": "That is when the phone rings.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "shock", "look": [1, 0], "hat": "captain"}], "sky": "night", "props": [{"p": "phone", "x": 1400, "y": 780, "s": 1.0, "drop": true}], "year": "2005", "cam": [1100, 610, 1.4], "sfx": [{"n": "ding", "at": 0.25, "v": 0.4}, {"n": "ding", "at": 0.55, "v": 0.4}], "song": "piano"}, {"say": "A famous investor named Carl Icahn has bought nearly a tenth of the company.", "k": "street", "cast": [{"c": "investor", "x": 2300, "to": 1400, "mood": "bored", "look": [-1, 0.6]}, {"c": "blue", "x": 560, "mood": "scared", "look": [1, -0.8], "hat": "captain"}], "sky": "storm", "year": "2005", "quake": 0.85, "sfx": [{"n": "rumble", "at": 0.0, "v": 0.25}, {"n": "boom", "at": 0.85, "v": 0.25}]}, {"say": "He fights a shareholder vote, and wins three seats on the board.", "k": "street", "cast": [{"c": "investor", "x": 960, "mood": "smug", "look": [0, 1]}], "sky": "storm", "props": [{"p": "sofa", "x": 420, "y": 820, "s": 0.7, "drop": true, "at": 0.3}, {"p": "sofa", "x": 1500, "y": 820, "s": 0.7, "drop": true, "at": 0.5}, {"p": "sofa", "x": 960, "y": 880, "s": 0.7, "drop": true, "at": 0.7}], "year": "2005", "cam": [960, 540, 1.05], "sfx": [{"n": "poof", "at": 0.45, "v": 0.22}, {"n": "poof", "at": 0.65, "v": 0.22}, {"n": "poof", "at": 0.85, "v": 0.22}]}, {"say": "Let's talk about your pay.", "k": "street", "cast": [{"c": "investor", "x": 1250, "mood": "angry", "look": [-1, 0.7]}], "by": "investor", "ots": {"c": "blue", "side": "l", "s": 1.7, "hat": "captain"}, "sky": "storm", "cam": [1150, 500, 1.4]}, {"say": "The boss was paid fifty-one million dollars for two thousand four. Icahn calls that too much.", "k": "room", "sky": "dusk", "deco": "frames", "props": [{"p": "check", "x": 960, "y": 600, "s": 1.6, "text": "$51,600,000", "sub": "THE BOSS"}, {"p": "hat-captain", "x": 1600, "y": 700, "s": 0.8, "drop": true, "at": 0.5}], "sfx": [{"n": "stamp", "at": 0.2, "v": 0.3}]}, {"say": "He and his people also dislike the expensive new internet thing.", "k": "street", "cast": [{"c": "investor", "x": 1380, "mood": "angry", "look": [-1, 0.4]}, {"c": "shop", "x": 560, "mood": "scared", "sign": "ONLINE", "sweat": true, "look": [1, -0.7]}], "sky": "storm", "year": "2005", "cam": [960, 580, 1.15], "sfx": [{"n": "creak", "at": 0.2, "v": 0.22}]}, {"say": "It loses money!", "k": "street", "cast": [{"c": "investor", "x": 960, "mood": "angry", "shake": true}], "by": "investor", "sky": "storm", "cam": [960, 440, 1.8], "cam2": [960, 440, 2.0], "punch": 0.1}, {"say": "It's the future!", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "angry", "hop": 0.1, "hat": "captain"}], "by": "blue", "sky": "storm", "cam": [960, 540, 1.6], "cam2": [960, 540, 1.8], "punch": 0.1}, {"say": "So now Blockbuster has a war outside, a war inside, and a creature on the roof.", "k": "street", "cast": [{"c": "blue", "x": 720, "hat": "none", "mood": "scared", "sweat": true, "s": 1.05}, {"c": "investor", "x": 1430, "mood": "smug", "s": 0.85, "look": [-1, 0]}, {"c": "red", "x": 270, "mood": "angry", "s": 0.9, "look": [1, -0.5]}], "debt": {"x": 720, "y": 312, "s": 0.7}, "sky": "storm", "year": "2005", "cam": [880, 540, 1.0], "cam2": [860, 500, 1.1], "sfx": [{"n": "rumble", "at": 0.3, "v": 0.2}], "hold": 0.4}, {"say": "Surely this is where the red house wins.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "smug", "floors": 2, "look": [1, -0.2]}], "sky": "dawn", "year": "2006", "cam": [960, 560, 1.3], "song": "whistle", "sfx": [{"n": "riser", "at": 0.3, "v": 0.14}], "hold": 0.3}, {"say": "It is not.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "shock", "floors": 2, "look": [0, -1]}], "sky": "dawn", "cam": [960, 520, 1.9], "punch": 0.2, "props": [{"p": "star", "x": 960, "y": 260, "s": 0.01}], "hold": 0.6, "sfx": [{"n": "timestop", "at": 0.0, "v": 0.3}]}, {"say": "At the end of two thousand six, Blockbuster finds the one weapon Netflix cannot copy.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "smug", "s": 1.2, "look": [-1, 0.3], "hop": 0.6, "hat": "captain"}], "sky": "gold", "year": "2006", "song": "ukulele", "wipe": true, "cam": [960, 640, 1.35], "cam2": [960, 470, 1.0], "sfx": [{"n": "riser", "at": 0.0, "v": 0.2}, {"n": "boom", "at": 0.7, "v": 0.25}]}, {"say": "Its own stores.", "k": "store", "n": 4, "props": [{"p": "star", "x": 960, "y": 500, "s": 1.5, "text": "STORES", "drop": true}], "sfx": [{"n": "boom", "at": 0.2, "v": 0.25}], "hold": 0.5}, {"say": "The plan is called Total Access. Rent online. Return the disc at a store.", "k": "street", "cast": [{"c": "blue", "x": 1300, "mood": "happy", "mood2": "cute", "when": 0.75, "look": [-1, 0.3], "hat": "captain"}], "sky": "noon", "cam": [900, 560, 1.12], "cam2": [1060, 560, 1.22], "props": [{"p": "laptop", "x": 420, "y": 760, "s": 1.0, "text": ""}, {"p": "board", "x": 760, "y": 330, "s": 0.75, "text": "TOTAL ACCESS", "at": 0.05}, {"p": "dvd", "x": 420, "y": 680, "s": 0.6, "to": [1300, 800], "t0": 0.4, "t1": 0.82, "arc": 330, "at": 0.35}], "sfx": [{"n": "pop", "at": 0.1, "v": 0.22}, {"n": "whoosh", "at": 0.42, "v": 0.22}, {"n": "ding", "at": 0.82, "v": 0.22}]}, {"say": "Then walk out with another movie, free. Right now. No waiting for the mail.", "k": "store", "n": 3, "props": [{"p": "vhs", "x": 560, "y": 620, "s": 1.2, "text": "FREE", "to": [1300, 620], "arc": 260, "t0": 0.1, "t1": 0.6}, {"p": "popcorn", "x": 1480, "y": 790, "s": 1.0, "at": 0.5}], "sfx": [{"n": "pop", "at": 0.15, "v": 0.22}, {"n": "ding", "at": 0.65, "v": 0.22}]}, {"say": "Oh. Oh no. I don't have a door people can walk into.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "scared", "sweat": true, "look": [0, 0.8]}], "by": "red", "sky": "storm", "cam": [960, 670, 1.85], "cam2": [960, 680, 2.05]}, {"say": "Customers love it. Online membership about doubles in six weeks.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "happy", "grow": 1, "look": [0, -0.4], "hat": "captain"}], "sky": "gold", "year": "2007", "weather": "confetti", "people": [{"x": -80, "to": 560}, {"x": -300, "to": 380, "k": 1}, {"x": -520, "to": 200, "k": 2}, {"x": 2000, "to": 1380, "k": 3}, {"x": 2220, "to": 1560, "k": 4}, {"x": 2450, "to": 1740, "k": 5}], "sfx": [{"n": "pop", "at": 0.2, "v": 0.22}, {"n": "pop", "at": 0.45, "v": 0.22}, {"n": "pop", "at": 0.7, "v": 0.22}], "song": "banjo"}, {"say": "By early two thousand seven, it passes three million people.", "k": "chart", "bars": [["AUTUMN 2006", 1.5, "#3f6fc4", "1.5M"], ["END 2006", 2.2, "#3f6fc4", "2.2M"], ["EARLY 2007", 3.0, "#3f6fc4", "3M+"]], "sfx": [{"n": "riser", "at": 0.0, "v": 0.15}, {"n": "ding", "at": 0.65, "v": 0.22}]}, {"say": "Then comes a number Netflix really did not enjoy.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "scared", "look": [0, -0.6], "shake": true}], "sky": "storm", "year": "2007", "cam": [960, 650, 1.55], "cam2": [960, 680, 2.1], "sfx": [{"n": "riser", "at": 0.1, "v": 0.2}], "song": "piano"}, {"say": "In one quarter of two thousand seven, Netflix loses fifty-five thousand subscribers.", "k": "street", "cast": [{"c": "red", "x": 700, "mood": "shock", "mood2": "sad", "when": 0.5, "floors": 2, "tilt": -5}], "sky": "storm", "weather": "rain", "year": "2007", "people": [{"x": 760, "to": 2150, "hold": "vhs"}, {"x": 620, "to": 1920, "k": 1}, {"x": 500, "to": 1720, "k": 2}, {"x": 380, "to": 1560, "k": 3, "hold": "vhs"}], "props": [{"p": "board", "x": 1300, "y": 420, "s": 0.85, "text": "-55,000", "sub": "SUBSCRIBERS", "drop": true, "at": 0.45}], "sfx": [{"n": "boom", "at": 0.58, "v": 0.3}]}, {"say": "I'm winning. I'm actually winning!", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "shock", "mood2": "cute", "when": 0.45, "hop": 0.5, "hat": "captain"}], "by": "blue", "sky": "gold", "cam": [960, 500, 1.4], "weather": "confetti", "sfx": [{"n": "ding", "at": 0.5, "v": 0.22}]}, {"say": "Randolph, who had left by then, later said it got very scary.", "k": "room", "sky": "night", "wall": "#3f4a70", "props": [{"p": "paper", "x": 960, "y": 560, "s": 1.15, "sub": "THE TOWN NEWS", "text": "BLUE IS WINNING"}], "sfx": [{"n": "paper", "at": 0.1, "v": 0.35}]}, {"say": "And then Netflix's boss comes to Blockbuster again.", "k": "street", "cast": [{"c": "red", "x": 150, "to": 680, "mood": "sad", "look": [1, -0.6], "floors": 1}, {"c": "blue", "x": 1400, "mood": "smug", "look": [-1, 0.6], "hat": "captain"}], "sky": "dusk", "year": "2007", "sfx": [{"n": "creak", "at": 0.2, "v": 0.22}], "song": "sneaky"}, {"say": "Last time I asked you to buy me.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "sad", "mood2": "smug", "when": 0.7, "look": [1, -0.6]}], "by": "red", "ots": {"c": "blue", "side": "r", "s": 1.7, "hat": "captain"}, "sky": "dusk", "cam": [960, 660, 1.75], "cam2": [950, 660, 1.9]}, {"say": "How about I buy your online business instead? You get peace. I get to sleep.", "k": "street", "cast": [{"c": "red", "x": 520, "mood": "happy", "look": [1, -0.5]}, {"c": "blue", "x": 1380, "mood": "bored", "mood2": "happy", "when": 0.7, "look": [-1, 0.5], "hat": "captain"}], "by": "red", "props": [{"p": "flag", "x": 800, "y": 700, "s": 0.8}], "sky": "dusk", "cam": [960, 590, 1.2]}, {"say": "Customers could still return discs to Blockbuster stores. Both sides would win.", "k": "room", "sky": "dusk", "deco": "frames", "props": [{"p": "handshake", "x": 960, "y": 700, "s": 1.5}, {"p": "dvd", "x": 960, "y": 370, "s": 0.7, "at": 0.4, "float": true}], "sfx": [{"n": "ding", "at": 0.3, "v": 0.22}]}, {"say": "The deal nearly happens.", "k": "street", "cast": [{"c": "blue", "x": 1190, "mood": "happy", "look": [-1, 0.4], "to": 1090, "hat": "captain"}, {"c": "red", "x": 580, "mood": "happy", "look": [1, -0.4], "to": 740}], "sky": "gold", "props": [{"p": "handshake", "x": 915, "y": 800, "s": 0.55, "at": 0.45}], "cam": [920, 600, 1.4], "hold": 0.3, "sfx": [{"n": "riser", "at": 0.0, "v": 0.16}]}, {"say": "But there's a problem. Every free movie costs Blockbuster about two dollars.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "happy", "mood2": "shock", "when": 0.55, "look": [1, 0.5], "hat": "captain"}], "props": [{"p": "coins", "x": 1420, "y": 560, "s": 1.2}], "debt": {"x": 1500, "s": 0.9, "grow": 0.25}, "sky": "storm", "year": "2007", "sfx": [{"n": "buzz", "at": 0.55, "v": 0.18}]}, {"say": "In just three months, Blockbuster loses forty-six million dollars, much of it on advertising.", "k": "chart", "bars": [["FIRST 3 MONTHS, 2007", 46, "#c02f3c", "-$46M"]], "debt": {"x": 1500, "s": 0.9}, "sfx": [{"n": "boom", "at": 0.6, "v": 0.2}]}, {"say": "Delicious. Keep giving them away.", "k": "street", "cast": [], "debt": {"x": 960, "s": 1.6, "mood": "cute", "grow": 0.2}, "by": "debt", "sky": "storm", "props": [{"p": "coins", "x": 960, "y": 560, "s": 0.9}], "cam": [960, 650, 1.55]}, {"say": "Netflix needs a miracle. What it gets is an argument about a bonus.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "sad", "mood2": "shock", "when": 0.6, "look": [0, -1]}], "sky": "night", "year": "2007", "props": [{"p": "check", "x": 960, "y": 330, "s": 0.8, "text": "BONUS", "drop": true, "at": 0.5}], "cam": [960, 560, 1.2], "quake": 0.65, "sfx": [{"n": "boom", "at": 0.65, "v": 0.3}], "hold": 0.5}, {"say": "The year before had gone well, so the boss is due a bonus of over seven million dollars.", "k": "room", "sky": "gold", "song": "trixie", "wipe": true, "props": [{"p": "check", "x": 900, "y": 610, "s": 1.6, "text": "$7,600,000", "sub": "BONUS"}, {"p": "hat-captain", "x": 1520, "y": 710, "s": 0.85}], "sfx": [{"n": "paper", "at": 0.1, "v": 0.3}]}, {"say": "For what?", "k": "street", "cast": [{"c": "investor", "x": 960, "mood": "shock", "mood2": "angry", "when": 0.5}], "by": "investor", "sky": "storm", "cam": [960, 420, 1.7], "punch": 0.1, "hold": 0.4}, {"say": "For winning!", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "angry", "look": [1, -0.5], "hop": 0.15, "hat": "captain"}], "by": "blue", "sky": "storm", "ots": {"c": "investor", "side": "r", "s": 1.5}, "cam": [1000, 540, 1.35]}, {"say": "They argue. The investor wants to pay much less. The boss wants what he earned.", "k": "room", "sky": "storm", "wall": "#4f3a5e", "props": [{"p": "rope", "x": 960, "y": 640, "s": 2.0}, {"p": "check", "x": 960, "y": 650, "s": 1.15, "text": "BONUS", "float": true}, {"p": "hat-captain", "x": 400, "y": 640, "s": 0.9, "float": true}, {"p": "money", "x": 1540, "y": 620, "s": 0.85, "float": true}], "quake": 0.5, "sfx": [{"n": "creak", "at": 0.1, "v": 0.3}, {"n": "creak", "at": 0.55, "v": 0.3}]}, {"say": "In March two thousand seven, the boss agrees to go, with a smaller bonus and a buyout.", "k": "street", "cast": [{"c": "blue", "x": 760, "mood": "sad", "look": [1, -0.4], "hat": "captain"}, {"c": "investor", "x": 1450, "mood": "smug", "look": [-1, 0.6]}], "sky": "dusk", "year": "2007", "props": [{"p": "box", "x": 1100, "y": 830, "s": 0.45, "text": "DESK STUFF", "drop": true, "at": 0.6}], "sfx": [{"n": "stamp", "at": 0.65, "v": 0.3}], "song": "piano"}, {"say": "Goodbye, everybody.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "sad", "hat": "none", "look": [1, -0.8]}], "by": "blue", "sky": "dusk", "props": [{"p": "hat-captain", "x": 870, "y": 260, "s": 0.85, "to": [2100, 150], "arc": 120, "spin": 5, "t0": 0.3, "t1": 1.0}], "cam": [960, 520, 1.2], "sfx": [{"n": "whoosh", "at": 0.35, "v": 0.22}], "hold": 0.6}, {"say": "In July, a new hat arrives. It belongs to James Keyes, who used to run Seven Eleven.", "k": "street", "cast": [{"c": "blue", "x": 960, "mood": "shock", "mood2": "happy", "when": 0.7, "hat": "none", "look": [0, -1]}], "sky": "noon", "year": "2007", "props": [{"p": "hat-bowler", "x": 870, "y": 235, "s": 0.85, "drop": true, "at": 0.35}], "cam": [960, 500, 1.2], "sfx": [{"n": "whoosh", "at": 0.3, "v": 0.22}, {"n": "boom", "at": 0.48, "v": 0.2}], "song": "silly"}, {"say": "Stores! We are a store company. Let's be really good at stores.", "k": "street", "cast": [{"c": "blue", "x": 960, "hat": "bowler", "mood": "happy", "look": [0, 0.2]}], "by": "blue", "sky": "noon", "cam": [960, 530, 1.45], "cam2": [960, 530, 1.6]}, {"say": "About that truce?", "k": "street", "cast": [{"c": "red", "x": 620, "mood": "happy", "look": [1, -0.7], "floors": 1}, {"c": "blue", "x": 1350, "hat": "bowler", "mood": "bored", "look": [-1, 0.6]}], "by": "red", "sky": "noon", "props": [{"p": "flag", "x": 790, "y": 720, "s": 0.8}], "cam": [960, 570, 1.2]}, {"say": "No, thank you.", "k": "street", "cast": [{"c": "blue", "x": 960, "hat": "bowler", "mood": "bored", "look": [1, -0.2]}], "by": "blue", "sky": "noon", "ots": {"c": "red", "side": "l", "s": 2.0}, "cam": [870, 540, 1.55], "sfx": [{"n": "buzz", "at": 0.4, "v": 0.18}], "hold": 0.4}, {"say": "The online price goes up. The free swaps in stores are cut off.", "k": "store", "n": 2, "dark": true, "props": [{"p": "slip", "x": 620, "y": 540, "s": 1.3, "text": "PRICE", "sub": "UP", "drop": true}, {"p": "board", "x": 1340, "y": 560, "s": 0.9, "text": "NO FREE SWAPS", "drop": true, "at": 0.5}], "sfx": [{"n": "stamp", "at": 0.2, "v": 0.3}, {"n": "stamp", "at": 0.65, "v": 0.3}]}, {"say": "And that huge online growth stops.", "k": "chart", "bars": [["THEN", 3, "#3f6fc4", "3M"], ["GROWTH", 3, "#8d7f86", "STOPPED"]], "sfx": [{"n": "poof", "at": 0.6, "v": 0.22}], "song": "sneaky"}, {"say": "Wait. They're just... stopping?", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "shock", "mood2": "happy", "when": 0.6, "floors": 1, "look": [1, -0.3]}], "by": "red", "sky": "pink", "cam": [960, 620, 1.75], "cam2": [960, 620, 1.9]}, {"say": "The author Gina Keating put it bluntly. The best thing that happened to Netflix was that boss leaving.", "k": "room", "sky": "night", "deco": "frames", "props": [{"p": "hat-captain", "x": 560, "y": 700, "s": 1.4, "drop": true}, {"p": "paper", "x": 1230, "y": 560, "s": 1.0, "sub": "NETFLIXED", "text": "BY G. KEATING", "at": 0.2}], "zoom": 1.2, "sfx": [{"n": "poof", "at": 0.2, "v": 0.22}]}, {"say": "Netflix, meanwhile, had started something new that January. Streaming.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "happy", "floors": 2, "look": [0, -0.8]}], "sky": "night", "year": "2007", "props": [{"p": "tv", "x": 1330, "y": 500, "s": 0.7, "at": 0.45}, {"p": "tv", "x": 590, "y": 420, "s": 0.55, "at": 0.65}], "cam": [960, 540, 1.1], "sfx": [{"n": "pop", "at": 0.45, "v": 0.22}, {"n": "pop", "at": 0.65, "v": 0.22}], "song": "sunny"}, {"say": "It starts tiny. A thousand films, against seventy thousand on disc.", "k": "room", "sky": "night", "wall": "#3f4a70", "props": [{"p": "laptop", "x": 540, "y": 720, "s": 1.1, "text": "1,000"}, {"p": "dvd", "x": 1250, "y": 680, "s": 0.9}, {"p": "dvd", "x": 1420, "y": 640, "s": 1.0}, {"p": "dvd", "x": 1590, "y": 690, "s": 0.9}, {"p": "board", "x": 1420, "y": 390, "s": 0.7, "text": "70,000", "at": 0.45}], "sfx": [{"n": "ding", "at": 0.45, "v": 0.22}]}, {"say": "Blockbuster buys a movie download service, but in two thousand eight it is also shopping elsewhere.", "k": "street", "cast": [{"c": "blue", "x": 620, "hat": "bowler", "mood": "happy", "look": [1, -0.2], "to": 780}, {"c": "circuit", "x": 1420, "mood": "sad", "look": [-1, 0.3], "crack": 2}], "sky": "dusk", "year": "2008", "sfx": [{"n": "creak", "at": 0.4, "v": 0.22}]}, {"say": "It offers to buy Circuit City, an electronics chain in deep trouble. Then it thinks better of it.", "k": "street", "cast": [{"c": "circuit", "x": 1100, "mood": "happy", "mood2": "sad", "when": 0.55, "sink": 0.45, "tilt": 6, "crack": 3}, {"c": "blue", "x": 440, "hat": "bowler", "mood": "shock", "look": [1, 0], "to": 240, "t0": 0.55}], "sky": "storm", "year": "2008", "quake": 0.6, "sfx": [{"n": "rumble", "at": 0.55, "v": 0.25}]}, {"say": "Meanwhile, more rivals move in. Redbox rental machines. Movies on demand.", "k": "street", "cast": [{"c": "blue", "x": 760, "hat": "bowler", "mood": "smug", "mood2": "shock", "when": 0.6, "look": [1, 0.1]}, {"c": "shop", "x": 2150, "to": 1290, "t1": 0.4, "mood": "smug", "s": 1.15, "sign": "REDBOX", "look": [-1, 0]}, {"c": "shop", "x": 2350, "to": 1680, "t0": 0.25, "t1": 0.75, "mood": "happy", "s": 1.15, "sign": "ON DEMAND", "look": [-1, 0]}, {"c": "red", "x": 230, "mood": "smug", "floors": 3, "look": [1, 0.5]}], "sky": "snow", "weather": "snow", "year": "2008", "cam": [960, 540, 1.0], "cam2": [980, 540, 1.08], "sfx": [{"n": "pop", "at": 0.3, "v": 0.22}, {"n": "pop", "at": 0.65, "v": 0.22}]}, {"say": "Don't forget me.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "bored", "floors": 3}], "by": "red", "sky": "snow", "weather": "snow", "cam": [960, 530, 1.5], "cam2": [960, 500, 1.7], "hold": 0.5, "sfx": [{"n": "pop", "at": 0.2, "v": 0.22}]}, {"say": "Then, in two thousand eight, the banks get frightened, and lending dries up.", "k": "street", "cast": [{"c": "shop", "x": 960, "mood": "scared", "sign": "BANK", "board": 1, "s": 1.4}], "sky": "storm", "weather": "rain", "year": "2008", "cam": [960, 640, 1.2], "quake": 0.5, "sfx": [{"n": "siren", "at": 0.2, "v": 0.12}, {"n": "stamp", "at": 0.55, "v": 0.35}], "song": "piano"}, {"say": "Which is a bad moment to be carrying a creature made of debt.", "k": "street", "cast": [{"c": "blue", "x": 860, "hat": "bowler", "mood": "scared", "sweat": true, "crack": 1, "lean": 4}], "debt": {"x": 860, "y": 312, "s": 0.95, "mood": "happy"}, "sky": "storm", "year": "2009", "cam": [900, 500, 1.1], "quake": 0.7, "sfx": [{"n": "creak", "at": 0.3, "v": 0.3}], "wipe": true}, {"say": "I'm heavier in a recession.", "k": "street", "cast": [{"c": "blue", "x": 960, "hat": "bowler", "mood": "sad", "look": [0, -1], "crack": 1}], "debt": {"x": 960, "y": 312, "s": 0.95, "mood": "cute"}, "by": "debt", "sky": "storm", "cam": [960, 250, 2.1], "cam2": [960, 250, 2.3]}, {"say": "By two thousand ten, the debt is still nearly one billion dollars.", "k": "street", "cast": [{"c": "blue", "x": 960, "hat": "bowler", "mood": "sad", "crack": 2, "look": [0, -1], "sink": 0.08}], "debt": {"x": 1500, "s": 1.25, "label": "NEARLY $1B"}, "sky": "night", "year": "2010", "sfx": [{"n": "rumble", "at": 0.2, "v": 0.2}]}, {"say": "In March, the company's own auditors say they have substantial doubt it can survive.", "k": "room", "sky": "storm", "wall": "#4f3a5e", "props": [{"p": "paper", "x": 960, "y": 530, "s": 1.3, "sub": "AUDITORS' REPORT", "text": "SUBSTANTIAL DOUBT"}], "sfx": [{"n": "stamp", "at": 0.45, "v": 0.35}]}, {"say": "Late charges quietly come back.", "k": "store", "n": 2, "empty": 0.3, "props": [{"p": "slip", "x": 960, "y": 520, "s": 1.6, "sub": "+$1", "drop": true, "at": 0.25}], "sfx": [{"n": "creak", "at": 0.1, "v": 0.22}, {"n": "stamp", "at": 0.45, "v": 0.35}]}, {"say": "Oh, now you want your old food back.", "k": "street", "cast": [], "debt": {"x": 1350, "s": 1.1, "mood": "smug", "look": [-1, 0]}, "by": "debt", "sky": "storm", "ots": {"c": "blue", "side": "l", "s": 1.6, "hat": "bowler"}, "cam": [1200, 640, 1.4]}, {"say": "It cannot make an interest payment of forty-two million dollars.", "k": "room", "sky": "night", "deco": "frames", "props": [{"p": "check", "x": 960, "y": 610, "s": 1.5, "text": "$42,400,000", "sub": "DUE"}, {"p": "stamp", "x": 1150, "y": 700, "s": 1.3, "text": "NOT PAID", "drop": true, "at": 0.55}], "sfx": [{"n": "buzz", "at": 0.55, "v": 0.2}]}, {"say": "On September twenty-third, two thousand ten, Blockbuster files for bankruptcy.", "k": "street", "cast": [{"c": "blue", "x": 960, "hat": "bowler", "mood": "sad", "crack": 3, "board": 0.5, "sleep": false, "tilt": -3}], "debt": {"x": 1520, "s": 1.0}, "sky": "night", "weather": "rain", "year": "2010", "cam": [960, 580, 1.15], "cam2": [960, 600, 1.35], "quake": 0.6, "sfx": [{"n": "boom", "at": 0.6, "v": 0.35}], "hold": 0.7}, {"say": "That same year, Netflix reaches twenty million subscribers.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "happy", "floors": 4, "grow": 1, "look": [0, -0.5]}], "sky": "dawn", "year": "2010", "cam": [960, 540, 1.0], "cam2": [960, 450, 1.08], "weather": "confetti", "sfx": [{"n": "riser", "at": 0.0, "v": 0.18}, {"n": "ding", "at": 0.75, "v": 0.22}], "song": "tender"}, {"say": "A year later, a satellite company called Dish buys what is left for three hundred and twenty million.", "k": "street", "cast": [{"c": "dish", "x": 2200, "to": 1350, "mood": "happy", "look": [-1, 0.3]}, {"c": "blue", "x": 620, "hat": "none", "mood": "sad", "crack": 2, "look": [1, 0]}], "sky": "gold", "year": "2011", "props": [{"p": "check", "x": 980, "y": 520, "s": 0.95, "text": "$320M", "sub": "FROM DISH", "at": 0.5}], "sfx": [{"n": "paper", "at": 0.5, "v": 0.3}]}, {"say": "Then the stores go dark. By early two thousand fourteen, the company has closed all of its own.", "k": "map", "mode": "shrink", "zoom": 1.12, "sfx": [{"n": "poof", "at": 0.15, "v": 0.22}, {"n": "poof", "at": 0.4, "v": 0.22}, {"n": "poof", "at": 0.65, "v": 0.22}]}, {"say": "The British ones close too.", "k": "street", "cast": [{"c": "blue", "x": 960, "hat": "none", "mood": "sad", "sleep": true, "board": 1, "sign": "BLOCKBUSTER UK"}], "sky": "snow", "weather": "rain", "year": "2013", "cam": [960, 620, 1.35], "sfx": [{"n": "stamp", "at": 0.3, "v": 0.3}]}, {"say": "Some owners who only rented the name keep going. One by one, they give up.", "k": "store", "n": 3, "empty": 0.75, "sfx": [{"n": "creak", "at": 0.3, "v": 0.25}]}, {"say": "In two thousand eighteen, only one is left in the United States.", "k": "map", "pins": [[-121.3, 44.06, "BEND, OREGON"]], "mode": "none", "zoom": 1.14, "sfx": [{"n": "pop", "at": 0.15, "v": 0.35}, {"n": "ding", "at": 0.45, "v": 0.22}]}, {"say": "In two thousand twenty, it becomes the last one in the world.", "k": "street", "cast": [{"c": "blue", "x": 960, "hat": "none", "mood": "happy", "mood2": "cute", "when": 0.5, "s": 0.95, "name": "BEND, OREGON"}], "sky": "dawn", "mountains": true, "year": "2020", "cam": [960, 470, 0.95], "cam2": [960, 610, 1.25], "sfx": [{"n": "whoosh", "at": 0.0, "v": 0.22}, {"n": "ding", "at": 0.5, "v": 0.22}], "song": "ukulele"}, {"say": "Its manager is Sandi Harding, and people travel from far away to stand inside it.", "k": "store", "n": 5, "props": [{"p": "board", "x": 960, "y": 520, "s": 0.95, "text": "SANDI HARDING", "sub": "MANAGER", "drop": true, "at": 0.1}], "sfx": [{"n": "pop", "at": 0.4, "v": 0.22}]}, {"say": "It was even listed for nineteen nineties sleepovers.", "k": "room", "sky": "night", "deco": "frames", "props": [{"p": "sofa", "x": 660, "y": 760, "s": 1.2}, {"p": "tv", "x": 1350, "y": 660, "s": 1.0}, {"p": "popcorn", "x": 1000, "y": 720, "s": 0.85, "at": 0.3}], "sfx": [{"n": "pop", "at": 0.3, "v": 0.22}]}, {"say": "I'm still open. I have never been so popular.", "k": "street", "cast": [{"c": "blue", "x": 960, "hat": "party", "mood": "cute", "look": [0, 0], "hop": 0.45}], "by": "blue", "sky": "pink", "mountains": true, "people": [{"x": -60, "to": 520, "hold": "vhs"}, {"x": 1980, "to": 1420, "k": 1}], "cam": [960, 560, 1.3], "weather": "confetti", "sfx": [{"n": "pop", "at": 0.45, "v": 0.22}]}, {"say": "So, who saved Netflix?", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "bored", "mood2": "shock", "when": 0.5, "floors": 3, "look": [0, 0]}], "sky": "night", "year": "2026", "props": [{"p": "question", "x": 1400, "y": 470, "s": 1.2, "at": 0.3}], "cam": [1080, 540, 1.3], "cam2": [1080, 540, 1.45], "sfx": [{"n": "riser", "at": 0.0, "v": 0.2}], "song": "sneaky", "hold": 0.4}, {"say": "In two thousand nine, Hastings said it himself. If it hadn't been for their debt, they could have killed us.", "k": "room", "sky": "dusk", "deco": "frames", "props": [{"p": "paper", "x": 960, "y": 530, "s": 1.25, "sub": "HASTINGS, 2009", "text": "THE DEBT"}], "sfx": [{"n": "boom", "at": 0.6, "v": 0.2}], "hold": 0.4}, {"say": "You're welcome.", "k": "street", "cast": [], "debt": {"x": 960, "s": 1.6, "mood": "happy"}, "by": "debt", "sky": "pink", "cam": [960, 640, 1.5], "cam2": [960, 640, 1.65], "sfx": [{"n": "pop", "at": 0.2, "v": 0.22}], "hold": 0.6}, {"say": "But debt had help. Randolph says Icahn's fight rescued Netflix just when Blockbuster had a real chance.", "k": "street", "cast": [{"c": "investor", "x": 1380, "mood": "bored", "look": [-1, 0.5]}, {"c": "red", "x": 560, "mood": "happy", "floors": 2, "look": [1, -0.7]}], "sky": "dusk", "year": "2007", "sfx": [{"n": "ding", "at": 0.5, "v": 0.22}]}, {"say": "Even Icahn later wrote that without the fight over that bonus, things might have turned out differently.", "k": "room", "sky": "night", "wall": "#4f3a5e", "props": [{"p": "check", "x": 800, "y": 610, "s": 1.45, "text": "BONUS"}, {"p": "question", "x": 1440, "y": 540, "s": 1.1, "at": 0.55}], "sfx": [{"n": "paper", "at": 0.1, "v": 0.3}]}, {"say": "And the boss who turned Netflix down for fifty million? One last thing about that hat.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "happy", "floors": 2, "look": [0, -1]}], "sky": "gold", "year": "2007", "props": [{"p": "hat-captain", "x": -200, "y": 200, "s": 0.9, "to": [640, 420], "arc": 100, "spin": 0, "t0": 0.3, "t1": 1.0}], "cam": [960, 540, 1.1], "sfx": [{"n": "whoosh", "at": 0.35, "v": 0.22}, {"n": "riser", "at": 0.2, "v": 0.18}], "song": "whistle", "hold": 0.4}, {"say": "After he left, he sold his Blockbuster shares, and put that money into Netflix.", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "shock", "mood2": "cute", "when": 0.75, "floors": 2, "look": [0, -1]}], "sky": "gold", "year": "2007", "props": [{"p": "hat-captain", "x": 640, "y": 420, "s": 0.9, "to": [900, 250], "arc": 200, "t0": 0.2, "t1": 0.7}, {"p": "coins", "x": 960, "y": 200, "s": 0.7, "at": 0.6}], "cam": [960, 530, 1.15], "sfx": [{"n": "boom", "at": 0.7, "v": 0.3}, {"n": "ding", "at": 0.75, "v": 0.3}], "hold": 0.8}, {"say": "...You again?", "k": "street", "cast": [{"c": "red", "x": 960, "mood": "bored", "mood2": "smug", "when": 0.6, "floors": 2, "look": [0, -1], "hat": "captain"}], "by": "red", "sky": "gold", "cam": [960, 500, 1.55], "cam2": [960, 500, 1.7], "hold": 0.8, "sfx": [{"n": "pop", "at": 0.2, "v": 0.22}]}, {"say": "If you like watching towns like this one rise and fall, subscribe.", "k": "street", "cast": [{"c": "blue", "x": 280, "hat": "party", "mood": "happy", "mountains": true, "s": 0.85, "look": [1, 0]}, {"c": "red", "x": 1600, "mood": "happy", "floors": 2, "hat": "captain", "look": [-1, 0]}], "debt": {"x": 1830, "s": 0.5}, "sky": "pink", "weather": "confetti", "cam": [960, 540, 1.0], "cam2": [960, 540, 1.04], "subscribe": true, "song": "sunny", "hold": 2.2, "sfx": [{"n": "pop", "at": 48, "v": 0.35}, {"n": "ding", "at": 52, "v": 0.3}]}], "kind": "lab", "lab": "companies", "channel": "toon", "format": "long", "postAt": "2026-12-24T17:00:00Z", "cfg": {"voice": "am_michael", "speed": 1.04, "cast": {"blue": ["am_fenrir", 1.02], "red": ["am_puck", 1.1], "debt": ["bm_lewis", 0.95], "investor": ["bm_george", 1.0], "viacom": ["am_onyx", 1.0]}}}
+{
+"title": "How Blockbuster Almost Killed Netflix",
+"description": "In 2000, Blockbuster could have bought Netflix for fifty million dollars. It laughed. Seven years later Blockbuster was winning so hard that Netflix's boss offered a truce. So why is only one Blockbuster left on Earth?\n\nWhat was the last thing you rented from a video store?\n\nSources:\nhttps://en.wikipedia.org/wiki/Blockbuster_(retailer)\nhttps://en.wikipedia.org/wiki/Netflix,_Inc.\nhttps://en.wikipedia.org/wiki/Reed_Hastings\nhttps://en.wikipedia.org/wiki/John_Antioco\nhttps://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html\nhttps://www.inc.com/minda-zetlin/netflix-blockbuster-meeting-marc-randolph-reed-hastings-john-antioco.html\nhttps://www.fool.com/investing/general/2013/11/14/how-blockbuster-almost-beat-netfilx.aspx\nhttps://slate.com/culture/2006/01/the-last-days-of-blockbuster.html",
+"tags": [
+"Blockbuster",
+"Netflix",
+"Blockbuster vs Netflix",
+"what happened to Blockbuster",
+"last Blockbuster",
+"business history",
+"company story",
+"Netflix history",
+"video store",
+"nineties nostalgia"
+],
+"hashtags": [
+"#Netflix",
+"#Blockbuster",
+"#BusinessStory"
+],
+"song": "sneaky",
+"thumb": {
+"a": "IT WAS",
+"b": "WINNING"
+},
+"beats": [
+{
+"say": "In two thousand seven, the boss of Netflix offered Blockbuster a truce.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 1330,
+"mood": "smug",
+"look": [
+-1,
+0.3
+],
+"s": 1.05,
+"hat": "captain"
+},
+{
+"c": "red",
+"x": 120,
+"to": 690,
+"mood": "scared",
+"look": [
+1,
+-0.5
+],
+"t1": 0.8
+}
+],
+"year": "2007",
+"props": [
+{
+"p": "flag",
+"x": 270,
+"y": 720,
+"s": 0.7,
+"to": [
+840,
+720
+],
+"t1": 0.8
+}
+],
+"cam": [
+960,
+540,
+1
+],
+"cam2": [
+980,
+560,
+1.12
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.0,
+"v": 0.22
+}
+],
+"hold": 0.2
+},
+{
+"say": "Netflix was scared. Blockbuster was winning.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 1180,
+"mood": "smug",
+"look": [
+-1,
+0.6
+],
+"s": 1.12,
+"mood2": "happy",
+"when": 0.6,
+"hop": 0.6,
+"hat": "captain"
+},
+{
+"c": "red",
+"x": 520,
+"mood": "scared",
+"look": [
+1,
+-0.8
+],
+"sweat": true,
+"shake": true
+}
+],
+"cam": [
+850,
+500,
+1.08
+],
+"cam2": [
+900,
+490,
+1.14
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.6,
+"v": 0.2
+}
+]
+},
+{
+"say": "Yes. That Blockbuster.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "cute",
+"look": [
+0,
+0
+],
+"hop": 0.2,
+"hat": "captain"
+}
+],
+"cam": [
+960,
+500,
+1.35
+],
+"cam2": [
+960,
+500,
+1.55
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.2,
+"v": 0.22
+}
+]
+},
+{
+"say": "The one with exactly one store left on planet Earth.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "bored",
+"s": 0.7
+}
+],
+"sky": "night",
+"cam": [
+960,
+640,
+1.6
+],
+"cam2": [
+960,
+600,
+0.85
+],
+"ct1": 0.9,
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.1,
+"v": 0.22
+}
+],
+"year": "2026",
+"cars": false
+},
+{
+"say": "Today Netflix has three hundred and twenty-five million paid memberships.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "happy",
+"grow": 4,
+"look": [
+0,
+-0.6
+]
+}
+],
+"sky": "pink",
+"weather": "confetti",
+"people": [
+{
+"x": 160,
+"to": 700
+},
+{
+"x": 1780,
+"to": 1220
+},
+{
+"x": -60,
+"to": 480
+},
+{
+"x": 1990,
+"to": 1450
+}
+],
+"cam": [
+960,
+540,
+1
+],
+"cam2": [
+960,
+430,
+1.05
+],
+"sfx": [
+{
+"n": "riser",
+"at": 0.0,
+"v": 0.15
+}
+]
+},
+{
+"say": "So something saved it.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 700,
+"mood": "shock",
+"look": [
+1,
+-0.8
+]
+}
+],
+"sky": "storm",
+"props": [
+{
+"p": "question",
+"x": 1220,
+"y": 430,
+"s": 1.3
+}
+],
+"cam": [
+900,
+560,
+1.3
+],
+"cam2": [
+960,
+540,
+1.45
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.3,
+"v": 0.22
+}
+]
+},
+{
+"say": "And it was not a better website. It was not streaming either.",
+"k": "room",
+"sky": "dusk",
+"props": [
+{
+"p": "laptop",
+"x": 640,
+"y": 720,
+"s": 1.3,
+"text": ""
+},
+{
+"p": "tv",
+"x": 1300,
+"y": 690,
+"s": 1.2,
+"at": 0.5
+},
+{
+"p": "cross",
+"x": 640,
+"y": 670,
+"s": 1.2,
+"drop": true,
+"at": 0.25
+},
+{
+"p": "cross",
+"x": 1280,
+"y": 690,
+"s": 1.2,
+"drop": true,
+"at": 0.75
+}
+],
+"sfx": [
+{
+"n": "poof",
+"at": 0.3,
+"v": 0.22
+},
+{
+"n": "poof",
+"at": 0.8,
+"v": 0.22
+}
+]
+},
+{
+"say": "Part of the answer fits on a single piece of paper.",
+"k": "room",
+"sky": "night",
+"deco": "frames",
+"props": [
+{
+"p": "check",
+"x": 960,
+"y": 640,
+"s": 1.5,
+"text": "$?,???,???",
+"to": [
+960,
+600
+],
+"t1": 0.9
+},
+{
+"p": "question",
+"x": 1560,
+"y": 420,
+"s": 1.1,
+"at": 0.5
+}
+],
+"zoom": 1.18,
+"sfx": [
+{
+"n": "paper",
+"at": 0.1,
+"v": 0.35
+},
+{
+"n": "riser",
+"at": 0.4,
+"v": 0.12
+}
+],
+"hold": 0.4
+},
+{
+"say": "To see it, go back to nineteen eighty-five. Dallas, Texas.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "happy",
+"pop": 0.3,
+"hat": "none"
+},
+{
+"c": "shop",
+"x": 330,
+"mood": "happy",
+"sign": "DINER"
+},
+{
+"c": "shop",
+"x": 1620,
+"mood": "bored",
+"sign": "BARBER"
+}
+],
+"year": "1985",
+"sky": "gold",
+"song": "sunny",
+"wipe": true,
+"cam": [
+960,
+500,
+1.0
+],
+"cam2": [
+960,
+560,
+1.15
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.0,
+"v": 0.22
+},
+{
+"n": "pop",
+"at": 0.3,
+"v": 0.22
+}
+]
+},
+{
+"say": "A man named David Cook opens a video store with eight thousand tapes.",
+"k": "store",
+"n": 3,
+"props": [
+{
+"p": "board",
+"x": 960,
+"y": 600,
+"s": 0.9,
+"text": "8,000 TAPES",
+"at": 0.45,
+"drop": true
+}
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.55,
+"v": 0.18
+}
+]
+},
+{
+"say": "It works. A rich businessman named Wayne Huizenga buys in.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 700,
+"mood": "happy",
+"hat": "none",
+"hop": 0.6
+},
+{
+"c": "shop",
+"x": 1380,
+"mood": "shock",
+"sign": "VIDEO",
+"look": [
+-1,
+-0.5
+]
+}
+],
+"props": [
+{
+"p": "money",
+"x": 1060,
+"y": 720,
+"s": 0.9,
+"at": 0.3
+}
+],
+"sky": "gold",
+"year": "1987",
+"sfx": [
+{
+"n": "ding",
+"at": 0.4,
+"v": 0.22
+}
+]
+},
+{
+"say": "Soon a new Blockbuster opens every twenty-four hours.",
+"k": "map",
+"mode": "grow",
+"zoom": 1.12,
+"sfx": [
+{
+"n": "pop",
+"at": 0.1,
+"v": 0.22
+},
+{
+"n": "pop",
+"at": 0.35,
+"v": 0.22
+},
+{
+"n": "pop",
+"at": 0.6,
+"v": 0.22
+},
+{
+"n": "pop",
+"at": 0.85,
+"v": 0.22
+}
+]
+},
+{
+"say": "The little video shops on the corner do not enjoy this.",
+"k": "street",
+"cast": [
+{
+"c": "shop",
+"x": 500,
+"mood": "scared",
+"mood2": "sad",
+"board": 1,
+"sign": "VIDEO",
+"when": 0.45
+},
+{
+"c": "shop",
+"x": 880,
+"mood": "scared",
+"sign": "MOVIES",
+"sweat": true,
+"look": [
+1,
+-0.7
+]
+},
+{
+"c": "blue",
+"x": 1420,
+"mood": "happy",
+"floors": 0,
+"s": 1.15,
+"walk": 2,
+"hat": "none"
+}
+],
+"sky": "dusk",
+"year": "1990",
+"quake": 0.45,
+"cam": [
+900,
+620,
+1.25
+],
+"sfx": [
+{
+"n": "stamp",
+"at": 0.45,
+"v": 0.35
+}
+]
+},
+{
+"say": "In nineteen ninety-four, a media giant called Viacom buys Blockbuster.",
+"k": "street",
+"cast": [
+{
+"c": "viacom",
+"x": 1350,
+"mood": "smug",
+"look": [
+-1,
+0.6
+]
+},
+{
+"c": "blue",
+"x": 560,
+"mood": "shock",
+"look": [
+1,
+-1
+],
+"s": 0.85,
+"hat": "none",
+"to": 930
+}
+],
+"props": [
+{
+"p": "rope",
+"x": 1010,
+"y": 790,
+"s": 1.0
+}
+],
+"year": "1994",
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.1,
+"v": 0.22
+}
+]
+},
+{
+"say": "The price is eight point four billion dollars.",
+"k": "room",
+"sky": "noon",
+"deco": "frames",
+"props": [
+{
+"p": "money",
+"x": 960,
+"y": 620,
+"s": 1.7,
+"text": "$8.4 BILLION"
+}
+],
+"sfx": [
+{
+"n": "paper",
+"at": 0.1,
+"v": 0.3
+},
+{
+"n": "ding",
+"at": 0.6,
+"v": 0.22
+}
+]
+},
+{
+"say": "Blockbuster is now the king of Main Street. It even gets a boss.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "smug",
+"s": 1.15,
+"hat": "none"
+}
+],
+"props": [
+{
+"p": "hat-captain",
+"x": 870,
+"y": 188,
+"s": 0.85,
+"drop": true,
+"at": 0.5
+}
+],
+"sky": "gold",
+"year": "1997",
+"cam": [
+960,
+540,
+1.05
+],
+"cam2": [
+960,
+500,
+1.2
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.62,
+"v": 0.2
+}
+]
+},
+{
+"say": "His name is John Antioco. We will draw him as this hat.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "happy",
+"look": [
+0,
+-1
+],
+"hat": "captain"
+}
+],
+"cam": [
+880,
+350,
+2.2
+],
+"cam2": [
+880,
+340,
+2.45
+],
+"sky": "gold",
+"sfx": [
+{
+"n": "pop",
+"at": 0.55,
+"v": 0.22
+}
+]
+},
+{
+"say": "By two thousand four there are more than nine thousand stores.",
+"k": "store",
+"n": 6,
+"song": "ukulele",
+"props": [
+{
+"p": "board",
+"x": 960,
+"y": 560,
+"s": 0.9,
+"text": "9,000+",
+"sub": "STORES WORLDWIDE",
+"drop": true,
+"at": 0.2
+}
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.35,
+"v": 0.18
+}
+]
+},
+{
+"say": "And the king has a favourite food.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 820,
+"mood": "cute",
+"look": [
+1,
+-0.3
+],
+"s": 1.1,
+"hat": "captain"
+}
+],
+"props": [
+{
+"p": "slip",
+"x": 1420,
+"y": 520,
+"s": 1.1,
+"sub": "$$$",
+"at": 0.4
+}
+],
+"cam": [
+1020,
+540,
+1.3
+],
+"sfx": [
+{
+"n": "paper",
+"at": 0.45,
+"v": 0.3
+}
+]
+},
+{
+"say": "Late fees! I love it when you forget.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "happy",
+"mood2": "cute",
+"when": 0.5,
+"hat": "captain"
+}
+],
+"by": "blue",
+"props": [
+{
+"p": "coins",
+"x": 960,
+"y": 290,
+"s": 1.0
+}
+],
+"cam": [
+960,
+530,
+1.5
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.5,
+"v": 0.22
+}
+]
+},
+{
+"say": "In the year two thousand alone, late fees bring in eight hundred million dollars.",
+"k": "chart",
+"bars": [
+[
+"LATE FEES, 2000",
+800,
+"#e5a63a",
+"$800M"
+]
+],
+"props": [
+{
+"p": "coins",
+"x": 1420,
+"y": 480,
+"s": 1.0
+},
+{
+"p": "coins",
+"x": 500,
+"y": 480,
+"s": 1.0
+}
+],
+"sfx": [
+{
+"n": "riser",
+"at": 0.0,
+"v": 0.15
+},
+{
+"n": "ding",
+"at": 0.7,
+"v": 0.22
+}
+]
+},
+{
+"say": "People pay them. People also hold a small grudge.",
+"k": "store",
+"n": 5,
+"lines": true,
+"props": [
+{
+"p": "slip",
+"x": 420,
+"y": 430,
+"s": 1.0,
+"sub": "$$$",
+"drop": true,
+"at": 0.2
+}
+],
+"sfx": [
+{
+"n": "stamp",
+"at": 0.35,
+"v": 0.3
+}
+]
+},
+{
+"say": "In nineteen ninety-seven, a very small new neighbour appears in California.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "happy",
+"pop": 0.35,
+"look": [
+0,
+-0.5
+]
+}
+],
+"year": "1997",
+"sky": "dawn",
+"mountains": true,
+"song": "trixie",
+"wipe": true,
+"cam": [
+960,
+620,
+1.2
+],
+"cam2": [
+960,
+660,
+1.5
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.38,
+"v": 0.35
+}
+]
+},
+{
+"say": "Marc Randolph and Reed Hastings want to rent out DVDs by mail.",
+"k": "room",
+"sky": "dawn",
+"props": [
+{
+"p": "dvd",
+"x": 700,
+"y": 640,
+"s": 1.2
+},
+{
+"p": "envelope",
+"x": 1500,
+"y": 640,
+"s": 1.1,
+"to": [
+1150,
+640
+],
+"t0": 0.35,
+"t1": 0.8,
+"arc": 200
+}
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.4,
+"v": 0.22
+}
+]
+},
+{
+"say": "First they test it. They mail a disc to Hastings's own house.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 1450,
+"mood": "scared",
+"look": [
+-1,
+-0.3
+],
+"name": "HASTINGS'S HOUSE"
+}
+],
+"sky": "noon",
+"mountains": true,
+"props": [
+{
+"p": "envelope",
+"x": 200,
+"y": 500,
+"s": 0.8,
+"to": [
+1420,
+800
+],
+"arc": 380,
+"spin": 6,
+"t1": 0.85
+}
+],
+"cam": [
+900,
+560,
+1.1
+],
+"cam2": [
+1150,
+620,
+1.3
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.0,
+"v": 0.22
+}
+]
+},
+{
+"say": "It arrives in one piece. That is the whole laboratory.",
+"k": "room",
+"sky": "noon",
+"props": [
+{
+"p": "envelope",
+"x": 650,
+"y": 690,
+"s": 1.3,
+"drop": true
+},
+{
+"p": "dvd",
+"x": 1250,
+"y": 690,
+"s": 1.25,
+"at": 0.4
+}
+],
+"zoom": 1.18,
+"sfx": [
+{
+"n": "poof",
+"at": 0.15,
+"v": 0.22
+},
+{
+"n": "ding",
+"at": 0.5,
+"v": 0.22
+}
+]
+},
+{
+"say": "Hello! I have thirty people and nine hundred movies!",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "happy",
+"hop": 0.3,
+"mood2": "cute",
+"when": 0.6
+}
+],
+"by": "red",
+"sky": "dawn",
+"year": "1998",
+"cam": [
+960,
+680,
+2.0
+],
+"cam2": [
+960,
+690,
+2.15
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.1,
+"v": 0.22
+}
+]
+},
+{
+"say": "That's adorable. I have that in the bathroom.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 1180,
+"mood": "smug",
+"look": [
+-1,
+0.8
+],
+"s": 1.1,
+"hat": "captain"
+},
+{
+"c": "red",
+"x": 420,
+"mood": "sad",
+"look": [
+1,
+-0.7
+],
+"s": 0.9
+}
+],
+"by": "blue",
+"year": "1998",
+"cam": [
+860,
+560,
+1.15
+]
+},
+{
+"say": "Now, the famous origin story. Hastings returns a film six weeks late.",
+"k": "store",
+"n": 1,
+"props": [
+{
+"p": "vhs",
+"x": 620,
+"y": 500,
+"s": 1.3,
+"text": "APOLLO 13",
+"to": [
+960,
+640
+],
+"arc": 160
+},
+{
+"p": "calendar",
+"x": 1480,
+"y": 520,
+"s": 1.0,
+"sub": "WEEKS",
+"text": "6",
+"at": 0.45
+}
+],
+"sfx": [
+{
+"n": "tick",
+"at": 0.45,
+"v": 0.3
+}
+]
+},
+{
+"say": "The film is Apollo thirteen. The fee is forty dollars. A company is born.",
+"k": "room",
+"sky": "dusk",
+"props": [
+{
+"p": "slip",
+"x": 960,
+"y": 590,
+"s": 1.7,
+"sub": "$40",
+"drop": true
+},
+{
+"p": "bulb",
+"x": 1500,
+"y": 460,
+"s": 1.1,
+"at": 0.7
+}
+],
+"sfx": [
+{
+"n": "stamp",
+"at": 0.15,
+"v": 0.35
+},
+{
+"n": "ding",
+"at": 0.72,
+"v": 0.22
+}
+]
+},
+{
+"say": "Great story. Randolph later said it was invented to explain the business.",
+"k": "room",
+"sky": "night",
+"deco": "frames",
+"props": [
+{
+"p": "slip",
+"x": 800,
+"y": 590,
+"s": 1.5,
+"sub": "$40",
+"to": [
+2200,
+500
+],
+"t0": 0.55,
+"t1": 0.85,
+"spin": 0
+},
+{
+"p": "question",
+"x": 1300,
+"y": 520,
+"s": 1.2,
+"at": 0.55
+}
+],
+"sfx": [
+{
+"n": "buzz",
+"at": 0.5,
+"v": 0.18
+},
+{
+"n": "whoosh",
+"at": 0.58,
+"v": 0.22
+}
+]
+},
+{
+"say": "Either way, the red house ends up with a simple idea.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "smug",
+"look": [
+1,
+-0.3
+]
+}
+],
+"props": [
+{
+"p": "bulb",
+"x": 1240,
+"y": 500,
+"s": 0.9,
+"at": 0.45
+}
+],
+"sky": "dusk",
+"year": "1999",
+"cam": [
+1040,
+640,
+1.65
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.45,
+"v": 0.22
+}
+]
+},
+{
+"say": "One monthly price. No due dates. No late fees.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 520,
+"mood": "happy",
+"hop": 0.7
+},
+{
+"c": "blue",
+"x": 1430,
+"mood": "shock",
+"look": [
+-1,
+0.3
+],
+"mood2": "angry",
+"when": 0.6,
+"hat": "captain"
+}
+],
+"props": [
+{
+"p": "slip",
+"x": 880,
+"y": 560,
+"s": 0.9,
+"sub": "$0",
+"at": 0.1,
+"drop": true
+}
+],
+"year": "1999",
+"sfx": [
+{
+"n": "stamp",
+"at": 0.2,
+"v": 0.3
+},
+{
+"n": "pop",
+"at": 0.7,
+"v": 0.22
+}
+]
+},
+{
+"say": "Nice idea. It also loses money. Lots of it.",
+"k": "room",
+"sky": "storm",
+"song": "piano",
+"props": [
+{
+"p": "money",
+"x": 620,
+"y": 640,
+"s": 1.2
+},
+{
+"p": "money",
+"x": 1300,
+"y": 640,
+"s": 1.2,
+"at": 0.2
+},
+{
+"p": "coins",
+"x": 960,
+"y": 500,
+"s": 1.0
+}
+],
+"wall": "#4f3a5e",
+"zoom": 1.15,
+"sfx": [
+{
+"n": "siren",
+"at": 0.4,
+"v": 0.1
+}
+]
+},
+{
+"say": "So the little red house decides to sell itself.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "sad",
+"look": [
+0,
+0.8
+]
+}
+],
+"sky": "storm",
+"weather": "rain",
+"props": [
+{
+"p": "board",
+"x": 1380,
+"y": 800,
+"s": 0.55,
+"text": "FOR SALE",
+"drop": true,
+"at": 0.5
+}
+],
+"year": "2000",
+"cam": [
+1060,
+660,
+1.6
+],
+"cam2": [
+1060,
+680,
+1.8
+],
+"sfx": [
+{
+"n": "stamp",
+"at": 0.62,
+"v": 0.35
+}
+]
+},
+{
+"say": "Amazon had already offered around fifteen million dollars. Hastings said no.",
+"k": "street",
+"cast": [
+{
+"c": "amazon",
+"x": 1380,
+"mood": "happy",
+"mood2": "shock",
+"when": 0.65,
+"look": [
+-1,
+0.2
+]
+},
+{
+"c": "red",
+"x": 520,
+"mood": "smug",
+"look": [
+1,
+0
+]
+}
+],
+"props": [
+{
+"p": "check",
+"x": 900,
+"y": 620,
+"s": 0.6,
+"to": [
+1120,
+660
+],
+"t1": 0.4,
+"text": "$15,000,000"
+}
+],
+"sky": "dusk",
+"year": "1998",
+"song": "sneaky",
+"wipe": true,
+"sfx": [
+{
+"n": "buzz",
+"at": 0.65,
+"v": 0.18
+}
+]
+},
+{
+"say": "Now it is September two thousand, and the internet bubble is popping.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "scared",
+"sweat": true,
+"shake": true,
+"look": [
+0,
+-1
+]
+}
+],
+"sky": "storm",
+"year": "2000",
+"props": [
+{
+"p": "star",
+"x": 300,
+"y": 330,
+"s": 0.8,
+"text": ".COM",
+"to": [
+360,
+900
+],
+"t0": 0.3,
+"spin": 5
+},
+{
+"p": "star",
+"x": 1500,
+"y": 260,
+"s": 0.9,
+"text": ".COM",
+"to": [
+1400,
+900
+],
+"t0": 0.5,
+"spin": -6
+},
+{
+"p": "star",
+"x": 1150,
+"y": 250,
+"s": 0.6,
+"text": ".COM",
+"to": [
+1250,
+900
+],
+"t0": 0.15,
+"spin": 4
+}
+],
+"cam": [
+960,
+560,
+1.1
+],
+"quake": 0.7,
+"sfx": [
+{
+"n": "poof",
+"at": 0.35,
+"v": 0.22
+},
+{
+"n": "poof",
+"at": 0.6,
+"v": 0.22
+},
+{
+"n": "poof",
+"at": 0.85,
+"v": 0.22
+}
+]
+},
+{
+"say": "For months, Netflix has been asking Blockbuster for a meeting.",
+"k": "room",
+"sky": "night",
+"props": [
+{
+"p": "phone",
+"x": 960,
+"y": 700,
+"s": 1.7
+},
+{
+"p": "calendar",
+"x": 1520,
+"y": 520,
+"s": 0.9,
+"sub": "MONTH",
+"text": "?",
+"at": 0.3
+}
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.2,
+"v": 0.22
+},
+{
+"n": "ding",
+"at": 0.5,
+"v": 0.22
+}
+]
+},
+{
+"say": "One evening, the answer comes. Dallas. Tomorrow. Eleven thirty.",
+"k": "room",
+"sky": "dusk",
+"props": [
+{
+"p": "paper",
+"x": 960,
+"y": 530,
+"s": 1.25,
+"sub": "MESSAGE",
+"text": "TOMORROW 11:30"
+}
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.1,
+"v": 0.35
+},
+{
+"n": "paper",
+"at": 0.3,
+"v": 0.3
+}
+]
+},
+{
+"say": "The Netflix team is in California. Dallas is rather far from there.",
+"k": "map",
+"pins": [
+[
+-121.9,
+37.0,
+"NETFLIX"
+],
+[
+-96.8,
+32.8,
+"BLOCKBUSTER"
+]
+],
+"mode": "none",
+"zoom": 1.14,
+"sfx": [
+{
+"n": "pop",
+"at": 0.15,
+"v": 0.22
+},
+{
+"n": "pop",
+"at": 0.55,
+"v": 0.22
+}
+]
+},
+{
+"say": "We can't afford a private plane.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "scared",
+"look": [
+1,
+0
+]
+}
+],
+"by": "red",
+"sky": "night",
+"cam": [
+960,
+680,
+2.1
+],
+"cam2": [
+960,
+690,
+2.3
+],
+"year": "2000"
+},
+{
+"say": "They charter one anyway, at five in the morning, for about twenty thousand dollars.",
+"k": "flight",
+"sky": "dawn",
+"props": [
+{
+"p": "plane",
+"x": -200,
+"y": 700,
+"s": 1.5,
+"to": [
+1150,
+450
+],
+"t1": 0.95
+}
+],
+"sfx": [
+{
+"n": "jet",
+"at": 0.0,
+"v": 0.25
+}
+],
+"song": "whistle"
+},
+{
+"say": "Hastings's logic: they're losing fifty million this year. What's twenty thousand more?",
+"k": "flight",
+"sky": "gold",
+"props": [
+{
+"p": "plane",
+"x": 1150,
+"y": 470,
+"s": 2.1
+},
+{
+"p": "coins",
+"x": 700,
+"y": 640,
+"s": 0.9
+}
+],
+"cam": [
+960,
+540,
+1
+],
+"zoom": 1.15
+},
+{
+"say": "In Dallas, Blockbuster is very large and very comfortable.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "bored",
+"s": 1.25,
+"look": [
+0,
+0.8
+],
+"hat": "captain"
+}
+],
+"sky": "noon",
+"year": "2000",
+"props": [
+{
+"p": "popcorn",
+"x": 1480,
+"y": 780,
+"s": 0.9
+}
+],
+"cam": [
+960,
+660,
+1.3
+],
+"cam2": [
+960,
+460,
+1.0
+],
+"sfx": [
+{
+"n": "riser",
+"at": 0.0,
+"v": 0.14
+}
+]
+},
+{
+"say": "Blockbuster! We should join forces!",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 560,
+"mood": "happy",
+"look": [
+1,
+-1
+],
+"hop": 0.3
+},
+{
+"c": "blue",
+"x": 1500,
+"mood": "bored",
+"s": 1.25,
+"look": [
+-1,
+1
+],
+"hat": "captain"
+}
+],
+"by": "red",
+"sky": "noon",
+"cam": [
+860,
+560,
+1.15
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.15,
+"v": 0.22
+}
+]
+},
+{
+"say": "You run the stores. I run the internet part. Everybody wins!",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 880,
+"mood": "cute",
+"look": [
+1,
+-0.6
+]
+}
+],
+"by": "red",
+"sky": "noon",
+"ots": {
+"c": "blue",
+"side": "r",
+"s": 1.7,
+"hat": "captain"
+},
+"cam": [
+880,
+660,
+1.75
+],
+"cam2": [
+900,
+660,
+1.9
+],
+"props": [
+{
+"p": "handshake",
+"x": 880,
+"y": 500,
+"s": 0.5,
+"at": 0.55
+}
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.55,
+"v": 0.22
+}
+]
+},
+{
+"say": "And what would this cost me?",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "bored",
+"mood2": "smug",
+"look": [
+-1,
+0.5
+],
+"hat": "captain"
+}
+],
+"by": "blue",
+"sky": "noon",
+"ots": {
+"c": "red",
+"side": "l",
+"s": 2.0
+},
+"cam": [
+860,
+560,
+1.5
+],
+"cam2": [
+880,
+560,
+1.65
+]
+},
+{
+"say": "Fifty million dollars.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "scared",
+"look": [
+0,
+-0.8
+],
+"sweat": true
+}
+],
+"by": "red",
+"sky": "noon",
+"cam": [
+960,
+680,
+2.4
+],
+"cam2": [
+960,
+690,
+2.7
+],
+"hold": 0.5,
+"sfx": [
+{
+"n": "riser",
+"at": 0.0,
+"v": 0.18
+}
+]
+},
+{
+"say": "Fifty million. Remember, Blockbuster collects sixteen times that in late fees.",
+"k": "room",
+"sky": "noon",
+"props": [
+{
+"p": "check",
+"x": 560,
+"y": 600,
+"s": 1.1,
+"text": "$50,000,000"
+},
+{
+"p": "money",
+"x": 1420,
+"y": 640,
+"s": 1.5,
+"text": "$800,000,000",
+"at": 0.45
+}
+],
+"sfx": [
+{
+"n": "paper",
+"at": 0.1,
+"v": 0.3
+},
+{
+"n": "boom",
+"at": 0.55,
+"v": 0.2
+}
+]
+},
+{
+"say": "Randolph writes that he watched the boss's face, and saw him struggling not to laugh.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "shock",
+"mood2": "smug",
+"when": 0.5,
+"shake": true,
+"hat": "captain"
+}
+],
+"sky": "noon",
+"cam": [
+960,
+530,
+1.6
+],
+"cam2": [
+960,
+580,
+2.3
+],
+"hold": 0.3,
+"sfx": [
+{
+"n": "creak",
+"at": 0.4,
+"v": 0.3
+}
+]
+},
+{
+"say": "Then came the answer. The dot com hysteria, said the boss, is completely overblown.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 1200,
+"mood": "smug",
+"look": [
+-1,
+0.5
+],
+"hat": "captain"
+},
+{
+"c": "red",
+"x": 480,
+"mood": "sad",
+"look": [
+1,
+-0.6
+]
+}
+],
+"sky": "noon",
+"year": "2000",
+"cam": [
+900,
+520,
+1.15
+],
+"sfx": [
+{
+"n": "stamp",
+"at": 0.7,
+"v": 0.3
+}
+]
+},
+{
+"say": "HA! Ha ha! Oh, you're serious?",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "happy",
+"mood2": "shock",
+"when": 0.65,
+"hop": 0.15,
+"hat": "captain"
+}
+],
+"by": "blue",
+"sky": "noon",
+"quake": 0.1,
+"cam": [
+960,
+560,
+1.45
+],
+"props": [
+{
+"p": "coins",
+"x": 960,
+"y": 380,
+"s": 1.0
+}
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.1,
+"v": 0.18
+}
+]
+},
+{
+"say": "Netflix's finance chief later said Blockbuster basically laughed them out of the office.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 1350,
+"mood": "happy",
+"look": [
+-1,
+0.3
+],
+"hat": "captain"
+},
+{
+"c": "red",
+"x": 900,
+"to": 120,
+"mood": "sad",
+"look": [
+-1,
+0.6
+],
+"t1": 1.0
+}
+],
+"sky": "dusk",
+"year": "2000",
+"sfx": [
+{
+"n": "creak",
+"at": 0.2,
+"v": 0.22
+}
+],
+"song": "piano"
+},
+{
+"say": "The trip home is long and very quiet.",
+"k": "flight",
+"sky": "dusk",
+"props": [
+{
+"p": "plane",
+"x": 1500,
+"y": 420,
+"s": 1.2,
+"to": [
+500,
+520
+],
+"t1": 1.0
+}
+],
+"hold": 0.6
+},
+{
+"say": "Fine. If we can't join them...",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "sad",
+"mood2": "angry",
+"when": 0.55,
+"look": [
+0,
+-0.6
+]
+}
+],
+"by": "red",
+"sky": "night",
+"cam": [
+960,
+670,
+1.9
+],
+"cam2": [
+960,
+680,
+2.4
+],
+"ct1": 0.9
+},
+{
+"say": "...we'll have to beat them.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "angry",
+"look": [
+1,
+-0.5
+],
+"grow": 1
+}
+],
+"by": "red",
+"sky": "night",
+"cam": [
+960,
+650,
+1.55
+],
+"punch": 0.25,
+"sfx": [
+{
+"n": "boom",
+"at": 0.25,
+"v": 0.25
+}
+],
+"hold": 0.6
+},
+{
+"say": "To be fair, Blockbuster did believe in the internet. It picked a partner.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 620,
+"mood": "happy",
+"look": [
+1,
+-0.5
+],
+"hat": "captain"
+},
+{
+"c": "enron",
+"x": 1350,
+"mood": "happy",
+"look": [
+-1,
+0.4
+]
+}
+],
+"props": [
+{
+"p": "handshake",
+"x": 990,
+"y": 640,
+"s": 0.55,
+"at": 0.5
+}
+],
+"sky": "gold",
+"year": "2000",
+"song": "silly",
+"wipe": true,
+"sfx": [
+{
+"n": "ding",
+"at": 0.55,
+"v": 0.22
+}
+]
+},
+{
+"say": "The partner was Enron.",
+"k": "street",
+"cast": [
+{
+"c": "enron",
+"x": 960,
+"mood": "smug",
+"look": [
+0,
+0
+]
+}
+],
+"sky": "gold",
+"cam": [
+960,
+500,
+1.3
+],
+"cam2": [
+960,
+470,
+1.5
+],
+"punch": 0.45,
+"hold": 0.5,
+"sfx": [
+{
+"n": "boom",
+"at": 0.45,
+"v": 0.2
+}
+]
+},
+{
+"say": "The deal was to last twenty years. It lasted less than one.",
+"k": "street",
+"cast": [
+{
+"c": "enron",
+"x": 1350,
+"mood": "scared",
+"mood2": "sad",
+"when": 0.5,
+"sink": 0.75,
+"tilt": 9
+},
+{
+"c": "blue",
+"x": 560,
+"mood": "shock",
+"look": [
+1,
+0.3
+],
+"hat": "captain"
+}
+],
+"sky": "storm",
+"year": "2001",
+"quake": 0.3,
+"sfx": [
+{
+"n": "rumble",
+"at": 0.2,
+"v": 0.25
+},
+{
+"n": "splash",
+"at": 0.7,
+"v": 0.2
+}
+]
+},
+{
+"say": "Netflix is not doing great either. In two thousand one it lays off a third of its staff.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "sad"
+}
+],
+"sky": "storm",
+"weather": "rain",
+"year": "2001",
+"people": [
+{
+"x": 900,
+"to": 420,
+"sad": true,
+"hold": "box"
+},
+{
+"x": 780,
+"to": 260,
+"sad": true,
+"hold": "box",
+"k": 2
+},
+{
+"x": 660,
+"to": 100,
+"sad": true,
+"hold": "box",
+"k": 1
+}
+],
+"cam": [
+800,
+650,
+1.35
+],
+"sfx": [
+{
+"n": "creak",
+"at": 0.1,
+"v": 0.22
+}
+]
+},
+{
+"say": "Then, that Christmas, a lot of people unwrap a DVD player.",
+"k": "room",
+"sky": "snow",
+"props": [
+{
+"p": "box",
+"x": 620,
+"y": 690,
+"s": 1.0,
+"text": "DVD PLAYER",
+"drop": true
+},
+{
+"p": "box",
+"x": 1330,
+"y": 700,
+"s": 0.85,
+"text": "DVD PLAYER",
+"drop": true,
+"at": 0.25
+},
+{
+"p": "dvd",
+"x": 960,
+"y": 420,
+"s": 0.9,
+"at": 0.55
+}
+],
+"sfx": [
+{
+"n": "poof",
+"at": 0.15,
+"v": 0.22
+},
+{
+"n": "poof",
+"at": 0.4,
+"v": 0.22
+},
+{
+"n": "ding",
+"at": 0.6,
+"v": 0.22
+}
+],
+"song": "sunny"
+},
+{
+"say": "And they all need something to put in it.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "shock",
+"mood2": "happy",
+"when": 0.4,
+"hop": 0.45
+}
+],
+"sky": "snow",
+"weather": "snow",
+"year": "2001",
+"people": [
+{
+"x": -100,
+"to": 560,
+"hold": "dvd"
+},
+{
+"x": 2040,
+"to": 1360,
+"hold": "dvd",
+"k": 1
+},
+{
+"x": -340,
+"to": 340,
+"k": 3
+}
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.45,
+"v": 0.22
+}
+]
+},
+{
+"say": "In two thousand three, Netflix makes its first profit. Six and a half million dollars.",
+"k": "chart",
+"bars": [
+[
+"2001",
+0.6,
+"#8d7f86",
+"LOSS"
+],
+[
+"2002",
+0.9,
+"#8d7f86",
+"LOSS"
+],
+[
+"2003",
+6.5,
+"#e2463f",
+"+$6.5M"
+]
+],
+"year": "2003",
+"sfx": [
+{
+"n": "ding",
+"at": 0.6,
+"v": 0.22
+}
+]
+},
+{
+"say": "Meanwhile, somebody at Blockbuster finally reads Netflix's numbers.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "bored",
+"mood2": "shock",
+"when": 0.55,
+"look": [
+0,
+0.9
+],
+"hat": "captain"
+}
+],
+"props": [
+{
+"p": "paper",
+"x": 960,
+"y": 800,
+"s": 0.55,
+"sub": "NETFLIX REPORT",
+"text": "UP AGAIN"
+}
+],
+"sky": "dusk",
+"year": "2002",
+"cam": [
+960,
+600,
+1.4
+],
+"sfx": [
+{
+"n": "paper",
+"at": 0.1,
+"v": 0.3
+},
+{
+"n": "pop",
+"at": 0.55,
+"v": 0.22
+}
+],
+"song": "sneaky"
+},
+{
+"say": "Who let the little red one get this big?",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 520,
+"mood": "angry",
+"look": [
+1,
+-0.3
+],
+"hat": "captain"
+},
+{
+"c": "red",
+"x": 1430,
+"mood": "happy",
+"floors": 2,
+"look": [
+-1,
+0.5
+]
+}
+],
+"by": "blue",
+"year": "2002",
+"sky": "dusk",
+"cam": [
+960,
+560,
+1.1
+]
+},
+{
+"say": "Blockbuster buys a tiny online rental company in Arizona for one million dollars.",
+"k": "store",
+"n": 0,
+"dark": true,
+"props": [
+{
+"p": "laptop",
+"x": 960,
+"y": 720,
+"s": 1.5,
+"text": ""
+},
+{
+"p": "key",
+"x": 1500,
+"y": 560,
+"s": 1.0,
+"at": 0.5
+}
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.55,
+"v": 0.22
+}
+]
+},
+{
+"say": "A small team gets twenty-five million dollars and one order. Build our own Netflix.",
+"k": "room",
+"sky": "night",
+"wall": "#3f4a70",
+"props": [
+{
+"p": "money",
+"x": 520,
+"y": 640,
+"s": 1.1,
+"text": "$25 MILLION"
+},
+{
+"p": "paper",
+"x": 1300,
+"y": 540,
+"s": 0.9,
+"sub": "ORDER NO. 1",
+"text": "COPY NETFLIX",
+"at": 0.4
+}
+],
+"sfx": [
+{
+"n": "stamp",
+"at": 0.45,
+"v": 0.35
+}
+]
+},
+{
+"say": "It opens in August two thousand four. Nineteen ninety-nine a month.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 760,
+"mood": "happy",
+"hop": 0.5,
+"hat": "captain"
+},
+{
+"c": "shop",
+"x": 1430,
+"mood": "smug",
+"sign": "ONLINE",
+"pop": 0.3
+}
+],
+"props": [
+{
+"p": "star",
+"x": 1100,
+"y": 450,
+"s": 0.8,
+"text": "NEW!",
+"at": 0.5
+}
+],
+"sky": "noon",
+"year": "2004",
+"sfx": [
+{
+"n": "pop",
+"at": 0.3,
+"v": 0.22
+},
+{
+"n": "ding",
+"at": 0.6,
+"v": 0.22
+}
+],
+"song": "trixie"
+},
+{
+"say": "Look at me! I'm on the internet!",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "cute",
+"look": [
+0,
+-0.5
+],
+"hop": 0.1,
+"walk": 2,
+"hat": "captain"
+}
+],
+"by": "blue",
+"sky": "noon",
+"cam": [
+960,
+540,
+1.4
+],
+"cam2": [
+960,
+540,
+1.55
+],
+"weather": "confetti"
+},
+{
+"say": "This could have been the end of the story. But two months later, something moves in.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 760,
+"mood": "happy",
+"mood2": "scared",
+"when": 0.65,
+"look": [
+1,
+0.7
+],
+"hat": "captain"
+}
+],
+"debt": {
+"x": 2150,
+"to": 1330,
+"s": 1.1
+},
+"sky": "dusk",
+"year": "2004",
+"song": "piano",
+"quake": 0.75,
+"sfx": [
+{
+"n": "rumble",
+"at": 0.4,
+"v": 0.2
+}
+]
+},
+{
+"say": "Viacom, the owner, decides to let Blockbuster go.",
+"k": "street",
+"cast": [
+{
+"c": "viacom",
+"x": 1250,
+"mood": "bored",
+"to": 2250,
+"t0": 0.35
+},
+{
+"c": "blue",
+"x": 600,
+"mood": "happy",
+"mood2": "shock",
+"when": 0.5,
+"look": [
+1,
+-0.6
+],
+"hat": "captain"
+}
+],
+"sky": "dusk",
+"year": "2004",
+"sfx": [
+{
+"n": "creak",
+"at": 0.35,
+"v": 0.25
+}
+]
+},
+{
+"say": "Goodbye. I packed you a little something.",
+"k": "street",
+"cast": [
+{
+"c": "viacom",
+"x": 1350,
+"mood": "smug",
+"look": [
+-1,
+0.7
+]
+},
+{
+"c": "blue",
+"x": 560,
+"mood": "happy",
+"look": [
+1,
+-1
+],
+"s": 0.95,
+"hat": "captain"
+}
+],
+"by": "viacom",
+"props": [
+{
+"p": "box",
+"x": 960,
+"y": 800,
+"s": 0.55,
+"drop": true,
+"at": 0.4,
+"text": "TO: YOU"
+}
+],
+"sky": "dusk",
+"sfx": [
+{
+"n": "boom",
+"at": 0.55,
+"v": 0.2
+}
+]
+},
+{
+"say": "Hello. I'm roughly one billion dollars of debt.",
+"k": "street",
+"cast": [],
+"debt": {
+"x": 960,
+"y": 870,
+"s": 1.55,
+"mood": "happy",
+"label": "ABOUT $1 BILLION"
+},
+"by": "debt",
+"sky": "storm",
+"cam": [
+960,
+640,
+1.45
+],
+"cam2": [
+960,
+640,
+1.65
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.05,
+"v": 0.3
+}
+],
+"quake": 0.05
+},
+{
+"say": "I'll be staying.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 760,
+"mood": "scared",
+"sweat": true,
+"look": [
+1,
+0.6
+],
+"hat": "captain"
+}
+],
+"debt": {
+"x": 1240,
+"s": 1.3,
+"mood": "smug",
+"look": [
+-1,
+0
+]
+},
+"by": "debt",
+"sky": "storm",
+"cam": [
+960,
+600,
+1.35
+],
+"hold": 0.6
+},
+{
+"say": "Now the two of them fight for real, on price.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 1370,
+"mood": "angry",
+"look": [
+-1,
+0.3
+],
+"to": 1250,
+"hat": "captain"
+},
+{
+"c": "red",
+"x": 520,
+"mood": "angry",
+"floors": 1,
+"look": [
+1,
+-0.3
+],
+"to": 660
+}
+],
+"year": "2004",
+"sky": "pink",
+"song": "banjo",
+"wipe": true,
+"debt": {
+"x": 1760,
+"s": 0.6
+},
+"quake": 0.8,
+"sfx": [
+{
+"n": "boom",
+"at": 0.8,
+"v": 0.22
+}
+]
+},
+{
+"say": "Hastings said Blockbuster had thrown everything but the kitchen sink at them.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "scared",
+"look": [
+0,
+-0.9
+],
+"shake": true
+}
+],
+"sky": "pink",
+"year": "2004",
+"props": [
+{
+"p": "vhs",
+"x": -150,
+"y": 300,
+"s": 0.8,
+"to": [
+760,
+820
+],
+"t1": 0.4,
+"spin": 14,
+"arc": 200
+},
+{
+"p": "popcorn",
+"x": 2050,
+"y": 350,
+"s": 0.8,
+"to": [
+1200,
+820
+],
+"t0": 0.2,
+"t1": 0.6,
+"spin": -12,
+"arc": 200
+},
+{
+"p": "dvd",
+"x": -150,
+"y": 500,
+"s": 0.8,
+"to": [
+640,
+840
+],
+"t0": 0.4,
+"t1": 0.8,
+"arc": 260
+},
+{
+"p": "boot",
+"x": 2050,
+"y": 450,
+"s": 0.8,
+"to": [
+1320,
+830
+],
+"t0": 0.55,
+"t1": 0.95,
+"spin": -10,
+"arc": 240
+}
+],
+"cam": [
+960,
+620,
+1.3
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.0,
+"v": 0.22
+},
+{
+"n": "poof",
+"at": 0.4,
+"v": 0.22
+},
+{
+"n": "poof",
+"at": 0.8,
+"v": 0.22
+}
+]
+},
+{
+"say": "So the boss sent Hastings an actual kitchen sink.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "shock",
+"look": [
+0,
+-1
+]
+}
+],
+"sky": "pink",
+"props": [
+{
+"p": "sink",
+"x": 1330,
+"y": 790,
+"s": 1.0,
+"drop": true,
+"at": 0.45
+}
+],
+"quake": 0.6,
+"cam": [
+1100,
+660,
+1.5
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.3,
+"v": 0.22
+},
+{
+"n": "boom",
+"at": 0.6,
+"v": 0.35
+},
+{
+"n": "ding",
+"at": 0.65,
+"v": 0.22
+}
+],
+"hold": 0.6
+},
+{
+"say": "Then Blockbuster does the unthinkable. In January two thousand five, it drops late fees.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "sad",
+"mood2": "happy",
+"when": 0.7,
+"hat": "captain"
+}
+],
+"props": [
+{
+"p": "slip",
+"x": 1360,
+"y": 560,
+"s": 1.1,
+"sub": "$$$",
+"to": [
+1800,
+1150
+],
+"t0": 0.55,
+"t1": 0.95,
+"spin": 9,
+"arc": 260
+}
+],
+"sky": "gold",
+"year": "2005",
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.6,
+"v": 0.22
+}
+],
+"song": "sneaky"
+},
+{
+"say": "No more late fees! I'm a new building!",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "cute",
+"hop": 0.25,
+"look": [
+0,
+-0.4
+],
+"hat": "captain"
+}
+],
+"by": "blue",
+"props": [
+{
+"p": "flag",
+"x": 1330,
+"y": 620,
+"s": 1.2,
+"text": "NO LATE FEES",
+"c": "#ffe14d"
+}
+],
+"sky": "gold",
+"cam": [
+1050,
+540,
+1.25
+],
+"weather": "confetti",
+"sfx": [
+{
+"n": "pop",
+"at": 0.25,
+"v": 0.22
+}
+]
+},
+{
+"say": "There is a catch. Keep a movie a week past its due date, and they charge you to buy it.",
+"k": "store",
+"n": 2,
+"lines": true,
+"props": [
+{
+"p": "calendar",
+"x": 500,
+"y": 540,
+"s": 1.2,
+"sub": "DAYS LATE",
+"text": "8",
+"at": 0.2
+},
+{
+"p": "slip",
+"x": 1000,
+"y": 540,
+"s": 1.2,
+"text": "SOLD!",
+"sub": "TO YOU",
+"drop": true,
+"at": 0.55
+}
+],
+"sfx": [
+{
+"n": "stamp",
+"at": 0.65,
+"v": 0.35
+}
+]
+},
+{
+"say": "Many states object to the advertising. Blockbuster agrees to refunds and a clearer explanation.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "sad",
+"sweat": true,
+"look": [
+0,
+0.8
+],
+"hat": "captain"
+}
+],
+"sky": "storm",
+"year": "2005",
+"people": [
+{
+"x": -60,
+"to": 520,
+"sad": true,
+"hold": "slip"
+},
+{
+"x": -240,
+"to": 340,
+"sad": true,
+"hold": "slip",
+"k": 1
+},
+{
+"x": 2000,
+"to": 1420,
+"sad": true,
+"hold": "slip",
+"k": 2
+},
+{
+"x": 2200,
+"to": 1610,
+"sad": true,
+"hold": "slip",
+"k": 3
+}
+],
+"sfx": [
+{
+"n": "buzz",
+"at": 0.5,
+"v": 0.15
+}
+]
+},
+{
+"say": "So now the online business is expensive, and the favourite food is gone.",
+"k": "room",
+"sky": "night",
+"wall": "#4f3a5e",
+"props": [
+{
+"p": "laptop",
+"x": 560,
+"y": 720,
+"s": 1.2
+},
+{
+"p": "coins",
+"x": 560,
+"y": 450,
+"s": 0.9
+},
+{
+"p": "slip",
+"x": 1350,
+"y": 620,
+"s": 1.3,
+"sub": "$0"
+}
+],
+"zoom": 1.14,
+"sfx": [
+{
+"n": "tick",
+"at": 0.3,
+"v": 0.3
+}
+]
+},
+{
+"say": "That is when the phone rings.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "shock",
+"look": [
+1,
+0
+],
+"hat": "captain"
+}
+],
+"sky": "night",
+"props": [
+{
+"p": "phone",
+"x": 1400,
+"y": 780,
+"s": 1.0,
+"drop": true
+}
+],
+"year": "2005",
+"cam": [
+1100,
+610,
+1.4
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.25,
+"v": 0.4
+},
+{
+"n": "ding",
+"at": 0.55,
+"v": 0.4
+}
+],
+"song": "piano"
+},
+{
+"say": "A famous investor named Carl Icahn has bought nearly a tenth of the company.",
+"k": "street",
+"cast": [
+{
+"c": "investor",
+"x": 2300,
+"to": 1400,
+"mood": "bored",
+"look": [
+-1,
+0.6
+]
+},
+{
+"c": "blue",
+"x": 560,
+"mood": "scared",
+"look": [
+1,
+-0.8
+],
+"hat": "captain"
+}
+],
+"sky": "storm",
+"year": "2005",
+"quake": 0.85,
+"sfx": [
+{
+"n": "rumble",
+"at": 0.0,
+"v": 0.25
+},
+{
+"n": "boom",
+"at": 0.85,
+"v": 0.25
+}
+]
+},
+{
+"say": "He fights a shareholder vote, and wins three seats on the board.",
+"k": "street",
+"cast": [
+{
+"c": "investor",
+"x": 960,
+"mood": "smug",
+"look": [
+0,
+1
+]
+}
+],
+"sky": "storm",
+"props": [
+{
+"p": "sofa",
+"x": 420,
+"y": 820,
+"s": 0.7,
+"drop": true,
+"at": 0.3
+},
+{
+"p": "sofa",
+"x": 1500,
+"y": 820,
+"s": 0.7,
+"drop": true,
+"at": 0.5
+},
+{
+"p": "sofa",
+"x": 960,
+"y": 880,
+"s": 0.7,
+"drop": true,
+"at": 0.7
+}
+],
+"year": "2005",
+"cam": [
+960,
+540,
+1.05
+],
+"sfx": [
+{
+"n": "poof",
+"at": 0.45,
+"v": 0.22
+},
+{
+"n": "poof",
+"at": 0.65,
+"v": 0.22
+},
+{
+"n": "poof",
+"at": 0.85,
+"v": 0.22
+}
+]
+},
+{
+"say": "Let's talk about your pay.",
+"k": "street",
+"cast": [
+{
+"c": "investor",
+"x": 1250,
+"mood": "angry",
+"look": [
+-1,
+0.7
+]
+}
+],
+"by": "investor",
+"ots": {
+"c": "blue",
+"side": "l",
+"s": 1.7,
+"hat": "captain"
+},
+"sky": "storm",
+"cam": [
+1150,
+500,
+1.4
+]
+},
+{
+"say": "The boss was paid fifty-one million dollars for two thousand four. Icahn calls that too much.",
+"k": "room",
+"sky": "dusk",
+"deco": "frames",
+"props": [
+{
+"p": "check",
+"x": 960,
+"y": 600,
+"s": 1.6,
+"text": "$51,600,000",
+"sub": "THE BOSS"
+},
+{
+"p": "hat-captain",
+"x": 1600,
+"y": 700,
+"s": 0.8,
+"drop": true,
+"at": 0.5
+}
+],
+"sfx": [
+{
+"n": "stamp",
+"at": 0.2,
+"v": 0.3
+}
+]
+},
+{
+"say": "He and his people also dislike the expensive new internet thing.",
+"k": "street",
+"cast": [
+{
+"c": "investor",
+"x": 1380,
+"mood": "angry",
+"look": [
+-1,
+0.4
+]
+},
+{
+"c": "shop",
+"x": 560,
+"mood": "scared",
+"sign": "ONLINE",
+"sweat": true,
+"look": [
+1,
+-0.7
+]
+}
+],
+"sky": "storm",
+"year": "2005",
+"cam": [
+960,
+580,
+1.15
+],
+"sfx": [
+{
+"n": "creak",
+"at": 0.2,
+"v": 0.22
+}
+]
+},
+{
+"say": "It loses money!",
+"k": "street",
+"cast": [
+{
+"c": "investor",
+"x": 960,
+"mood": "angry",
+"shake": true
+}
+],
+"by": "investor",
+"sky": "storm",
+"cam": [
+960,
+440,
+1.8
+],
+"cam2": [
+960,
+440,
+2.0
+],
+"punch": 0.1
+},
+{
+"say": "It's the future!",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "angry",
+"hop": 0.1,
+"hat": "captain"
+}
+],
+"by": "blue",
+"sky": "storm",
+"cam": [
+960,
+540,
+1.6
+],
+"cam2": [
+960,
+540,
+1.8
+],
+"punch": 0.1
+},
+{
+"say": "So now Blockbuster has a war outside, a war inside, and a creature on the roof.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 720,
+"hat": "none",
+"mood": "scared",
+"sweat": true,
+"s": 1.05
+},
+{
+"c": "investor",
+"x": 1430,
+"mood": "smug",
+"s": 0.85,
+"look": [
+-1,
+0
+]
+},
+{
+"c": "red",
+"x": 270,
+"mood": "angry",
+"s": 0.9,
+"look": [
+1,
+-0.5
+]
+}
+],
+"debt": {
+"x": 720,
+"y": 312,
+"s": 0.7
+},
+"sky": "storm",
+"year": "2005",
+"cam": [
+880,
+540,
+1.0
+],
+"cam2": [
+860,
+500,
+1.1
+],
+"sfx": [
+{
+"n": "rumble",
+"at": 0.3,
+"v": 0.2
+}
+],
+"hold": 0.4
+},
+{
+"say": "Surely this is where the red house wins.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "smug",
+"floors": 2,
+"look": [
+1,
+-0.2
+]
+}
+],
+"sky": "dawn",
+"year": "2006",
+"cam": [
+960,
+560,
+1.3
+],
+"song": "whistle",
+"sfx": [
+{
+"n": "riser",
+"at": 0.3,
+"v": 0.14
+}
+],
+"hold": 0.3
+},
+{
+"say": "It is not.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "shock",
+"floors": 2,
+"look": [
+0,
+-1
+]
+}
+],
+"sky": "dawn",
+"cam": [
+960,
+520,
+1.9
+],
+"punch": 0.2,
+"props": [
+{
+"p": "star",
+"x": 960,
+"y": 260,
+"s": 0.01
+}
+],
+"hold": 0.6,
+"sfx": [
+{
+"n": "timestop",
+"at": 0.0,
+"v": 0.3
+}
+]
+},
+{
+"say": "At the end of two thousand six, Blockbuster finds the one weapon Netflix cannot copy.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "smug",
+"s": 1.2,
+"look": [
+-1,
+0.3
+],
+"hop": 0.6,
+"hat": "captain"
+}
+],
+"sky": "gold",
+"year": "2006",
+"song": "ukulele",
+"wipe": true,
+"cam": [
+960,
+640,
+1.35
+],
+"cam2": [
+960,
+470,
+1.0
+],
+"sfx": [
+{
+"n": "riser",
+"at": 0.0,
+"v": 0.2
+},
+{
+"n": "boom",
+"at": 0.7,
+"v": 0.25
+}
+]
+},
+{
+"say": "Its own stores.",
+"k": "store",
+"n": 4,
+"props": [
+{
+"p": "star",
+"x": 960,
+"y": 500,
+"s": 1.5,
+"text": "STORES",
+"drop": true
+}
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.2,
+"v": 0.25
+}
+],
+"hold": 0.5
+},
+{
+"say": "The plan is called Total Access. Rent online. Return the disc at a store.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 1300,
+"mood": "happy",
+"mood2": "cute",
+"when": 0.75,
+"look": [
+-1,
+0.3
+],
+"hat": "captain"
+}
+],
+"sky": "noon",
+"cam": [
+900,
+560,
+1.12
+],
+"cam2": [
+1060,
+560,
+1.22
+],
+"props": [
+{
+"p": "laptop",
+"x": 420,
+"y": 760,
+"s": 1.0,
+"text": ""
+},
+{
+"p": "board",
+"x": 760,
+"y": 330,
+"s": 0.75,
+"text": "TOTAL ACCESS",
+"at": 0.05
+},
+{
+"p": "dvd",
+"x": 420,
+"y": 680,
+"s": 0.6,
+"to": [
+1300,
+800
+],
+"t0": 0.4,
+"t1": 0.82,
+"arc": 330,
+"at": 0.35
+}
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.1,
+"v": 0.22
+},
+{
+"n": "whoosh",
+"at": 0.42,
+"v": 0.22
+},
+{
+"n": "ding",
+"at": 0.82,
+"v": 0.22
+}
+]
+},
+{
+"say": "Then walk out with another movie, free. Right now. No waiting for the mail.",
+"k": "store",
+"n": 3,
+"props": [
+{
+"p": "vhs",
+"x": 560,
+"y": 620,
+"s": 1.2,
+"text": "FREE",
+"to": [
+1300,
+620
+],
+"arc": 260,
+"t0": 0.1,
+"t1": 0.6
+},
+{
+"p": "popcorn",
+"x": 1480,
+"y": 790,
+"s": 1.0,
+"at": 0.5
+}
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.15,
+"v": 0.22
+},
+{
+"n": "ding",
+"at": 0.65,
+"v": 0.22
+}
+]
+},
+{
+"say": "Oh. Oh no. I don't have a door people can walk into.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "scared",
+"sweat": true,
+"look": [
+0,
+0.8
+]
+}
+],
+"by": "red",
+"sky": "storm",
+"cam": [
+960,
+670,
+1.85
+],
+"cam2": [
+960,
+680,
+2.05
+]
+},
+{
+"say": "Customers love it. Online membership about doubles in six weeks.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "happy",
+"grow": 1,
+"look": [
+0,
+-0.4
+],
+"hat": "captain"
+}
+],
+"sky": "gold",
+"year": "2007",
+"weather": "confetti",
+"people": [
+{
+"x": -80,
+"to": 560
+},
+{
+"x": -300,
+"to": 380,
+"k": 1
+},
+{
+"x": -520,
+"to": 200,
+"k": 2
+},
+{
+"x": 2000,
+"to": 1380,
+"k": 3
+},
+{
+"x": 2220,
+"to": 1560,
+"k": 4
+},
+{
+"x": 2450,
+"to": 1740,
+"k": 5
+}
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.2,
+"v": 0.22
+},
+{
+"n": "pop",
+"at": 0.45,
+"v": 0.22
+},
+{
+"n": "pop",
+"at": 0.7,
+"v": 0.22
+}
+],
+"song": "banjo"
+},
+{
+"say": "By early two thousand seven, it passes three million people.",
+"k": "chart",
+"bars": [
+[
+"AUTUMN 2006",
+1.5,
+"#3f6fc4",
+"1.5M"
+],
+[
+"END 2006",
+2.2,
+"#3f6fc4",
+"2.2M"
+],
+[
+"EARLY 2007",
+3.0,
+"#3f6fc4",
+"3M+"
+]
+],
+"sfx": [
+{
+"n": "riser",
+"at": 0.0,
+"v": 0.15
+},
+{
+"n": "ding",
+"at": 0.65,
+"v": 0.22
+}
+]
+},
+{
+"say": "Then comes a number Netflix really did not enjoy.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "scared",
+"look": [
+0,
+-0.6
+],
+"shake": true
+}
+],
+"sky": "storm",
+"year": "2007",
+"cam": [
+960,
+650,
+1.55
+],
+"cam2": [
+960,
+680,
+2.1
+],
+"sfx": [
+{
+"n": "riser",
+"at": 0.1,
+"v": 0.2
+}
+],
+"song": "piano"
+},
+{
+"say": "In one quarter of two thousand seven, Netflix loses fifty-five thousand subscribers.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 700,
+"mood": "shock",
+"mood2": "sad",
+"when": 0.5,
+"floors": 2,
+"tilt": -5
+}
+],
+"sky": "storm",
+"weather": "rain",
+"year": "2007",
+"people": [
+{
+"x": 760,
+"to": 2150,
+"hold": "vhs"
+},
+{
+"x": 620,
+"to": 1920,
+"k": 1
+},
+{
+"x": 500,
+"to": 1720,
+"k": 2
+},
+{
+"x": 380,
+"to": 1560,
+"k": 3,
+"hold": "vhs"
+}
+],
+"props": [
+{
+"p": "board",
+"x": 1300,
+"y": 420,
+"s": 0.85,
+"text": "-55,000",
+"sub": "SUBSCRIBERS",
+"drop": true,
+"at": 0.45
+}
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.58,
+"v": 0.3
+}
+]
+},
+{
+"say": "I'm winning. I'm actually winning!",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "shock",
+"mood2": "cute",
+"when": 0.45,
+"hop": 0.5,
+"hat": "captain"
+}
+],
+"by": "blue",
+"sky": "gold",
+"cam": [
+960,
+500,
+1.4
+],
+"weather": "confetti",
+"sfx": [
+{
+"n": "ding",
+"at": 0.5,
+"v": 0.22
+}
+]
+},
+{
+"say": "Randolph, who had left by then, later said it got very scary.",
+"k": "room",
+"sky": "night",
+"wall": "#3f4a70",
+"props": [
+{
+"p": "paper",
+"x": 960,
+"y": 560,
+"s": 1.15,
+"sub": "THE TOWN NEWS",
+"text": "BLUE IS WINNING"
+}
+],
+"sfx": [
+{
+"n": "paper",
+"at": 0.1,
+"v": 0.35
+}
+]
+},
+{
+"say": "And then Netflix's boss comes to Blockbuster again.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 150,
+"to": 680,
+"mood": "sad",
+"look": [
+1,
+-0.6
+],
+"floors": 1
+},
+{
+"c": "blue",
+"x": 1400,
+"mood": "smug",
+"look": [
+-1,
+0.6
+],
+"hat": "captain"
+}
+],
+"sky": "dusk",
+"year": "2007",
+"sfx": [
+{
+"n": "creak",
+"at": 0.2,
+"v": 0.22
+}
+],
+"song": "sneaky"
+},
+{
+"say": "Last time I asked you to buy me.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "sad",
+"mood2": "smug",
+"when": 0.7,
+"look": [
+1,
+-0.6
+]
+}
+],
+"by": "red",
+"ots": {
+"c": "blue",
+"side": "r",
+"s": 1.7,
+"hat": "captain"
+},
+"sky": "dusk",
+"cam": [
+960,
+660,
+1.75
+],
+"cam2": [
+950,
+660,
+1.9
+]
+},
+{
+"say": "How about I buy your online business instead? You get peace. I get to sleep.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 520,
+"mood": "happy",
+"look": [
+1,
+-0.5
+]
+},
+{
+"c": "blue",
+"x": 1380,
+"mood": "bored",
+"mood2": "happy",
+"when": 0.7,
+"look": [
+-1,
+0.5
+],
+"hat": "captain"
+}
+],
+"by": "red",
+"props": [
+{
+"p": "flag",
+"x": 800,
+"y": 700,
+"s": 0.8
+}
+],
+"sky": "dusk",
+"cam": [
+960,
+590,
+1.2
+]
+},
+{
+"say": "Customers could still return discs to Blockbuster stores. Both sides would win.",
+"k": "room",
+"sky": "dusk",
+"deco": "frames",
+"props": [
+{
+"p": "handshake",
+"x": 960,
+"y": 700,
+"s": 1.5
+},
+{
+"p": "dvd",
+"x": 960,
+"y": 370,
+"s": 0.7,
+"at": 0.4,
+"float": true
+}
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.3,
+"v": 0.22
+}
+]
+},
+{
+"say": "The deal nearly happens.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 1190,
+"mood": "happy",
+"look": [
+-1,
+0.4
+],
+"to": 1090,
+"hat": "captain"
+},
+{
+"c": "red",
+"x": 580,
+"mood": "happy",
+"look": [
+1,
+-0.4
+],
+"to": 740
+}
+],
+"sky": "gold",
+"props": [
+{
+"p": "handshake",
+"x": 915,
+"y": 800,
+"s": 0.55,
+"at": 0.45
+}
+],
+"cam": [
+920,
+600,
+1.4
+],
+"hold": 0.3,
+"sfx": [
+{
+"n": "riser",
+"at": 0.0,
+"v": 0.16
+}
+]
+},
+{
+"say": "But there's a problem. Every free movie costs Blockbuster about two dollars.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "happy",
+"mood2": "shock",
+"when": 0.55,
+"look": [
+1,
+0.5
+],
+"hat": "captain"
+}
+],
+"props": [
+{
+"p": "coins",
+"x": 1420,
+"y": 560,
+"s": 1.2
+}
+],
+"debt": {
+"x": 1500,
+"s": 0.9,
+"grow": 0.25
+},
+"sky": "storm",
+"year": "2007",
+"sfx": [
+{
+"n": "buzz",
+"at": 0.55,
+"v": 0.18
+}
+]
+},
+{
+"say": "In just three months, Blockbuster loses forty-six million dollars, much of it on advertising.",
+"k": "chart",
+"bars": [
+[
+"FIRST 3 MONTHS, 2007",
+46,
+"#c02f3c",
+"-$46M"
+]
+],
+"debt": {
+"x": 1500,
+"s": 0.9
+},
+"sfx": [
+{
+"n": "boom",
+"at": 0.6,
+"v": 0.2
+}
+]
+},
+{
+"say": "Delicious. Keep giving them away.",
+"k": "street",
+"cast": [],
+"debt": {
+"x": 960,
+"s": 1.6,
+"mood": "cute",
+"grow": 0.2
+},
+"by": "debt",
+"sky": "storm",
+"props": [
+{
+"p": "coins",
+"x": 960,
+"y": 560,
+"s": 0.9
+}
+],
+"cam": [
+960,
+650,
+1.55
+]
+},
+{
+"say": "Netflix needs a miracle. What it gets is an argument about a bonus.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "sad",
+"mood2": "shock",
+"when": 0.6,
+"look": [
+0,
+-1
+]
+}
+],
+"sky": "night",
+"year": "2007",
+"props": [
+{
+"p": "check",
+"x": 960,
+"y": 330,
+"s": 0.8,
+"text": "BONUS",
+"drop": true,
+"at": 0.5
+}
+],
+"cam": [
+960,
+560,
+1.2
+],
+"quake": 0.65,
+"sfx": [
+{
+"n": "boom",
+"at": 0.65,
+"v": 0.3
+}
+],
+"hold": 0.5
+},
+{
+"say": "The year before had gone well, so the boss is due a bonus of over seven million dollars.",
+"k": "room",
+"sky": "gold",
+"song": "trixie",
+"wipe": true,
+"props": [
+{
+"p": "check",
+"x": 900,
+"y": 610,
+"s": 1.6,
+"text": "$7,600,000",
+"sub": "BONUS"
+},
+{
+"p": "hat-captain",
+"x": 1520,
+"y": 710,
+"s": 0.85
+}
+],
+"sfx": [
+{
+"n": "paper",
+"at": 0.1,
+"v": 0.3
+}
+]
+},
+{
+"say": "For what?",
+"k": "street",
+"cast": [
+{
+"c": "investor",
+"x": 960,
+"mood": "shock",
+"mood2": "angry",
+"when": 0.5
+}
+],
+"by": "investor",
+"sky": "storm",
+"cam": [
+960,
+420,
+1.7
+],
+"punch": 0.1,
+"hold": 0.4
+},
+{
+"say": "For winning!",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "angry",
+"look": [
+1,
+-0.5
+],
+"hop": 0.15,
+"hat": "captain"
+}
+],
+"by": "blue",
+"sky": "storm",
+"ots": {
+"c": "investor",
+"side": "r",
+"s": 1.5
+},
+"cam": [
+1000,
+540,
+1.35
+]
+},
+{
+"say": "They argue. The investor wants to pay much less. The boss wants what he earned.",
+"k": "room",
+"sky": "storm",
+"wall": "#4f3a5e",
+"props": [
+{
+"p": "rope",
+"x": 960,
+"y": 640,
+"s": 2.0
+},
+{
+"p": "check",
+"x": 960,
+"y": 650,
+"s": 1.15,
+"text": "BONUS",
+"float": true
+},
+{
+"p": "hat-captain",
+"x": 400,
+"y": 640,
+"s": 0.9,
+"float": true
+},
+{
+"p": "money",
+"x": 1540,
+"y": 620,
+"s": 0.85,
+"float": true
+}
+],
+"quake": 0.5,
+"sfx": [
+{
+"n": "creak",
+"at": 0.1,
+"v": 0.3
+},
+{
+"n": "creak",
+"at": 0.55,
+"v": 0.3
+}
+]
+},
+{
+"say": "In March two thousand seven, the boss agrees to go, with a smaller bonus and a buyout.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 760,
+"mood": "sad",
+"look": [
+1,
+-0.4
+],
+"hat": "captain"
+},
+{
+"c": "investor",
+"x": 1450,
+"mood": "smug",
+"look": [
+-1,
+0.6
+]
+}
+],
+"sky": "dusk",
+"year": "2007",
+"props": [
+{
+"p": "box",
+"x": 1100,
+"y": 830,
+"s": 0.45,
+"text": "DESK STUFF",
+"drop": true,
+"at": 0.6
+}
+],
+"sfx": [
+{
+"n": "stamp",
+"at": 0.65,
+"v": 0.3
+}
+],
+"song": "piano"
+},
+{
+"say": "Goodbye, everybody.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "sad",
+"hat": "none",
+"look": [
+1,
+-0.8
+]
+}
+],
+"by": "blue",
+"sky": "dusk",
+"props": [
+{
+"p": "hat-captain",
+"x": 870,
+"y": 260,
+"s": 0.85,
+"to": [
+2100,
+150
+],
+"arc": 120,
+"spin": 5,
+"t0": 0.3,
+"t1": 1.0
+}
+],
+"cam": [
+960,
+520,
+1.2
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.35,
+"v": 0.22
+}
+],
+"hold": 0.6
+},
+{
+"say": "In July, a new hat arrives. It belongs to James Keyes, who used to run Seven Eleven.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"mood": "shock",
+"mood2": "happy",
+"when": 0.7,
+"hat": "none",
+"look": [
+0,
+-1
+]
+}
+],
+"sky": "noon",
+"year": "2007",
+"props": [
+{
+"p": "hat-bowler",
+"x": 870,
+"y": 235,
+"s": 0.85,
+"drop": true,
+"at": 0.35
+}
+],
+"cam": [
+960,
+500,
+1.2
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.3,
+"v": 0.22
+},
+{
+"n": "boom",
+"at": 0.48,
+"v": 0.2
+}
+],
+"song": "silly"
+},
+{
+"say": "Stores! We are a store company. Let's be really good at stores.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"hat": "bowler",
+"mood": "happy",
+"look": [
+0,
+0.2
+]
+}
+],
+"by": "blue",
+"sky": "noon",
+"cam": [
+960,
+530,
+1.45
+],
+"cam2": [
+960,
+530,
+1.6
+]
+},
+{
+"say": "About that truce?",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 620,
+"mood": "happy",
+"look": [
+1,
+-0.7
+],
+"floors": 1
+},
+{
+"c": "blue",
+"x": 1350,
+"hat": "bowler",
+"mood": "bored",
+"look": [
+-1,
+0.6
+]
+}
+],
+"by": "red",
+"sky": "noon",
+"props": [
+{
+"p": "flag",
+"x": 790,
+"y": 720,
+"s": 0.8
+}
+],
+"cam": [
+960,
+570,
+1.2
+]
+},
+{
+"say": "No, thank you.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"hat": "bowler",
+"mood": "bored",
+"look": [
+1,
+-0.2
+]
+}
+],
+"by": "blue",
+"sky": "noon",
+"ots": {
+"c": "red",
+"side": "l",
+"s": 2.0
+},
+"cam": [
+870,
+540,
+1.55
+],
+"sfx": [
+{
+"n": "buzz",
+"at": 0.4,
+"v": 0.18
+}
+],
+"hold": 0.4
+},
+{
+"say": "The online price goes up. The free swaps in stores are cut off.",
+"k": "store",
+"n": 2,
+"dark": true,
+"props": [
+{
+"p": "slip",
+"x": 620,
+"y": 540,
+"s": 1.3,
+"text": "PRICE",
+"sub": "UP",
+"drop": true
+},
+{
+"p": "board",
+"x": 1340,
+"y": 560,
+"s": 0.9,
+"text": "NO FREE SWAPS",
+"drop": true,
+"at": 0.5
+}
+],
+"sfx": [
+{
+"n": "stamp",
+"at": 0.2,
+"v": 0.3
+},
+{
+"n": "stamp",
+"at": 0.65,
+"v": 0.3
+}
+]
+},
+{
+"say": "And that huge online growth stops.",
+"k": "chart",
+"bars": [
+[
+"THEN",
+3,
+"#3f6fc4",
+"3M"
+],
+[
+"GROWTH",
+3,
+"#8d7f86",
+"STOPPED"
+]
+],
+"sfx": [
+{
+"n": "poof",
+"at": 0.6,
+"v": 0.22
+}
+],
+"song": "sneaky"
+},
+{
+"say": "Wait. They're just... stopping?",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "shock",
+"mood2": "happy",
+"when": 0.6,
+"floors": 1,
+"look": [
+1,
+-0.3
+]
+}
+],
+"by": "red",
+"sky": "pink",
+"cam": [
+960,
+620,
+1.75
+],
+"cam2": [
+960,
+620,
+1.9
+]
+},
+{
+"say": "The author Gina Keating put it bluntly. The best thing that happened to Netflix was that boss leaving.",
+"k": "room",
+"sky": "night",
+"deco": "frames",
+"props": [
+{
+"p": "hat-captain",
+"x": 560,
+"y": 700,
+"s": 1.4,
+"drop": true
+},
+{
+"p": "paper",
+"x": 1230,
+"y": 560,
+"s": 1.0,
+"sub": "NETFLIXED",
+"text": "BY G. KEATING",
+"at": 0.2
+}
+],
+"zoom": 1.2,
+"sfx": [
+{
+"n": "poof",
+"at": 0.2,
+"v": 0.22
+}
+]
+},
+{
+"say": "Netflix, meanwhile, had started something new that January. Streaming.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "happy",
+"floors": 2,
+"look": [
+0,
+-0.8
+]
+}
+],
+"sky": "night",
+"year": "2007",
+"props": [
+{
+"p": "tv",
+"x": 1330,
+"y": 500,
+"s": 0.7,
+"at": 0.45
+},
+{
+"p": "tv",
+"x": 590,
+"y": 420,
+"s": 0.55,
+"at": 0.65
+}
+],
+"cam": [
+960,
+540,
+1.1
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.45,
+"v": 0.22
+},
+{
+"n": "pop",
+"at": 0.65,
+"v": 0.22
+}
+],
+"song": "sunny"
+},
+{
+"say": "It starts tiny. A thousand films, against seventy thousand on disc.",
+"k": "room",
+"sky": "night",
+"wall": "#3f4a70",
+"props": [
+{
+"p": "laptop",
+"x": 540,
+"y": 720,
+"s": 1.1,
+"text": "1,000"
+},
+{
+"p": "dvd",
+"x": 1250,
+"y": 680,
+"s": 0.9
+},
+{
+"p": "dvd",
+"x": 1420,
+"y": 640,
+"s": 1.0
+},
+{
+"p": "dvd",
+"x": 1590,
+"y": 690,
+"s": 0.9
+},
+{
+"p": "board",
+"x": 1420,
+"y": 390,
+"s": 0.7,
+"text": "70,000",
+"at": 0.45
+}
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.45,
+"v": 0.22
+}
+]
+},
+{
+"say": "Blockbuster buys a movie download service, but in two thousand eight it is also shopping elsewhere.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 620,
+"hat": "bowler",
+"mood": "happy",
+"look": [
+1,
+-0.2
+],
+"to": 780
+},
+{
+"c": "circuit",
+"x": 1420,
+"mood": "sad",
+"look": [
+-1,
+0.3
+],
+"crack": 2
+}
+],
+"sky": "dusk",
+"year": "2008",
+"sfx": [
+{
+"n": "creak",
+"at": 0.4,
+"v": 0.22
+}
+]
+},
+{
+"say": "It offers to buy Circuit City, an electronics chain in deep trouble. Then it thinks better of it.",
+"k": "street",
+"cast": [
+{
+"c": "circuit",
+"x": 1100,
+"mood": "happy",
+"mood2": "sad",
+"when": 0.55,
+"sink": 0.45,
+"tilt": 6,
+"crack": 3
+},
+{
+"c": "blue",
+"x": 440,
+"hat": "bowler",
+"mood": "shock",
+"look": [
+1,
+0
+],
+"to": 240,
+"t0": 0.55
+}
+],
+"sky": "storm",
+"year": "2008",
+"quake": 0.6,
+"sfx": [
+{
+"n": "rumble",
+"at": 0.55,
+"v": 0.25
+}
+]
+},
+{
+"say": "Meanwhile, more rivals move in. Redbox rental machines. Movies on demand.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 760,
+"hat": "bowler",
+"mood": "smug",
+"mood2": "shock",
+"when": 0.6,
+"look": [
+1,
+0.1
+]
+},
+{
+"c": "shop",
+"x": 2150,
+"to": 1290,
+"t1": 0.4,
+"mood": "smug",
+"s": 1.15,
+"sign": "REDBOX",
+"look": [
+-1,
+0
+]
+},
+{
+"c": "shop",
+"x": 2350,
+"to": 1680,
+"t0": 0.25,
+"t1": 0.75,
+"mood": "happy",
+"s": 1.15,
+"sign": "ON DEMAND",
+"look": [
+-1,
+0
+]
+},
+{
+"c": "red",
+"x": 230,
+"mood": "smug",
+"floors": 3,
+"look": [
+1,
+0.5
+]
+}
+],
+"sky": "snow",
+"weather": "snow",
+"year": "2008",
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+980,
+540,
+1.08
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.3,
+"v": 0.22
+},
+{
+"n": "pop",
+"at": 0.65,
+"v": 0.22
+}
+]
+},
+{
+"say": "Don't forget me.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "bored",
+"floors": 3
+}
+],
+"by": "red",
+"sky": "snow",
+"weather": "snow",
+"cam": [
+960,
+530,
+1.5
+],
+"cam2": [
+960,
+500,
+1.7
+],
+"hold": 0.5,
+"sfx": [
+{
+"n": "pop",
+"at": 0.2,
+"v": 0.22
+}
+]
+},
+{
+"say": "Then, in two thousand eight, the banks get frightened, and lending dries up.",
+"k": "street",
+"cast": [
+{
+"c": "shop",
+"x": 960,
+"mood": "scared",
+"sign": "BANK",
+"board": 1,
+"s": 1.4
+}
+],
+"sky": "storm",
+"weather": "rain",
+"year": "2008",
+"cam": [
+960,
+640,
+1.2
+],
+"quake": 0.5,
+"sfx": [
+{
+"n": "siren",
+"at": 0.2,
+"v": 0.12
+},
+{
+"n": "stamp",
+"at": 0.55,
+"v": 0.35
+}
+],
+"song": "piano"
+},
+{
+"say": "Which is a bad moment to be carrying a creature made of debt.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 860,
+"hat": "bowler",
+"mood": "scared",
+"sweat": true,
+"crack": 1,
+"lean": 4
+}
+],
+"debt": {
+"x": 860,
+"y": 312,
+"s": 0.95,
+"mood": "happy"
+},
+"sky": "storm",
+"year": "2009",
+"cam": [
+900,
+500,
+1.1
+],
+"quake": 0.7,
+"sfx": [
+{
+"n": "creak",
+"at": 0.3,
+"v": 0.3
+}
+],
+"wipe": true
+},
+{
+"say": "I'm heavier in a recession.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"hat": "bowler",
+"mood": "sad",
+"look": [
+0,
+-1
+],
+"crack": 1
+}
+],
+"debt": {
+"x": 960,
+"y": 312,
+"s": 0.95,
+"mood": "cute"
+},
+"by": "debt",
+"sky": "storm",
+"cam": [
+960,
+250,
+2.1
+],
+"cam2": [
+960,
+250,
+2.3
+]
+},
+{
+"say": "By two thousand ten, the debt is still nearly one billion dollars.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"hat": "bowler",
+"mood": "sad",
+"crack": 2,
+"look": [
+0,
+-1
+],
+"sink": 0.08
+}
+],
+"debt": {
+"x": 1500,
+"s": 1.25,
+"label": "NEARLY $1B"
+},
+"sky": "night",
+"year": "2010",
+"sfx": [
+{
+"n": "rumble",
+"at": 0.2,
+"v": 0.2
+}
+]
+},
+{
+"say": "In March, the company's own auditors say they have substantial doubt it can survive.",
+"k": "room",
+"sky": "storm",
+"wall": "#4f3a5e",
+"props": [
+{
+"p": "paper",
+"x": 960,
+"y": 530,
+"s": 1.3,
+"sub": "AUDITORS' REPORT",
+"text": "SUBSTANTIAL DOUBT"
+}
+],
+"sfx": [
+{
+"n": "stamp",
+"at": 0.45,
+"v": 0.35
+}
+]
+},
+{
+"say": "Late charges quietly come back.",
+"k": "store",
+"n": 2,
+"empty": 0.3,
+"props": [
+{
+"p": "slip",
+"x": 960,
+"y": 520,
+"s": 1.6,
+"sub": "+$1",
+"drop": true,
+"at": 0.25
+}
+],
+"sfx": [
+{
+"n": "creak",
+"at": 0.1,
+"v": 0.22
+},
+{
+"n": "stamp",
+"at": 0.45,
+"v": 0.35
+}
+]
+},
+{
+"say": "Oh, now you want your old food back.",
+"k": "street",
+"cast": [],
+"debt": {
+"x": 1350,
+"s": 1.1,
+"mood": "smug",
+"look": [
+-1,
+0
+]
+},
+"by": "debt",
+"sky": "storm",
+"ots": {
+"c": "blue",
+"side": "l",
+"s": 1.6,
+"hat": "bowler"
+},
+"cam": [
+1200,
+640,
+1.4
+]
+},
+{
+"say": "It cannot make an interest payment of forty-two million dollars.",
+"k": "room",
+"sky": "night",
+"deco": "frames",
+"props": [
+{
+"p": "check",
+"x": 960,
+"y": 610,
+"s": 1.5,
+"text": "$42,400,000",
+"sub": "DUE"
+},
+{
+"p": "stamp",
+"x": 1150,
+"y": 700,
+"s": 1.3,
+"text": "NOT PAID",
+"drop": true,
+"at": 0.55
+}
+],
+"sfx": [
+{
+"n": "buzz",
+"at": 0.55,
+"v": 0.2
+}
+]
+},
+{
+"say": "On September twenty-third, two thousand ten, Blockbuster files for bankruptcy.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"hat": "bowler",
+"mood": "sad",
+"crack": 3,
+"board": 0.5,
+"sleep": false,
+"tilt": -3
+}
+],
+"debt": {
+"x": 1520,
+"s": 1.0
+},
+"sky": "night",
+"weather": "rain",
+"year": "2010",
+"cam": [
+960,
+580,
+1.15
+],
+"cam2": [
+960,
+600,
+1.35
+],
+"quake": 0.6,
+"sfx": [
+{
+"n": "boom",
+"at": 0.6,
+"v": 0.35
+}
+],
+"hold": 0.7
+},
+{
+"say": "That same year, Netflix reaches twenty million subscribers.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "happy",
+"floors": 4,
+"grow": 1,
+"look": [
+0,
+-0.5
+]
+}
+],
+"sky": "dawn",
+"year": "2010",
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+960,
+450,
+1.08
+],
+"weather": "confetti",
+"sfx": [
+{
+"n": "riser",
+"at": 0.0,
+"v": 0.18
+},
+{
+"n": "ding",
+"at": 0.75,
+"v": 0.22
+}
+],
+"song": "tender"
+},
+{
+"say": "A year later, a satellite company called Dish buys what is left for three hundred and twenty million.",
+"k": "street",
+"cast": [
+{
+"c": "dish",
+"x": 2200,
+"to": 1350,
+"mood": "happy",
+"look": [
+-1,
+0.3
+]
+},
+{
+"c": "blue",
+"x": 620,
+"hat": "none",
+"mood": "sad",
+"crack": 2,
+"look": [
+1,
+0
+]
+}
+],
+"sky": "gold",
+"year": "2011",
+"props": [
+{
+"p": "check",
+"x": 980,
+"y": 520,
+"s": 0.95,
+"text": "$320M",
+"sub": "FROM DISH",
+"at": 0.5
+}
+],
+"sfx": [
+{
+"n": "paper",
+"at": 0.5,
+"v": 0.3
+}
+]
+},
+{
+"say": "Then the stores go dark. By early two thousand fourteen, the company has closed all of its own.",
+"k": "map",
+"mode": "shrink",
+"zoom": 1.12,
+"sfx": [
+{
+"n": "poof",
+"at": 0.15,
+"v": 0.22
+},
+{
+"n": "poof",
+"at": 0.4,
+"v": 0.22
+},
+{
+"n": "poof",
+"at": 0.65,
+"v": 0.22
+}
+]
+},
+{
+"say": "The British ones close too.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"hat": "none",
+"mood": "sad",
+"sleep": true,
+"board": 1,
+"sign": "BLOCKBUSTER UK"
+}
+],
+"sky": "snow",
+"weather": "rain",
+"year": "2013",
+"cam": [
+960,
+620,
+1.35
+],
+"sfx": [
+{
+"n": "stamp",
+"at": 0.3,
+"v": 0.3
+}
+]
+},
+{
+"say": "Some owners who only rented the name keep going. One by one, they give up.",
+"k": "store",
+"n": 3,
+"empty": 0.75,
+"sfx": [
+{
+"n": "creak",
+"at": 0.3,
+"v": 0.25
+}
+]
+},
+{
+"say": "In two thousand eighteen, only one is left in the United States.",
+"k": "map",
+"pins": [
+[
+-121.3,
+44.06,
+"BEND, OREGON"
+]
+],
+"mode": "none",
+"zoom": 1.14,
+"sfx": [
+{
+"n": "pop",
+"at": 0.15,
+"v": 0.35
+},
+{
+"n": "ding",
+"at": 0.45,
+"v": 0.22
+}
+]
+},
+{
+"say": "In two thousand twenty, it becomes the last one in the world.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"hat": "none",
+"mood": "happy",
+"mood2": "cute",
+"when": 0.5,
+"s": 0.95,
+"name": "BEND, OREGON"
+}
+],
+"sky": "dawn",
+"mountains": true,
+"year": "2020",
+"cam": [
+960,
+470,
+0.95
+],
+"cam2": [
+960,
+610,
+1.25
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.0,
+"v": 0.22
+},
+{
+"n": "ding",
+"at": 0.5,
+"v": 0.22
+}
+],
+"song": "ukulele"
+},
+{
+"say": "Its manager is Sandi Harding, and people travel from far away to stand inside it.",
+"k": "store",
+"n": 5,
+"props": [
+{
+"p": "board",
+"x": 960,
+"y": 520,
+"s": 0.95,
+"text": "SANDI HARDING",
+"sub": "MANAGER",
+"drop": true,
+"at": 0.1
+}
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.4,
+"v": 0.22
+}
+]
+},
+{
+"say": "It was even listed for nineteen nineties sleepovers.",
+"k": "room",
+"sky": "night",
+"deco": "frames",
+"props": [
+{
+"p": "sofa",
+"x": 660,
+"y": 760,
+"s": 1.2
+},
+{
+"p": "tv",
+"x": 1350,
+"y": 660,
+"s": 1.0
+},
+{
+"p": "popcorn",
+"x": 1000,
+"y": 720,
+"s": 0.85,
+"at": 0.3
+}
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.3,
+"v": 0.22
+}
+]
+},
+{
+"say": "I'm still open. I have never been so popular.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 960,
+"hat": "party",
+"mood": "cute",
+"look": [
+0,
+0
+],
+"hop": 0.45
+}
+],
+"by": "blue",
+"sky": "pink",
+"mountains": true,
+"people": [
+{
+"x": -60,
+"to": 520,
+"hold": "vhs"
+},
+{
+"x": 1980,
+"to": 1420,
+"k": 1
+}
+],
+"cam": [
+960,
+560,
+1.3
+],
+"weather": "confetti",
+"sfx": [
+{
+"n": "pop",
+"at": 0.45,
+"v": 0.22
+}
+]
+},
+{
+"say": "So, who saved Netflix?",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "bored",
+"mood2": "shock",
+"when": 0.5,
+"floors": 3,
+"look": [
+0,
+0
+]
+}
+],
+"sky": "night",
+"year": "2026",
+"props": [
+{
+"p": "question",
+"x": 1400,
+"y": 470,
+"s": 1.2,
+"at": 0.3
+}
+],
+"cam": [
+1080,
+540,
+1.3
+],
+"cam2": [
+1080,
+540,
+1.45
+],
+"sfx": [
+{
+"n": "riser",
+"at": 0.0,
+"v": 0.2
+}
+],
+"song": "sneaky",
+"hold": 0.4
+},
+{
+"say": "In two thousand nine, Hastings said it himself. If it hadn't been for their debt, they could have killed us.",
+"k": "room",
+"sky": "dusk",
+"deco": "frames",
+"props": [
+{
+"p": "paper",
+"x": 960,
+"y": 530,
+"s": 1.25,
+"sub": "HASTINGS, 2009",
+"text": "THE DEBT"
+}
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.6,
+"v": 0.2
+}
+],
+"hold": 0.4
+},
+{
+"say": "You're welcome.",
+"k": "street",
+"cast": [],
+"debt": {
+"x": 960,
+"s": 1.6,
+"mood": "happy"
+},
+"by": "debt",
+"sky": "pink",
+"cam": [
+960,
+640,
+1.5
+],
+"cam2": [
+960,
+640,
+1.65
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.2,
+"v": 0.22
+}
+],
+"hold": 0.6
+},
+{
+"say": "But debt had help. Randolph says Icahn's fight rescued Netflix just when Blockbuster had a real chance.",
+"k": "street",
+"cast": [
+{
+"c": "investor",
+"x": 1380,
+"mood": "bored",
+"look": [
+-1,
+0.5
+]
+},
+{
+"c": "red",
+"x": 560,
+"mood": "happy",
+"floors": 2,
+"look": [
+1,
+-0.7
+]
+}
+],
+"sky": "dusk",
+"year": "2007",
+"sfx": [
+{
+"n": "ding",
+"at": 0.5,
+"v": 0.22
+}
+]
+},
+{
+"say": "Even Icahn later wrote that without the fight over that bonus, things might have turned out differently.",
+"k": "room",
+"sky": "night",
+"wall": "#4f3a5e",
+"props": [
+{
+"p": "check",
+"x": 800,
+"y": 610,
+"s": 1.45,
+"text": "BONUS"
+},
+{
+"p": "question",
+"x": 1440,
+"y": 540,
+"s": 1.1,
+"at": 0.55
+}
+],
+"sfx": [
+{
+"n": "paper",
+"at": 0.1,
+"v": 0.3
+}
+]
+},
+{
+"say": "And the boss who turned Netflix down for fifty million? One last thing about that hat.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "happy",
+"floors": 2,
+"look": [
+0,
+-1
+]
+}
+],
+"sky": "gold",
+"year": "2007",
+"props": [
+{
+"p": "hat-captain",
+"x": -200,
+"y": 200,
+"s": 0.9,
+"to": [
+640,
+420
+],
+"arc": 100,
+"spin": 0,
+"t0": 0.3,
+"t1": 1.0
+}
+],
+"cam": [
+960,
+540,
+1.1
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.35,
+"v": 0.22
+},
+{
+"n": "riser",
+"at": 0.2,
+"v": 0.18
+}
+],
+"song": "whistle",
+"hold": 0.4
+},
+{
+"say": "After he left, he sold his Blockbuster shares, and put that money into Netflix.",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "shock",
+"mood2": "cute",
+"when": 0.75,
+"floors": 2,
+"look": [
+0,
+-1
+]
+}
+],
+"sky": "gold",
+"year": "2007",
+"props": [
+{
+"p": "hat-captain",
+"x": 640,
+"y": 420,
+"s": 0.9,
+"to": [
+900,
+250
+],
+"arc": 200,
+"t0": 0.2,
+"t1": 0.7
+},
+{
+"p": "coins",
+"x": 960,
+"y": 200,
+"s": 0.7,
+"at": 0.6
+}
+],
+"cam": [
+960,
+530,
+1.15
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.7,
+"v": 0.3
+},
+{
+"n": "ding",
+"at": 0.75,
+"v": 0.3
+}
+],
+"hold": 0.8
+},
+{
+"say": "...You again?",
+"k": "street",
+"cast": [
+{
+"c": "red",
+"x": 960,
+"mood": "bored",
+"mood2": "smug",
+"when": 0.6,
+"floors": 2,
+"look": [
+0,
+-1
+],
+"hat": "captain"
+}
+],
+"by": "red",
+"sky": "gold",
+"cam": [
+960,
+500,
+1.55
+],
+"cam2": [
+960,
+500,
+1.7
+],
+"hold": 0.8,
+"sfx": [
+{
+"n": "pop",
+"at": 0.2,
+"v": 0.22
+}
+]
+},
+{
+"say": "If you like watching towns like this one rise and fall, subscribe.",
+"k": "street",
+"cast": [
+{
+"c": "blue",
+"x": 280,
+"hat": "party",
+"mood": "happy",
+"mountains": true,
+"s": 0.85,
+"look": [
+1,
+0
+]
+},
+{
+"c": "red",
+"x": 1600,
+"mood": "happy",
+"floors": 2,
+"hat": "captain",
+"look": [
+-1,
+0
+]
+}
+],
+"debt": {
+"x": 1830,
+"s": 0.5
+},
+"sky": "pink",
+"weather": "confetti",
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+960,
+540,
+1.04
+],
+"subscribe": true,
+"song": "sunny",
+"hold": 2.2,
+"sfx": [
+{
+"n": "pop",
+"at": 48,
+"v": 0.35
+},
+{
+"n": "ding",
+"at": 52,
+"v": 0.3
+}
+]
+}
+],
+"kind": "lab",
+"lab": "companies",
+"channel": "toon",
+"format": "long",
+"postAt": "2026-12-24T17:00:00Z",
+"cfg": {
+"voice": "am_michael",
+"speed": 1.04,
+"cast": {
+"blue": [
+"am_fenrir",
+1.02
+],
+"red": [
+"am_puck",
+1.1
+],
+"debt": [
+"bm_lewis",
+0.95
+],
+"investor": [
+"bm_george",
+1.0
+],
+"viacom": [
+"am_onyx",
+1.0
+]
+}
+}
+}
