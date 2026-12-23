@@ -17,7 +17,7 @@ B = [
  st("And the king has a favourite food.", BL(820, mood="cute", look=[1, -0.3], s=1.1), props=[P("slip", 1420, 520, s=1.1, sub="$$$", at=0.4)], cam=[1020, 540, 1.3], sfx=[fx("paper", 0.45, 0.3)]),
  st("Late fees! I love it when you forget.", BL(960, mood="happy", mood2="cute", when=0.5), by="blue", props=[P("coins", 960, 290, s=1.0)], cam=[960, 530, 1.5], sfx=[fx("ding", 0.5)]),
  chart("In the year two thousand alone, late fees bring in eight hundred million dollars.", [["LATE FEES, 2000", 800, "#e5a63a", "$800M"]], props=[P("coins", 1420, 480, s=1.0), P("coins", 500, 480, s=1.0)], sfx=[fx("riser", 0.0, 0.15), fx("ding", 0.7)]),
- store("People pay them. People also hold a small grudge.", n=5, lines=True, props=[P("slip", 420, 430, s=1.0, sub="$6", drop=True, at=0.2)], sfx=[fx("stamp", 0.35, 0.3)]),
+ store("People pay them. People also hold a small grudge.", n=5, lines=True, props=[P("slip", 420, 430, s=1.0, sub="$$$", drop=True, at=0.2)], sfx=[fx("stamp", 0.35, 0.3)]),
 ]
 # the small red house
 B += [

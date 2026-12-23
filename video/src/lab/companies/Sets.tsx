@@ -1,6 +1,6 @@
 // Places that are not the street: inside the video store, a table top, a meeting room, the map, the sky road, a chart yard.
 import React from 'react';
-import { geoAlbersUsa, geoPath } from 'd3-geo';
+import { geoContains, geoAlbersUsa, geoPath } from 'd3-geo';
 import { feature } from 'topojson-client';
 import world from 'world-atlas/countries-110m.json';
 import { mix } from '../../atlas/Atlas';
@@ -44,10 +44,11 @@ const usa = US.features.find((x: any) => x.properties.name === 'United States of
 const proj = geoAlbersUsa().fitExtent([[260, 150], [1660, 930]], usa);
 const usPath = geoPath(proj)(usa) as string;
 export const CITY = (lon: number, lat: number) => proj([lon, lat]) as [number, number];
+// stores stand on land only; worked out once, not on every frame
+const dots: [number, number][] = []; for (let i = 0; dots.length < 150 && i < 900; i++) { const h = (n: number) => { const v = Math.sin(n * 91.7 + 13.1) * 43758.5; return v - Math.floor(v); }; const lon = -123 + h(i) * 52, lat = 29 + h(i + 977) * 19; if ((lon > -117 || lat > 34) && (lat < 45 || lon < -83) && (lat > 31 || (lon > -100 && lon < -81))) { const p = proj([lon, lat]); if (p && geoContains(usa, [lon, lat])) dots.push(p as [number, number]); } }
 /** Map of the country lying on a wooden table, with little stores popping up, or one left. */
 export const MapUS: React.FC<{ t: number; f: number; dur: number; z: number; mode: string; pins?: [number, number, string][] }> = ({ t, f, dur, z, mode, pins = [] }) => {
   const q = Math.min(1, f / (dur * 0.8));
-  const dots: [number, number][] = []; for (let i = 0; dots.length < 150 && i < 900; i++) { const h = (n: number) => { const v = Math.sin(n * 91.7 + 13.1) * 43758.5; return v - Math.floor(v); }; const lon = -123 + h(i) * 52, lat = 29 + h(i + 977) * 19; if ((lon > -117 || lat > 34) && (lat < 45 || lon < -83) && (lat > 31 || (lon > -100 && lon < -81))) { const p = proj([lon, lat]); if (p) dots.push(p as [number, number]); } }
   const n = mode === 'grow' ? Math.floor(q * dots.length) : mode === 'shrink' ? Math.floor((1 - q) * dots.length) : mode === 'full' ? dots.length : 0;
   return <g transform={`translate(960,540) scale(${z}) translate(-960,-540)`}>
     <rect x={-100} y={-100} width={2120} height={1300} fill="#8a5238" />
