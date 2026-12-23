@@ -1,11 +1,12 @@
 // "1s 1m 10m 1h": four marshmallows stand ready on the camp table, the farmer walks in, shows each one and says its time himself.
-// What went wrong stays on him: goo on the chin -> burned mouth -> soot and a smoking hat. Last: Hussly's giant one and the bite nobody saw.
+// What went wrong stays on him: goo on the chin -> burned mouth -> soot and a smoking hat. Last: Hussly toasts a perfect one over the farmer's burning hat.
 import { createHusslyGLB } from '../story/hero.js';
 import { createFarmer } from '../story/friend.js';
 import { ease, seg, lerp, clamp01, shake, noise1, spring } from '../story/fx.js';
+import { callMouth, talkFace } from '../story/talk.js';
 import { makeHomeKit } from '../story/home_kit.js';
 
-export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width, height }) {
+export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width, height, timings }) {
   const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(36, width / height, 0.05, 500);
   const H = makeHomeKit(THREE, RoundedBoxGeometry, scene), V = H.V;
   const set = H.camp(); set.group.children.forEach((c) => { if (c.isGroup && c.position.x === -2.5 && c.position.z === -2.6) c.visible = false; }); // no tent behind the close-ups
@@ -19,12 +20,12 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
   const mms = X.map((x, i) => { const m = H.marshmallow(0.085); const g = H.group(); g.position.set(x, TOP, TZ); H.put(g, H.box(0.25, 0.15, 0.17, 0.035), H.std('#2a2624', { roughness: 0.6 }), 0, 0.075, 0);
     const lt = H.tex(160, 96, (c, w, h) => { c.fillStyle = '#2a2624'; c.fillRect(0, 0, w, h); c.fillStyle = '#fff6e2'; c.font = '900 64px Fredoka, Baloo, Arial Rounded MT Bold, Arial, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(NAMES[i], w / 2, h / 2 + 4); });
     const l = H.put(g, new THREE.PlaneGeometry(0.2, 0.12), new THREE.MeshStandardMaterial({ map: lt, emissive: '#ffffff', emissiveMap: lt, emissiveIntensity: 0.35, roughness: 0.7 }), 0, 0.075, 0.0865); l.castShadow = false; return m; });
-  const big = H.marshmallow(0.23), piece = H.marshmallow(0.1); big.cook(0.42); piece.cook(0.4); piece.stick.visible = false;
+  const hot1 = H.marshmallow(0.1), hot2 = H.marshmallow(0.1), hatFire = H.fire(0.36, { logs: false });
   const flame = H.fire(0.3, { logs: false }), smoke = H.puffs(18, '#c9cbd6'), hatSmoke = H.puffs(10, '#b9bcc8'), steam = H.puffs(12, '#ffffff'), ash = H.bits(46, '#1a1513', 0.03), stars = H.sparkles(9), crumbs = H.bits(12, '#fff4e0', 0.016);
   const face = new THREE.PointLight('#ffd2a0', 0, 7, 1.4); scene.add(face);
   const sootT = H.tex(128, 128, (g) => { g.clearRect(0, 0, 128, 128); for (let i = 0; i < 26; i++) { const x = 64 + Math.cos(i * 2.4) * (i * 1.7), y = 64 + Math.sin(i * 2.4) * (i * 1.1), q = g.createRadialGradient(x, y, 0, x, y, 18); q.addColorStop(0, 'rgba(15,10,8,.55)'); q.addColorStop(1, 'rgba(15,10,8,0)'); g.fillStyle = q; g.fillRect(0, 0, 128, 128); } });
   const smear = (x, y, w, h) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: sootT, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -6 })); m.position.set(x, y, 0.645); pal.parts.head.add(m); return m; };
-  const soot = [smear(0, -0.34, 0.9, 0.5), smear(-0.42, 0.12, 0.4, 0.4), smear(0.4, 0.2, 0.34, 0.3)];
+  const soot = [smear(-0.43, -0.2, 0.42, 0.34), smear(0.45, -0.12, 0.36, 0.42), smear(0.34, -0.55, 0.34, 0.2)];
   const gooM = H.std('#fff6e6', { roughness: 0.35 }), goo = [[0.2, -0.47, 0.1], [0.06, -0.53, 0.085], [0.31, -0.36, 0.06], [-0.1, -0.5, 0.055], [0.13, -0.62, 0.05]].map(([x, y, r]) => { const o = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 12), gooM); o.position.set(x, y, 0.64); o.scale.z = 0.5; pal.parts.head.add(o); return o; });
   // hot face: warm the skin of the head only
   const skins = []; pal.parts.head.traverse((o) => { if (o.isMesh && o.material?.color && !Array.isArray(o.material) && o.material.color.getHexString() === new THREE.Color('#dba673').getHexString()) { o.material = o.material.clone(); skins.push([o.material, o.material.color.clone()]); } });
@@ -34,10 +35,8 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
   const mix = (a, b, u) => a.map((v, i) => lerp(v, b[i], u));
   const stand = (a, x, z, ry = 0) => { a.resetPose(); a.root.visible = true; a.root.position.set(x, 0, z); a.root.rotation.set(0, ry, 0); };
   const chew = (t, a, b) => (t > a && t < b ? Math.sin((t - a) * 19) * 0.035 : 0);
-  // spoken lines (the mouth moves in these windows); same anchors as "calls" in queue/hx20261222b.json
-  const SAY = [[1.25, 1.85], [2.75, 3.6], [6.45, 7.5], [8.4, 9.15], [12.1, 12.8], [13.85, 15.05], [15.9, 16.85], [19.0, 20.0], [25.45, 26.6], [31.45, 32.35], [33.45, 34.3], [38.6, 39.0]];
-  const talks = (t) => SAY.some(([a, b]) => t >= a && t < b) && Math.sin(t * 24) > -0.25;
-  const mood = (t, f) => pal.setFace(talks(t) ? 'talk' : f);
+  // the expression stays, only the mouth moves with the recorded voice
+  const lips = callMouth(timings), mood = (t, f) => pal.setFace(talkFace(f, lips(t)));
   const WIDE = [[0, 1.3, 4.75], [0, 1.13, 0]], MED = [[0, 1.32, 3.9], [0, 1.27, 0]], CLOSE = [[0, 1.36, 3.4], [0, 1.33, 0]];
   const T = [2.1, 7.8, 15.3, 25.0], CU = [[3.75, 4.75], [9.3, 11.1], [16.9, 18.9], [26.6, 29.0]], TE = 32.6;
 
@@ -46,7 +45,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
 
   function update(t) {
     Object.assign(post, { impact: 0, flash: 0, ca: 0, blur: 0, aperture: 0.0011 });
-    set.light.set(1); hero.root.visible = false; big.visible = piece.visible = false; big.bite(0); setHot(0);
+    set.light.set(1); hero.root.visible = false; hot1.visible = hot2.visible = hatFire.visible = false; hot1.bite(0); hatFire.update(t, 0); setHot(0);
     fire.update(t, 0.85 + noise1(t * 3) * 0.08); flame.visible = false; flame.update(t, 0); ash.burst(-1, 0, 0, 0); crumbs.burst(-1, 0, 0, 0);
     let sp = 0, sPos = V(0, 0, 0), st = 0, stPos = V(0, 0, 0), star = 0;
     const step = t < T[0] ? -1 : t < T[1] ? 0 : t < T[2] ? 1 : t < T[3] ? 2 : t < TE ? 3 : 4;
@@ -114,20 +113,29 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
           cam(t, mix(MED[0], CLOSE[0], ease.inOut(seg(c, 1.7, 3.4))), mix(MED[1], CLOSE[1], ease.inOut(seg(c, 1.7, 3.4))), 36);
         }
       }
-    } else { // ---- Hussly's
-      const s = t - TE, shareA = ease.inOut(seg(s, 3.75, 4.5)), gone = s > 5.55;
-      stand(hero, 0.98, PZ, -0.14); hero.applyIdleBreathing(t, 3);
-      const slide = ease.back(clamp01(s / 0.55), 1.2), give = ease.inOut(seg(s, 1.5, 2.1)), low = ease.inOut(seg(s, 3.2, 3.7));
-      const tip = V(lerp(1.2, 0.5, slide), 1.06, 0.72).lerp(V(0.44, 1.02, 0.72), give).lerp(V(0.5, 0.84, 0.74), low);
-      const hh = H.reach(hero, 'right', V(0.76, lerp(0.7, 0.6, low), 0.62)); H.reach(hero, 'left', V(1.34, TOP + 0.06, 0.56)); H.stickTo(big, hh, tip); st = 0.45; stPos = tip.clone().add(V(0, 0.28, 0));
-      hero.joints.head.rotation.y = s < 1.2 ? 0 : -0.42 * ease.inOut(seg(s, 1.2, 1.7)); hero.joints.head.rotation.x = 0.02;
-      J.head.rotation.y = 0.5 * ease.inOut(seg(s, 0.4, 0.7)); rest('right'); rest('left');
-      mood(t, s < 0.55 ? 'teary' : s < 1.6 ? 'shock' : s < 3.3 ? 'love' : s < 5.55 ? 'happy' : 'shock'); star = s > 1.6 && s < 3.4 ? 1 : 0;
-      if (s > 1.7 && s < 3.4) { const w = s - 1.7; J.torso.rotation.z = Math.sin(w * 8) * 0.05; H.reach(pal, 'right', V(0.1, 0.88, 0.62)); H.reach(pal, 'left', V(0.42, 0.82, 0.6)); }
-      if (s > 3.3) { big.bite(1); const P = V(0.2, 1.04, 0.62).lerp(V(0.82, 1.3, 0.62), shareA); const h2 = H.reach(pal, 'left', P.clone().add(V(0, -0.1, -0.06))); piece.visible = !gone; piece.position.set(h2.x + 0.02, h2.y + 0.12, h2.z + 0.1); piece.quaternion.identity(); if (gone) crumbs.burst(s - 5.55, piece.position.x, piece.position.y, piece.position.z, 0.4, TOP); }
-      if (s > 5.55) { J.head.rotation.z = spring(s, 5.55, 4, 5) * 0.12; star = 0; hero.joints.head.rotation.x += Math.sin((s - 5.6) * 20) * 0.03 * (s < 6.5 ? 1 : 0); }
-      face.position.set(0.5, 1.6, 2.2); face.intensity = 5.2;
-      if (s < 1.3) { const u = ease.inOut(seg(s, 0, 0.6)); cam(t, mix(CLOSE[0], [0.25, 1.36, 3.8], u), mix(CLOSE[1], [0.25, 1.3, 0], u), 36); } else { const u = ease.inOut(seg(s, 1.3, 5.4)); cam(t, mix([0.44, 1.28, 5.6], [0.44, 1.28, 5.15], u), [0.44, 1.12, 0], 38); }
+    } else { // ---- Hussly's: over the burning hat
+      const s = t - TE, bite = 5.2, taken = s > 4.75, look = ease.inOut(seg(s, 7.85, 8.3)), E = (a, b) => ease.inOut(seg(s, a, b));
+      stand(hero, lerp(1.35, 0.82, ease.out(seg(s, 0, 0.7))), PZ, -0.16); hero.applyIdleBreathing(t, 3);
+      J.head.rotation.x = 0.16 * (1 - E(1.1, 1.5)); // still sad, then sniffs around: everywhere but up
+      if (s > 1.2 && s < 3.9) { J.head.rotation.y = -0.42 * E(1.3, 1.7) * (1 - E(2.5, 3.0)); J.head.rotation.x -= 0.06 * Math.abs(Math.sin((s - 1.3) * 9)) * (s < 2.2 ? 1 : 0); }
+      if (s >= 3.9) J.head.rotation.y = 0.4 * E(3.9, 4.2) * (1 - E(4.9, 5.1));
+      if (s > bite + 0.3 && s < 7.85) { const w = s - bite - 0.3; J.torso.rotation.z = Math.sin(w * 6.5) * 0.06; J.head.rotation.z = Math.sin(w * 6.5 + 0.5) * 0.1; }
+      if (look > 0) { J.head.rotation.x = -0.3 * look * (1 - E(9.1, 9.3)); J.head.rotation.y = 0.22 * look * (1 - E(9.1, 9.3)); }
+      if (s > 9.2) { const w = s - 9.2; J.head.rotation.z = Math.sin(w * 26) * 0.05; J.torso.rotation.z = Math.sin(w * 13) * 0.05; }
+      rest('right'); rest('left'); const mo = H.mouthOf(pal), hat = pal.hat.localToWorld(V(0.1, 0.78, 0)), over = V(hat.x + 0.02, hat.y + 0.34, hat.z + 0.06);
+      // first marshmallow: over the hat -> down to him -> he takes it and bites
+      hot1.visible = s < 7.95; hot1.cook(lerp(0, 0.42, E(0.9, 3.5))); hot1.bite(s > bite ? 1 : 0);
+      if (!taken) { const down = E(3.8, 4.35), tip = V(1.3, over.y + 0.1, over.z).lerp(over, ease.back(seg(s, 0.1, 0.6), 1.1)).lerp(V(mo.x + 0.42, mo.y + 0.02, 0.7), down); const hh = H.reach(hero, 'right', V(tip.x + 0.5, lerp(tip.y - 0.2, 0.95, down), 0.5)); H.stickTo(hot1, hh, tip); hot1.rotateY(t * 1.4 * (1 - down)); if (s > 4.3) H.reach(pal, 'left', V(0.44, 0.98, 0.58)); }
+      else if (hot1.visible) { const near = E(bite - 0.35, bite) * (1 - E(bite + 0.14, bite + 0.45)); pose(hot1, 'left', V(lerp(0.44, 0.3, near), lerp(0.98, 0.9, near), 0.58), V(0.4, mo.y + 0.02, 0.7).lerp(V(mo.x + 0.03, mo.y - 0.03, mo.z + 0.06), near)); if (s > bite) crumbs.burst(s - bite, mo.x, mo.y, mo.z + 0.05, 0.3, TOP); }
+      // second one: calmly back over the hat
+      if (taken) { const up = E(6.3, 6.95); hot2.visible = s > 6.2; hot2.cook(lerp(0, 0.3, E(7, 11))); const tip = V(1.35, 0.95, 0.6).lerp(over, up); tip.y += Math.sin(up * Math.PI) * 0.12; const hh = H.reach(hero, 'right', V(lerp(0.78, tip.x + 0.5, up), lerp(TOP + 0.1, tip.y - 0.2, up), 0.5)); if (hot2.visible) { H.stickTo(hot2, hh, tip); hot2.rotateY(t * 1.4); } }
+      H.reach(hero, 'left', V(1.25, TOP + 0.06, 0.56)); hero.joints.head.rotation.y = -0.3; hero.joints.head.rotation.x = -0.1 * (s < 3.8 || s > 6.6 ? 1 : 0);
+      if (s > 9.2) { const w = Math.sin(s * 22) * 0.06; H.reach(pal, 'left', V(0.42, 1.55 + w, 0.35)); H.reach(pal, 'right', V(-0.42, 1.55 - w, 0.35)); }
+      const pw = lerp(0.45, 0.6, E(0.5, 1.2)) * seg(s, 0.45, 0.7) + 0.35 * E(6, 8.5); hatFire.visible = pw > 0; hatFire.position.set(hat.x, hat.y - 0.1, hat.z + 0.03); hatFire.scale.setScalar(0.75 + 0.5 * E(6, 8.8)); hatFire.update(t * 1.2, pw); st = s > 1 && s < 3.8 ? 0.3 : 0; stPos = over.clone();
+      mood(t, s < 1.1 ? 'teary' : s < 2.1 ? 'sus' : s < 3.9 ? 'happy' : s < 4.45 ? 'shock' : s < bite ? 'joy' : s < 7.85 ? 'love' : s < 8.05 ? 'happy' : s < 9.12 ? 'blank' : 'panic'); star = s > bite + 0.4 && s < 7.4 ? 1 : 0;
+      face.position.set(0.5, 1.6, 2.2); face.intensity = 5.0;
+      const TWO = [[0.36, 1.5, 5.3], [0.36, 1.42, 0]], u1 = E(0.75, 1.35), u2 = E(4.5, 5.1) * (1 - E(6.2, 6.8)), A = mix(CLOSE[0], TWO[0], u1), B2 = mix([0, 1.52, 0], TWO[1], u1);
+      cam(t, mix(mix(A, [0.12, 1.4, 4.0], u2), [0.34, 1.56, 5.2], E(7.8, 9.1)), mix(mix(B2, [0.1, 1.32, 0], u2), [0.34, 1.5, 0], E(7.8, 9.1)), 37, [[TE + 9.2, 0.03, 0.8]]);
     }
     smoke.update(t, sPos.x, sPos.y + 0.05, sPos.z, sp, 0.6, 0.05, 0.2); steam.update(t, stPos.x, stPos.y + 0.06, stPos.z, st, 0.35, 0.05, 0.12);
     { const h = pal.hat.getWorldPosition(V(0, 0, 0)); hatSmoke.update(t, h.x + 0.1, h.y + 0.16, h.z, t > 22.05 && !(t > CU[3][0] && t < CU[3][1]) ? 0.4 : 0, 0.3, 0.05, 0.12); const m = H.mouthOf(pal); stars.update(t, m.x, m.y + 0.15, m.z + 0.05, 0.42, star); }

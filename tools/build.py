@@ -200,6 +200,12 @@ def scene_prepare(job, plan):
                 if i < 2: os.remove(ct)
         props["callsFile"] = f"jobs/{jid}/calls/vo.mp3"
         props["calls"] = [[round(_anchor(c[0], tm), 3), s["t0"], s["t1"], "narrator" if s["who"] in ("announcer", "say") else "reaction"] for c, s in zip(plan["calls"], json.load(open(ct, encoding="utf-8"))["segments"])]
+        import numpy as np  # how open the mouth is per frame, from the real voice: scenes use callMouth() of story/talk.js
+        cv = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(cd, "vo.mp3"), "-ac", "1", "-ar", "24000", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
+        def lips(a, b):
+            x = cv[int(a * 24000):int(b * 24000)]; r = np.sqrt([np.mean(x[i:i + 800] ** 2) + 1e-12 for i in range(0, len(x), 800)]); r = r / (np.percentile(r[r > r.max() * 0.1], 85) + 1e-9)
+            on = np.where(r > 0.1)[0]; return [round(float(min(1, v)), 2) for v in r[:on[-1] + 1]], int(on[0])
+        props["timings"]["calls"] = [[c[0], *lips(c[1], c[2])] for c in props["calls"]]
     if plan.get("music") in ("fun", "song") and len([c for c in cues if c[1] not in ("cut", "muffle")]) > max(20, tm["duration"] * 0.8):
         raise SystemExit(f"too many sound effects ({len(cues)}): keep 20 at most (longer Shorts: 0.8 per second), one per visible action")
     props["sfx"] = cues

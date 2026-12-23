@@ -20,3 +20,16 @@ export function makeMouth(timings) {
   };
 }
 export const talkFace = (expression, open) => (open < 0 ? expression : `${expression}@${Math.round(Math.max(0, Math.min(1, open)) * 5)}`);
+
+// Short lines laid over the picture ("calls" in the plan): the mouth follows the loudness of the real voice, the expression never changes.
+//   const lips = callMouth(timings);  pal.setFace(talkFace('panic', lips(t)))        -1 = not talking
+export function callMouth(timings) {
+  const C = timings?.calls || [];
+  return (t) => {
+    for (const [t0, amp, first] of C) {
+      const k = Math.floor((t - t0) * 30 + 1e-3); if (k < first - 1 || k >= amp.length) continue;
+      const v = Math.max(amp[k] ?? 0, ((amp[k - 1] ?? 0) + (amp[k + 1] ?? 0)) / 2); return v < 0.12 ? 0 : 0.25 + 0.75 * Math.pow(v, 0.8);
+    }
+    return -1;
+  };
+}

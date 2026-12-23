@@ -531,16 +531,23 @@ export function makeFaceTexture(skinHex = '#f6d2aa', faceName = 'neutral', aniso
     }
 
     if (level !== undefined) { // talking: same eyes and brows, only the mouth area is redrawn
-      const o = Math.min(5, Number(level) || 0) / 5, up = ['happy', 'joy', 'grin', 'love', 'blushing', 'smug', 'neutral'].includes(expr) ? 1 : -1;
+      const o = Math.min(5, Number(level) || 0) / 5, up = ['happy', 'joy', 'grin', 'love', 'blushing', 'smug', 'neutral'].includes(expr) ? 1 : ['deadpan', 'blank', 'sus', 'confused', 'sleep', 'shock'].includes(expr) ? 0 : -1; // smile / plain oval / sad or scared arch
       ctx.clearRect(78, 139, 100, 70);
       const w = 25 - 5 * o, y = 163 - up * 3, h = 3 + 27 * o; // corners stay, the jaw drops
       ctx.fillStyle = ink; ctx.strokeStyle = ink; ctx.lineWidth = 7;
-      ctx.beginPath(); ctx.moveTo(128 - w, y - up * 4);
-      ctx.quadraticCurveTo(128, y + up * 6, 128 + w, y - up * 4);
-      ctx.quadraticCurveTo(128 + w * 0.8, y + h, 128, y + h);
-      ctx.quadraticCurveTo(128 - w * 0.8, y + h, 128 - w, y - up * 4);
+      ctx.beginPath();
+      if (up > 0) {
+        ctx.moveTo(128 - w, y - 4); ctx.quadraticCurveTo(128, y + 6, 128 + w, y - 4);
+        ctx.quadraticCurveTo(128 + w * 0.8, y + h, 128, y + h); ctx.quadraticCurveTo(128 - w * 0.8, y + h, 128 - w, y - 4);
+      } else if (up === 0) {
+        if (o > 0) ctx.ellipse(128, y + h / 2, w * 0.8, h / 2, 0, 0, Math.PI * 2); else { ctx.moveTo(128 - w, y); ctx.lineTo(128 + w, y); }
+      } else { // corners hang, the middle goes up
+        const c = y + 4 + h * 0.8;
+        ctx.moveTo(128 - w, c); ctx.bezierCurveTo(128 - w * 0.8, y - 8 - h * 0.1, 128 + w * 0.8, y - 8 - h * 0.1, 128 + w, c);
+        ctx.quadraticCurveTo(128, c - 9 + 4 * o, 128 - w, c);
+      }
       ctx.closePath(); if (o > 0) ctx.fill(); ctx.stroke();
-      if (o > 0.5) { ctx.fillStyle = '#fb7185'; ctx.beginPath(); ctx.ellipse(128, y + h * 0.8, w * 0.5, h * 0.2, 0, 0, Math.PI * 2); ctx.fill(); }
+      if (o > 0.5) { ctx.fillStyle = '#fb7185'; ctx.beginPath(); ctx.ellipse(128, y + h * (up < 0 ? 0.74 : 0.8), w * (up < 0 ? 0.4 : 0.5), h * (up < 0 ? 0.14 : 0.2), 0, 0, Math.PI * 2); ctx.fill(); }
     }
     return finalize(cv, { repeat: false, aniso });
   });

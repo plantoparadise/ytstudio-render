@@ -5,10 +5,6 @@
  "format": "short",
  "series": {},
  "music": "song",
- "turn": [
-  31.4,
-  "piano"
- ],
  "seed": 23,
  "chunk": 72,
  "tail": 0.4,
@@ -35,7 +31,7 @@
  ],
  "segments": [
   {
-   "pause": 40.3
+   "pause": 44.3
   }
  ],
  "story": [
@@ -44,7 +40,7 @@
   "1 minute: golden. He bites too early, burns his mouth, then loves it.",
   "10 minutes: he is smug, but it catches fire. His first blow makes the flame bigger, the second puts it out. Soot on his face, his hat smokes. He still bites it: charcoal.",
   "1 hour: tired and dirty, he falls asleep. The marshmallow turns to dust. He is close to tears.",
-  "Hussly slides in a giant perfect one. The farmer breaks off a piece and offers it back: it is gone, and nobody saw Hussly take the bite."
+  "Hussly calmly walks up and toasts a marshmallow over the farmer's hat, which has been smoking since the 10 minute one and now burns. The farmer smells it, gets the perfect golden marshmallow and loves it. Hussly calmly starts a second one over the hat. Only then the farmer looks up and understands: 'Wait. My hat!'"
  ],
  "labels": [
   {
@@ -216,27 +212,52 @@
   [
    30.6,
    "cut",
-   0.8
+   2.1
   ],
   [
-   32.55,
-   "real/boing2",
-   0.5
+   32.7,
+   "real/whoosh",
+   0.3
   ],
   [
-   34.4,
-   "real/chimes",
+   33.1,
+   "real/whoomp",
    0.45
   ],
   [
-   35.9,
-   "real/bite",
-   0.8
+   33.7,
+   "real/sizzle_mid",
+   0.45
   ],
   [
-   38.1,
-   "real/chew",
-   0.7
+   36.6,
+   "real/chimes",
+   0.4
+  ],
+  [
+   37.8,
+   "real/bite",
+   0.9
+  ],
+  [
+   39.0,
+   "real/whoosh",
+   0.3
+  ],
+  [
+   39.5,
+   "real/sizzle_mid",
+   0.35
+  ],
+  [
+   40.6,
+   "cut",
+   1.2
+  ],
+  [
+   41.8,
+   "real/whoomp",
+   0.5
   ]
  ],
  "song": "ukulele",
@@ -292,13 +313,18 @@
    "react"
   ],
   [
-   33.4,
-   "Whoa!",
+   33.7,
+   "Mmm? What's that smell?",
    "react"
   ],
   [
-   38.55,
-   "Hey!",
+   38.0,
+   "Oh, that's perfect.",
+   "react"
+  ],
+  [
+   40.95,
+   "Wait. My hat!",
    "react"
   ]
  ]

@@ -1,5 +1,5 @@
 {
- "duration": 15.475,
+ "duration": 21.495,
  "segments": [
   {
    "kind": "say",
@@ -73,17 +73,24 @@
   },
   {
    "kind": "say",
-   "text": "Whoa!",
+   "text": "Mmm? What's that smell?",
    "who": "react",
    "t0": 13.335,
-   "t1": 14.685
+   "t1": 16.515
   },
   {
    "kind": "say",
-   "text": "Hey!",
+   "text": "Oh, that's perfect.",
    "who": "react",
-   "t0": 14.685,
-   "t1": 15.475
+   "t0": 16.515,
+   "t1": 19.255
+  },
+  {
+   "kind": "say",
+   "text": "Wait. My hat!",
+   "who": "react",
+   "t0": 19.255,
+   "t1": 21.495
   }
  ]
 }

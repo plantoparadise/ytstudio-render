@@ -11,7 +11,8 @@ No human checks it before it is posted. Zero picture mistakes, zero sound mistak
 3. **Faces tell the joke.** Every beat = action (0.7-1.5 s) -> result -> clear face for at least 0.8 s with nothing in front of it.
 4. **A small payoff every 2-5 seconds**, each stronger than the last. Same framing for the repeated steps, so the eye only sees the difference.
 5. **Short:** 14-18 s for lists and comparisons, 30-45 s for four steps with full reactions.
-6. **The last beat breaks the pattern:** the viewer expects step four and gets something else. Must be ours: usually Hussly. Then it loops.
+6. **The last beat must not be guessable** (owner rejected "he holds food to Hussly's mouth and it is gone": everybody saw it coming, and acting shocked made it worse). Best kind: something planted earlier pays off. Reference: the hat smokes since step three, at the end Hussly calmly toasts a marshmallow over it, the farmer enjoys it and only then looks up. Test: could a viewer say the ending 2 seconds before? Then take another one.
+   **The last beat breaks the pattern:** the viewer expects step four and gets something else. Must be ours: usually Hussly. Then it loops.
 
 ## Staging (owner compared us with the original on 2026-12-23, this was the difference)
 - **Everything is ready in frame 0:** all steps stand in a row on a table, each with its little name block, and the farmer walks in behind it. The viewer sees what is coming and stays for the last one.
@@ -21,7 +22,7 @@ No human checks it before it is posted. Zero picture mistakes, zero sound mistak
 - 30-45 s is right for four steps told this way; 14-20 s for simple comparisons.
 
 ## Sound is half of the joke (owner's rule: a Short without this is wrong)
-1. **The farmer says each step himself, on camera:** he picks the thing up, holds it beside his face, looks at us, and says it: "One second!", "One minute!", "Ten minutes!", "One hour." (`"say"`). His mood changes with every step: cheerful, curious, smug, tired. Use face `talk` alternating with his mood face while the line runs (see `talks()` in the reference). A voice from nowhere (`"announcer"`) only when nobody can be seen speaking.
+1. **The farmer says each step himself, on camera:** he picks the thing up, holds it beside his face, looks at us, and says it: "One second!", "One minute!", "Ten minutes!", "One hour." (`"say"`). His mood changes with every step: cheerful, curious, smug, tired. Faces: `const lips = callMouth(timings); pal.setFace(talkFace('smug', lips(t)))` from `story/talk.js`, for EVERY face he makes: the expression stays, only the mouth moves with the recorded voice. Never swap to the face `talk`, never flip between two faces while he speaks (owner: "weird"). One clear emotion per moment, held at least 0.6 s. No dark marks around the mouth. A voice from nowhere (`"announcer"`) only when nobody can be seen speaking.
 2. **Reactions:** after a bite, hit or surprise he makes one short sound: "Ew, ew, ew!", "Hot! Hot! Hot!", "Mmm, so good.", "No, no, no, no!", "Oh no.", "Whoa!" (`"react"`). 5-8 per Short, exactly on the face change, mouth moving. Hussly stays silent.
 3. **One real song** quietly underneath, that fits the feeling. Change it at the turn.
 4. **Every visible action has a clear sound**, and small quiet moments between them. Never two voices at the same time; no loud effect on top of an announcer line.
