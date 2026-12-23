@@ -144,7 +144,19 @@
    "status": "test",
    "rendered": "2026-12-23T15:00+00:00",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/b63a3f451c1a67d9e2420a1996e0362b1ab56c93/test_ts20261223.mp4"
+  },
+  {
+   "jid": "lab20261224",
+   "title": "Blockbuster Had Netflix Cornered. Then It Blinked",
+   "format": "long",
+   "postAt": "2026-12-24T17:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261224/video.mp4",
+   "duration": 614.8,
+   "status": "ready",
+   "rendered": "2026-12-23T20:31+00:00",
+   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261224/thumb.jpg",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f8d68f2ac735f6fa09ca571cef22d720672c0cf8/lab20261224.mp4"
   }
  ],
- "updated": "2026-12-23T19:57+00:00"
+ "updated": "2026-12-23T20:31+00:00"
 }
