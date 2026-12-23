@@ -52,22 +52,23 @@ def story(channel, job, plan):
         b = dict(b); wav = os.path.join(pub, f"{i:03d}.wav")
         vo, sp = ch.get("cast", {}).get(b.get("by"), (ch["voice"], ch.get("speed", 1.15)))
         sec = voice.say(b["say"], vo, sp, wav, lead=0.04, tail=0.12, trim=True)
-        if plan["kind"] in ("toon", "atlas") and b.get("by"):
+        if plan["kind"] == "lab" or plan["kind"] in ("toon", "atlas") and b.get("by"):
             b["amp"] = mouth(wav)
         b["audio"] = f"jobs/{jid}/{i:03d}.wav"
         b["vo"] = int(sec * FPS)
         b["dur"] = int((sec + float(b.pop("hold", 0))) * FPS) + 2
-        for s in b.get("sfx", []) if plan["kind"] in ("toon", "atlas") else []:
+        for s in b.get("sfx", []) if plan["kind"] in ("toon", "atlas", "lab") else []:
+            s.setdefault("at", 0)
             if isinstance(s["at"], float): s["at"] = int(s["at"] * b["dur"])
         if b.get("still") and beats: b["still"] = beats[-1]["dur"]  # paused copy of the shot before
         at += b["dur"]; beats.append(b)
     print(f"duration {at / FPS:.1f}s")
     pp = os.path.join(job, "props.json")
-    json.dump({"channel": channel, "cast": plan.get("cast", {}), "beats": beats, "music": f"songs/{plan['song']}.mp3" if plan.get("song") else f"music/{channel}.wav", **({"hook": plan["hook"]} if plan.get("hook") else {})}, open(pp, "w", encoding="utf-8"))
+    json.dump({"channel": channel, "format": plan.get("lab", ""), "cast": plan.get("cast", {}), "beats": beats, "music": f"songs/{plan['song']}.mp3" if plan.get("song") else f"music/{channel}.wav", **({"hook": plan["hook"]} if plan.get("hook") else {})}, open(pp, "w", encoding="utf-8"))
     if "--prepare" in sys.argv:
         return
-    if plan["kind"] in ("toon", "atlas"):
-        npx("render", "Atlas" if plan["kind"] == "atlas" else "ToonShort" if plan.get("format") == "short" else "Toon", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
+    if plan["kind"] in ("toon", "atlas", "lab"):
+        npx("render", "Lab" if plan["kind"] == "lab" else "Atlas" if plan["kind"] == "atlas" else "ToonShort" if plan.get("format") == "short" else "Toon", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
         v, raw = os.path.join(job, "video.mp4"), os.path.join(job, "raw.mp4"); os.replace(v, raw)  # YouTube loudness
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", v], check=True); os.remove(raw)
     elif plan["kind"] == "explainer":
@@ -80,7 +81,11 @@ def story(channel, job, plan):
     if plan["kind"] == "toon" and plan.get("format") != "short":
         tp = os.path.join(job, "thumb_props.json"); json.dump(plan.get("thumb") or {}, open(tp, "w", encoding="utf-8"))
         npx("still", "ToonThumb", os.path.join(job, "thumb.jpg"), f"--props={tp}", "--image-format=jpeg", "--jpeg-quality=92")
-    json.dump({"title": plan["title"][:100], "format": plan.get("format") or ("long" if plan["kind"] == "toon" else "short"), "toon": plan["kind"] == "toon", **({"platforms": plan["platforms"]} if plan.get("platforms") else {}), "description": desc[:4900], "tags": plan.get("tags", [])[:15], "categoryId": "27", "ai": plan["kind"] != "toon", "duration": at / FPS},
+    if plan["kind"] == "lab":
+        tp = os.path.join(job, "thumb_props.json"); json.dump({**(plan.get("thumb") or {}), "format": plan["lab"]}, open(tp, "w", encoding="utf-8"))
+        npx("still", "LabThumb", os.path.join(job, "thumb.jpg"), f"--props={tp}", "--image-format=jpeg", "--jpeg-quality=92")
+    own = plan["kind"] in ("toon", "lab")  # 2D videos: long, with their own full description
+    json.dump({"title": plan["title"][:100], "format": plan.get("format") or ("long" if own else "short"), "toon": own, **({"platforms": plan["platforms"]} if plan.get("platforms") else {}), "description": desc[:4900], "tags": plan.get("tags", [])[:15], "categoryId": "27", "ai": not own, "duration": at / FPS},
               open(os.path.join(job, "meta.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print("done:", job)
 
@@ -328,7 +333,7 @@ def main():
         return hussly(job, plan, frames, out)
     if plan.get("kind") == "scene3d":
         return scene3d(channel, job, plan)
-    if plan.get("kind") in ("story", "toy", "whatif", "explainer", "toon", "atlas"):
+    if plan.get("kind") in ("story", "toy", "whatif", "explainer", "toon", "atlas", "lab"):
         return story(channel, job, plan)
     ch = plan["cfg"]  # voice, speed (sent by the brain repo)
     jid = os.path.basename(job)

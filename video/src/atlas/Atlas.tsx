@@ -9,11 +9,11 @@ export type Mood = 'happy' | 'smug' | 'shock' | 'scared' | 'sad' | 'angry' | 'bo
 export type Act = { c: string; mood?: Mood; mood2?: Mood; when?: number; look?: [number, number]; at?: [number, number, number?]; to?: [number, number, number?]; t0?: number; t1?: number; drop?: number; jump?: number; shake?: boolean; name?: boolean; noface?: boolean };
 export type AtlasBeat = { say: string; by?: string; dur: number; audio?: string; amp?: number[]; cam: number[]; cast?: Act[]; circles?: boolean; globe?: { lon: number[]; lat?: number; unroll?: [number, number]; circles?: boolean }; big?: { t: string; sub?: string; x: number; y: number; at?: number; c?: string }; fill?: { from: number; steps: [number, string, number][] }; shakeAt?: number; sfx?: { n: string; at?: number; v?: number }[] };
 export type AtlasFilm = { beats: AtlasBeat[]; music?: string; thumb?: { a: string; b: string } };
-const pop = (f: number, a: number, n = 12) => interpolate(f, [a, a + n], [0, 1], { ...cl, easing: Easing.out(Easing.back(1.9)) });
-const mix = (c: string, d: string, t: number) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(c.slice(i, i + 2), 16) * (1 - t) + parseInt(d.slice(i, i + 2), 16) * t).toString(16).padStart(2, '0')).join('');
+export const pop = (f: number, a: number, n = 12) => interpolate(f, [a, a + n], [0, 1], { ...cl, easing: Easing.out(Easing.back(1.9)) });
+export const mix = (c: string, d: string, t: number) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(c.slice(i, i + 2), 16) * (1 - t) + parseInt(d.slice(i, i + 2), 16) * t).toString(16).padStart(2, '0')).join('');
 
 /** Face, 100 units wide. */
-const Face: React.FC<{ mood: Mood; look: [number, number]; talk: number; blink: number; skin: string; f: number }> = ({ mood, look, talk, blink, skin, f }) => {
+export const Face: React.FC<{ mood: Mood; look: [number, number]; talk: number; blink: number; skin: string; f: number }> = ({ mood, look, talk, blink, skin, f }) => {
   const wide = mood === 'shock' || mood === 'scared', R = wide ? 25 : 21, H = wide ? 29 : 24, lid = mood === 'smug' ? 0.46 : mood === 'bored' ? 0.55 : mood === 'angry' ? 0.3 : mood === 'sad' ? 0.28 : 0;
   const shut = Math.max(lid, blink), pr = mood === 'scared' ? 7 : mood === 'shock' ? 8.5 : mood === 'cute' ? 15 : 11.5, lx = look[0] * (R - pr - 2), ly = look[1] * (H - pr - 3), dark = mix(skin, INK, 0.42);
   const eye = (s: 1 | -1) => <g transform={`translate(${s * 25},-14)`}>
