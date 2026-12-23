@@ -1,0 +1,1019 @@
+{
+"title": "Africa Is Much Bigger Than You Think",
+"kind": "atlas",
+"channel": "atlas",
+"song": "sneaky",
+"hashtags": [
+"#geography",
+"#maps"
+],
+"description": "Sample.",
+"tags": [],
+"beats": [
+{
+"say": "On this map, Greenland looks as big as Africa.",
+"cam": [
+-8.0,
+52.0,
+1.0,
+-8.0,
+50.0,
+1.06
+],
+"cast": [
+{
+"c": "GRL",
+"mood": "smug",
+"look": [
+0.7,
+0.5
+]
+},
+{
+"c": "AFR",
+"mood": "bored",
+"look": [
+-0.4,
+-0.6
+]
+}
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0,
+"v": 0.2
+}
+]
+},
+{
+"say": "Looks? I am as big as Africa.",
+"by": "GRL",
+"cam": [
+-41.0,
+71.0,
+1.9,
+-41.0,
+71.5,
+2.05
+],
+"cast": [
+{
+"c": "GRL",
+"mood": "smug",
+"look": [
+0.6,
+0.4
+]
+},
+{
+"c": "AFR",
+"mood": "bored",
+"look": [
+-0.4,
+-0.8
+]
+}
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0,
+"v": 0.25
+}
+]
+},
+{
+"say": "Hm. Come down here, and say that again.",
+"by": "AFR",
+"cam": [
+17.0,
+4.0,
+1.75,
+17.0,
+6.0,
+1.9
+],
+"hold": 0.15,
+"cast": [
+{
+"c": "AFR",
+"mood": "bored",
+"mood2": "smug",
+"when": 0.35,
+"look": [
+-0.6,
+-0.7
+]
+}
+]
+},
+{
+"say": "Here's the problem. The Earth is a ball. Every pink circle on it is exactly the same size.",
+"cam": [
+0.0,
+20.0,
+1.0
+],
+"globe": {
+"lon": [
+-95,
+-12
+],
+"lat": 14,
+"circles": true
+},
+"cast": [
+{
+"c": "GRL",
+"mood": "happy"
+},
+{
+"c": "AFR",
+"mood": "happy"
+}
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0,
+"v": 0.25
+},
+{
+"n": "pop",
+"at": 0.62,
+"v": 0.3
+}
+]
+},
+{
+"say": "To make it flat, you have to stretch it. And the closer to the poles, the bigger the lie.",
+"cam": [
+0.0,
+42.0,
+1.0
+],
+"globe": {
+"lon": [
+-12,
+0
+],
+"lat": 14,
+"unroll": [
+0.05,
+0.42
+],
+"circles": true
+},
+"cast": [
+{
+"c": "GRL",
+"mood": "happy"
+},
+{
+"c": "AFR",
+"mood": "happy"
+}
+],
+"sfx": [
+{
+"n": "riser",
+"at": 0.05,
+"v": 0.2
+},
+{
+"n": "boom",
+"at": 0.42,
+"v": 0.25
+}
+]
+},
+{
+"say": "So let's pull Greenland down to the equator.",
+"cam": [
+-12.0,
+45.0,
+1.0,
+-8.0,
+30.0,
+1.2
+],
+"cast": [
+{
+"c": "AFR",
+"mood": "smug",
+"look": [
+-0.7,
+-0.3
+]
+},
+{
+"c": "GRL",
+"mood": "smug",
+"mood2": "shock",
+"when": 0.55,
+"look": [
+0.2,
+0.9
+],
+"at": [
+-41.8,
+73.1,
+0
+],
+"to": [
+-38,
+60,
+0
+],
+"t0": 0.5,
+"t1": 1
+}
+],
+"sfx": [
+{
+"n": "creak",
+"at": 0.5,
+"v": 0.25
+}
+]
+},
+{
+"say": "Wait. What's happening? No. No, no, no!",
+"by": "GRL",
+"cam": [
+-10.0,
+30.0,
+1.2,
+-6.0,
+12.0,
+1.7
+],
+"hold": 0.25,
+"cast": [
+{
+"c": "AFR",
+"mood": "smug",
+"look": [
+-0.8,
+0
+]
+},
+{
+"c": "GRL",
+"mood": "scared",
+"look": [
+0.1,
+0.8
+],
+"at": [
+-38,
+60,
+0
+],
+"to": [
+-27,
+2,
+0
+],
+"t0": 0,
+"t1": 0.86,
+"shake": true
+}
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.1,
+"v": 0.25
+},
+{
+"n": "poof",
+"at": 0.86,
+"v": 0.35
+}
+]
+},
+{
+"say": "Africa is fourteen times bigger.",
+"cam": [
+-2.0,
+2.0,
+1.8,
+2.0,
+3.0,
+1.9
+],
+"hold": 0.45,
+"shakeAt": 0.45,
+"big": {
+"t": "14×",
+"sub": "BIGGER",
+"x": 1560,
+"y": 430,
+"at": 0.45
+},
+"cast": [
+{
+"c": "AFR",
+"mood": "smug",
+"look": [
+-0.7,
+0.1
+]
+},
+{
+"c": "GRL",
+"mood": "sad",
+"look": [
+0.8,
+-0.1
+],
+"at": [
+-27,
+2,
+0
+]
+}
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.45,
+"v": 0.5
+}
+]
+},
+{
+"say": "Sorry.",
+"by": "GRL",
+"cam": [
+-25.0,
+4.0,
+4.6,
+-25.0,
+4.0,
+4.9
+],
+"hold": 0.5,
+"cast": [
+{
+"c": "AFR",
+"mood": "smug",
+"look": [
+-1,
+0
+]
+},
+{
+"c": "GRL",
+"mood": "cute",
+"look": [
+0.5,
+-0.6
+],
+"at": [
+-27,
+2,
+0
+]
+}
+]
+},
+{
+"say": "So, what does fit inside Africa? Let's find out.",
+"cam": [
+17.0,
+3.0,
+1.8,
+31.0,
+1.5,
+2.2
+],
+"cast": [
+{
+"c": "AFR",
+"mood": "smug",
+"mood2": "shock",
+"when": 0.55
+}
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.5,
+"v": 0.25
+}
+]
+},
+{
+"say": "The forty eight states. China. And India.",
+"cam": [
+31.0,
+1.5,
+2.2,
+31.0,
+1.5,
+2.2
+],
+"hold": 0.3,
+"fill": {
+"steps": [
+[
+0.16,
+"USA",
+26
+],
+[
+0.47,
+"CHN",
+58
+],
+[
+0.72,
+"IND",
+68
+]
+],
+"from": 0
+},
+"shakeAt": 0.47,
+"cast": [
+{
+"c": "AFR",
+"mood": "shock",
+"noface": true
+},
+{
+"c": "USA",
+"mood": "shock",
+"mood2": "happy",
+"when": 0.32,
+"at": [
+14.5,
+20.04,
+-32.4
+],
+"drop": 0.16,
+"name": true
+},
+{
+"c": "CHN",
+"mood": "shock",
+"mood2": "happy",
+"when": 0.63,
+"at": [
+25.24,
+-10.34,
+92.5
+],
+"drop": 0.47,
+"name": true
+},
+{
+"c": "IND",
+"mood": "shock",
+"mood2": "happy",
+"when": 0.88,
+"at": [
+-6.01,
+16.0,
+60.0
+],
+"drop": 0.72,
+"name": true
+}
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.21,
+"v": 0.4
+},
+{
+"n": "boom",
+"at": 0.53,
+"v": 0.4
+},
+{
+"n": "boom",
+"at": 0.78,
+"v": 0.4
+}
+]
+},
+{
+"say": "Hey! Who put China on my foot?",
+"by": "USA",
+"cam": [
+4.0,
+14.0,
+3.3,
+4.0,
+14.0,
+3.45
+],
+"cast": [
+{
+"c": "AFR",
+"mood": "shock",
+"noface": true
+},
+{
+"c": "CHN",
+"mood": "smug",
+"at": [
+25.24,
+-10.34,
+92.5
+],
+"look": [
+-0.5,
+-0.8
+]
+},
+{
+"c": "IND",
+"mood": "happy",
+"at": [
+-6.01,
+16.0,
+60.0
+],
+"look": [
+0.8,
+0
+]
+},
+{
+"c": "USA",
+"mood": "angry",
+"at": [
+14.5,
+20.04,
+-32.4
+],
+"look": [
+0.5,
+0.8
+]
+}
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0,
+"v": 0.25
+}
+]
+},
+{
+"say": "Japan. France. Spain. Germany. Italy. And Britain.",
+"cam": [
+31.0,
+1.5,
+2.2,
+31.0,
+1.5,
+2.2
+],
+"hold": 0.2,
+"fill": {
+"steps": [
+[
+0.02,
+"JPN",
+69
+],
+[
+0.17,
+"FRA",
+71
+],
+[
+0.32,
+"ESP",
+73
+],
+[
+0.46,
+"DEU",
+74
+],
+[
+0.63,
+"ITA",
+75
+],
+[
+0.8,
+"GBR",
+76
+]
+],
+"from": 68
+},
+"cast": [
+{
+"c": "AFR",
+"mood": "shock",
+"noface": true
+},
+{
+"c": "USA",
+"mood": "happy",
+"at": [
+14.5,
+20.04,
+-32.4
+]
+},
+{
+"c": "CHN",
+"mood": "happy",
+"at": [
+25.24,
+-10.34,
+92.5
+]
+},
+{
+"c": "IND",
+"mood": "happy",
+"at": [
+-6.01,
+16.0,
+60.0
+]
+},
+{
+"c": "JPN",
+"mood": "shock",
+"mood2": "happy",
+"when": 0.18,
+"at": [
+39.43,
+7.04,
+52.1
+],
+"drop": 0.02,
+"name": true
+},
+{
+"c": "FRA",
+"mood": "shock",
+"mood2": "happy",
+"when": 0.33,
+"at": [
+34.35,
+8.63,
+37.1
+],
+"drop": 0.17,
+"name": true
+},
+{
+"c": "ESP",
+"mood": "shock",
+"mood2": "happy",
+"when": 0.48,
+"at": [
+45.54,
+7.47,
+5.0
+],
+"drop": 0.32,
+"name": true
+},
+{
+"c": "DEU",
+"mood": "shock",
+"mood2": "happy",
+"when": 0.62,
+"at": [
+16.68,
+-9.92,
+15.9
+],
+"drop": 0.46,
+"name": true
+},
+{
+"c": "ITA",
+"mood": "shock",
+"mood2": "happy",
+"when": 0.79,
+"at": [
+26.04,
+28.52,
+45.2
+],
+"drop": 0.63,
+"name": true
+},
+{
+"c": "GBR",
+"mood": "shock",
+"mood2": "happy",
+"when": 0.9600000000000001,
+"at": [
+30.07,
+22.08,
+22.5
+],
+"drop": 0.8,
+"name": true
+}
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.07,
+"v": 0.45
+},
+{
+"n": "pop",
+"at": 0.22000000000000003,
+"v": 0.45
+},
+{
+"n": "pop",
+"at": 0.37,
+"v": 0.45
+},
+{
+"n": "pop",
+"at": 0.51,
+"v": 0.45
+},
+{
+"n": "pop",
+"at": 0.68,
+"v": 0.45
+},
+{
+"n": "pop",
+"at": 0.8500000000000001,
+"v": 0.45
+}
+]
+},
+{
+"say": "And the space left over is still bigger than India. Twice.",
+"cam": [
+31.0,
+1.5,
+2.2,
+31.0,
+1.5,
+2.28
+],
+"hold": 0.35,
+"fill": {
+"steps": [],
+"from": 76
+},
+"big": {
+"t": "2×",
+"sub": "INDIA LEFT",
+"x": 300,
+"y": 780,
+"at": 0.8
+},
+"cast": [
+{
+"c": "AFR",
+"mood": "shock",
+"noface": true
+},
+{
+"c": "USA",
+"mood": "happy",
+"at": [
+14.5,
+20.04,
+-32.4
+],
+"mood2": "shock",
+"when": 0.8
+},
+{
+"c": "CHN",
+"mood": "happy",
+"at": [
+25.24,
+-10.34,
+92.5
+],
+"mood2": "shock",
+"when": 0.8
+},
+{
+"c": "IND",
+"mood": "happy",
+"at": [
+-6.01,
+16.0,
+60.0
+],
+"mood2": "shock",
+"when": 0.8
+},
+{
+"c": "JPN",
+"mood": "happy",
+"at": [
+39.43,
+7.04,
+52.1
+],
+"mood2": "shock",
+"when": 0.8
+},
+{
+"c": "FRA",
+"mood": "happy",
+"at": [
+34.35,
+8.63,
+37.1
+],
+"mood2": "shock",
+"when": 0.8
+},
+{
+"c": "ESP",
+"mood": "happy",
+"at": [
+45.54,
+7.47,
+5.0
+],
+"mood2": "shock",
+"when": 0.8
+},
+{
+"c": "DEU",
+"mood": "happy",
+"at": [
+16.68,
+-9.92,
+15.9
+],
+"mood2": "shock",
+"when": 0.8
+},
+{
+"c": "ITA",
+"mood": "happy",
+"at": [
+26.04,
+28.52,
+45.2
+],
+"mood2": "shock",
+"when": 0.8
+},
+{
+"c": "GBR",
+"mood": "happy",
+"at": [
+30.07,
+22.08,
+22.5
+],
+"mood2": "shock",
+"when": 0.8
+}
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.8,
+"v": 0.35
+}
+]
+},
+{
+"say": "Anybody else?",
+"by": "AFR",
+"cam": [
+17.0,
+3.0,
+1.9,
+17.0,
+5.0,
+2.05
+],
+"hold": 0.35,
+"cast": [
+{
+"c": "AFR",
+"mood": "smug",
+"look": [
+0.3,
+-0.4
+]
+}
+],
+"sfx": [
+{
+"n": "poof",
+"at": 0,
+"v": 0.3
+}
+]
+},
+{
+"say": "Why is everybody looking at me?",
+"by": "RUS",
+"cam": [
+88.0,
+60.0,
+1.15,
+92.0,
+63.0,
+1.45
+],
+"hold": 0.6,
+"cast": [
+{
+"c": "AFR",
+"mood": "smug",
+"look": [
+0.8,
+-0.7
+]
+},
+{
+"c": "CHN",
+"mood": "smug",
+"look": [
+0,
+-1
+]
+},
+{
+"c": "IND",
+"mood": "smug",
+"look": [
+0,
+-1
+]
+},
+{
+"c": "JPN",
+"mood": "smug",
+"look": [
+-0.5,
+-0.8
+]
+},
+{
+"c": "RUS",
+"mood": "happy",
+"mood2": "scared",
+"when": 0.3,
+"look": [
+-0.4,
+0.8
+]
+}
+],
+"sfx": [
+{
+"n": "riser",
+"at": 0.35,
+"v": 0.18
+},
+{
+"n": "boom",
+"at": 0.93,
+"v": 0.35
+}
+]
+}
+],
+"cfg": {
+"voice": "bm_george",
+"speed": 1.08,
+"cast": {
+"GRL": [
+"af_sky",
+1.12
+],
+"AFR": [
+"am_onyx",
+0.98
+],
+"USA": [
+"am_eric",
+1.1
+],
+"RUS": [
+"am_fenrir",
+1.05
+]
+}
+}
+}

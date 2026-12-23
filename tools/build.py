@@ -43,7 +43,7 @@ def story(channel, job, plan):
     if not os.path.exists(os.path.join(sfx, "whoosh.wav")):
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "sfx.py"), sfx], check=True)
     music = os.path.join(ROOT, "video", "public", "music", f"{channel}.wav")
-    if not os.path.exists(music):
+    if not os.path.exists(music) and not plan.get("song"):
         os.makedirs(os.path.dirname(music), exist_ok=True)
         cmd = ["lofi.py", music, "60"] if plan["kind"] == "toon" else ["music.py", channel, music]
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", cmd[0]), *cmd[1:]], check=True)
@@ -52,22 +52,22 @@ def story(channel, job, plan):
         b = dict(b); wav = os.path.join(pub, f"{i:03d}.wav")
         vo, sp = ch.get("cast", {}).get(b.get("by"), (ch["voice"], ch.get("speed", 1.15)))
         sec = voice.say(b["say"], vo, sp, wav, lead=0.04, tail=0.12, trim=True)
-        if plan["kind"] == "toon" and b.get("by"):
+        if plan["kind"] in ("toon", "atlas") and b.get("by"):
             b["amp"] = mouth(wav)
         b["audio"] = f"jobs/{jid}/{i:03d}.wav"
         b["vo"] = int(sec * FPS)
         b["dur"] = int((sec + float(b.pop("hold", 0))) * FPS) + 2
-        for s in b.get("sfx", []) if plan["kind"] == "toon" else []:
+        for s in b.get("sfx", []) if plan["kind"] in ("toon", "atlas") else []:
             if isinstance(s["at"], float): s["at"] = int(s["at"] * b["dur"])
         if b.get("still") and beats: b["still"] = beats[-1]["dur"]  # paused copy of the shot before
         at += b["dur"]; beats.append(b)
     print(f"duration {at / FPS:.1f}s")
     pp = os.path.join(job, "props.json")
-    json.dump({"channel": channel, "cast": plan.get("cast", {}), "beats": beats, "music": f"music/{channel}.wav", **({"hook": plan["hook"]} if plan.get("hook") else {})}, open(pp, "w", encoding="utf-8"))
+    json.dump({"channel": channel, "cast": plan.get("cast", {}), "beats": beats, "music": f"songs/{plan['song']}.mp3" if plan.get("song") else f"music/{channel}.wav", **({"hook": plan["hook"]} if plan.get("hook") else {})}, open(pp, "w", encoding="utf-8"))
     if "--prepare" in sys.argv:
         return
-    if plan["kind"] == "toon":
-        npx("render", "ToonShort" if plan.get("format") == "short" else "Toon", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
+    if plan["kind"] in ("toon", "atlas"):
+        npx("render", "Atlas" if plan["kind"] == "atlas" else "ToonShort" if plan.get("format") == "short" else "Toon", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
         v, raw = os.path.join(job, "video.mp4"), os.path.join(job, "raw.mp4"); os.replace(v, raw)  # YouTube loudness
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", v], check=True); os.remove(raw)
     elif plan["kind"] == "explainer":
@@ -328,7 +328,7 @@ def main():
         return hussly(job, plan, frames, out)
     if plan.get("kind") == "scene3d":
         return scene3d(channel, job, plan)
-    if plan.get("kind") in ("story", "toy", "whatif", "explainer", "toon"):
+    if plan.get("kind") in ("story", "toy", "whatif", "explainer", "toon", "atlas"):
         return story(channel, job, plan)
     ch = plan["cfg"]  # voice, speed (sent by the brain repo)
     jid = os.path.basename(job)
