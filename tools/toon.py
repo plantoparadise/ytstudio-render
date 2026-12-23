@@ -44,7 +44,7 @@ def known():
             "sounds (S<name><volume>)": "whoosh pop ding boom splash rumble siren buzz tick creak paper stamp riser poof snap timestop jet".split()}
 
 
-SHORT_DAYS = (0, 2, 4)  # long videos of Monday, Wednesday, Friday get a related Short (owner 2026-12-23: 3 a week, must not hurt the two 3D Shorts). range(7) = daily, () = off
+SHORT_DAYS = ()  # related Shorts are OFF (owner 2026-12-23: the two normal Shorts get the long video as "Related video" in Studio instead). (0, 2, 4) = long videos of Mon, Wed, Fri; range(7) = daily
 
 
 def short_id(job):

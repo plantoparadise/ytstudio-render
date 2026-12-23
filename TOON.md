@@ -58,7 +58,7 @@ Last line: "So, would you want ...?" Nothing after it (the subscribe ending is a
 ## Format
 First lines: JSON, then a line with only `---`, then the shots (see the reference and the top of tools/toon.py for the full syntax).
 JSON keys: "title" (max 70 characters), "speed": 1.04, "tags": [], "categoryId": "27", "hashtags": ["#whatif", "#animation", "#oneword"], "description" (first line repeats the question; the opening; then 2-3 sentences that sell THIS story in new words (never the opener of an earlier description); "Would you want X? Tell us in the comments."; "Is any of this real? The facts in this episode:" + a list with sources you are certain exist, e.g. Wikipedia article names), and
-"short": {see "The related Short"}, and
+and
 "thumb": {"layout": "...", "a": "white words", "b": "yellow words", "place": "...", "cast": "..."}
 Thumbnail (owner, 2026-12-22: "thumbnails look so similar"): `python tools/toon.py --list` prints 8 layouts with a working example each. The compiler refuses a layout used in the last 4 videos and a place used in the last 2.
 - duo: two big people, one object | split: before / after (needs cast2, place2) | tiny: a small hero under something huge | face: one enormous face, colour background | object: one giant thing in the middle | crowd: hero alone (`!`), everybody stares | chase: running, tilted | sign: no text on top, the picture itself holds the words.
@@ -68,12 +68,6 @@ Thumbnail (owner, 2026-12-22: "thumbnails look so similar"): `python tools/toon.
 Places, people, props and moods: run `python tools/toon.py --list`.
 If the story really needs it, add at most 1 new place and 4 new props to video/src/toon/Places.tsx, in the same drawing style (5 px dark outline, flat colours), then run `cd video && npx --no-install tsc --noEmit`.
 Floor: rooms have feet at y=930; street 850 (road about 985). Adults are ~490 px tall, kids ~410. Tables: `#table@x,980`. Small held things: `+pizza`. Keep people at least 180 px apart.
-
-## The related Short (made by the computer from your shots, no new drawing)
-"short": {"title": "max 70 characters, not the long title", "hook": "max 44 characters, stands on top of the picture", "cut": [["first words of the first shot", "first words of the last shot"], ...]}
-- 2 to 4 pieces, in story order, 70-150 words together (aim at 110). Usually: the opening with the power working, then the jump to the moment it turns strange. It must make sense to somebody who never saw the long video.
-- STOP on the strongest unanswered question, never show the answer. The computer adds "The rest is in the full video." and the subscribe button.
-- The phone shows only the middle third of a wide shot: choose shots with 1-2 people or a close object, no `#lower`, no crowds as the point of the shot.
 
 ## Steps
 1. Step 0 above: brainstorm, score, pick premise + shape + title; decide the open loops, the reversal and the ending.
