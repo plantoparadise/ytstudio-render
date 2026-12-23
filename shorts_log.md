@@ -10,4 +10,4 @@ hx20261220b_2 | you need level 100 to pass the gate | city gate | gatekeeper | s
 hx20261221a | nobody stands taller than the King | royal garden at sunset | king | sunflower | flower shoots into the sky | rule hits its maker | king is the face of the flower, farmer waters him
 hx20261221b | if you're weak, you go UP | harbour with a giant scale | rich king | himself | scale tips, gold flies | rule hits its maker | king in the sea, the two friends on the scale
 hx20261222b | marshmallow 1s 1m 10m 1h (slot b, wordless) | campfire at night | - | marshmallow | it burns, turns to dust | kindness wins | the piece vanishes, his mask never moved
-hx20261222a | a billionaire owns the sun | bright market plaza, noon to night | billionaire with a vault | wet sock on his pitchfork | Hussly pulls the sun down on its string, vault swallows it, town goes dark | small object wins | the rich man holds his own gold sock up to the glowing one
+REJECTED by the owner, never posted ("so bad, from script to visuals"): a billionaire owns the sun (wet sock, vault): random premise nobody has lived, flat sun, empty pale street, stiff poses
