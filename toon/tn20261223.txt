@@ -1,0 +1,359 @@
+{"title": "What If Everything You Drew Came to Life, Exactly How You Drew It?", "speed": 1.04, "tags": [], "categoryId": "27", "hashtags": ["#whatif", "#animation", "#drawing"], "thumb": {"layout": "object", "a": "it's a", "b": "DOG.", "color": "#12a06a", "cast": "#doodledog@985,880*2.5 hero@230,1300*1.75:shock:point:.6! girl@1700,1300*1.75:scared:panic:-.6"}, "description": "What if everything you drew came to life, exactly how you drew it? Not how you meant it. How you drew it. So your dog has three legs, one eye as big as a plate, and a tail like a bolt of lightning.\n\nYou got him from a forty year old pencil and a shopkeeper with one rule: keep your drawings dry. You have seventy two hours until it rains. And the dog is not the only thing you drew. There's also an angry little ball of lines under a bin, and it is doubling every hour.\n\nWould you want everything you draw to come to life? Tell us in the comments.\n\nIs any of this real? The facts in this episode:\n- The \"lead\" in a pencil is not lead. It is graphite mixed with clay, and graphite is a form of carbon, like diamond. Wikipedia, \"Pencil\" and \"Graphite.\"\n- Before rubber erasers, people rubbed out pencil marks with balls of bread. Wikipedia, \"Eraser.\"\n- Falling raindrops are not tear shaped. Small ones are round, and big ones flatten like a hamburger bun. Wikipedia, \"Rain.\""}
+---
+=bedroom
+Everything you draw comes to life. Exactly how you drew it. | w2 | hero@600:happy:hips:.4 #doodledog@1150,930*1.2 | Spop.25
+So this is your dog. | i1130,740,1.7 | | Sding.12
+He has three legs, because you got bored before the fourth one. | w2 | hero@600:neutral:point:.5 #doodledog@1150,930*1.2
+One of his eyes is as big as a cookie. The other one is a dot. | i970,660,2.4 | 
+His tail is a zigzag, and he is very proud of it. | i1350,740,2.4 | | Swhoosh.1
+And you love him more than anything you have ever owned. | m800 | hero@780:happy:reach:.5 #doodledog@1100,930*1.2
+On Saturday at four o'clock, it's going to rain. | w | hero@780:scared:idle:.2 #doodledog=sad@1100,930*1.2 | Srumble.2 H.3
+And your dog is made of pencil. | i1080,720,1.8 | hero@780:sad:idle:.5 #doodledog=sad@1100,930*1.2 | H.3
+=street day=ALSO_SATURDAY
+Also, there's that. | w | #scribble@1150,420*2.8 crowd:6@150-700:scared | shake Srumble.25
+That is bigger than the library. It's hungry. And it's yours too. | w2 | #scribble=eyes@1150,420*3 hero@450:scared:idle:.6 | shake
+To see how you managed this, we go back three days. | c900 | hero@900:shock:idle | Sriser.2
+=artshop day=72_HOURS_LEFT
+Wednesday, four o'clock. Mr. Otto's art shop. | w | shopkeeper@1350:neutral:idle:-.4 hero@600:neutral:walk:.4>750 | Swhoosh.15
+You need a pencil, because yours is two centimeters long. | i960,760,2.4 | #table@960,980 #pencil@960,780*.4 hero@600:sad:idle:.4 shopkeeper@1350:neutral:idle:-.4
+SHOPKEEPER: I've got one. It's been in a drawer for forty years. | m1350 | shopkeeper@1350:neutral:holdout:-.4+pencil hero@700:neutral:idle:.4
+HERO: Is it any good? | c700 | 
+SHOPKEEPER: It's too good. That's what's wrong with it. | c1350 | shopkeeper@1350:sad:holdout:-.4+pencil hero@700:shock:idle:.4
+He puts it on the counter very carefully, like it might wake up. | i960,780,2.2 | #table@960,980 #pencil@960,785*.8 | Stick.2
+SHOPKEEPER: Rule one. It draws what you draw. Not what you meant. | m1350 | shopkeeper@1350:neutral:point:-.5 hero@700:chill:idle:.4 #table@960,980 #pencil@960,785*.8
+You are not listening. You're looking at a sticker shaped like a frog. | c700 | shopkeeper@1350:neutral:idle:-.4 hero@700:happy:idle:-.5
+SHOPKEEPER: Rule two. Keep your drawings dry. | c1350 | shopkeeper@1350:sad:idle:-.4 hero@700:neutral:idle:.4 | H.3
+HERO: Why? | c700 | 
+He doesn't answer. He looks at a frame on the wall. | w2 | shopkeeper@1280:sad:idle:.6 hero@700:neutral:idle:.3 #paper=blank@1385,330*1.2
+Inside the frame is a piece of paper with absolutely nothing on it. | i1385,330,2.8 | | H.4
+Remember that empty frame. | i1385,330,3.4 | 
+You pay eleven cents, which was the price on the drawer. | w2 | #table@960,980 shopkeeper@1350:neutral:idle:-.4 hero@700:happy:holdout:.4+pencil | Sding.15
+Fun fact. A pencil has no lead in it. It never did. | i960,540,2 | #pencil@960,540*1.8 | 
+It's graphite, which is carbon. The same element that diamonds are made of. | i960,540,2.6 | #pencil@960,540*1.8
+So you're walking home with a very relaxed diamond. | w2 | #pencil@1250,420*1.3 hero@800:smug:walk:.4>1050
+=cafe day=70_HOURS_LEFT
+You've wanted a dog for three years. The answer has always been no. | c700 | #table@960,980 hero@760:sad:sit:.3 girl@1320:neutral:idle:-.3 | Swhoosh.1
+So you sit down, grab a napkin, and draw one. | m760 | #table@960,980 hero@760:happy:holdout:.4+pencil girl@1320:neutral:idle:-.3 #paper@960,800*.7
+You draw the body first. It comes out a bit like a potato. | i960,780,2.6 | #table@960,980 #paper@960,800*.9 #doodledog@960,860*.4
+Then a head, then one truly excellent eye. | i890,760,3 | 
+The second eye, you're in a hurry. | i940,760,3.2 | | Stick.2
+Then three legs. You're about to draw the fourth one, and the bell rings. | w2 | #table@960,980 hero@760:shock:holdout:.4+pencil girl@1320:neutral:idle:-.3 #paper@960,800*.7 | Sding.3
+GIRL: Why did you draw a potato? | m1320 | #table@960,980 hero@760:neutral:sit:.4 girl@1320:neutral:point:-.5 #paper@960,800*.7
+This is Nia. She sits next to you, and she draws better than anyone alive. | c1320 | girl@1320:smug:cross:-.3 hero@760:neutral:idle:.4
+HERO: It's a dog. | c760 | girl@1320:neutral:idle:-.4 hero@760:angry:idle:.4
+GIRL: Is it, though? | c1320 | girl@1320:smug:idle:-.5 hero@760:angry:idle:.4 | H.3
+Nia is working on a horse. It is a beautiful horse. | i1150,780,2.4 | #table@960,980 #paper@1150,800*.9 girl@1320:neutral:holdout:-.3+pencil hero@760:neutral:idle:.4
+She looks at it, frowns, and rubs out the whole thing. | m1320 | girl@1320:sad:reach:-.4 #paper@1150,800*.9 #table@960,980 hero@760:shock:idle:.4 | Screak.15
+GIRL: The ear was wrong. | c1320 | girl@1320:sad:idle:-.3 hero@760:shock:idle:.4
+That's the two hundredth horse she has erased this year. | w2 | #table@960,980 girl@1320:sad:sit:-.3 hero@760:neutral:idle:.4 #sign=HORSE_200@1320,330
+Nobody has ever seen a finished one. Not her teacher. Not her dad. Not you. | c1320 | girl@1320:neutral:idle:-.2 hero@760:neutral:idle:.4
+GIRL: The art fair is Saturday at four. Outside. My horse will be perfect. | m1320 | girl@1320:smug:holdout:-.3+paper hero@760:neutral:sit:.4 #table@960,980
+GIRL: And you can enter your potato. | c1320 | girl@1320:smug:point:-.5 hero@760:angry:idle:.4
+You are so angry that you flip the napkin over and scribble. | m760 | #table@960,980 hero@760:angry:reach:.4+pencil girl@1320:shock:idle:-.4 | shake Screak.3
+Round and round and round, so hard that the table shakes. | i960,800,2.6 | #table@960,980 #scribble@960,810*.35 | shake Screak.3
+Then you crumple it up and throw it behind the trash can. | w2 | hero@760:angry:reach:.6 #scribble@1500,900*.25~20 #jar@1650,860*1.1 girl@1100:neutral:idle:.4 | Swhoosh.3
+Remember that scribble. It matters a lot. | i1500,900,3.2 | | H.4 Srumble.1
+That was mistake number one. | i1500,900,2.6 | | H.3
+=bedroom night day=69_HOURS_LEFT
+That night, something on your desk goes scratch, scratch, scratch. | w | #bed@700,960 hero@560,1120:chill:lie #blanket@700,960^ #table@1450,980 #paper@1450,810*.8 | Screak.2
+The napkin is moving. | i1450,800,2.6 | #table@1450,980 #paper@1450,810*.8~14 | Spaper.3
+One leg comes out of the paper. Then a second one. Then a third. | i1450,780,2.2 | #table@1450,980 #paper@1450,810*.8 #doodledog@1450,800*.35 | Spop.2
+Then it stops, because there is no fourth one. | i1450,760,2.6 | | H.4
+Then the rest of him pops out, full size, and falls off the table. | w | #table@1450,980 #doodledog@1180,930 hero@600:shock:idle:.6 #bed@420,960 | shake Sboom.2
+HERO: Oh no. | c600 | 
+He looks at you with the big eye. Then he looks at you with the dot. | i1100,760,2.4 | #doodledog@1180,930 hero@600:scared:idle:.6
+Then he sneezes, and a little cloud of gray dust comes out. | i1060,760,2.2 | #doodledog@1180,930 #cloud=dark@960,740*.3 | Spoof.3
+He is exactly what you drew. The wobbly back. The zigzag tail. | w2 | #doodledog@1150,930*1.2 hero@600:shock:reach:.6
+Even the little smudge where you rested your hand. | i1100,810,3.4 | 
+HERO: Are you a good boy? | m700 | hero@700:happy/scared:reach:.5 #doodledog@1150,930
+He opens his mouth to bark, and nothing comes out. | c700 | hero@700:neutral:idle:.5 #doodledog@1150,930 | H.4
+You didn't draw a sound. So you grab the pencil and write one. | m700 | hero@700:smug:holdout:.4+pencil #doodledog@1150,930
+DOG says the word, in your handwriting, with the G backwards. | w2 | hero@700:happy:hips:.4 #doodledog@1150,930 #sign=WOOF@1350,450~-8 | Sding.2
+The word floats in the air for a second, and then he wags. | i1350,740,2.2 | #doodledog@1150,930 | Spop.15
+You name him Biscuit, because he's the color of nothing and shaped like a snack. | w2 | hero@700:happy:cheer:.4 #doodledog@1150,930
+Biscuit can't walk straight. With three legs, he mostly goes in circles. | w | #doodledog@1400,930>500 hero@900:happy:idle | Swhoosh.15
+He bumps into the bed, the chair and you, and he's sorry every time. | w2 | #doodledog@700,930>1100 hero@1400:happy:idle:-.4 #chair@420,960 | Sboom.08
+At midnight, he climbs up, turns around three times, and lies down on your feet. | w | #bed@960,960 hero@780,1120:happy:lie #blanket@960,960^ #doodledog=sleep@1180,740*.7^
+He weighs almost nothing. Like a stack of paper with a heartbeat. | i1180,660,2.2 | 
+You lie very still all night, so you don't wake him. | i780,760,1.6 | | H.6
+=kitchen day=58_HOURS_LEFT
+By morning, you have a plan. The plan is to draw absolutely everything. | c800 | hero@800:smug:holdout:.3+pencil #table@1100,980 | Swhoosh.15
+First, breakfast. You draw a cake. | m800 | hero@700:happy:holdout:.4+pencil #table@1100,980 #paper@1100,800*.8 | Spaper.2
+You get a cake. It is as flat as the paper, because you drew it flat. | i1100,800,2.6 | #table@1100,980 #cake@1100,815*.35~-4 | Spop.2
+Then you draw a ball, in one quick circle. | i1100,800,2.4 | #table@1100,980 #paper@1100,800*.8
+You get an egg. It rolls in a direction nobody has ever seen. | w2 | hero@700:shock:point:.5 #table@1100,980 #ball@1300,780*1.1~30>1700 | Sboom.15
+Then a bicycle, with square wheels, because circles are hard. | c700 | hero@700:sad:idle:.4 #sign=CLUNK@1300,500~12 | shake Sboom.2
+Biscuit eats the flat cake. It goes down like a letter into a mailbox. | w2 | hero@700:neutral:idle:.4 #doodledog@1200,930 #cake@990,740*.35~-20 | Spaper.3
+HERO: Okay. This needs practice. | c700 | 
+So you practice. You draw a straight line, and it sags in the middle like wet spaghetti. | i960,800,2.4 | #table@960,980 #paper@960,800*1.1 #sign=~~~~@960,810*.8 | Screak.2
+You draw a second one, very slowly. That one gets up and leaves. | w2 | #table@960,980 hero@600:shock:idle:.5 #sign=~~~@1200,780*.8~12>1800 | Swhoosh.2
+You draw a glass of orange juice. You forget the bottom of the glass. | c700 | hero@700:neutral:holdout:.4+pencil #table@1100,980 #paper@1100,800*.8 | Screak.1
+You find that out with your socks. | w2 | hero@700:shock:idle:.4 #table@1100,980 #drop=juice@1100,800*.9 | Ssplash.25
+You draw new socks. One is for a foot the size of a canoe. | c700 | hero@700:sad:holdout:.4+paper #sign=BIG_SOCK@1250,900*1.2~-8 | Spoof.2
+Biscuit climbs inside the big one and won't come out. | w2 | #sign=BIG_SOCK@1100,900*2~-8 #doodledog=sleep@1100,870*.7^ hero@500:happy:idle:.5 | H.3
+=hall day=48_HOURS_LEFT
+At school, you hide Biscuit in your locker. That lasts eleven seconds. | w | hero@700:scared:idle:.5 #doodledog@1150,930 crowd:4@1500-1850:shock | Swhoosh.1
+TEACHER: Why is there a drawing running down my hallway? | m1350 | teacher@1350:shock:point:-.5 #doodledog@900,930>300 hero@650:scared:idle:.4
+HERO: It's an art project. | c700 | teacher@1350:neutral:cross:-.4 hero@700:happy:wave:.4
+TEACHER: Well, your art project just licked the principal. | c1350 | 
+Then Nia sees him. She stops walking. | m1300 | girl@1300:shock:idle:-.4 #doodledog@900,930 hero@550:neutral:idle:.4 | H.3
+GIRL: That's the potato. | c1300 | 
+HERO: His name is Biscuit. | c550 | girl@1300:shock:idle:-.4 #doodledog@900,930 hero@550:angry:cross:.4
+She kneels down and looks at him for a long time. | m1200 | girl@1200:happy:reach:-.4 #doodledog@850,930 hero@480:neutral:idle:.4
+GIRL: His back is wrong. His eyes don't match. He's missing a leg. | c1200 | girl@1200:neutral:point:-.5 #doodledog@850,930 hero@480:sad:idle:.4
+GIRL: Can I hold him? | c1200 | girl@1200:happy:idle:-.4 #doodledog@850,930 hero@480:happy:idle:.4 | Sding.12
+Biscuit climbs into her arms and licks her chin, leaving a gray stripe. | w2 | girl@1000:happy:carry:.2 #doodledog@1000,800*.7^ hero@550:happy:hips:.4 | Spop.2
+=cafe day=47_HOURS_LEFT
+At lunch, Nia asks to try the pencil. You think about it for a long time. | w2 | #table@960,980 girl@1250:happy:reach:-.5 hero@700:neutral:holdout:.5+pencil #doodledog=sleep@1600,930*.8 | Swhoosh.1
+About one whole second. | c700 | | H.3
+She draws a horse. She draws it for forty minutes. | i1100,780,2.2 | #table@960,980 girl@1350:neutral:holdout:-.4+pencil #paper@1100,800*1.1 hero@600:neutral:idle:.4 | Screak.15
+Every hair on the mane. Every shine on every hoof. | i1100,800,3 | 
+She erases the left ear six times. | c1350 | girl@1350:angry:reach:-.4 #paper@1100,800*1.1 #table@960,980 hero@600:shock:idle:.4 | Screak.2
+Then she puts the pencil down, and the horse steps off the paper. | w2 | #table@960,980 girl@1400:happy:hips:-.4 hero@500:shock:idle:.4 #paper@960,800 #sign=PERFECT_HORSE@960,620*.8 | Spoof.2
+It's perfect. It's the most perfect thing that has ever stood in a cafeteria. | w | crowd:6@100-550:shock crowd:5@1400-1850:shock #sign=PERFECT_HORSE@960,520*1.3 girl@1100:happy:cheer
+And it just stands there. | i960,520,2 | #sign=PERFECT_HORSE@960,520*1.3 | H.6
+It doesn't blink. It doesn't sniff. It doesn't eat the carrot. | c1100 | girl@1100:neutral:holdout:-.4+paper hero@650:neutral:idle:.4 #sign=PERFECT_HORSE@1500,520 | 
+GIRL: Why won't it move? | c1100 | girl@1100:sad:idle:-.4 hero@650:neutral:idle:.4 | H.3
+Meanwhile, Biscuit falls off a bench, gets up, and falls off again, for fun. | w2 | #doodledog@900,930 #table@1450,980 girl@350:sad:idle:.5 | Sboom.15
+GIRL: His lines are all wobbly. Why is he the alive one? | c350 | girl@350:sad:point:.5 #doodledog@900,930
+You don't know. But don't forget that question. | m1300 | hero@1300:neutral:idle:-.4 girl@350:sad:idle:.5 #doodledog@900,930 | H.3
+=class day=46_HOURS_LEFT
+After lunch, Nia tries to teach you to draw properly. | w | girl@800:smug:point:.4 hero@1150:neutral:holdout+pencil #desk@1150,940 #doodledog@1600,930*.8 | Swhoosh.1
+GIRL: Hold it lightly. Look first. Then draw what you see. | m800 | 
+You hold it lightly. You look first. You draw what you see. | c1150 | girl@800:neutral:idle:.4 hero@1150:smug:holdout+pencil #desk@1150,940
+What you see is apparently a melted boot. | i1150,760,2.6 | #desk@1150,940 #paper@1150,760*.7 #sign=?@1150,760*.7 | Spop.2
+GIRL: That was supposed to be me. | c800 | girl@800:shock:idle:.4 hero@1150:scared:idle:-.4 | H.3
+The boot climbs off the desk, fixes its hair, and walks away. | w2 | girl@500:shock:panic:.5 hero@900:shock:idle:.3 #sign=BOOT_NIA@1250,860*.8~10>1900 | Swhoosh.2
+Nia laughs so hard she has to sit on the floor. | c700 | girl@700,1000:happy:cheer:.4 hero@1150:happy:idle:-.5 | Spop.1
+Then she stops, fast, as if somebody might have heard. | c700 | girl@700:scared:idle:.2 hero@1150:neutral:idle:-.5 | H.3
+HERO: Why do you erase everything? | c1150 | girl@700:neutral:idle:.4 hero@1150:neutral:idle:-.5
+GIRL: If it's never finished, nobody can say it's bad. | m700 | girl@700:sad:sit:.3 #chair@700,960 hero@1150:sad:idle:-.5 | H.5
+Biscuit sneezes on her shoe. She doesn't even wipe it off. | w2 | girl@700:happy:sit:.3 #chair@700,960 hero@1150:happy:idle:-.5 #doodledog@950,930*.8 | Spoof.15
+=gym day=45_HOURS_LEFT
+That afternoon, you get very good at being very bad. | w | hero@700:smug:holdout:.4+pencil girl@1100:neutral:idle:-.3 #doodledog@1550,930 | Swhoosh.1
+A ball is stuck in the roof. You draw a ladder. | m700 | hero@700:neutral:holdout:.4+pencil #ball@1250,200 girl@1100:neutral:idle:-.3
+No two steps are the same size. The kids love it more than the real one. | w | #sign=___@1250,330~8 #sign=__@1250,500~-12 #sign=____@1250,670~6 crowd:5@200-700:happy #ball@1250,200 | Sding.12
+A first grader lost his mitten. You draw him a new one with seven fingers. | c700 | hero@700:happy:holdout:.4+paper girl@1100:happy:idle:-.3
+He is thrilled. He says he's been needing those. | m1100 | crowd:1@1200-1200:happy hero@700:happy:hips:.4 | Spop.15
+The coach wants a whistle. You draw it in a rush, and now it moos. | w2 | hero@600:shock:idle:.4 teacher@1200:shock:holdout:-.4+ball #sign=MOOOO@1200,330*1.2 | Sbuzz.2
+By dinner time, the whole school has a list. | m960 | crowd:9@150-1750:happy hero@960:smug:holdout+note | Spaper.2
+Twenty-nine drawings. Twenty-nine happy people. Zero straight lines. | w | crowd:9@150-1750:happy hero@960:happy:cheer | Sding.15
+=living day=43_HOURS_LEFT
+At home, you draw a slipper that runs away when you're cold. | w2 | hero@700:sad:idle:.5 #chair@420,960 #sign=SLIPPER@1350,880*.7~14 | Swhoosh.2
+A lamp that's only bright on one side. A clock with thirteen numbers. | c700 | hero@700:neutral:holdout:.4+pencil #clock=1:00@1200,420 | Stick.2
+You haven't been this happy in a long time. | m900 | hero@900:happy:sit:.3 #doodledog@1250,930 #chair@900,960 | 
+Biscuit drags over something round and gray, and drops it at your feet. | w2 | hero@700:neutral:idle:.4 #doodledog@1150,930 #scribble@900,880*.3 | Spop.15
+It's just a bit of black thread. Probably. | i900,890,3 | #scribble@900,880*.3 | 
+You throw it out of the window. | m800 | hero@800:chill:reach:.7 #scribble@1450,280*.3~40 #doodledog@450,930 | Swhoosh.2
+That was mistake number two. | i1450,330,2.4 | | H.4 Srumble.12
+=news day=40_HOURS_LEFT
+NEWS: Good morning. There is a problem behind Lincoln School. | w | 3@960:shock:idle #lower=BREAKING@960,900^ | Sding.15
+NEWS: It's a ball of black lines. It's the size of a washing machine. | m960 | 3@960:scared:idle #scribble@1450,330*.9 #lower=BALL_OF_LINES@960,900^
+NEWS: At noon yesterday, a janitor says, it was the size of a grape. | c960 | 3@960:neutral:idle #scribble@1450,330*.3 #lower=WAS_A_GRAPE@960,900^
+You are eating cereal. You stop eating cereal. | w2 | #table@960,980 hero@960:shock:holdout+soup #doodledog@1500,930 | H.3
+You know exactly how hard you pressed on that napkin. | c960 | hero@960:scared:idle | Srumble.15
+=street day=39_HOURS_LEFT
+It's behind the school, humming. | w | #scribble@1200,640*1.4 hero@350:scared:walk:.6 girl@550:scared:walk:.6 | shake Srumble.2
+Whatever it rolls over turns into scribble. | w2 | #scribble@1200,700*1.3 #scribble@1600,880*.4 #scribble@850,900*.3 hero@350:shock:idle:.6 girl@560:shock:idle:.6
+A trash can. Half a fence. The word SCHOOL, off the school sign. | i1200,700,1.8 | #scribble@1200,700*1.3 #sign=SCH@1600,500~15 | Spoof.2
+GIRL: How fast is it growing? | c560 | hero@350:neutral:idle:.6 girl@560:scared:idle:-.3
+You watch the clock on the wall. In one hour, it doubles. | w2 | #clock=10:00@400,330 #scribble@1200,640*1.8 girl@620:scared:point:.6 | Stick.2
+Washing machine at nine. Small car at ten. | i1200,640,1.4 | #scribble@1200,640*1.8 #sign=10_AM@1600,250 | Sboom.15
+GIRL: That means a bus at eleven, and a house by one. | c620 | girl@620:shock:idle:.4 hero@350:scared:idle:.4
+HERO: What about Saturday at four? | c350 | girl@620:shock:idle:.4 hero@350:scared:idle:.4
+GIRL: And by Saturday at four, it's bigger than the moon. | m500 | girl@620:scared:panic:.4 hero@350:scared:idle:.4 | H.5 Sriser.2
+You don't check her math. Nia's math has never been wrong either. | c350 | girl@620:scared:idle:-.3 hero@350:sad:idle:.4
+HERO: No problem. I'll draw a cage. | c350 | girl@620:neutral:idle:-.3 hero@350:smug:holdout:.4+pencil
+You draw a great big cage. The bars are all crooked. | w | hero@300:smug:hips:.6 #sign=/_//_/_/@1100,620*2~-4 #scribble@1100,640*1.6 | Spoof.2
+There's a gap on the left the size of a garage door, where you sneezed. | w2 | #sign=/_//_/_/@1100,620*2~-4 #scribble@700,700*1.8 hero@300:shock:idle:.6 | shake Sboom.2
+The Scribble doesn't even notice the gap. It goes through the bars instead. | w | #sign=/_//_/_/@900,620*1.6~-20 #scribble@1350,640*2 crowd:4@100-500:scared | Swhoosh.2
+You draw a wall. The bricks don't touch each other. | c300 | hero@300:smug:holdout:.6+pencil #sign=[_]_[_]@900,700*1.8~5 #scribble@1450,640*2 | Screak.2
+It falls over before the Scribble even gets there. | w2 | #sign=[_]_[_]@850,900*1.8~-24 #scribble@1450,640*2 hero@300:sad:idle:.6 | Sboom.25
+HERO: A giant cat. It'll chase the ball of yarn! | c300 | hero@300:happy:cheer:.4 #scribble@1450,640*2
+The cat is the size of a teacup, and furious about it. | w2 | #sign=hisss@900,900*.7~-7 hero@400:shock:idle:.4 #scribble@1450,640*2.2 | Sbuzz.2
+It scratches you once, and goes to live somewhere else. | c400 | hero@400:sad:idle:.4 #sign=bye@1250,900*.6>1900 | H.2
+HERO: A net! | c300 | hero@300:scared:holdout:.6+pencil #scribble@1100,640*2
+You draw a net. A net is mostly holes. So that goes about how you'd think. | w | #sign=#_#_#@1100,500*2~10 #scribble@1100,640*2.2 hero@300:sad:idle:.6 girl@520:sad:idle:.6 | Spoof.2
+=artshop day=34_HOURS_LEFT
+You run to Mr. Otto's shop, all three of you. | w | shopkeeper@1400:shock:idle:-.4 hero@500:scared:walk:.3>700 girl@300:scared:walk:.3>450 #doodledog@950,930 | Swhoosh.2
+SHOPKEEPER: You made something while you were angry. Didn't you? | c1400 | shopkeeper@1400:sad:point:-.5 hero@700:sad:idle:.4 girl@450:neutral:idle:.4 #doodledog@950,930
+HERO: A little. | c700 | 
+SHOPKEEPER: Angry drawings are hungry drawings. | m1400 | shopkeeper@1400:scared:idle:-.4 hero@700:scared:idle:.4 girl@450:scared:idle:.4 #doodledog@950,930 | H.3
+HERO: Can't we just erase it? | c700 | shopkeeper@1400:neutral:idle:-.4 hero@700:neutral:idle:.4
+SHOPKEEPER: Before rubber erasers, people used bread. Little balls of it. | m1400 | shopkeeper@1400:happy:holdout:-.4+pizza hero@700:shock:idle:.4 girl@450:shock:idle:.4
+That is completely true. It is also completely useless right now. | w2 | 
+SHOPKEEPER: You can draw an eraser. But it will be the eraser you draw. | c1400 | shopkeeper@1400:neutral:point:-.5 hero@700:neutral:idle:.4
+HERO: Could Biscuit be the one who... no. No. | c700 | shopkeeper@1400:neutral:idle:-.4 hero@700:sad:idle:.4 #doodledog@950,930
+SHOPKEEPER: Rule three. Nothing you draw is a mistake to itself. | m1400 | shopkeeper@1400:happy:point:-.5 hero@700:neutral:idle:.4 #doodledog@950,930
+HERO: What does that mean? | c700 | 
+SHOPKEEPER: It means your dog doesn't know he's missing anything. | m1400 | shopkeeper@1400:happy:idle:-.4 hero@700:sad/happy:idle:.4 #doodledog@950,930 | H.5
+=hall day=33_HOURS_LEFT
+Nia draws the eraser, because hers will be perfect. | w2 | girl@800:smug:holdout:.4+pencil hero@1300:happy:idle:-.4 #paper@1050,600 | Screak.15
+Forty minutes later, there's a perfect pink eraser on the floor. | i960,850,2.4 | #sign=ERASER@960,880 | Sding.15
+It's beautiful. It doesn't erase anything. It just sits there, being correct. | c800 | girl@800:sad:idle:.4 hero@1300:neutral:idle:-.4 #sign=ERASER@1050,880 | H.3
+So you draw one. It looks like a shoe that's been stepped on. | m1300 | hero@1300:neutral:holdout:-.4+pencil girl@800:neutral:idle:.4 | Screak.2
+It hops up, wiggles its corners, and starts rubbing out the floor. | w | #sign=SHOE?@700,880~-18 hero@1400:happy:cheer:-.4 girl@1100:shock:idle:-.4 | Swhoosh.2
+It works! You're a genius! It's also rubbing out Biscuit's ear. | w2 | #doodledog@900,930 #sign=SHOE?@780,620~30 hero@1400:scared:panic:-.4 girl@400:shock:reach:.4 | Sbuzz.2
+HERO: No, no, no! Bad eraser! | c1400 | 
+The eraser chases you down the hall, hopping, very pleased with itself. | w | hero@1100:scared:carry:.5>1500 girl@800:scared:walk:.5>1150 #sign=SHOE?@300,880~-20>700 #doodledog@1150,800*.6^ | shake Sboom.15
+Nia stops, turns around, and steps on it. Hard. | w2 | girl@960:angry:point:.2 #sign=SPLAT@960,910*.9~6 hero@1500:shock:idle:-.5 | Sboom.3 H.3
+You grab Biscuit and run. The ear is half gone, and his tail is down. | m960 | hero@960:scared:carry:-.4 #doodledog=sad@960,800*.7^ | Swhoosh.2
+=bridge day=26_HOURS_LEFT
+By Friday at two, the Scribble is sitting on the river bridge. | w | #scribble@1150,330*3 crowd:6@80-500,662:scared | shake Srumble.25
+It's as big as a movie theater, and it has swallowed the only road out. | w2 | #scribble@1150,360*3.2 | shake
+The fire truck sprays it. Nothing. The mayor reads it a firm letter. Nothing. | m500 | #scribble@1350,330*3 mayor@500,662:angry:holdout:.4+paper | Spaper.2
+Then it opens two eyes. | i1150,330,1.4 | #scribble=eyes@1150,330*3 | H.6 Sboom.25
+It looks around. It finds you. | i1150,330,1.7 | | Sriser.2
+And then, in a tiny voice, it says the only word you wrote on that napkin. | w2 | #scribble=eyes@1150,330*3 hero@450,662:scared:idle:.6 girl@260,662:scared:idle:.6
+The word is POTATO. | w | #scribble=eyes@1150,330*3 hero@450,662:shock:idle:.6 girl@260,662:shock:idle:.6 #sign=POTATO@700,200*1.6~-6 | shake Sboom.2 H.4
+GIRL: You wrote my word on it. | c260 | hero@450,662:sad:idle:-.4 girl@260,662:sad:idle:.4 | H.3
+You did. You pressed so hard the pencil went through. | c450 | 
+GIRL: I shouldn't have said it. | c260 | hero@450,662:neutral:idle:-.4 girl@260,662:sad:idle:.2 | H.3
+HERO: It really did look like a potato. | c450 | hero@450,662:happy:idle:-.4 girl@260,662:happy:idle:.4 | Spop.1
+=kitchen night day=24_HOURS_LEFT
+That evening, you try to think like a scientist. | w2 | #table@960,980 hero@700:neutral:sit:.4 girl@1250:neutral:sit:-.4 #doodledog=sad@1600,930*.8 | Stick.2
+You can't cage it. You can't net it. You can't erase it without erasing your dog. | c700 | hero@700:sad:holdout:.4+note girl@1250:neutral:idle:-.4 #table@960,980 | Spaper.2
+Then Nia turns on the radio. | i960,780,2.4 | #table@960,980 #phone@960,780 | Stick.2
+NEWS: And for tomorrow, heavy rain, starting at four o'clock. | c1250 | hero@700:neutral:idle:.4 girl@1250:neutral:idle:-.4 #table@960,980 #phone@960,780
+You knew that. You've been dreading it since Wednesday. | c700 | hero@700:sad:idle:.4 girl@1250:neutral:idle:-.4 #table@960,980 | 
+GIRL: Rain ruins pencil drawings. All of them. | c1250 | hero@700:shock:idle:.4 girl@1250:shock:point:-.5 #table@960,980 | H.3
+And there it is. The rain isn't the problem. | m960 | hero@700:shock:idle:.4 girl@1250:happy:cheer:-.4 #table@960,980 | Sriser.2
+The rain is the only thing on Earth that can stop the Scribble. | w2 | #cloud=dark@960,250 #rain@960,540 #scribble=eyes@960,700*1.5 | Srumble.25
+For three days you've been hoping it stays dry. Now the whole town needs it to pour. | c700 | hero@700:scared:idle:.4 girl@1250:happy:idle:-.4 #table@960,980 | H.4
+Nia is smiling. Then she sees what you're looking at. | m1250 | hero@700:sad:idle:.8 girl@1250:happy/sad:idle:-.4 #table@960,980 #doodledog=sleep@1600,930*.8
+Rain doesn't choose. It falls on scribbles, and it falls on dogs. | w | #doodledog=sleep@960,930*1.3 #cloud=dark@960,200*.8 | H.6 Srumble.15
+=bedroom night day=20_HOURS_LEFT
+That night, you make a list of places a dog can't get wet. | w2 | hero@700:neutral:holdout:.3+note #doodledog@1200,930 #bed@420,960 | Spaper.2
+Under the bed. In the closet. Inside a very large jar. | c700 | 
+Biscuit hates all of them. He follows you out every single time. | w | #doodledog@800,930>1150 hero@1500:sad:idle:-.4 #jar@450,830*2.4 | Swhoosh.1
+You draw him a raincoat. You're so worried that your hand shakes. | m700 | hero@700:scared:holdout:.4+pencil #doodledog@1200,930 | Screak.2
+The raincoat is mostly holes. | i1200,760,2.2 | #doodledog@1200,930 #sign=O_o_O@1220,770*.6~8 | Spop.15 H.3
+You could draw another one. You draw nine. | w2 | hero@700:sad:sit:.4 #doodledog@1250,930 #paper@420,900~20 #paper@560,930~-35 #paper@1600,920~60 | Spaper.3
+Every single one has holes, because you can't draw calm when you're not calm. | c700 | hero@700:sad:idle:.4 #doodledog=sad@1250,930 | H.4
+Then there's a knock at your window. It's Nia, with a shoebox. | w2 | girl@1360:neutral:holdout:-.4+note hero@500:shock:idle:.5 #doodledog@850,930 | Stick.3
+GIRL: It's two hundred horses. All the bits I didn't rub out all the way. | m1360 | girl@1360:sad:holdout:-.4+paper hero@700:neutral:idle:.4 #doodledog@950,930 | Spaper.2
+GIRL: I thought we could tape them together, into a tent. For him. | c1360 | girl@1360:neutral:idle:-.4 hero@700:happy:idle:.4 #doodledog@950,930 | H.3
+You tape until midnight. Half a horse here, one ear there. | w | hero@650:happy:reach:.5 girl@1250:happy:reach:-.5 #paper@860,880~20 #paper@980,900~-30 #paper@1090,870~55 | Spaper.3
+It's the ugliest tent in the world. Biscuit walks right through it. | w2 | hero@500:shock:idle:.5 girl@1400:shock:idle:-.5 #doodledog@700,930>1200 #paper@700,500~40 #paper@1200,420~-50 | Sboom.15
+GIRL: He doesn't want to be kept. He wants to be with you. | c1250 | girl@1250:sad:idle:-.4 hero@650:sad:idle:.4 #doodledog@850,930 | H.5
+=artshop day=18_HOURS_LEFT
+In the morning you go back to Mr. Otto. He's staring at the empty frame. | w2 | shopkeeper@1280:sad:idle:.6 hero@600:sad:walk:.3>720 #paper=blank@1385,330*1.2 #doodledog@350,930*.8
+HERO: That was a drawing. Wasn't it? | c720 | shopkeeper@1280:sad:idle:-.4 hero@720:neutral:idle:.4 #paper=blank@1385,330*1.2
+SHOPKEEPER: It was a cat. His whiskers were all different lengths. | m1280 | shopkeeper@1280:happy/sad:idle:-.4 hero@720:neutral:idle:.4 #paper=blank@1385,330*1.2
+SHOPKEEPER: One night I left the window open. | c1280 | shopkeeper@1280:sad:idle:-.2 hero@720:sad:idle:.4 | H.5 Srumble.1
+He doesn't say anything else. He doesn't need to. | i1385,330,2.6 | #paper=blank@1385,330*1.2 | H.5
+SHOPKEEPER: I put the pencil in a drawer. I haven't drawn a line since. | c1280 | shopkeeper@1280:sad:idle:-.4 hero@720:sad:idle:.4
+HERO: Because you might lose it? | c720 | 
+SHOPKEEPER: Forty years of not losing anything. It's very quiet. | m1280 | shopkeeper@1280:sad:sit:-.4 #chair@1280,960 hero@720:sad:idle:.4 | H.5
+=street day=8_HOURS_LEFT
+Saturday, eight in the morning. The art fair is setting up in the town square. | w | crowd:6@100-650:happy crowd:4@1350-1850:happy #table@960,980 #paper@800,790 #paper@1000,790~6 #paper@1180,790~-8 | Swhoosh.1
+Nobody cancelled it. Grown-ups really love a schedule. | m960 | teacher@960:happy:holdout+note crowd:4@1350-1850:neutral | Spop.1
+Down the street, the Scribble is eating the bakery, one window at a time. | w2 | #scribble=eyes@1250,560*2.8 hero@350:scared:idle:.6 girl@560:scared:idle:.6 | shake Srumble.25
+The mayor arrives with a plan. The plan is a very big broom. | w2 | mayor@600:smug:fork:.4 #scribble=eyes@1500,560*2.6 crowd:3@100-350:happy | Swhoosh.2
+The Scribble eats the broom, and then the mayor's hat. | c600 | mayor@600:shock:panic:.4 #scribble=eyes@1250,560*2.8 | shake Sboom.2
+GIRL: Eight hours until rain. It'll be here in two. | c560 | hero@350:neutral:idle:.4 girl@560:scared:idle:-.3 | H.3
+HERO: Then we need something to keep it busy. | c350 | hero@350:smug:idle:.4 girl@560:neutral:idle:-.3
+You draw it a sandwich the size of a car. | m700 | hero@500:smug:holdout:.5+pencil #sign=SANDWICH@1250,780*1.5~-5 | Spoof.2
+It eats the sandwich. Then it grows. | w2 | #scribble=eyes@1250,620*2.6 hero@350:shock:idle:.6 girl@560:shock:idle:.6 | shake Sboom.2
+You draw it a mountain of sandwiches, and it grows faster. | c350 | hero@350:scared:holdout:.4+pencil | Spoof.2
+GIRL: Stop feeding it! | c560 | girl@560:angry:panic:-.5 hero@350:shock:idle:.4 | Sbuzz.2
+=flood day=5_HOURS_LEFT
+By eleven, the river is backed up behind it, and the low streets are filling up. | w | #scribble=eyes@1300,350*3 | Ssplash.2
+You draw a boat. It has a hole in it, because you always forget to close the bottom. | w2 | #boat@900,870*.8~-9 hero@780,700:shock:holdout+pencil girl@1050,700:sad:idle | Ssplash.25
+Nia bails it out with her art bag for two hours. | m900 | girl@900,800:angry:carry hero@600,800:sad:holdout+soup #doodledog@1350,780 | Ssplash.15
+GIRL: Do you ever finish anything? | c900 | | H.3
+It's a fair question. You look at Biscuit, and Biscuit looks at his missing leg. | i1350,680,2 | #doodledog=sad@1350,780 girl@900,800:angry:idle:.4 hero@600,800:sad:idle:.4 | H.4
+=street day=2_HOURS_LEFT
+Two o'clock. The sky turns the color of a pencil. | w | #cloud=dark@450,170*1.3 #cloud=dark@1100,120*1.6 #cloud=dark@1700,200 crowd:5@200-800:neutral | Srumble.25
+You find Biscuit a dry spot under a table, and tie him there with a shoelace. | w2 | #table@1100,980 #doodledog=sad@1100,940*.7 hero@620:sad:reach:.5 | Screak.1
+HERO: Stay. Please. Stay. | c620 | hero@620:sad:idle:.6 #table@1100,980 #doodledog=sad@1100,940*.7
+He looks at you with the big eye. He looks at you with the dot. | i1000,830,2.6 | | H.5
+You don't look back. If you look back, you'll stay. | c700 | hero@700:sad:walk:.2 girl@450:neutral:walk:.4 | H.3
+Then you walk off to fight a ball of lines as big as a church. | w | hero@700:angry:walk:.6>1100 girl@450:angry:walk:.6>850 #scribble=eyes@1600,450*3 | shake Srumble.2
+And Biscuit, who can't walk straight, chews through the shoelace. | i1100,860,2.2 | #table@1100,980 #doodledog@1100,940*.7 | Screak.25
+=bridge day=1_HOUR_LEFT
+Three o'clock. You and Nia are face to face with it. | w | #scribble=eyes@1350,360*3 hero@350,662:scared:idle:.6 girl@620,662:scared:idle:.6 | shake Srumble.25
+It's taller than the church now. Its eyes are the size of swimming pools. | i1350,360,1.3 | | shake
+HERO: I'm sorry I made you! | c350 | hero@350,662:sad:panic:.5 girl@620,662:neutral:idle:.4 #scribble=eyes@1500,330*3
+The Scribble, it turns out, doesn't care about sorry. It just wants to keep going. | w2 | #scribble=eyes@1150,420*3.4 hero@300,662:shock:idle:.6 girl@500,662:shock:idle:.6 | shake Sboom.25
+The wind picks up. Your notebook flies open. | w2 | hero@500,662:shock:reach:.4 girl@800,662:shock:idle:-.3 #paper@1200,400~40>1600 #paper@1000,300~-20>1500 | Swhoosh.3
+The pencil rolls out, across the bridge, toward the edge. | i900,640,2.4 | #pencil@900,640*.5~60>1300 | Screak.2
+The one thing that can make anything is about to fall in the river. | i1300,660,2 | #pencil@1300,650*.5~80 | Sriser.25 H.3
+Nia dives and catches it with two fingers. Perfectly, of course. | w2 | girl@1000,662:happy:reach:.6 hero@450,662:shock:idle:.6 #pencil@1150,540*.6 | Sding.2
+=street day=20_MINUTES_LEFT
+Three forty. One fat drop of rain falls from very high up. | w | #cloud=dark@960,120*1.8 #drop=water@960,500*.6 crowd:3@150-450:shock | Stick.3
+Raindrops aren't tear shaped, by the way. Small ones are round. | i960,500,2.4 | #drop=water@960,500*.6 | 
+Big ones get squashed flat by the air, like a hamburger bun. | i960,500,3 | | Spop.15
+This one is a big one. And it lands on Biscuit's back leg. | w2 | #doodledog@960,930*1.3 #drop=water@1100,720*.5 hero@350:shock:idle:.6 | Ssplash.25
+He's followed you. Of course he has. | c350 | hero@350:shock:idle:.6 #doodledog@960,930*1.3
+The leg goes soft, then gray, then it's just a smear on the pavement. | i1080,860,2.4 | #doodledog=smudge@960,930*1.3 | H.5
+Now he has two. | w2 | #doodledog=smudge@960,930*1.3 hero@500:scared:reach:.5 | H.5
+He tries to walk to you anyway. He makes it one step, and tips over. | w | #doodledog=smudge@1150,930*1.3~-22 hero@500:scared:reach:.6 | Sboom.1
+And he wags, lying there, because you're looking at him. | i1150,840,2.2 | | H.5
+You get down on the ground and curl yourself over him, to keep him dry. | w2 | hero@950,1000:sad:reach:.4 #doodledog=sad@1100,930*.9 #rain@960,540*.4 | Srumble.15
+HERO: I don't want to save the town. | c950 | hero@950,1000:sad:idle:.4 #doodledog=sad@1100,930*.9 | H.4
+HERO: I drew you three legs because I was lazy. I'm so sorry. | c950 | | H.5
+Biscuit licks your nose. It leaves a gray stripe. | i1000,800,2 | #doodledog=sad@1100,930*.9 hero@950,1000:sad:idle:.4 | Spop.15
+And behind you, a shadow as big as a church rolls into the square. | w | #scribble=eyes@1450,420*3.4 hero@650:scared:idle:-.6 #doodledog=sad@900,930 | shake Srumble.3
+=street day=15_MINUTES_LEFT
+Nia slides in next to you, holding the pencil. | w2 | girl@750:scared:holdout:-.3+pencil hero@450:sad:idle:.4 #doodledog=sad@1050,930 | Swhoosh.2
+GIRL: Listen. My horse was perfect, and it just stood there. | c750 | girl@750:neutral:idle:-.5 hero@450:neutral:idle:.4
+GIRL: Biscuit is all wrong, and he won't stop moving. | c750 | girl@750:happy:point:.5 hero@450:neutral:idle:.4 #doodledog=sad@1050,930
+GIRL: A finished thing can stop. An unfinished thing keeps going. | m600 | girl@750:smug:point:-.4 hero@450:shock:idle:.4 | Sriser.25
+You look at the Scribble. It has no edges. It has no end. It has no idea when to stop. | w2 | #scribble=eyes@960,480*3 | H.3
+It isn't hungry. It's not finished. | c450 | hero@450:shock:idle:.5 | H.4 Sding.2
+HERO: We don't have to erase it. We have to finish it. | c450 | hero@450:smug:idle:.6 girl@750:happy:idle:-.5
+HERO: Into something we need. | c450 | | H.3
+You both look up at the rain. Then at Biscuit. | w2 | hero@450:neutral:idle:.3 girl@750:neutral:idle:.3 #doodledog=sad@1050,930 #cloud=dark@960,150*1.5 | H.4
+=street day=10_MINUTES_LEFT
+It takes two people, because it's a very big drawing. | w | hero@500:smug:holdout:.4+pencil girl@1200:smug:idle:-.4 #scribble=eyes@960,380*3 | Swhoosh.2
+You start on the left. Your line wobbles, the way your lines always do. | m500 | hero@500:neutral:holdout:.6+pencil #scribble=eyes@1250,330*2.6 | Screak.25
+Then you pass the pencil to Nia, for the right side. | w2 | hero@600:happy:reach:.5 girl@1050:neutral:reach:-.5 #pencil@830,650*.6 | Spop.2
+Her hand is shaking. There are no erasers. There is no time. | c1050 | girl@1050:scared:holdout:-.3+pencil hero@600:neutral:idle:.4 | H.3
+GIRL: What if it's bad? | c1050 | girl@1050:sad:holdout:-.3+pencil hero@600:neutral:idle:.4
+HERO: It will be. Mine's terrible. Look at it. | c600 | girl@1050:neutral:holdout:-.3+pencil hero@600:smug:point:.5 #scribble=eyes@1500,330*2.6
+GIRL: It really is terrible. | c1050 | girl@1050:happy:holdout:-.3+pencil hero@600:happy:idle:.4 | Spop.15
+HERO: Then it'll be alive. | c600 | girl@1050:shock:holdout:-.3+pencil hero@600:happy:idle:.4 | H.5
+Nia takes a breath and draws the worst line of her entire life. | m1050 | girl@1050:angry:holdout:.4+pencil #scribble=eyes@1500,330*2.6 | Screak.35
+It goes up, it goes sideways, and it has a sort of hiccup in the middle. | i960,400,1.5 | #sign=~/\_~/~@960,400*2~-6 | Sbuzz.1
+She stares at it. And she does not rub it out. | c1050 | girl@1050:happy:idle:.3 hero@600:happy:idle:.4 | H.5 Sding.2
+The Scribble stops growing. It looks at its new edges. | i960,420,1.4 | #scribble=eyes@960,420*3 | H.4
+Then it pulls itself in, up, and out, like a huge black sweater. | w | #scribble=eyes@960,420*2 hero@400:shock:idle:.6 girl@1550:shock:idle:-.6 | Swhoosh.3 shake
+=street day=4:00
+And at four o'clock exactly, the sky lets go. | w | #cloud=dark@450,130*1.4 #cloud=dark@1400,130*1.4 #rain@960,540 crowd:5@200-700:shock | Srumble.35 H.3
+But nothing hits Biscuit. | i960,840,1.8 | #doodledog=sad@960,930 | H.5
+Because over his head is the biggest, most lopsided umbrella in the history of umbrellas. | w | #umbrella@960,900*1.5 #doodledog@860,930 hero@620:shock:idle:.3 girl@1350:shock:idle:-.3 #rain@960,540*.5 | Sboom.2 Sding.2
+It's purple. One side is longer than the other. The handle has a knot in it. | w2 | #umbrella@960,900*1.5 #doodledog@860,930 hero@620:happy:idle:.3 girl@1350:happy:idle:-.3
+It covers the whole town square, the art fair, and about half the bakery. | w | #umbrella@960,930*1.8 crowd:11@300-1620:happy #doodledog@960,930 | Sding.15
+Under it, the Scribble's last few lines make a little bakery window, and give it back. | w2 | #umbrella@1100,930*1.2 shopkeeper@500:happy:wave:.3 crowd:3@1300-1650:happy | Spop.2
+And it has a small, very proud, patched up smile. | i960,330,2 | #scribble=happy@960,330*.8 | H.3
+All that thing ever needed was to know where to stop. | c960 | hero@960:happy:idle | 
+Nia is soaking wet, standing just outside it, laughing. | m1500 | girl@1500:happy:cheer:-.3 #rain@1500,540*.6 hero@700:happy:point:.5 #doodledog@950,930 | Ssplash.15
+GIRL: My horse is melting. | c1500 | girl@1500:happy:idle:-.5 hero@700:shock:idle:.5 #sign=PERFECT_HORSE@1150,880*.8~20
+HERO: Are you sad? | c700 | 
+GIRL: Not really. It never did anything. | c1500 | girl@1500:smug:hips:-.5 hero@700:happy:idle:.5 | H.3
+You watch your boat, your socks and your ladder wash away down the drain. | w | #boat@700,960*.4~12 #sign=BIG_SOCK@1150,940*.7~-30 #sign=___@1450,930~25 #rain@960,540 | Ssplash.2
+Nobody minds. They had a very good three days. | w2 | crowd:6@300-1600:happy #rain@960,540*.5 | 
+Your dog is dry. That's the only drawing you needed to keep. | i960,840,2 | #doodledog@960,930 | H.5
+=artshop day=ONE_WEEK_LATER
+One week later, Biscuit has two legs and a very bad limp. | w2 | shopkeeper@1350:happy:idle:-.4 hero@500:neutral:holdout:.4+pencil girl@750:neutral:idle:.3 #doodledog=smudge@1000,930 | Swhoosh.1
+You sharpen the pencil. There's about an inch left. | i960,540,2.4 | #pencil@960,540*1.2 | Screak.2
+GIRL: You could give him four this time. | c750 | girl@750:happy:point:-.4 hero@500:neutral:holdout:.4+pencil
+You think about it. Biscuit looks up, with the big eye, and the dot. | i1000,780,2.2 | #doodledog@1000,930 | H.5
+You draw three. | c500 | hero@500:happy:holdout:.4+pencil | H.4 Sding.2
+The new leg is a little shorter than the others. He loves it. | w | #doodledog@900,930>1300 hero@500:happy:cheer:.4 girl@300:happy:cheer:.4 | Spop.2 Swhoosh.15
+Then you hand the pencil to Mr. Otto. | m1100 | shopkeeper@1350:shock:reach:-.5 hero@850:happy:reach:.5 #pencil@1100,660*.5 #doodledog@350,930*.8
+SHOPKEEPER: I can't. What if I lose it again? | c1350 | shopkeeper@1350:sad:holdout:-.4+pencil hero@850:neutral:idle:.4
+HERO: You might. Draw it anyway. | c850 | shopkeeper@1350:sad:holdout:-.4+pencil hero@850:happy:idle:.4 | H.4
+He holds the pencil for a long time. Then he draws one whisker. | i960,780,2.4 | #table@960,980 #paper@960,800 #pencil@1040,760*.5 | Screak.15
+Then another one, much longer. | m960 | shopkeeper@960:happy:holdout+pencil #table@960,980 | Screak.2
+And something on the paper says meow, in a very crooked voice. | w2 | shopkeeper@1200:shock:idle:-.4 hero@500:happy:idle:.4 #table@960,980 #sign=MEOW@960,650*.9~-9 #doodledog@1600,930*.8 | Sding.2 H.4
+=cafe day=MONDAY
+On Monday, Nia sits down next to you and slides a paper across the table. | w2 | #table@960,980 girl@1250:neutral:holdout:-.5+paper hero@700:neutral:sit:.4 #doodledog=sleep@1600,930*.8 | Spaper.2
+It's the first drawing she has ever shown anyone without rubbing it out. | m960 | | H.3
+It has five legs, one ear, and a neck that goes on for quite a while. | i960,780,2.6 | #table@960,980 #paper@960,800*1.1 | 
+You look at it very carefully. You choose your next words even more carefully. | c700 | hero@700:neutral:idle:.5 girl@1250:scared:idle:-.4 #table@960,980 | H.4
+HERO: Why did you draw a potato? | c700 | hero@700:smug:idle:.5 girl@1250:shock:idle:-.4 #table@960,980 | H.3
+GIRL: It's a horse. | c1250 | hero@700:happy:idle:.5 girl@1250:angry:cross:-.4 #table@960,980
+And the potato stands up, shakes itself, and gallops straight into the soup. | w | #table@960,980 girl@1350:happy:cheer:-.4 hero@500:happy:cheer:.4 #soup@1150,790 #sign=NEIGH@960,500~8>1150 | Ssplash.3 Sding.2
+So, would you want everything you draw to come to life? | w2 | #table@960,980 girl@1350:happy:idle:-.4 hero@600:happy:idle:.4 #doodledog@1600,930*.8 | H.5
