@@ -107,7 +107,18 @@
    "status": "ready",
    "rendered": "2026-12-23T00:22+00:00",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/c2082d5f32a32925bbe65a7ae1c4da8ad8a9c16e/hx20261222b.mp4"
+  },
+  {
+   "jid": "hx20261223a",
+   "title": "In this town, nobody wakes the giant",
+   "format": "short",
+   "postAt": "2026-12-23T13:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261223a/video.mp4",
+   "duration": 43.517,
+   "status": "ready",
+   "rendered": "2026-12-23T01:28+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/d63e68aaa33c2f777525cdb2957412f60966648d/hx20261223a.mp4"
   }
  ],
- "updated": "2026-12-23T00:32+00:00"
+ "updated": "2026-12-23T01:28+00:00"
 }
