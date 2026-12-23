@@ -150,7 +150,7 @@ def main():
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import hussly_sfx
         for t0, name, gain in props["sfx"]:
-            if name not in hussly_sfx.SFX:
+            if name not in hussly_sfx.SFX and not name.startswith("real/"):
                 continue
             fx = hussly_sfx.get(name); a = int(max(0, t0) * SR)
             if a >= n:

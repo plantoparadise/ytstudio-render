@@ -1,0 +1,43 @@
+name: remix
+# New sound on a finished Hussly Short, same pictures: queue/<job>.json changed only in music / sfx. Same safety check, then replaces the release.
+on:
+  workflow_dispatch:
+    inputs:
+      job: { description: "queue/<job>.json, already rendered", required: true }
+
+permissions:
+  contents: write
+
+jobs:
+  remix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { GH_TOKEN: "${{ github.token }}", J: "${{ github.event.inputs.job }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          bash tools/apt.sh ffmpeg
+          pip install -q edge-tts numpy soundfile scipy faster-whisper
+      - name: new sound on the same pictures
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: |
+          mkdir -p "jobs/$J" out && cp "queue/$J.json" "jobs/$J/plan.json"
+          test -f "video/public/jobs/$J/timings.json"
+          gh release download "$J" -D out -p video.mp4 -R "$GITHUB_REPOSITORY"
+          python tools/build.py hussly "jobs/$J" --prepare
+          N=$(python -c "import json;print(json.load(open('jobs/$J/render.json'))['frames'])")
+          test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 out/video.mp4)" = "$N"
+          python tools/mixaudio.py "jobs/$J/props.json" out/audio.wav "$N"
+          ffmpeg -loglevel error -y -i out/video.mp4 -i out/audio.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest "jobs/$J/video.mp4"
+      - name: safety check
+        run: python tools/short_check.py "$J"
+      - name: replace the video
+        run: gh release upload "$J" "jobs/$J/video.mp4" "jobs/$J/meta.json" --clobber
+      - name: preview for the phone app
+        continue-on-error: true
+        run: python tools/preview.py "$J"
+      - name: schedule
+        env: { BRAIN_TOKEN: "${{ secrets.BRAIN_TOKEN }}" }
+        run: python tools/schedule.py add "$J"

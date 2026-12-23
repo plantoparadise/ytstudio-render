@@ -31,7 +31,7 @@ Working directory = the render repo root. Your job id is given in the prompt as 
 - **The problem is a small one everybody has had** (hiccups in a silent room, a sneeze, a squeaky shoe, a full bladder, being late, falling asleep in public). The town rule makes that small problem huge. No abstract premise (owning the sun, buying time).
 - **The picture carries it**: the story must be clear with the sound off. Few lines, big reactions, a full town in the frame, a giant thing next to small people. No flat props in an empty pale street.
 - **The last turn is one nobody guesses**: not simply "the rule hits its maker". Reference: `hx20261223a` (the scare cures the farmer, the giant catches the hiccups, then Hussly gets them).
-- **Sound**: a funny story uses `"music": "song"` + `"song"` from `video/public/songs`, no `musicMap`/`drop`, with `real/` sounds on each action and `[anchor, "cut", seconds]` just before the big moment (copy `queue/hx20261223a.json`, 20 cues at most). A dark or epic story keeps `"music": "titan"` as described under "Files you write".
+- **Sound**: ALWAYS our own beat, `"music": "titan"`, also for a funny story (owner, 2026-12-23: a comedy song on `hx20261223a` was "the wrong song"; songs are only for slot b). For a joke, `cut` the beat just before the small sound so it lands in silence; `real/` sounds are allowed. Copy the music and sfx setup of `queue/hx20261223a.json`.
 - **Hands and faces**: a hand never hides a face the viewer must read; everybody who matters is fully inside the frame.
 
 ## The script comes first (owner, 2026-12-22: "today's are good, but they must stand out more in the script and the ending")
