@@ -1,7 +1,8 @@
 // Objects. Each draws around (0,0) = where it stands (or its middle for flying things).
 import React from 'react';
 import { AMBER, INK, FONT, Glow, Grad, rnd, lerp, clamp } from './fx';
-import { Warship } from './sets';
+import { Warship, Lighthouse } from './sets';
+import { Kraken } from './kraken';
 
 export type PP = { t: number; f: number; u: number; uid: string; o: any };
 const S = { stroke: INK, strokeWidth: 4, strokeLinejoin: 'round' as const };
@@ -27,6 +28,11 @@ export const PROPS: Record<string, React.FC<PP>> = {
     <path d="M-80,-238 H80 M-80,-252 H80" stroke="#cdf4ee" strokeWidth={5} opacity={0.7} />
     {o.lid && <g><rect x={-84} y={-282} width={168} height={34} rx={8} fill="#b9493c" {...S} /><path d="M-70,-274 H70" stroke="#f08f7e" strokeWidth={5} />{[-50, -20, 10, 40].map((x) => <path key={x} d={`M${x},-264 v12`} stroke={INK} strokeWidth={4} />)}</g>}
   </g>,
+  /** the carried jar, with him inside and air holes in the lid */
+  jarFull: (p) => { const J = PROPS.jarB, F = PROPS.jarF; return <g><J {...p} o={{}} /><g transform="translate(0,-112) scale(0.56)"><Kraken uid={p.uid + 'jk'} t={p.t} age={0} mood="curious" glow={0.9} look={[0.4, -0.5]} curl={1.3} /></g><F {...p} o={{ lid: true }} />{[-42, 0, 42].map((x) => <ellipse key={x} cx={x} cy={-274} rx={9} ry={5} fill={INK} />)}</g>; },
+  lighthouse: ({ t, uid }) => <g><path d="M-150,60 Q-110,-30 0,-20 Q110,-34 160,60Z" fill="#071520" stroke={INK} strokeWidth={4} /><Lighthouse x={0} y={0} t={t} uid={uid} /></g>,
+  /** a ragged hole punched in a hull, with light and splinters */
+  hole: ({ t, f, uid }) => <g><Glow id={`${uid}ho`} x={0} y={0} r={190} o={clamp(1 - f / 24) * 0.9} /><path d="M-92,-8 L-52,-30 L-46,-72 L-10,-44 L34,-80 L38,-36 L90,-30 L58,0 L86,42 L32,32 L10,72 L-18,36 L-66,56 L-52,18Z" fill="#02080d" stroke="#b9d8dc" strokeWidth={7} strokeLinejoin="round" /><path d="M-96,-12 L-150,-40 M40,-84 L66,-140 M92,44 L140,70 M-68,60 L-104,110 M94,-34 L150,-52" stroke="#b9d8dc" strokeWidth={5} strokeLinecap="round" />{Array.from({ length: 9 }, (_, i) => <path key={i} d="M-16,-6 L18,-10 L6,12Z" fill="#8a3c36" stroke={INK} strokeWidth={3} transform={`translate(${(rnd(i) - 0.5) * (90 + f * 9)},${f * (3 + rnd(i + 2) * 6)}) rotate(${f * (rnd(i + 3) - 0.5) * 20})`} opacity={clamp(1.6 - f / 30)} />)}</g>,
   lid: ({ t, o }) => <g>
     <ellipse rx={84} ry={34} fill={o.rust ? '#8a5238' : '#b9493c'} {...S} strokeWidth={5} />
     <ellipse cy={-7} rx={72} ry={25} fill={o.rust ? '#a86a44' : '#d96a58'} stroke={INK} strokeWidth={3} />

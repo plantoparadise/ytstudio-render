@@ -22,7 +22,7 @@ say("You could tip him back into the sea.", 'beach',
     [M('you', 700, 900, 1.0, view='side', hand=[150, -250], mood='calm', lean=8), *jar(912, 690, .5, K(912, 652, .2, 0, mood='scared', glow=.6), lid=False, rot=[[0, 0], [.8, 18]]), P('splash', 1150, 870, .8, at=.55)],
     C(960, 640, 1.3, 1020, 680, 1.45), sfx=[('splash', .55, .25)])
 say("So you screw on the lid, punch holes in it, and take him home.", 'beach',
-    [M('you', 1000, 940, 1.05, flip=True, to=[380, 940], lin=True, hand=[120, -270], prop='jarF', ps=.55, py=90)],
+    [M('you', 1000, 940, 1.05, flip=True, to=[380, 940], lin=True, hand=[120, -270], prop='jarFull', ps=.8, py=110)],
     C(900, 650, 1.2, 620, 650, 1.3), sfx=[('tick', .1, .3)])
 say("At home, you explain the rules. One night only, and he stays in the jar.", 'kitchen',
     [M('you', 760, 990, 1.35, sit=True, hand=[140, -300], mood='angry', mood2='calm', when=.7), tbl(), *jar(1140, 764, .9, K(1140, 696, .36, 0, mood='sly', glow=.8, look=[-.8, -.4]))],
@@ -34,7 +34,7 @@ say("Real octopuses can unscrew lids. Nobody warned you he could do it from insi
     [tbl(), *jar(960, 764, 1.1, K(960, 660, .45, 0, mood='joy', glow=1, to=[960, 410], t0=.25, t1=.7), lid=False), P('lid', 960, 454, 1.1, to=[1300, 700], arc=260, rot=[[0, 0], [1, 540]], t0=.15, t1=.8)],
     C(980, 560, 1.4, 1020, 560, 1.55), sfx=[('pop', .15, .4)])
 say("You find him in the sugar bowl, wearing most of the sugar.", 'kitchen',
-    [tbl(), K(960, 650, .6, 0, mood='happy', glow=.9, bob=4), P('bowl', 960, 766, 1.55), P('sugar', 960, 620, 1), P('sugar', 960, 740, 1.6)],
+    [tbl(), K(960, 566, .72, 0, mood='happy', glow=.9, bob=5), P('bowl', 960, 766, 1.55), P('sugar', 960, 500, .7), P('sugar', 960, 740, 1.6)],
     C(960, 620, 1.9, 960, 640, 2.25), sfx=[('pop', .1, .3)])
 say("He is hugging the jar lid. You try to take it back.", 'kitchen',
     [tbl(), K(1000, 650, .85, 0, mood='happy', mood2='angry', when=.55, glow=[[0, .6], [.55, .6], [.65, 1]], reach=[{'i': 2, 'to': [20, 110]}, {'i': 5, 'to': [-20, 110]}]), P('lid', 1000, 745, .75), M('you', 450, 990, 1.2, hand=[180, -250], handTo=[330, -240], ht=[.2, .55], mood='calm')],
@@ -45,8 +45,8 @@ say("He turns a furious orange. Fine. It is his lid now.", 'kitchen',
 say("You call him Button, because you are not good at names.", 'kitchen',
     [tbl(), K(960, 650, .95, 0, mood='happy', glow=[[0, .6], [.5, 1]], look=[0, -.3], reach=[{'i': 2, 'to': [10, 100]}, {'i': 5, 'to': [-10, 100]}]), P('lid', 960, 750, .85), P('sugar', 940, 600, .8)],
     C(960, 620, 2.0, 960, 610, 2.35), sfx=[('ding', .2, .2)])
-say("Then he wraps one arm around it, and does not let go.", 'kitchen',
-    [tbl(), K(1120, 640, .85, 0, mood='happy', glow=1, look=[-.6, .3], reach=[{'i': 0, 'to': [-430, 70], 'k': [[0, 0], [.45, 1]], 'bow': 80}]), M('you', 500, 990, 1.2, hand=[310, -285], mood='soft')],
+say("Then he wraps one arm around your finger, and does not let go.", 'kitchen',
+    [tbl(), M('you', 500, 990, 1.2, hand=[310, -285], mood='soft'), K(1120, 640, .85, 0, mood='happy', glow=1, look=[-.6, .3], reach=[{'i': 0, 'to': [-285, 14], 'k': [[0, 0], [.45, 1]], 'bow': 80}])],
     C(900, 650, 1.6, 860, 670, 2.0), hold=.4, song=None)
 say("The sun comes up, and you are still there. So much for the rules.", 'kitchen',
     [A('glow', x=510, y=320, r=900, c='#ffb06a', o=[[0, 0], [1, .8]]), M('you', 620, 950, 1.05, sit=True, hand=[230, -215], mood='soft', eyesShut=True, lean=12, head=14), tbl(), K(940, 700, .5, 0, mood='asleep', glow=.55, reach=[{'i': 0, 'to': [-250, 60]}]), P('lid', 1110, 756, .6)],

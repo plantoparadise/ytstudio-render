@@ -46,7 +46,7 @@ say("Around it, very slowly, closes an arm as thick as a bus.", 'sea',
     [P('ferry', 960, 690, 1.2), sea(760, storm=.8), A('arm', a=[200, 1200], b=[1260, 640], w=170, bow=380, k=[[0, .3], [.75, 1]], glow=1), A('rain', o=.4)],
     C(960, 640, 1.15, 1040, 640, 1.3), o={'storm': .8}, sfx=[('splash', .1, .35), ('riser', .2, .3)])
 say("Behind it rises something taller than the lighthouse.", 'sea',
-    [P('lamp', 0, 0, .0) if False else A('fog', y=600, o=.3), K(1100, 1500, 3.0, 1, scar=1, glow=[[0, .4], [1, 1]], mood='calm', look=[-.5, .7], to=[1100, 640], t0=0, t1=.85, water=780), P('ferry', 620, 790, .42), P('splash', 700, 790, 1.4, at=.15), P('splash', 1500, 790, 1.6, at=.2), A('rain', o=.4)],
+    [A('fog', y=600, o=.3), P('lighthouse', 300, 730, 1.1), K(1100, 1500, 3.0, 1, scar=1, glow=[[0, .4], [1, 1]], mood='calm', look=[-.5, .7], to=[1100, 640], t0=0, t1=.85, water=780), P('ferry', 620, 790, .42), P('splash', 700, 790, 1.4, at=.15), P('splash', 1500, 790, 1.6, at=.2), A('rain', o=.4)],
     C(960, 600, 1.1, 960, 470, .92), o={'storm': .7}, quake=[.15, .45], sfx=[('rumble', .0, .55), ('splash', .15, .5)], hold=.8)
 say("He is three hundred feet long now, and badly scarred.", 'sea',
     [K(960, 820, 3.6, 1, scar=1, glow=.9, mood='calm', look=[0, .5], dil=.4), A('rain', o=.4)],
@@ -110,7 +110,7 @@ say("He could not stay, of course. He is a bit much for one harbour.", 'harbour'
     [K(1100, 720, 1.8, 1, scar=1, glow=.9, mood='happy', look=[-1, 0], water=850, to=[1650, 660], lin=True, s2=0), P('navyboat', 420, 790, .6), pierL(520, 900), old(360, 880, .85, view='back', hand=[90, -430], cane=False)],
     C(960, 600, 1.05, 1080, 580, 1.2), sfx=[('splash', .3, .2)])
 say("But most evenings, something knocks three times under the pier.", 'pier',
-    [sea(900), pierL(900, 880), old(700, 860, 1.2, sit=True, mood='soft', hand=[140, -200], cane=False), A('glow', x=820, y=990, r=330, ry=110, o=[[0, .3], [.3, 1], [1, .7]]), P('rings', 800, 870, 1.3, kn=[.35, .55, .75], flat=.4), P('lantern', 420, 858, .8)],
+    [sea(900), pierL(900, 880), P('crate', 668, 884, .82), old(700, 860, 1.2, sit=True, mood='soft', hand=[140, -200], cane=False), A('glow', x=820, y=990, r=330, ry=110, o=[[0, .3], [.3, 1], [1, .7]]), P('rings', 800, 870, 1.3, kn=[.35, .55, .75], flat=.4), P('lantern', 420, 858, .8)],
     C(780, 700, 1.3, 800, 760, 1.6), sfx=knocks(.35, .55, .75, v=.35), hold=.6)
 say("And nobody expected this. Now, before a ship leaves port, the captain knocks.", 'harbour',
     [P('hull', 1500, 700, .8), M('captain', 820, 930, 1.3, kn=[.6, .72, .84], hand=[150, -330]), A('pier', x0=-500, x1=1060, y=950, h=200, rail=False), P('rings', 1040, 500, 1.1, kn=[.6, .72, .84])],

@@ -64,6 +64,6 @@ say("Then one morning you open the boathouse, and the water is flat.", 'boathous
 say("No glow. No knock. The gate to the open sea is bent.", 'underwater',
     [A('p', p='pipe', x=200, y=200, s=.01), P('grate', 1000, 930, 1.1), P('bubbles', 1060, 700, 1, w=200), A('dark', o=.25)],
     C(960, 560, 1.0, 1050, 560, 1.2), hold=.3, o={})
-say("And for the first time ever, he has taken the lid with him.", 'boathouse',
-    [A('pier', x0=-500, x1=1100, y=860, h=300, rail=False), M('you', 700, 840, 1.0, kneel=True, lean=24, hand=[150, -110], mood='sad'), A('glow', x=880, y=850, r=110, c='#bfe8ff', o=[[0, .2], [.5, .6], [1, .2]]), P('drops', 880, 800, .4, w=120, h=120)],
-    C(860, 700, 1.6, 880, 760, 2.1), hold=.3)
+say("And for the first time ever, he has taken the lid with him.", 'underwater',
+    [K(620, 640, .95, .3, mood='sad', glow=[[0, 1], [1, .35]], look=[-1, .2], curl=.7, to=[1380, 430], lin=True, reach=[{'i': 6, 'to': [240, 20]}]), P('lid', 848, 659, .8, to=[1608, 449], lin=True, rot=-24), P('bubbles', 600, 780, 1, w=220)],
+    C(960, 560, 1.15, 1100, 520, 1.3), hold=.3)

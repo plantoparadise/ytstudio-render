@@ -11,7 +11,7 @@ say("You read about Inky, an octopus in a New Zealand aquarium.", 'black',
     [A('glow', x=1100, y=600, r=600, c='#6fd0d8', o=.5), P('tank', 1000, 820, 1.5), K(1000, 660, .9, .1, mood='sly', glow=.5, tint='#8a5a4a', look=[.9, -.3], to=[1140, 450], t0=.45, t1=.95, reach=[{'i': 6, 'to': [300, -80], 'k': [[0, 0], [.5, 1]]}])],
     C(1000, 600, 1.0, 1080, 560, 1.15), noplate=False)
 say("In twenty sixteen, Inky climbed out, crossed the floor and slid down a drainpipe.", 'black',
-    [P('pipe', 1200, 640, 1.2), K(330, 370, .55, .1, mood='happy', glow=.8, tint='#8a5a4a', to=[1010, 390], t0=0, t1=.55, lin=True, wave=2.5, speed=2, op=[[0, 1], [.55, 1], [.62, 0]]), P('drops', 420, 470, 1, w=420, h=300), P('bubbles', 1270, 1000, 1, at=.65, w=140)],
+    [P('pipe', 1200, 640, 1.2), K(330, 370, .55, .1, mood='happy', glow=.8, tint='#8a5a4a', to=[1130, 400], t0=0, t1=.9, lin=True, wave=2.5, speed=2, op=[[0, 1], [.86, 1], [.95, 0]]), P('drops', 420, 470, 1, w=420, h=300), P('bubbles', 1270, 1000, 1, at=.85, w=140)],
     C(900, 560, 1.0, 1080, 640, 1.2), sfx=[('whoosh', .55, .3)])
 say("It led to the ocean. He was never found.", 'underwater',
     [K(700, 700, .7, .1, mood='joy', glow=.8, tint='#8a5a4a', to=[1700, 300], lin=True, lean=16, curl=.5, s2=0), P('bubbles', 760, 760, 1, w=140)],
@@ -26,8 +26,8 @@ say("You sell your boat. Then your tools. Then your truck.", 'street',
     [P('rowboat', 440, 900, .8, to=[-500, 900], t0=.15, t1=.45), P('crate', 960, 930, 1.0, to=[960, 1500], t0=.45, t1=.65), P('pickup', 1420, 930, .95, sign=True, to=[2500, 930], t0=.72, t1=1), M('you', 700, 950, 1.0, view='front', mood='sad', hand=[120, -330]), P('cash', 820, 640, .9, n=9, pop=True, at=.3)],
     C(960, 680, 1.1, 960, 690, 1.2), sfx=[('pop', .15, .2), ('pop', .45, .2), ('pop', .72, .2)])
 say("You sleep on a coil of rope beside the water, so he does not get lonely.", 'boathouse',
-    [K(1120, 800, 1.55, .5, mood='sleepy', mood2='asleep', when=.55, glow=.6, look=[-1, .4]), wat(850), board(900), M('you', 520, 850, .9, sit=True, rot=-80, eyesShut=True, shadow=0), P('blanket', 500, 880, 1.6), A('arm', a=[1100, 960], b=[640, 790], w=80, bow=170, k=[[0, .15], [.8, 1]], glow=.7), A('dark', o=.3)],
-    C(840, 720, 1.4, 800, 740, 1.6), o={'dark': True}, hold=.4)
+    [K(1120, 800, 1.55, .5, mood='sleepy', mood2='asleep', when=.55, glow=.6, look=[-1, .4]), wat(850), board(900), M('you', 560, 870, .9, rot=-82, eyesShut=True, shadow=0), P('blanket', 610, 874, 1.15), A('arm', a=[1100, 960], b=[640, 790], w=80, bow=170, k=[[0, .15], [.8, 1]], glow=.7), A('dark', o=.3)],
+    C(740, 720, 1.4, 720, 740, 1.55), o={'dark': True}, hold=.4)
 say("And you have not been this happy in twenty years.", 'boathouse',
     [A('glow', x=900, y=600, r=900, o=.45), wat(880), K(1150, 700, 1.7, .5, mood='joy', glow=1.15, look=[-.8, .3], spread=1.2), board(), M('you', 420, 910, 1.05, hand=[120, -440], handB=[-10, -430], mood='happy', jump=True, bob=16), P('splash', 1500, 880, 1.0, at=.2), P('splash', 850, 880, 1.1, at=.55)],
     C(880, 620, 1.2, 920, 600, 1.4), sfx=[('splash', .2, .25), ('splash', .55, .2)])
@@ -69,4 +69,4 @@ say("Mrs. Dunn says she is very sorry. She did tell him to take it down.", 'hall
     C(1220, 500, 1.7, 1230, 480, 1.95))
 say("By breakfast, nine million people have met your best friend.", 'sea',
     [K(1000, 740, 2.0, .5, mood='happy', glow=1, look=[0, 0], water=850), M('dunn', 300, 900, .9, sit=True, mood='shock')],
-    C(960, 560, 1.0, 960, 560, 1.1), look='news', ticker='SEA MONSTER RESCUES PENSIONER', sfx=[('boom', .0, .3)], noplate=True)
+    C(960, 560, 1.0, 960, 560, 1.1), look='news', ticker='SEA MONSTER SAVES PENSIONER: 9,000,000 VIEWS', sfx=[('boom', .0, .3)], noplate=True)

@@ -10,7 +10,7 @@ export type KProps = {
   uid: string; t: number; age: number; mood?: KMood; glow?: number; look?: Pt; dil?: number; scar?: number; curl?: number; wave?: number; speed?: number;
   /** arm index (0..7, left to right) -> target point in local units; k = how far the arm has moved there */
   reach?: { i: number; to: Pt; k?: number; tip?: number; bow?: number }[];
-  spread?: number; hideArms?: boolean; lean?: number; ink?: number; tint?: string;
+  spread?: number; neurons?: boolean; hideArms?: boolean; lean?: number; ink?: number; tint?: string;
 };
 
 const BASE = [-112, -76, -46, -16, 16, 46, 76, 112];
@@ -62,6 +62,7 @@ const Arm: React.FC<{ i: number; p: KProps; back: boolean; col: string; belly: s
     <path d={d(off(s, 0.45)) + d(off(s, 1).slice().reverse()).replace('M', 'L') + 'Z'} fill={belly} opacity={back ? 0.45 : 0.85} />
     <path d={d(rim.slice(0, N - 1))} fill="none" stroke="#74d3c8" strokeWidth={3.6} strokeLinecap="round" opacity={back ? 0.22 : 0.5} />
     {!back && pts.slice(2, N - 1).map((_, j) => { const k = j + 2, r = wid(k) * 0.3; return <g key={k}><circle cx={inner[k][0]} cy={inner[k][1]} r={r + 0.8} fill={mix('#c98a72', '#ffd9a0', g)} stroke={INK} strokeWidth={1.2} /><circle cx={inner[k][0]} cy={inner[k][1]} r={r * 0.4} fill="#5c2b4a" /></g>; })}
+    {p.neurons && pts.slice(1, N - 1).map((q, n) => { const k = Math.pow(Math.max(0, Math.sin(p.t / 4 - n * 0.75 + i)), 3); return <g key={`n${n}`} opacity={0.25 + 0.75 * k}><circle cx={q[0]} cy={q[1]} r={wid(n + 1) * (0.16 + 0.22 * k)} fill="#fff1b8" />{n % 3 === 0 && <circle cx={q[0]} cy={q[1]} r={wid(n + 1) * 0.8} fill={AMBER} opacity={0.3 * k} />}</g>; })}
     {pts.slice(1, N - 3).filter((_, j) => j % 2 === 0).map((q, j) => <circle key={j} cx={q[0] - nrm[j * 2 + 1][0] * wid(j * 2 + 1) * 0.25 * s} cy={q[1] - nrm[j * 2 + 1][1] * wid(j * 2 + 1) * 0.25 * s} r={wid(j * 2 + 1) * 0.16} fill={AMBER} opacity={g * (0.45 + 0.5 * Math.sin(p.t / 11 - j + i))} />)}
   </g>;
 };

@@ -37,7 +37,7 @@ say("On Thursday night, you borrow a rowing boat and a lantern.", 'boathouse',
     [P('water', 960, 800, 1, w=2400, h=500, deep=.9), M('you', 700, 830, .85, sit=True, hand=[120, -190], shadow=0), P('lantern', 960, 760, 1), P('rowboat', 800, 830, 1.15, to=[900, 830])],
     C(880, 700, 1.4, 920, 680, 1.55), o={'dark': True}, sfx=[('splash', .3, .15)])
 say("He follows you out past the lighthouse. He thinks it is a game.", 'sea',
-    [M('you', 560, 800, .7, sit=True, hand=[140, -200], shadow=0, to=[760, 800]), P('lantern', 760, 735, .7, to=[960, 735]), P('rowboat', 650, 800, .85, to=[850, 800]), K(1500, 790, 1.2, .7, mood='joy', glow=1.1, look=[-1, 0], water=850, to=[1430, 740], bob=26), P('splash', 1560, 850, 1.0, at=.45)],
+    [P('lighthouse', 1060, 590, .8), M('you', 560, 800, .7, sit=True, hand=[140, -200], shadow=0, to=[760, 800]), P('lantern', 760, 735, .7, to=[960, 735]), P('rowboat', 650, 800, .85, to=[850, 800]), K(1500, 790, 1.2, .7, mood='joy', glow=1.1, look=[-1, 0], water=850, to=[1430, 740], bob=26), P('splash', 1560, 850, 1.0, at=.45)],
     C(960, 640, 1.1, 1100, 640, 1.2), o={'isle': True}, sfx=[('splash', .45, .25)])
 say("Far out, over deep water, you tell him to go.", 'sea',
     [M('you', 660, 800, 1.0, kneel=True, hand=[240, -330], open=True, shadow=0, mood='sad', talk=0), P('rowboat', 720, 840, 1.1), P('lantern', 500, 770, .9), K(1420, 770, 1.5, .7, mood='curious', glow=.85, look=[-1, -.2], water=880)],
@@ -49,8 +49,8 @@ say("So you shout. You slap the water with an oar, right beside his face.", 'sea
     [K(1300, 780, 1.6, .7, mood='curious', mood2='scared', when=.55, glow=[[0, .8], [.5, .8], [.6, .35]], look=[-1, 0], water=880), M('you', 640, 800, 1.0, kneel=True, hand=[200, -330], handTo=[270, -150], ht=[.35, .55], mood='angry', shadow=0), P('oar', 840, 560, 1, rot=[[0, -50], [.35, -60], [.55, 12], [1, 12]]), P('splash', 1100, 850, 1.4, at=.55), P('rowboat', 700, 840, 1.1)],
     C(980, 660, 1.3, 1040, 680, 1.45), quake=[.56], sfx=[('splash', .55, .45), ('boom', .55, .15)])
 say("He does not understand. He takes hold of your little boat.", 'sea',
-    [K(1430, 800, 1.6, .7, mood='sad', glow=.7, look=[-1, -.1], water=880, reach=[{'i': 0, 'to': [-380, 20], 'k': [[0, 0], [.7, 1]], 'bow': 120}]), M('you', 620, 800, 1.0, sit=True, mood='sad', shadow=0), P('rowboat', 720, 840, 1.1), P('lantern', 470, 770, .9)],
-    C(940, 680, 1.35, 880, 700, 1.6))
+    [K(1430, 800, 1.6, .7, mood='sad', glow=.7, look=[-1, -.1], water=880), M('you', 620, 800, 1.0, sit=True, mood='shock', shadow=0), P('rowboat', 720, 840, 1.1), P('lantern', 470, 770, .9), A('arm', a=[1360, 1010], b=[880, 800], w=95, bow=230, k=[[0, .2], [.55, 1]], glow=.8)],
+    C(1040, 670, 1.2, 970, 700, 1.4))
 say("Then, very gently, he knocks three times.", 'sea',
     [P('rowboat', 760, 800, 2.0), A('arm', a=[1900, 1100], b=[1040, 730], w=150, bow=200, kn=[.3, .5, .7], glow=.8), P('rings', 1030, 745, 1.4, kn=[.3, .5, .7]), P('words', 830, 470, 1, kn=[.3, .5, .7], gap=220, size=56), P('lantern', 500, 680, 1.4)],
     C(900, 650, 1.3, 940, 670, 1.5), sfx=knocks(.3, .5, .7, v=.45), hold=.6)

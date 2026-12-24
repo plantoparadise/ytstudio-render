@@ -14,7 +14,7 @@ say("His suckers can taste. So he tastes the soap, the towel, and then your enti
     [*tub(TK(x=1150, mood='curious', glow=.8, look=[-.8, .3], reach=[{'i': 0, 'to': [-390, 30], 'k': [[0, 0], [.55, 0], [.85, 1]]}])), M('you', 540, 950, 1.1, kneel=True, hand=[200, -250], mood='calm', mood2='shock', when=.75)],
     C(860, 680, 1.7, 820, 690, 1.95), sfx=[('pop', .75, .3)])
 say("Most of his brain cells are not in his head. They are in his arms.", 'black',
-    [K(960, 520, 1.65, .15, mood='curious', glow=[[0, .3], [1, 1]], curl=[[0, .4], [.5, 1.5], [1, .6]], wave=2.4, spread=1.35, speed=1.5)],
+    [K(960, 520, 1.65, .15, mood='curious', glow=[[0, .3], [1, 1]], curl=[[0, .4], [.5, 1.5], [1, .6]], wave=2.4, spread=1.35, speed=1.5, neurons=True)],
     C(960, 620, 1.0, 960, 660, 1.2), sfx=[('riser', .2, .2)])
 say("Which means one arm can steal your toast while he looks you straight in the eye.", 'bathroom',
     [*tub(TK(x=1220, mood='sly', glow=.8, look=[-.9, -.1])), A('arm', a=[1050, 760], b=[680, 650], w=70, bow=80, k=[[0, .4], [.5, 1], [1, .75]]), P('plate', 640, 670, .8, to=[900, 660], t0=.6, t1=1), M('you', 420, 950, 1.1, hand=[200, -270], mood='calm')],

@@ -10,7 +10,7 @@ say("In year three, two warships will park outside your shed.", 'harbour',
     [P('navyboat', 620, 800, 1.0, light=.25, to=[760, 800]), P('navyboat', 1480, 730, .7, flip=True, light=.3, to=[1400, 730]), A('rain', o=.3)],
     C(960, 560, 1.05, 960, 580, 1.16), sfx=[('siren', 0.1, .15)], noplate=True)
 say("By year nine, sailors will say something in the deep is punching holes in their ships.", 'underwater',
-    [P('hull', 1180, 520, 1), A('arm', a=[-100, 1100], b=[850, 420], w=250, bow=60, k=[[0, .55], [.4, .8], [.5, 1], [.65, .9], [1, 1]], glow=.5), P('rings', 870, 440, 1.4, kn=[.5], c='#cfeeff'), P('bubbles', 880, 440, 1, at=.5, w=300)],
+    [P('hull', 1180, 520, 1), A('arm', a=[-100, 1100], b=[850, 420], w=250, bow=60, k=[[0, .55], [.4, .8], [.5, 1], [.65, .9], [1, 1]], glow=.5), P('hole', 905, 425, 1.2, at=.5), P('rings', 870, 440, 1.4, kn=[.5], c='#cfeeff'), P('bubbles', 880, 440, 1, at=.5, w=300)],
     C(960, 560, 1.0, 900, 500, 1.12), quake=[.5], sfx=[('boom', .5, .35)], noplate=True)
 say("And in year twelve, on that pier, a hundred and forty people will scream.", 'pier',
     [P('ferry', 1330, 760, .85, tilt=-9, panic=True, to=[1100, 800]), A('sea', y=800, storm=.9, h=500), pierA(620), M('youold', 420, 810, .9, mood='shock', handTo=[90, -360]), A('rain', o=.45)],
