@@ -4,7 +4,7 @@ import React from 'react';
 import { AMBER, INK, clamp, lerp, rnd, Glow } from './fx';
 import { mix } from '../../atlas/Atlas';
 
-export type KMood = 'calm' | 'happy' | 'joy' | 'curious' | 'sad' | 'hurt' | 'scared' | 'sleepy' | 'angry' | 'sly' | 'asleep';
+export type KMood = 'calm' | 'happy' | 'joy' | 'curious' | 'sad' | 'hurt' | 'scared' | 'sleepy' | 'angry' | 'sly' | 'asleep' | 'still';
 type Pt = [number, number];
 export type KProps = {
   uid: string; t: number; age: number; mood?: KMood; glow?: number; look?: Pt; dil?: number; scar?: number; curl?: number; wave?: number; speed?: number;
@@ -144,6 +144,7 @@ export const Kraken: React.FC<KProps> = (p) => {
         {m === 'joy' || m === 'happy' ? <path d="M-13,-3 Q0,13 13,-3" fill="none" stroke={INK} strokeWidth={5} strokeLinecap="round" />
           : m === 'sad' || m === 'hurt' || m === 'scared' ? <path d="M-11,6 Q0,-5 11,6" fill="none" stroke={INK} strokeWidth={5} strokeLinecap="round" />
           : m === 'curious' ? <ellipse rx={6} ry={7} fill="#170d22" stroke={INK} strokeWidth={3} />
+          : m === 'still' ? <path d="M-10,3 L10,3" fill="none" stroke={INK} strokeWidth={5} strokeLinecap="round" />
           : <path d="M-9,1 Q0,4 9,1" fill="none" stroke={INK} strokeWidth={5} strokeLinecap="round" />}
         {(m === 'happy' || m === 'joy' || a < 0.2) && [-1, 1].map((s) => <ellipse key={s} cx={s * 64} cy={-4} rx={15} ry={7} fill="#ff7b8a" opacity={0.3} />)}
       </g>

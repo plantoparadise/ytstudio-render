@@ -19,7 +19,7 @@ export const Thumb: React.FC<any> = ({ words = 'YEAR 12', k = {}, man = {}, v = 
     <Glow id="tkg" x={kx} y={ky - 120} r={900} o={0.55} />
     <clipPath id="tclip"><rect x={-100} y={-200} width={2200} height={wy + 200} /></clipPath>
     <g clipPath="url(#tclip)"><g transform={`translate(${kx},${ky}) rotate(-7) scale(${ks})`}>
-      <Kraken uid="tk" t={t} age={1} scar={1} glow={1} mood="calm" look={[-1, 0.05]} dil={0.3} curl={0.9} spread={1.05}
+      <Kraken uid="tk" t={t} age={1} scar={1} glow={1} mood="still" look={[-1, 0.05]} dil={0.3} curl={0.9} spread={1.05}
         reach={[{ i: 7, to: [190, -150], bow: 160 }]} />
     </g></g>
     <g clipPath="url(#tclip)"><LoneArm uid="ta" a={[1000, 1010]} b={[k.tipx ?? 575, k.tipy ?? 505]} w={230} bow={230} t={t} glow={1} flip /></g>
