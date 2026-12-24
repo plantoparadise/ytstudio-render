@@ -1,6 +1,5 @@
 # Proven formats for slot b (one line per Short; the robot takes the first one each night and removes it)
 Studied 2026-12-22 from a channel with 5.7 billion Shorts views. Number = views of the original. We remake the IDEA with our cast, our places, our own last joke. No brands, no copied shots.
-- 285M | "2000 / 2026 / 2050" with a cookie: 2000 the pack is full and the cream is huge, 2026 thinner and fewer, 2050 a crumb he needs a magnifying glass for. Same table, same framing three times, only the food and the face change.
 - 273M | "When I'm lucky": five tiny wins in 15 s, each ends on a smug face: an egg with two yolks, a machine drops two cans, the bottle he throws lands standing, money on the ground, the last one is absurdly lucky.
 - 265M | "How parents see it / How I see it": the same play twice, four times: sandbox = digging out a dragon skeleton, puddle = jumping over a sea monster, toy car = a chase, toy dinosaur = the real thing roaring.
 - 142M | "The reason I was late": chain reaction. A ball kicked in the bedroom bounces off everything, turns off the alarm, the light, closes the curtain, tucks him in, everything conspires so he sleeps on.

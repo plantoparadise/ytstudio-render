@@ -1,0 +1,257 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261224b",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 41,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Cookies: 2000 vs 2026 vs 2050",
+ "caption": "Send this to the friend who remembers when cookies were BIG.",
+ "description": "1 second, 1 minute, 10 minutes or 1 hour? Send this to the friend who burns everything.",
+ "hashtags": [
+  "#cookies",
+  "#2000vs2026",
+  "#animation",
+  "#funny",
+  "#hussly"
+ ],
+ "tags": [
+  "hussly",
+  "cookies",
+  "2000 vs 2026",
+  "2050",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 6
+  },
+  {
+   "pause": 2.6
+  },
+  {
+   "pause": 6.2
+  },
+  {
+   "pause": 7.8
+  },
+  {
+   "pause": 8.4
+  }
+ ],
+ "story": [
+  "Three plates labelled 2000, 2026 and 2050 stand ready on a garden table. The farmer walks in happily.",
+  "2000: a tower of huge cookie sandwiches. He shows one, says the year, pulls it apart, the pink cream is enormous, takes a huge bite and loves it. Cream stays on his face.",
+  "2026: only two thin cookies. There is just a tiny dot of cream. One nibble and it is gone. He asks if that was it.",
+  "2050: the plate looks empty, there is only a crumb. He needs a magnifying glass; his eye looks giant in it. Under the glass the crumb is a tiny perfect cookie. He almost cries.",
+  "Hussly calmly walks up, reaches INTO the magnifying glass and pulls the magnified cookie out: it is now gigantic. The farmer is amazed, hugs it, bites it and is very happy."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 8.6,
+   "steps": [
+    "2000",
+    "2026",
+    "2050"
+   ],
+   "on": 0
+  },
+  {
+   "from": 8.6,
+   "to": 14.8,
+   "steps": [
+    "2000",
+    "2026",
+    "2050"
+   ],
+   "on": 1
+  },
+  {
+   "from": 14.8,
+   "to": 28.9,
+   "steps": [
+    "2000",
+    "2026",
+    "2050"
+   ],
+   "on": 2,
+   "color": "red"
+  }
+ ],
+ "sfx": [
+  [
+   0.0,
+   "real/steps",
+   0.45
+  ],
+  [
+   2.35,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   3.7,
+   "real/swoosh",
+   0.35
+  ],
+  [
+   4.55,
+   "real/chimes",
+   0.4
+  ],
+  [
+   6.25,
+   "real/bite",
+   0.9
+  ],
+  [
+   8.95,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   10.6,
+   "real/cork",
+   0.7
+  ],
+  [
+   11.5,
+   "real/crickets",
+   0.35
+  ],
+  [
+   12.8,
+   "real/crunch",
+   0.55
+  ],
+  [
+   15.15,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   16.5,
+   "real/drumroll",
+   0.4
+  ],
+  [
+   17.9,
+   "sadhorn",
+   0.55
+  ],
+  [
+   18.3,
+   "real/swoosh",
+   0.35
+  ],
+  [
+   18.65,
+   "real/boing",
+   0.55
+  ],
+  [
+   20.4,
+   "ding",
+   0.4
+  ],
+  [
+   22.65,
+   "real/steps",
+   0.35
+  ],
+  [
+   23.7,
+   "cut",
+   1.2
+  ],
+  [
+   24.0,
+   "real/bubble",
+   0.7
+  ],
+  [
+   24.25,
+   "boing",
+   0.8
+  ],
+  [
+   24.3,
+   "real/chimes",
+   0.7
+  ],
+  [
+   28.0,
+   "real/bite",
+   0.9
+  ],
+  [
+   29.1,
+   "real/chew",
+   0.6
+  ]
+ ],
+ "song": "banjo",
+ "calls": [
+  [
+   1.0,
+   "Ooh!",
+   "react"
+  ],
+  [
+   2.45,
+   "2000!",
+   "say"
+  ],
+  [
+   6.7,
+   "Mmm, so good.",
+   "react"
+  ],
+  [
+   9.3,
+   "2026!",
+   "say"
+  ],
+  [
+   13.55,
+   "That's it?",
+   "react"
+  ],
+  [
+   15.3,
+   "2050!",
+   "say"
+  ],
+  [
+   18.95,
+   "Where is it?",
+   "react"
+  ],
+  [
+   21.1,
+   "Aww. So tiny.",
+   "react"
+  ],
+  [
+   24.5,
+   "Whoa!",
+   "react"
+  ],
+  [
+   28.3,
+   "Mmm! So big!",
+   "react"
+  ]
+ ],
+ "turn": [
+  14.8,
+  "sneaky"
+ ],
+ "postAt": "2026-12-24T19:00:00Z"
+}
