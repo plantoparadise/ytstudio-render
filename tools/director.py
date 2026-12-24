@@ -1,6 +1,6 @@
 """Nightly Hussly director: Claude Code (on GitHub, no PC needed) writes + builds + reviews one hand-made Short,
 then this wrapper verifies it, commits it and starts the render (hussly.yml), which posts it.
-Usage: python tools/director.py [--slot=a|b|c|d] [--test]   (--test = job id test_*, rendered but never posted)
+Usage: python tools/director.py [--slot=a..f] [--test]   (--test = job id test_*, rendered but never posted)
 Each slot gets another world family every night and its own post time tomorrow (UTC).
 Before the render a draft with sound is watched by Gemini (watch.py); the same Claude session then fixes the real mistakes once.
 Needs: claude CLI + CLAUDE_CODE_OAUTH_TOKEN, GEMINI_API_KEY, GH_TOKEN (push + workflow dispatch).
@@ -49,13 +49,13 @@ def results():
         old = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)).isoformat()
         vs = [v for v in json.load(open(os.path.join(ROOT, "docs", "app", "stats.json"), encoding="utf-8"))["videos"]
               if (v["id"].startswith(("hx", "hood")) or v.get("format") == "manual") and any(x.get("views") for x in v["platforms"].values()) and (v.get("date") or "9") < old]
-        row = lambda v: "- " + v["title"] + ": " + ", ".join(f"{p} {x.get('views', 0)} views {x.get('likes', 0)} likes" for p, x in v["platforms"].items() if p != "facebook")
+        row = lambda v: "- " + v["title"] + ": " + ", ".join(f"{p} {x.get('views', 0)} views {x.get('likes', 0)} likes" + (f", watched {x['pct']}% on average, {x.get('stayed')}% did not swipe away, {x.get('subs')} new subscribers" if "pct" in x else "") for p, x in v["platforms"].items() if p != "facebook")
         return "\n".join(row(v) for v in sorted(vs, key=lambda v: -v.get("views", 0))[:12]) or "(no numbers yet)"
     except Exception as e:
         return f"(no numbers: {type(e).__name__})"
 
 
-POST_AT = {"a": "13:00", "b": "19:00", "c": "22:00", "d": "22:00"}  # UTC, next day: 13:00 = 14:00 Tunis = US 8 AM ET, 19:00 = 20:00 Tunis = US 2 PM ET, 22:00 = 23:00 Tunis = US 5 PM ET (extra Shorts: the "[batch]" lines of winners.md, one per day)
+POST_AT = {"a": "13:00", "b": "19:00", "c": "22:00", "d": "22:00", "e": "22:00", "f": "22:00"}  # UTC, next day: 13:00 = 14:00 Tunis = US 8 AM ET, 19:00 = 20:00 Tunis = US 2 PM ET, 22:00 = 23:00 Tunis = US 5 PM ET (extra Shorts: the "[batch]" lines of winners.md, one per day)
 WORLDS = [  # a starting point per Short, another one every time (they come back after 8 nights)
     "A school: a teacher, a headmaster or the best student owns a rule.",
     "A judge, a court or a police station where one small thing is a crime.",
@@ -77,7 +77,7 @@ WORLDS = [  # a starting point per Short, another one every time (they come back
 
 
 def world(slot, day):
-    return WORLDS[(day.toordinal() * 2 + "abcd".index(slot)) % len(WORLDS)]
+    return WORLDS[(day.toordinal() * 2 + "abcdef".index(slot)) % len(WORLDS)]
 
 
 IDEAS = os.path.join(ROOT, "OWNER_IDEAS.md")  # one idea per "- " line; slot a takes the first one each night and removes it
@@ -86,13 +86,17 @@ IDEAS = os.path.join(ROOT, "OWNER_IDEAS.md")  # one idea per "- " line; slot a t
 WINNERS = os.path.join(ROOT, "winners.md")  # proven formats: slot b (wordless relatable Short, RELATE.md) takes the first one each night and removes it
 
 
-def idea_file(slot): return WINNERS if slot in "bcd" else IDEAS
+def idea_file(slot): return WINNERS if slot in "bcdef" else IDEAS
 
 
 def owner_idea(slot):
     f = idea_file(slot)
     lines = open(f, encoding="utf-8").read().splitlines() if os.path.exists(f) else []
-    return next((l for l in lines if l.startswith("- [batch]" if slot in "cd" else "- ")), None)
+    dated = lambda l: re.search(r"\{(\d{4}-\d\d-\d\d)\}", l)  # "{2026-12-31}" in a line = must be posted that day
+    if slot in "cdef":  # dated lines first, then from the END of the batch (the nightly slot b takes from the top)
+        batch = [l for l in lines if l.startswith("- [batch]")]
+        return next((l for l in batch if dated(l)), batch[-1] if batch else None)
+    return next((l for l in lines if l.startswith("- ") and not dated(l)), None)
 
 
 T0 = time.time()
@@ -114,6 +118,21 @@ def draft(jid):
     return mp4
 
 
+def second_look(exe, jid, q, lib, keep, pub):
+    """Gemini had no time: a new Claude session that did not make the Short hunts for mistakes in the draft pictures and fixes the real ones."""
+    shutil.copy(q, os.path.join(keep, "q")); shutil.copy(lib, os.path.join(keep, "lib")); shutil.copytree(pub, os.path.join(keep, "pub"))
+    r = subprocess.run([exe, "-p", "--output-format", "text", "--max-turns", "60", "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
+                       input=f"""You are the strict last reviewer of the Short {jid}. You did not make it. The owner wants no mistakes at all.
+Files: queue/{jid}.json (plan), video/src/scene3d/library/{jid}.js (scene), out/{jid}_draft/s000.jpg ... (2 pictures per second of the draft). Rules: RELATE.md / DIRECTOR.md.
+1. Put the draft pictures into contact sheets with ffmpeg (tile) and look at ALL of them, then larger at every bite, hit, cut, turn, the first and the last second.
+2. Look for: something floating, sinking in or passing through, hands that do not hold the thing, a head or label covered or cut off, a face hidden in a reaction, a prop that jumps or changes between shots, wrong label for the moment, a dark or empty picture, a step nobody would understand, a weak first frame, an ending everybody guesses, a sound cue ([anchor, name, gain] in the plan) that does not match a visible action, two voices at the same time.
+3. Fix only what is really wrong, small changes, then check with: cd video && node stills.mjs ../jobs/{jid}/props.json ../out/{jid}_fix <frames> --comp=Scene3D --scale=0.4
+Do not commit. No redesign. Finish with the line: POLISH_DONE {jid}""", cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=35 * 60)
+    print((r.stdout or "")[-2000:], flush=True)
+    if f"POLISH_DONE {jid}" not in (r.stdout or ""):
+        raise RuntimeError("second look did not finish")
+
+
 def polish(exe, jid, q, lib):
     """A viewer with ears (Gemini) watches the draft, the same Claude session fixes the real mistakes, once.
     Anything that goes wrong here keeps the version Claude had already finished."""
@@ -126,7 +145,8 @@ def polish(exe, jid, q, lib):
         see = lambda: watch.watch(draft(jid), json.load(open(q, encoding="utf-8")), draft=True)
         w = see()
         if not w:
-            print("no viewer available tonight: keeping the finished version"); return
+            print("no viewer available tonight: a fresh strict reviewer checks the pictures instead")
+            second_look(exe, jid, q, lib, keep, pub); return
         print(watch.report(w), flush=True)
         weight = lambda w: sum({1: 0, 2: 1, 3: 3}.get(int(x.get("severity") or 1), 1) for x in w["mistakes"])
         if weight(w) == 0 and min(int(w.get(k) or 0) for k in ("hook", "ending")) >= 8:
@@ -158,6 +178,46 @@ Work small: no redesign, no new exploring, re-render only the frames you touched
             shutil.rmtree(pub, ignore_errors=True); shutil.copytree(os.path.join(keep, "pub"), pub)
 
 
+def after_others():
+    """Extra Shorts wait until the nightly Shorts are done: one Claude session at a time, no edits of the same files."""
+    me = os.environ.get("GITHUB_RUN_ID")
+    for _ in range(90):
+        if not me: return
+        r = subprocess.run(["gh", "run", "list", "-R", REPO, "-w", "director.yml", "-L", "10", "--json", "databaseId,status"], capture_output=True, text=True)
+        if r.returncode == 0 and not [x for x in json.loads(r.stdout) if x["status"] != "completed" and x["databaseId"] < int(me)]:
+            break
+        time.sleep(120)
+    subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT)
+    global T0
+    T0 = time.time()  # waiting is not working time
+
+
+def from_stock(slot):
+    """The morning retry failed too: today's post time gets the last Short of the stock, so no day stays empty."""
+    now = dt.datetime.now(dt.timezone.utc)
+    at = now.replace(hour=int(POST_AT[slot][:2]), minute=int(POST_AT[slot][3:]), second=0, microsecond=0).strftime("%Y-%m-%dT%H:%M:00Z")
+    try:
+        import schedule
+        have = schedule.load()[0]["items"]
+        spare = [x for x in have if x["status"] == "ready" and re.match(r"hx\d+[c-f]", x["jid"]) and x["postAt"] > at and not re.search("christmas|new year", x["title"], re.I)]
+        if any(x.get("postAt") == at for x in have) or not spare:
+            return
+        x = max(spare, key=lambda x: x["postAt"])
+
+        def fn(d):
+            for i in d["items"]:
+                if i["jid"] == x["jid"]: i["postAt"] = at
+        schedule.edit(fn, f"stock: {x['jid']} fills an empty slot")
+        subprocess.run(["git", "checkout", "-q", "--", "."], cwd=ROOT); subprocess.run(["git", "pull", "-q", "--rebase"], cwd=ROOT)
+        f = os.path.join(ROOT, "queue", x["jid"] + ".json"); p = json.load(open(f, encoding="utf-8")); p["postAt"] = at
+        json.dump(p, open(f, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+        sh("git", "config", "user.name", "hussly-director"); sh("git", "config", "user.email", "hussly-director@users.noreply.github.com")
+        sh("git", "commit", "-qm", f"stock: {x['jid']} posts {at}", f); sh("git", "push", "-q")
+        notify(f"A Short failed, so \"{x['title']}\" from the stock takes its place today.")
+    except Exception as e:
+        print("stock:", type(e).__name__, str(e)[:200])
+
+
 def main():
     only = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--draft=")), "")
     if only:  # free check of an existing job: draft + viewer, nothing is changed or posted
@@ -166,19 +226,24 @@ def main():
         print(watch.report(w) if w else "no viewer available"); return
     test = "--test" in sys.argv
     slot = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--slot=")), "a")
+    if slot in "cdef":
+        after_others()
     hhmm = POST_AT[slot]
     idea = owner_idea(slot)
     now = dt.datetime.now(dt.timezone.utc)
     day = now.strftime("%Y%m%d")
-    relate = slot in "bcd"
-    if slot in "cd" and not idea:
+    relate = slot in "bcdef"
+    if slot in "cdef" and not idea:
         print("no extra Shorts left in winners.md: nothing to do"); return
     theme = f"THE OWNER'S OWN IDEA, build exactly this premise and make it great: {idea[2:]}" if idea else world(slot, now)
     slot_t = now.replace(hour=int(hhmm[:2]), minute=int(hhmm[3:]), second=0, microsecond=0)
     if slot_t < now + dt.timedelta(hours=2):  # not enough time to render: same slot tomorrow
         slot_t += dt.timedelta(days=1)
-    if slot in "cd":  # extra Shorts queue up behind each other, one per day
+    if slot in "cdef":  # extra Shorts queue up behind each other, one per day
         taken = {json.load(open(f, encoding="utf-8")).get("postAt") for f in glob.glob(os.path.join(ROOT, "queue", "hx*.json"))}
+        day0 = re.search(r"\{(\d{4})-(\d\d)-(\d\d)\}", idea)
+        if day0:
+            slot_t = slot_t.replace(year=int(day0[1]), month=int(day0[2]), day=int(day0[3]))
         while slot_t.strftime("%Y-%m-%dT%H:%M:00Z") in taken:
             slot_t += dt.timedelta(days=1)
     post_at = slot_t.strftime("%Y-%m-%dT%H:%M:00Z")
@@ -191,7 +256,7 @@ def main():
     if relate:
         theme = f"THE PROVEN FORMAT TO REMAKE (views of the original | the idea): {idea[2:].replace('[batch] ', '')}" if idea else "The list of proven formats is empty: invent a new one of the same kind (steps, A / B, 'When I...', 'How X works inside'), not done before."
     brief = open(os.path.join(ROOT, "RELATE.md" if relate else "DIRECTOR.md"), encoding="utf-8").read()
-    prompt = (f"{brief}\n\n---\nJID = {jid}\nToday is {day}.\n{'' if relate else 'World family for this Short: '}{theme}\nRecent Shorts, all their lines (do NOT repeat premises, jokes or endings):\n{recent()}\n\nHow our Shorts did:\n{results()}\n\n"
+    prompt = (f"{brief}\n\n---\nJID = {jid}\nToday is {day}.\n{'' if relate else 'World family for this Short: '}{theme}\nRecent Shorts, all their lines (do NOT repeat premises, jokes or endings):\n{recent()}\n\nHow our Shorts did (learn from it: most watched % and new subscribers matter more than views; do more of what the best ones have in their first 2 seconds and in their story, avoid what the weak ones share):\n{results()}\n\n"
               f"Go. Make tonight's Short {jid} now, following every step above.")
     exe = shutil.which("claude")
     r = subprocess.run([exe, "-p", "--output-format", "text", "--max-turns", "160",
@@ -253,4 +318,10 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except (Exception, SystemExit):
+        s = next((a[-1] for a in sys.argv if a.startswith("--slot=")), "a")
+        if s in "ab" and "--test" not in sys.argv and not any(a.startswith("--draft=") for a in sys.argv) and 6 <= dt.datetime.now(dt.timezone.utc).hour < 13:
+            from_stock(s)
+        raise

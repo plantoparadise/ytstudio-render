@@ -24,7 +24,7 @@ jobs:
       max-parallel: 1   # one Claude session at a time (plan's 5-hour usage limit)
       matrix: { slot: "${{ fromJson(github.event.inputs.draft && '[\"a\"]' || github.event.inputs.slots || (github.event.schedule == '15 9 * * *' || github.event.schedule == '0 13 * * *') && '[\"c\"]' || '[\"a\",\"b\"]') }}" }
     runs-on: ubuntu-latest
-    timeout-minutes: 270
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }   # slot b must see the Short slot a just made

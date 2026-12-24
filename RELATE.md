@@ -5,7 +5,7 @@ It remakes a format that already got many millions of views (given in the prompt
 Owner's words: "copy his winning ideas, but with our visuals". So keep the idea, the label type and the beat rhythm. Never copy his character (yellow head, blue shirt, green legs), his capybara, his rooms, shots, music, a brand or a logo.
 No human checks it before it is posted. Zero picture mistakes, zero sound mistakes. Working directory = render repo root, job id = `JID`.
 
-## Why these videos win (obey all six)
+## Why these videos win (obey all seven)
 1. **Understood in 1 second:** the label is there in frame 0 and the first picture already shows the situation, moving.
 2. **Everybody lived it.** No worlds, kings, rules or powers to explain. An ordinary moment, pushed too far.
 3. **Faces tell the joke.** Every beat = action (0.7-1.5 s) -> result -> clear face for at least 0.8 s with nothing in front of it.
@@ -13,6 +13,8 @@ No human checks it before it is posted. Zero picture mistakes, zero sound mistak
 5. **Short:** 14-18 s for lists and comparisons, 30-45 s for four steps with full reactions.
 6. **The last beat must not be guessable** (owner rejected "he holds food to Hussly's mouth and it is gone": everybody saw it coming, and acting shocked made it worse). Best kind: something planted earlier pays off. Reference: the hat smokes since step three, at the end Hussly calmly toasts a marshmallow over it, the farmer enjoys it and only then looks up. Test: could a viewer say the ending 2 seconds before? Then take another one.
    **The last beat breaks the pattern:** the viewer expects step four and gets something else. Must be ours: usually Hussly. Then it loops.
+
+7. **Win the first second.** YouTube's own numbers (December 2026): about HALF of the people swipe our Shorts away at once; those who stay watch 63-100%. So frame 0 is the most important picture of the video: the character big, a strong face, something already happening or about to go wrong, the colourful object of the video in front, the label readable, a sound in the first 0.2 s. No walking in from the side for a second, no empty table, no slow start. Look at frame 0 and frame 15 alone, small, and ask: would a stranger's thumb stop? If not, start later in the action.
 
 ## Staging (owner compared us with the original on 2026-12-23, this was the difference)
 - **Everything is ready in frame 0:** all steps stand in a row on a table, each with its little name block, and the farmer walks in behind it. The viewer sees what is coming and stays for the last one.
