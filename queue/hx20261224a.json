@@ -1,0 +1,139 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261224a",
+ "format": "short",
+ "handmade": true,
+ "music": "titan",
+ "voices": "gemini",
+ "seed": 73,
+ "chunk": 72,
+ "tail": 0.5,
+ "captionStyle": "aura",
+ "ambience": 0.04,
+ "title": "In this town, nobody overtakes the King",
+ "caption": "Nobody overtakes the King. My friend really has to pee. Send this to the friend who never makes it in time.",
+ "description": "Nobody overtakes the King. My friend really has to pee. Send this to the friend who never makes it in time.",
+ "hashtags": [
+  "#inthistown",
+  "#relatable",
+  "#animation",
+  "#funny",
+  "#shorts"
+ ],
+ "segments": [
+  {
+   "say": "In this town, nobody overtakes the KING.",
+   "who": "hero"
+  },
+  {
+   "say": "My friend really has to PEE.",
+   "who": "hero"
+  },
+  {
+   "pause": 4.0
+  },
+  {
+   "say": "NOBODY walks ahead of ME.",
+   "who": "king",
+   "style": "a huge pompous royal king, deep, slow, proud, a little strained"
+  },
+  {
+   "say": "It's okay... I can HOLD it.",
+   "who": "farmer",
+   "style": "a shy, gentle young farmer, small shaky strained voice, trying very hard to be polite"
+  },
+  {
+   "say": "Then don't MOVE.",
+   "who": "hero",
+   "style": "a very calm, deep young man, quiet and sure, short"
+  },
+  {
+   "pause": 10.2
+  },
+  {
+   "say": "I've been holding it since TUESDAY!",
+   "who": "king",
+   "style": "the same huge deep-voiced king, now desperate, almost crying, loud"
+  },
+  {
+   "say": "Oh! Then YOU go first.",
+   "who": "farmer",
+   "style": "a shy, gentle young farmer, surprised, then very kind and sweet"
+  },
+  {
+   "pause": 9.0
+  }
+ ],
+ "sfx": [
+  [
+   0.45,
+   "impact",
+   0.35
+  ],
+  [
+   "s2+2.35",
+   "wall",
+   0.7
+  ],
+  [
+   "s2+2.95",
+   "shing",
+   0.55
+  ],
+  [
+   "s6-0.9",
+   "reverse",
+   0.5
+  ],
+  [
+   "s6+1.4",
+   "rumble",
+   0.7
+  ],
+  [
+   "s6+4.4",
+   "wall",
+   0.9
+  ],
+  [
+   "s6+7.7",
+   "impact",
+   0.6
+  ],
+  [
+   "s9+1.55",
+   "wall",
+   0.8
+  ],
+  [
+   "s9+3.3",
+   "ding",
+   0.5
+  ],
+  [
+   "s9+5.3",
+   "cut",
+   2.0
+  ],
+  [
+   "s9+7.3",
+   "pop",
+   0.6
+  ]
+ ],
+ "story": [
+  "A giant king minces very slowly down the street; nobody may overtake him. The farmer badly needs to pee.",
+  "He tries to sneak past; the king's foot slams down. Hussly: then don't move.",
+  "Hussly lifts the giant royal outhouse over the king's head and sets it beside the farmer.",
+  "The king stops being royal and charges it: he has been holding it since Tuesday. The farmer lets him go first.",
+  "The king barely fits, the roof sits on his head, bliss. A giant hand asks for paper; the farmer hands up the roll."
+ ],
+ "drop": "s6+0.12",
+ "musicMap": {
+  "drop": "s6+0.12",
+  "quiet": "s7-0.05",
+  "drop2": "s9+1.55"
+ },
+ "postAt": "2026-12-25T13:00:00Z"
+}
