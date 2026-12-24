@@ -5,7 +5,7 @@
   motion <jid> <shot>                12 frames of one shot, to see its animation
 A run that was cut (usage limit) keeps its files; the later run the same morning continues them.
 """
-import datetime as dt, glob, json, os, re, shutil, subprocess, sys
+import datetime as dt, glob, json, os, re, shutil, subprocess, sys, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
@@ -135,7 +135,16 @@ def chain():
     else: print("no next one now; left:", left)
 
 
+def shorts_first(minutes=60):
+    """The daily Shorts share our Claude limit: never start while they are being made (a Short was lost to this on 2026-12-24)."""
+    for _ in range(minutes // 2):
+        r = subprocess.run(["gh", "run", "list", "-R", REPO, "-w", "director.yml", "-L", "3", "--json", "status", "-q", ".[].status"], capture_output=True, text=True)
+        if not re.search("in_progress|queued", r.stdout or ""): return
+        print("the Shorts are being made: waiting", flush=True); time.sleep(120)
+
+
 def write():
+    shorts_first()
     test = "--test" in sys.argv; at = now().replace(hour=POST, minute=0, second=0, microsecond=0)
     if at < now() + dt.timedelta(minutes=100): at += dt.timedelta(days=1)
     jid = pick(at, test); at = dt.datetime.strptime(jid[-8:], "%Y%m%d").replace(hour=POST, tzinfo=dt.timezone.utc); d = D(jid)  # named after the day it is posted

@@ -9,14 +9,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); REPO = os.en
 
 def main(jid):
     src = os.path.join(ROOT, "jobs", jid, "video.mp4"); d = tempfile.mkdtemp(); out = os.path.join(d, jid + ".mp4")
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-vf", "scale='if(gt(iw,ih),960,540)':-2", "-c:v", "libx264", "-crf", "27", "-preset", "fast", "-pix_fmt", "yuv420p",
-                    "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out], check=True)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-vf", "scale='if(gt(iw,ih),960,540)':-2", "-c:v", "libx264", "-crf", "29", "-preset", "slow", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", out], check=True)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", "2", "-i", out, "-frames:v", "1", "-vf", "scale=320:-2", os.path.join(d, jid + ".jpg")], check=True)
     g = lambda *a: subprocess.run(["git", "-C", d, *a], check=True, capture_output=True, text=True).stdout.strip()
     g("init", "-q", "-b", "preview"); g("config", "user.name", "github-actions[bot]"); g("config", "user.email", "github-actions[bot]@users.noreply.github.com")
     g("add", "."); g("commit", "-qm", f"preview {jid}")
     g("push", "-qf", f"https://x-access-token:{os.environ['GH_TOKEN']}@github.com/{REPO}.git", "preview")
     url = f"https://raw.githubusercontent.com/{REPO}/{g('rev-parse', 'HEAD')}/{jid}.mp4"
-    open(os.path.join(ROOT, "jobs", jid, "preview.txt"), "w").write(url); print(url, os.path.getsize(out) // 1024, "KB")
+    for k, v in (("", url), ("_size", os.path.getsize(out)), ("_poster", url[:-4] + ".jpg")): open(os.path.join(ROOT, "jobs", jid, f"preview{k}.txt"), "w").write(str(v))
+    print(url, os.path.getsize(out) // 1024, "KB")
 
 
 if __name__ == "__main__":

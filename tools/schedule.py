@@ -63,9 +63,12 @@ def add(jid):
     pv = os.path.join(ROOT, "jobs", jid, "preview.txt")
     if os.path.exists(pv):
         item["preview"] = open(pv).read().strip()
+        for k in ("size", "poster"):  # the phone app saves videos in pieces and needs the exact size
+            f = os.path.join(ROOT, "jobs", jid, f"preview_{k}.txt")
+            if os.path.exists(f): item[k] = int(open(f).read()) if k == "size" else open(f).read().strip()
 
     def fn(d):
-        d["items"] = [x for x in d["items"] if x["jid"] != jid] + [item]
+        d["items"] = [x for x in d["items"] if x["jid"] != jid] + ([] if test else [item])  # tests never show up in the app
         d["updated"] = now().isoformat(timespec="minutes")
     edit(fn, f"ready: {jid}")
     if not test and due:
@@ -91,7 +94,7 @@ def tick():
 
     def fn(d):
         ids = {x["jid"] for x in due}
-        old = (now() - dt.timedelta(days=3)).isoformat()
+        old = (now() - dt.timedelta(days=14)).isoformat()  # posted videos stay watchable in the app
         for x in d["items"]:
             if x["jid"] in ids:
                 x["status"] = "posting"; x["postedAt"] = now().isoformat(timespec="minutes")

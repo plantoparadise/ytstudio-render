@@ -86,6 +86,33 @@ li.row:active{background:#141417}
 .bn i{position:absolute;top:0;left:calc(50% + 8px);background:var(--red);color:#fff;font:700 10px/16px inherit;min-width:16px;padding:0 4px;border-radius:8px;font-style:normal}
 .bn i:empty{display:none}
 body{padding-bottom:84px}
+/* today */
+.pg{display:none}.pg.on{display:block}
+.now{margin:0 18px 6px;padding:10px 0;border-top:1px solid var(--line);font-size:14px;display:flex;gap:10px;align-items:center}
+.now i{width:8px;height:8px;border-radius:50%;background:var(--red);animation:p 1.4s ease-in-out infinite;flex:none}@keyframes p{50%{opacity:.25}}
+.now span{margin-left:auto;color:var(--mute);font-size:12px;white-space:nowrap}
+.day{padding:20px 18px 6px;font-size:13px;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.8px}
+.sl{display:flex;gap:12px;padding:12px 18px;border-bottom:1px solid var(--line);align-items:center;width:100%;background:none;border-width:0 0 1px;color:inherit;font:inherit;text-align:left}
+button.sl{cursor:pointer}button.sl:active{background:#141417}
+.sl .h{width:44px;font-weight:700;font-variant-numeric:tabular-nums;font-size:15px;flex:none}
+.sl .h.past{color:var(--dim)}
+.sl .th{width:88px;height:50px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px}
+.sl .th.none{border:1px dashed #33333a;background:none;color:var(--dim)}
+.sl .th b{width:28px;height:28px;border-radius:50%;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;font-size:11px;padding-left:2px}
+.st{font-size:12px;color:var(--mute);margin-top:3px;display:flex;gap:6px;flex-wrap:wrap}
+.st .ok{color:#3fbf6b}.st .bad{color:#ff6b60}
+.pr{height:2px;background:#26262b;margin-top:7px;overflow:hidden}.pr i{display:block;height:100%;background:var(--ink)}
+.set{display:flex;align-items:center;gap:12px;padding:16px 18px;font-size:14px;margin-top:14px}
+.set .d{display:block}.set input{appearance:none;-webkit-appearance:none;width:46px;height:28px;border-radius:14px;background:#33333a;position:relative;margin-left:auto;flex:none;transition:.2s}
+.set input:after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:.2s}.set input:checked{background:#3fbf6b}.set input:checked:after{left:21px}
+.rb{display:flex;padding:10px 18px;font-size:14px;border-bottom:1px solid var(--line)}.rb span{margin-left:auto;color:var(--mute);font-size:13px}.rb .bad{color:#ff6b60}
+/* player */
+#pl{position:fixed;inset:0;background:#000;display:none;flex-direction:column;z-index:9;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}#pl.on{display:flex}
+#pl .top{display:flex;align-items:center;padding:6px 8px 6px 16px;gap:10px}#pl .top div{min-width:0;flex:1}
+#pl button{background:none;border:0;color:#fff;font-size:20px;width:44px;height:44px}
+#pl video{flex:1;min-height:0;width:100%;background:#000}
+#pl .foot{padding:10px 16px 14px;font-size:13px;color:var(--mute);display:flex;gap:14px;align-items:center}#pl .foot a{color:var(--ink)}#pl .foot span{margin-left:auto}
+.go{display:block;width:100%;padding:13px;margin-top:14px;border:0;border-radius:8px;background:var(--red);color:#fff;font:600 15px/1 inherit}
 </style>
 </head>
 <body>
@@ -95,25 +122,20 @@ body{padding-bottom:84px}
   <button id="rf" aria-label="Refresh">↻</button>
 </header>
 <div class="note" id="note"><div id="nt"></div><button class="x" id="nx" aria-label="dismiss">✕</button></div>
-<div id="pg-home">
-<div class="kpis" id="kpis"></div>
-<section>
-  <h2>Where the views come from</h2>
-  <div id="share"></div>
-</section>
-<div class="tabs" id="tabs">
+<main class="pg on" id="pg-today"><div id="now"></div><div id="days"></div>
+<div class="day">Robots</div><div id="robots"></div>
+<label class="set"><div>Save new videos on this phone<span class="d" id="sv"></span></div><input type="checkbox" id="auto"></label></main>
+<main class="pg" id="pg-all"><div class="tabs" id="tabs" style="margin-top:0">
   <button data-f="all" class="on">All</button><button data-f="long">Long</button><button data-f="short">Shorts</button>
-  <button class="sort" id="sort">Newest</button>
-</div>
-<ul id="list"></ul>
-</div>
-<div id="pg-sched" style="display:none"><section class="rdy"><h2>Ready to post</h2><div id="rl"></div>
-<div class="empty" id="rempty">Nothing waiting. New videos appear here after the nightly run.</div></section></div>
-<nav class="bn" id="bn"><button data-p="home" class="on"><span>▦</span>Home</button><button data-p="sched"><span>◷</span>Schedule<i id="rcount"></i></button></nav>
+  <button class="sort" id="sort">Newest</button></div><ul id="list"></ul></main>
+<main class="pg" id="pg-stats"><div class="kpis" id="kpis"></div><section><h2>Where the views come from</h2><div id="share"></div></section><section><h2>Best videos</h2></section><ul id="best"></ul></main>
+<nav class="bn" id="bn"><button data-p="today" class="on"><span>◷</span>Today<i id="rcount"></i></button><button data-p="all"><span>▶</span>Videos</button><button data-p="stats"><span>▦</span>Stats</button></nav>
+<div id="pl"><div class="top"><div><div class="t" id="pt"></div></div><button id="px" aria-label="Close">✕</button></div><video id="pv" controls playsinline autoplay></video><div class="foot" id="pf"></div></div>
 <div class="sheet" id="sheet"><div id="sh"></div></div>
+<script src="vid.js"></script>
 <script>
 const P = [["youtube","YouTube","var(--yt)"],["facebook","Facebook","var(--fb)"],["instagram","Instagram","var(--ig)"]];
-let S = null, F = "all", SORT = "new";
+let S = null, R = [], F = "all", SORT = "new";
 const $ = id => document.getElementById(id);
 const fmt = n => n == null ? "–" : n >= 1e6 ? (n/1e6).toFixed(n>=1e7?0:1).replace(/\.0$/,"")+"M" : n >= 1e4 ? Math.round(n/1e3)+"K" : n >= 1e3 ? (n/1e3).toFixed(1).replace(/\.0$/,"")+"K" : String(n);
 const ago = iso => { if(!iso) return ""; const s=(Date.now()-new Date(iso))/1e3;
@@ -138,28 +160,33 @@ function render(){
   $("share").innerHTML = sum ? `<div class="bar">${P.map(([k,n,c],i) => tot[i] ? `<i style="width:${tot[i]/sum*100}%;background:${c}" title="${n}: ${tot[i].toLocaleString()} views"></i>` : "").join("")}</div>
     <div class="legend">${P.map(([k,n,c],i) => `<span><span class="dot" style="background:${c}"></span>${n} <b>${Math.round(tot[i]/sum*100)}%</b></span>`).join("")}</div>`
     : `<div class="empty">No views yet.</div>`;
-  let vs = (S.videos||[]).filter(v => F==="all" || (F==="long" ? v.format==="long" : isShort(v)));
-  vs = vs.slice().sort(SORT==="new" ? (a,b) => (b.date||"").localeCompare(a.date||"") : (a,b) => b.views - a.views);
-  $("list").innerHTML = vs.length ? vs.map((v,i) => { const best = Math.max(...P.map(([k]) => (v.platforms[k]||{}).views||0));
-    const ser = v.series && v.series.part ? `Part ${v.series.part}/${v.series.of} · ` : "";
-    const yt = v.platforms.youtube||{};
-    return `<li class="row" data-i="${S.videos.indexOf(v)}"><div class="th${isShort(v)?" short":""}" style="background-image:url('${esc(v.thumb)}')"></div>
-      <div class="info"><div class="t">${esc(v.title)}</div>
-      <div class="m">${ser}${kind(v)} · ${ago(v.date)}${yt.status && yt.status!=="public" ? `<span class="tag">${esc(yt.status)}</span>` : ""}</div>
-      <div class="pv">${P.filter(([k]) => v.platforms[k]).map(([k,n,c]) => { const x = v.platforms[k];
-        return `<span class="${best && x.views===best ? "top" : ""}" title="${n}"><span class="dot" style="background:${c}"></span>${x.pending ? "…" : fmt(x.views)}</span>`; }).join("")}</div></div></li>`; }).join("")
-    : `<li class="row"><div class="empty">Nothing here yet. Videos show up after the nightly run.</div></li>`;
+  const R0 = R.filter(x => x.status === "ready" && !S.videos.some(v => v.id === x.jid)).map(x => ({id:x.jid, title:x.title, format:x.format, date:x.postAt, thumb:x.thumb||x.poster||"", platforms:{}, views:0, wait:1}));
+  let vs = [...R0, ...S.videos].filter(v => F==="all" || (F==="long" ? v.format==="long" : isShort(v)));
+  vs.sort(SORT==="new" ? (a,b) => (b.date||"").localeCompare(a.date||"") : (a,b) => b.views - a.views);
+  $("list").innerHTML = vs.map(row).join("") || `<li class="row"><div class="empty">Nothing here yet.</div></li>`;
+  $("best").innerHTML = S.videos.slice().sort((a,b) => b.views - a.views).slice(0,5).map(row).join("");
+}
+function row(v){
+  const best = Math.max(0, ...P.map(([k]) => (v.platforms[k]||{}).views||0)), yt = v.platforms.youtube||{};
+  return `<li class="row" data-id="${esc(v.id)}"><div class="th${isShort(v)?" short":""}" style="background-image:url('${esc(v.thumb)}')"></div>
+    <div class="info"><div class="t">${esc(v.title)}</div>
+    <div class="m">${kind(v)} · ${v.wait ? "posts " + when(v.date) : ago(v.date)}${yt.status && yt.status!=="public" ? `<span class="tag">${esc(yt.status)}</span>` : ""}</div>
+    <div class="pv">${P.filter(([k]) => v.platforms[k]).map(([k,n,c]) => { const x = v.platforms[k];
+      return `<span class="${best && x.views===best ? "top" : ""}" title="${n}"><span class="dot" style="background:${c}"></span>${x.pending ? "…" : fmt(x.views)}</span>`; }).join("")}</div></div></li>`;
 }
 
-function open(i){
-  const v = S.videos[i];
+function open(id){
+  const it = R.find(x => x.jid === id), v = S.videos.find(v => v.id === id);
+  if (!v) return it && play(it);
   const rows = P.filter(([k]) => v.platforms[k]).map(([k,n,c]) => { const x = v.platforms[k];
     return `<tr><td><span class="dot" style="background:${c}"></span> ${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${n} ↗</a>` : n}</td>
       <td>${x.pending ? "posting…" : (x.views||0).toLocaleString()}</td><td>${(x.likes||0).toLocaleString()}</td><td>${(x.comments||0).toLocaleString()}</td></tr>`; }).join("");
   $("sh").innerHTML = `<div class="grab"></div><img src="${esc(v.thumb)}" alt="">
     <h3>${esc(v.title)}</h3><div class="m">${kind(v)} · ${v.date ? new Date(v.date).toLocaleString() : ""}</div>
+    ${it && it.preview ? `<button class="go" id="go">▶ Watch here</button>` : ""}
     <table><tr><th>Platform</th><th>Views</th><th>Likes</th><th>Comments</th></tr>${rows}
     <tr><td><b>Total</b></td><td><b>${v.views.toLocaleString()}</b></td><td></td><td></td></tr></table>`;
+  if ($("go")) $("go").onclick = () => { $("sheet").classList.remove("on"); play(it); };
   $("sheet").classList.add("on");
 }
 
@@ -171,14 +198,12 @@ async function load(){
   if (S) render(); else $("up").textContent = "offline";
 }
 
-$("rf").onclick = load;
 $("tabs").onclick = e => { const b = e.target.closest("button"); if (!b) return;
   if (b.id === "sort") { SORT = SORT==="new" ? "top" : "new"; b.textContent = SORT==="new" ? "Newest" : "Most viewed"; }
   else { F = b.dataset.f; [...$("tabs").querySelectorAll("[data-f]")].forEach(x => x.classList.toggle("on", x===b)); }
   if (S) render(); };
-$("list").onclick = e => { const r = e.target.closest("[data-i]"); if (r) open(+r.dataset.i); };
-$("sheet").onclick = e => { if (e.target.id === "sheet") { $("sheet").classList.remove("on"); const v = $("sh").querySelector("video"); if (v) v.pause(); } };
-document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+$("list").onclick = $("best").onclick = e => { const r = e.target.closest("[data-id]"); if (r) open(r.dataset.id); };
+$("sheet").onclick = e => { if (e.target.id === "sheet") $("sheet").classList.remove("on"); };
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 async function note(){ // messages from the studio (render done, posted, problems)
   try { const n = await (await fetch("notice.json?t=" + Date.now(), {cache:"no-store"})).json();
@@ -187,43 +212,80 @@ async function note(){ // messages from the studio (render done, posted, problem
     $("note").classList.add("on"); $("nx").onclick = () => { localStorage.seen = n.id; $("note").classList.remove("on"); };
   } catch(e){}
 }
-document.addEventListener("visibilitychange", () => { if (!document.hidden) note(); });
-let R = [];
-const when = iso => { if (!iso) return "now"; const d = new Date(iso), s = (d - Date.now()) / 1e3;
-  const hm = d.toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"});
-  return s <= 0 ? "now" : s < 3600 ? `in ${Math.round(s/60)} min (${hm})` : s < 86400 ? `in ${Math.round(s/3600)}h (${hm})` : d.toLocaleString([], {weekday:"short", hour:"2-digit", minute:"2-digit"}); };
-async function ready(){ // videos rendered and waiting for their post time (docs/app/schedule.json)
-  try { const d = await (await fetch("schedule.json?t=" + Date.now(), {cache:"no-store"})).json();
-    R = (d.items||[]).filter(x => x.status !== "posting" || (Date.now() - new Date(x.postedAt||0)) < 3*3600e3)
-      .sort((a,b) => (a.postAt||"").localeCompare(b.postAt||""));
-  } catch(e){ R = []; }
-  $("rempty").style.display = R.length ? "none" : "";
-  $("rcount").textContent = R.filter(x => x.status === "ready").length || "";
-  $("rl").innerHTML = R.map((x,i) => `<div class="rc" data-r="${i}"><div class="pl">▶</div><div><div class="t">${esc(x.title)}</div>
-    <div class="m">${x.format==="long"?"Long":"Short"} · ${x.status==="ready" ? "posts " + when(x.postAt) : x.status==="test" ? "test render (never posted)" : "posting now"}
-    <span class="badge ${x.status}">${x.status}</span></div></div></div>`).join("");
+const when = iso => { if (!iso) return "now"; const d = new Date(iso), s = (d - Date.now()) / 1e3, hm = clock(d);
+  return s <= 0 ? "now" : s < 3600 ? `in ${Math.round(s/60)} min` : s < 86400 ? `in ${Math.round(s/3600)}h, ${hm}` : d.toLocaleDateString([], {weekday:"short"}) + " " + hm; };
+const clock = d => new Date(d).toLocaleTimeString([], {hour:"2-digit", minute:"2-digit", hour12:false});
+let PR = {}, RUNS = JSON.parse(localStorage.runs || "[]"), busy = false;
+// the daily plan, UTC. until = last day of a trial
+const PLAN = [["10:45","What-if video","toon"],["13:00","Short","director"],["17:00","New format trial","lab","2026-12-28"],["19:00","Short","director"]];
+const ROBOTS = {director:"Shorts", toon:"What-if video", lab:"New format trials"}, DOING = {director:"Making the Shorts", toon:"Making a What-if video", lab:"Making a new-format video", hussly:"Final render of a Short"};
+function today(){
+  const live = RUNS.filter(r => r.status !== "completed" && DOING[r.name]), seen = new Set();
+  $("now").innerHTML = live.filter(r => !seen.has(r.name) && seen.add(r.name)).map(r => `<div class="now"><i></i>${DOING[r.name]}<span>started ${ago(r.run_started_at)}</span></div>`).join("");
+  const iso = d => d.toISOString().slice(0,10), t0 = iso(new Date()), days = [t0, iso(new Date(Date.now()+DAY))], used = new Set(); let html = "";
+  const posted = x => (S && S.videos || []).find(v => v.id === x.jid);
+  const slot = (at, name, x, robot) => { const past = new Date(at) < Date.now();
+    if (!x) { const making = live.some(r => r.name === robot), msg = making ? "being made now" : past ? `<span class="bad">nothing was posted</span>` : at.slice(0,10) > t0 ? "will be made tonight" : `<span class="bad">not made yet</span>`;
+      return `<div class="sl"><div class="h${past?" past":""}">${clock(at)}</div><div class="th none">–</div><div class="info"><div class="t" style="color:var(--mute)">${name}</div><div class="st">${msg}</div></div></div>`; }
+    used.add(x.jid); const v = posted(x), p = PR[x.jid], st = v ? `<span class="ok">Posted</span><span>${fmt(v.views)} views</span>` : x.status === "ready" ? `<span>${name}</span><span>posts ${when(x.postAt)}</span>` : `<span class="ok">Sent to YouTube</span>`;
+    const min = x.duration ? `${Math.floor(x.duration/60)}:${String(Math.round(x.duration%60)).padStart(2,"0")}` : "";
+    return `<button class="sl" data-j="${esc(x.jid)}"><div class="h${past?" past":""}">${clock(at)}</div><div class="th" style="background-image:url('${esc(x.thumb||x.poster||(v&&v.thumb)||"")}')"><b>▶</b>${min?`<em>${min}</em>`:""}</div>
+      <div class="info"><div class="t">${esc(x.title)}</div><div class="st">${st}<span data-s="${esc(x.jid)}">${say(p)}</span></div><div class="pr" data-b="${esc(x.jid)}" style="${p>0&&p<1?"":"display:none"}"><i style="width:${(p||0)*100}%"></i></div></div></button>`; };
+  days.forEach((d, i) => { html += `<div class="day">${i ? "Tomorrow" : "Today"}</div>` + PLAN.filter(q => !q[3] || d <= q[3]).map(([hm, name, robot]) => { const at = `${d}T${hm}:00Z`; return slot(at, name, R.find(x => x.postAt === at), robot); }).join(""); });
+  const later = R.filter(x => x.status === "ready" && !used.has(x.jid)).sort((a,b) => (a.postAt||"").localeCompare(b.postAt||""));
+  if (later.length) { let last = ""; html += later.map(x => { const d = new Date(x.postAt).toLocaleDateString([], {weekday:"long", day:"numeric", month:"short"}), h = d !== last ? `<div class="day">${d}</div>` : ""; last = d; return h + slot(x.postAt, x.format === "long" ? "Long video" : "Short", x); }).join(""); }
+  $("days").innerHTML = html; $("rcount").textContent = R.filter(x => x.status === "ready").length || "";
+  $("robots").innerHTML = Object.entries(ROBOTS).map(([k, n]) => { const r = RUNS.find(r => r.name === k); return `<div class="rb">${n}<span class="${r && r.conclusion === "failure" ? "bad" : ""}">${!r ? "…" : r.status !== "completed" ? "working now" : (r.conclusion === "success" ? "finished " : r.conclusion === "failure" ? "had a problem " : "stopped ") + ago(r.updated_at)}</span></div>`; }).join("");
 }
-$("rl").onclick = e => { const r = e.target.closest("[data-r]"); if (!r) return; const x = R[+r.dataset.r];
-  $("sh").innerHTML = `<div class="grab"></div><video class="vid" id="pv" controls playsinline></video><div class="m" id="pvs">Loading video…</div>
-    <h3>${esc(x.title)}</h3><div class="m">${x.status==="ready" ? "Posts " + when(x.postAt) + " on YouTube, Instagram, Facebook" : x.status==="test" ? "Test render: never posted" : "Posting now"}</div>
-    <p class="m"><a href="${esc(x.video)}" target="_blank" rel="noopener">Open / download the video ↗</a></p>`;
-  $("sheet").classList.add("on"); play(x); };
-async function play(x){ // release files are forced downloads (phones won't play them inline): load the small preview copy and play it as a blob
-  const v = $("pv"), s = $("pvs");
-  try { if (!x.preview) throw 0;
-    const r = await fetch(x.preview); if (!r.ok) throw 0;
-    const n = +r.headers.get("content-length") || 0, rd = r.body.getReader(), parts = []; let got = 0;
-    for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); got += value.length; if (s.isConnected) s.textContent = n ? `Loading video… ${Math.min(99, Math.round(got / n * 100))}%` : "Loading video…"; }
-    if (!v.isConnected) return; v.src = URL.createObjectURL(new Blob(parts, {type:"video/mp4"})); s.textContent = "";
-  } catch(e) { if (v.isConnected) { v.src = x.video; s.textContent = "If it doesn't play here, use the link below."; } } }
-document.addEventListener("visibilitychange", () => { if (!document.hidden) ready(); });
-$("rf").addEventListener("click", ready);
+const say = p => p === 1 ? "· on this phone" : p > 0 ? `· saving ${Math.round(p*100)}%` : "";
+function prog(id, p){ PR[id] = p; const s = document.querySelector(`[data-s="${id}"]`), b = document.querySelector(`[data-b="${id}"]`); if (s) s.textContent = say(p); if (b) { b.style.display = p > 0 && p < 1 ? "" : "none"; b.firstChild.style.width = p*100 + "%"; } }
+async function ready(){ // everything made: waiting + posted lately (docs/app/schedule.json)
+  try { const d = await (await fetch("schedule.json?t=" + Date.now(), {cache:"no-store"})).json(); R = (d.items||[]).filter(x => x.status !== "test"); localStorage.r = JSON.stringify(R); } catch(e){ R = JSON.parse(localStorage.r || "[]"); }
+  for (const x of R) if (x.size) PR[x.jid] = Math.min(1, (await have(x.jid)).size / pieces(x.size));
+  today(); if (S) render(); keep();
+}
+async function robots(){ // what GitHub is doing right now
+  if (Date.now() - (+localStorage.runsAt || 0) < 9e4) return today();
+  try { const d = await (await fetch("https://api.github.com/repos/plantoparadise/ytstudio-render/actions/runs?per_page=60")).json();
+    if (d.workflow_runs) { RUNS = d.workflow_runs.map(({name,status,conclusion,run_started_at,updated_at}) => ({name,status,conclusion,run_started_at,updated_at})).filter(r => DOING[r.name]); localStorage.runs = JSON.stringify(RUNS); localStorage.runsAt = Date.now(); } } catch(e){}
+  today();
+}
+const auto = () => localStorage.auto !== "off";
+hold = async x => { while ($("pl").classList.contains("on") && $("pt").textContent !== x.title && !$("pv").paused) await new Promise(r => setTimeout(r, 1000)); };
+async function keep(){ // save every new video, next one to be posted first
+  if (busy || !("caches" in window)) return; busy = true;
+  try { const w = wanted(R).sort((a,b) => (a.status === "ready" ? 0 : 1) - (b.status === "ready" ? 0 : 1) || (a.postAt||"").localeCompare(b.postAt||""));
+    if (R.length) await forget(new Set(w.map(x => x.jid)));
+    for (const x of w) { if (!auto()) break; for (let t = 0; t < 4; t++) { try { await saveVideo(x, p => prog(x.jid, p)); break; } catch(e) { await new Promise(r => setTimeout(r, 3000 * (t + 1))); } } }
+  } finally { busy = false; space(); } }
+async function space(){ let n = 0; for (const x of R) if (PR[x.jid]) n += PR[x.jid] * x.size; $("sv").textContent = n ? `${Math.round(n/1048576)} MB used. Deleted 2 days after posting.` : "Then they open at once, even offline."; }
+async function play(x){
+  const v = $("pv"); $("pt").textContent = x.title; $("pl").classList.add("on"); $("sheet").classList.remove("on");
+  const p = S && S.videos.find(v => v.id === x.jid), u = p && p.platforms.youtube && p.platforms.youtube.url;
+  $("pf").innerHTML = `${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">YouTube ↗</a>` : ""}<a href="${esc(x.video)}">Full quality ↓</a><span id="ps">${x.status === "ready" ? "Posts " + when(x.postAt) : ""}</span>`;
+  const go = src => { v.src = src; v.play().catch(() => {}); };
+  const b = x.size ? await savedBlob(x) : null;
+  if (b) return go(URL.createObjectURL(b));
+  const whole = async () => { try { $("ps").textContent = "Loading…"; await saveVideo(x, q => { prog(x.jid, q); if ($("pl").classList.contains("on")) $("ps").textContent = `Loading ${Math.round(q*100)}%`; });
+      const b = await savedBlob(x); if (b && $("pt").textContent === x.title && $("pl").classList.contains("on")) { $("ps").textContent = ""; go(URL.createObjectURL(b)); } } catch(e) { $("ps").textContent = "Could not load it. Check the connection."; } };
+  v.onerror = () => { v.onerror = null; if ($("pl").classList.contains("on")) whole(); };
+  if (x.size && navigator.serviceWorker && navigator.serviceWorker.controller) go(`v/${x.jid}.mp4?size=${x.size}&src=${encodeURIComponent(x.preview)}`); else whole();
+}
+function shut(){ const v = $("pv"); v.onerror = null; v.pause(); if (v.src.startsWith("blob:")) URL.revokeObjectURL(v.src); v.removeAttribute("src"); v.load(); $("pl").classList.remove("on"); }
+$("px").onclick = () => history.state === "play" ? history.back() : shut();
+addEventListener("popstate", () => { if ($("pl").classList.contains("on")) shut(); });
+new MutationObserver(() => { if ($("pl").classList.contains("on") && history.state !== "play") history.pushState("play", ""); }).observe($("pl"), {attributes:true});
+$("days").onclick = e => { const r = e.target.closest("[data-j]"); if (r) play(R.find(x => x.jid === r.dataset.j)); };
+$("auto").checked = auto(); $("auto").onchange = e => { localStorage.auto = e.target.checked ? "on" : "off"; if (e.target.checked) keep(); };
+const all = () => { load().then(today); note(); ready(); robots(); };
+document.addEventListener("visibilitychange", () => { if (!document.hidden) all(); });
+setInterval(() => { if (!document.hidden) { robots(); ready(); } }, 120000);
+$("rf").onclick = () => { localStorage.runsAt = 0; all(); };
 $("bn").onclick = e => { const b = e.target.closest("[data-p]"); if (!b) return;
-  [...$("bn").children].forEach(x => x.classList.toggle("on", x === b));
-  $("pg-home").style.display = b.dataset.p === "home" ? "" : "none"; $("pg-sched").style.display = b.dataset.p === "sched" ? "" : "none";
-  if (b.dataset.p === "sched") ready(); scrollTo(0, 0); };
-load(); note(); ready();
-if (location.hash === "#schedule") $("bn").children[1].click();
+  [...$("bn").children].forEach(x => { x.classList.toggle("on", x === b); $("pg-" + x.dataset.p).classList.toggle("on", x === b); }); scrollTo(0, 0); };
+if (localStorage.r) { R = JSON.parse(localStorage.r); } if (localStorage.s) { S = JSON.parse(localStorage.s); render(); } today(); space(); all();
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+if ("serviceWorker" in navigator) navigator.serviceWorker.ready.then(g => g.periodicSync && g.periodicSync.register("videos", {minInterval: 3 * 3600e3})).catch(() => {});
 </script>
 </body>
 </html>

@@ -22,7 +22,7 @@ jobs:
   write:
     runs-on: ubuntu-latest
     concurrency: { group: lab-write, cancel-in-progress: false }   # one writer at a time; renders may overlap
-    timeout-minutes: 215
+    timeout-minutes: 280
     outputs: { jid: "${{ steps.w.outputs.jid }}" }
     steps:
       - uses: actions/checkout@v4
