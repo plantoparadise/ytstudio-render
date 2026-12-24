@@ -282,7 +282,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/808a0dfc5937b7bf647c3c2248a2ae0ec6c4c02b/hx20261224d_2.mp4",
    "size": 2203471,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/808a0dfc5937b7bf647c3c2248a2ae0ec6c4c02b/hx20261224d_2.jpg"
+  },
+  {
+   "jid": "hx20261224a",
+   "title": "In this town, nobody overtakes the King",
+   "format": "short",
+   "postAt": "2026-12-25T13:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261224a/video.mp4",
+   "duration": 40.59,
+   "status": "ready",
+   "rendered": "2026-12-24T23:23+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/fa6afc41509b22b90d1221158ace298546e8cf32/hx20261224a.mp4",
+   "size": 4006860,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/fa6afc41509b22b90d1221158ace298546e8cf32/hx20261224a.jpg"
   }
  ],
- "updated": "2026-12-24T22:56+00:00"
+ "updated": "2026-12-24T23:23+00:00"
 }
