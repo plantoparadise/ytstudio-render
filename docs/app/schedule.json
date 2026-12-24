@@ -268,7 +268,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/aa0be2e4d551e3acde548f044a218efb38187a51/hx20261224c_2.mp4",
    "size": 3063776,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/aa0be2e4d551e3acde548f044a218efb38187a51/hx20261224c_2.jpg"
+  },
+  {
+   "jid": "hx20261224d_2",
+   "title": "Why you need glasses",
+   "format": "short",
+   "postAt": "2026-12-27T22:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261224d_2/video.mp4",
+   "duration": 36.199999999999996,
+   "status": "ready",
+   "rendered": "2026-12-24T20:50+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/808a0dfc5937b7bf647c3c2248a2ae0ec6c4c02b/hx20261224d_2.mp4",
+   "size": 2203471,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/808a0dfc5937b7bf647c3c2248a2ae0ec6c4c02b/hx20261224d_2.jpg"
   }
  ],
- "updated": "2026-12-24T20:16+00:00"
+ "updated": "2026-12-24T20:50+00:00"
 }
