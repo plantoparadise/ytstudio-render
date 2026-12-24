@@ -197,7 +197,21 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/fa5e7ed56195475c400618a732e6cc988c3e5f3c/lab20261227.mp4",
    "size": 29850003,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/fa5e7ed56195475c400618a732e6cc988c3e5f3c/lab20261227.jpg"
+  },
+  {
+   "jid": "lab20261228",
+   "title": "These Americans Paid To Drive From America To America",
+   "format": "long",
+   "postAt": "2026-12-28T17:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261228/video.mp4",
+   "duration": 583.2666666666667,
+   "status": "ready",
+   "rendered": "2026-12-24T10:39+00:00",
+   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261228/thumb.jpg",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/31001111f25ec0fdbb66b15e25553485ad064688/lab20261228.mp4",
+   "size": 29294026,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/31001111f25ec0fdbb66b15e25553485ad064688/lab20261228.jpg"
   }
  ],
- "updated": "2026-12-24T09:56+00:00"
+ "updated": "2026-12-24T10:39+00:00"
 }
