@@ -1,6 +1,6 @@
 {
 "title": "Nobody Could Crack His CIA Code. Then He Made One Mistake.",
-"description": "A copper wall at CIA headquarters held a ninety-seven letter secret that beat codebreakers for thirty-five years, and then it slipped out in a way nobody planned. Learn to break part of Kryptos yourself, and find out why someone paid $962,500 for a secret they chose never to read.\n\nWould you have looked in that box? And what do you think part four says?\n\nSources:\nWikipedia, Kryptos: https://en.wikipedia.org/wiki/Kryptos\nCIA, Kryptos sculpture: https://www.cia.gov/legacy/headquarters/kryptos-sculpture/\nElonka Dunin's Kryptos pages: https://www.elonka.com/kryptos/\nJim Sanborn's open letter, August 2025: https://www.elonka.com/kryptos/OpenLetterAug2025.html\nScientific American: https://www.scientificamerican.com/article/a-solution-to-the-cias-kryptos-code-is-found-after-35-years/\nParadigm: https://www.paradigm.xyz/2026/06/kryptos\nWired: https://www.wired.com/2005/01/questions-for-kryptos-creator/ and https://www.wired.com/2013/06/analyst-who-cracked-kryptos/\nCNN: https://edition.cnn.com/2020/07/25/us/kryptos-secret-message-code-trnd/index.html\nWashington Post, 19 July 1999",
+"description": "A copper wall at CIA headquarters held a ninety-seven letter secret that beat codebreakers for thirty-five years, and then it slipped out in a way nobody planned. Learn to break part of Kryptos yourself, and find out why someone paid $962,500 for a secret they chose never to read.\n\nWould you have looked in that box? And what do you think part four says?\n\nSources:\nWikipedia, Kryptos: https://en.wikipedia.org/wiki/Kryptos\nCIA, Kryptos sculpture: https://www.cia.gov/legacy/headquarters/kryptos-sculpture/\nElonka Dunin's Kryptos pages: https://www.elonka.com/kryptos/\nJim Sanborn's open letter, August 2025: https://www.elonka.com/kryptos/OpenLetterAug2025.html\nScientific American: https://www.scientificamerican.com/article/a-solution-to-the-cias-kryptos-code-is-found-after-35-years/\nParadigm: https://www.paradigm.xyz/2026/06/kryptos\nWired: https://www.wired.com/2005/01/questions-for-kryptos-creator/ and https://www.wired.com/2013/06/analyst-who-cracked-kryptos/\nCNN: https://edition.cnn.com/2020/07/25/us/kryptos-secret-message-code-trnd/index.html\nWashington Post, 19 July 1999: https://www.washingtonpost.com/wp-srv/national/daily/july99/kryptos19.htm",
 "tags": [
 "Kryptos",
 "unsolved codes",
@@ -962,21 +962,51 @@
 "say": "A palimpsest is a page that was scraped clean and written over. Sanborn is showing off.",
 "k": "room",
 "bg": "study",
-"desk": true,
+"people": [
+{
+"who": "sculptor",
+"x": 420,
+"y": 650,
+"s": 1.15,
+"mood": "think",
+"mood2": "smug",
+"at": 0.65,
+"pose": "point",
+"look": 1
+}
+],
 "props": [
 {
 "n": "palimpsest",
-"x": 960,
-"y": 570,
-"s": 1.3
+"x": 1260,
+"y": 540,
+"s": 1.2
 }
 ],
-"fg": "hands",
+"desk": true,
+"cam": [
+960,
+530,
+1.0,
+1020,
+530,
+1.14
+],
 "sfx": [
 {
 "n": "paper",
-"at": 0.15,
+"at": 0.1,
 "v": 0.3
+},
+{
+"n": "creak",
+"at": 0.2,
+"v": 0.2
+},
+{
+"n": "pop",
+"at": 0.68,
+"v": 0.25
 }
 ]
 },
@@ -1483,31 +1513,43 @@
 },
 {
 "say": "The first people to manage it had no secret words at all.",
-"k": "room",
-"bg": "study",
-"desk": true,
-"people": [],
-"props": [
-{
-"n": "question",
-"x": 960,
-"y": 520,
-"s": 1.1
+"k": "wall",
+"bg": "cafe",
+"wall": {
+"src": "k1",
+"cols": 16,
+"rows": 4,
+"style": "paper",
+"solve": 0.15,
+"label": [
+"SECRET WORD",
+"? ? ? ? ?"
+]
 },
-{
-"n": "stack",
-"x": 360,
-"y": 740,
-"s": 0.55
-}
-],
 "cam": [
 960,
-540,
-1.16,
+580,
+1.12,
 960,
-540,
-1.02
+580,
+1.0
+],
+"sfx": [
+{
+"n": "paper",
+"at": 0.05,
+"v": 0.3
+},
+{
+"n": "tick",
+"at": 0.3,
+"v": 0.3
+},
+{
+"n": "tick",
+"at": 0.55,
+"v": 0.3
+}
 ]
 },
 {
@@ -1648,7 +1690,7 @@
 ]
 },
 {
-"say": "The solution is correct, but you didn't do it the way I intended.",
+"say": "The solution is correct, but you didn't do it in the way I intended you to do it.",
 "k": "room",
 "bg": "hall",
 "people": [
@@ -2263,7 +2305,7 @@
 ]
 },
 {
-"say": "Still the guesses pour in. He says artificial intelligence alone has sent a flood of nonsense.",
+"say": "Still the guesses pour in. He says artificial intelligence has added a flood of nonsense.",
 "k": "room",
 "bg": "home",
 "desk": true,
@@ -2992,7 +3034,7 @@
 "pose": "shrug"
 },
 {
-"who": "buyer",
+"who": "staff",
 "x": 1420,
 "y": 640,
 "s": 1.2,
@@ -3575,12 +3617,16 @@
 ],
 "props": [
 {
-"n": "calendar",
+"n": "months",
 "x": 520,
 "y": 450,
-"s": 0.8,
-"t": "JUNE|12|2026",
-"at": 0.05
+"s": 0.95
+},
+{
+"n": "question",
+"x": 1420,
+"y": 290,
+"s": 0.5
 }
 ],
 "cam": [
@@ -4013,10 +4059,14 @@
 "say": "And one tiny hint. The seventy-fourth letter is a K, and it stays a K.",
 "k": "strip",
 "strip": {
-"c": "K",
-"p": "K",
+"c": "MZFPK",
+"p": "CLOCK",
+"have": 4,
 "go": 1,
-"s": 190,
+"mark": [
+4
+],
+"s": 140,
 "names": [
 "CODE",
 "",

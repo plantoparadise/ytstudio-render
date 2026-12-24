@@ -22,7 +22,7 @@ export const Wall: React.FC<WallP & { f: number; t: number; dur: number }> = ({ 
       const i = from + k, cx = x0 + (k % cols) * cw, cy = y0 + Math.floor(k / cols) * rh, h = hi.find(([a, len]) => i >= a && i < a + len);
       const flipAt = start + (k / Math.max(1, n)) * Math.min(dur - start - 6, 60) , p = f - flipAt, done = p > 5 && !!plain[i];
       const sc = p > 0 && p < 10 ? Math.abs(Math.cos((p / 10) * Math.PI)) : 1;
-      const col = h?.[2] ?? (h ? C.amber : done ? C.teal : paper ? C.ink : '#ffe2b0');
+      const col = h?.[2] ?? (h ? C.amber : done ? (paper ? '#0d6257' : C.teal) : paper ? C.ink : '#ffe2b0');
       const lift = h ? out(f, 4 + (i - h[0]) * 1.4, 10) : 0, wob = h ? Math.sin(t / 9 + i * 0.6) * 3 : 0;
       const near = !paper && sweep ? Math.max(0, 1 - Math.abs(cx - sx) / 130) : 0;
       return <g key={k} transform={`translate(${cx},${cy - lift * 9 + wob}) scale(1,${sc})`}>
@@ -32,7 +32,7 @@ export const Wall: React.FC<WallP & { f: number; t: number; dur: number }> = ({ 
         {near > 0 && <text fontFamily={MONO} fontSize={rh * 0.66} textAnchor="middle" fill="#fff" opacity={near * 0.8}>{done ? plain[i] : cipher[i]}</text>}
         {num && h && <text y={rh * 0.48} fontFamily={MONO} fontSize={18} textAnchor="middle" fill="#ffd98a">{i + 1}</text>}
       </g>; })}
-    {q && Array.from({ length: 9 }, (_, i) => { const a = out(f, i * 4, 14); return <Txt key={i} x={140 + rnd(i) * 1640} y={120 + rnd(i + 30) * 840 - ((t * (0.6 + rnd(i)) ) % 40)} s={90 + rnd(i + 2) * 90} c="#ffd98a" o="#140a06" ow={10}><tspan opacity={a}>?</tspan></Txt>; })}
+    {q && Array.from({ length: 9 }, (_, i) => { const a = out(f, i * 4, 14); return <Txt key={i} x={260 + i * 175 + rnd(i) * 60} y={(i % 2 ? 920 : 235) + rnd(i + 30) * 30 + Math.sin(t / 11 + i * 2) * 18} s={100 + rnd(i + 2) * 60} c="#ffd98a" o="#140a06" ow={10}><tspan opacity={a}>?</tspan></Txt>; })}
     {label?.map((l, i) => { const k = out(f, 8 + i * 6, 12); return <g key={i} transform={`translate(${960 + (i - (label.length - 1) / 2) * 420},${540 + H / 2 + 70 - (1 - k) * 30}) rotate(${(i % 2 ? 1.4 : -1.4)})`} opacity={k}>
       <rect x={-190} y={-40} width={380} height={76} rx={6} fill={C.paper} stroke="#7a6238" strokeWidth={3} /><Txt y={14} s={38}>{l}</Txt></g>; })}
   </g>;
@@ -58,7 +58,7 @@ export const Strip: React.FC<StripP & { f: number; t: number; dur: number }> = (
         if (r < 2) return <g key={i} transform={`translate(0,${(1 - inn) * -40})`}><Tile x={x(i)} y={yy + bob} ch={str[i] ?? ''} s={sz} tone={r ? 'key' : 'cipher'} o={inn} /></g>;
         const at = i < have ? -20 : i < have + go ? dur * 0.12 + (i - have) * Math.min(14, (dur * 0.62) / Math.max(1, go)) : 1e9, q = f - at, solved = q >= 4;
         return <Tile key={i} x={x(i)} y={yy + bob} s={sz} ch={solved ? (hide ? '?' : str[i]) : ''} tone={solved ? (bad ? 'bad' : 'plain') : 'blank'} flip={q > 0 && q < 8 ? Math.abs(Math.cos((q / 8) * Math.PI)) : 1} />; })}</g>)}
-    {mark.map((i) => <rect key={i} x={x(i) - w / 2 + 1} y={y - sz * 2.05} width={w - 2} height={sz * (k === undefined ? 2.75 : 4.1)} rx={18} fill="none" stroke={C.red} strokeWidth={8} strokeDasharray="30 16" strokeDashoffset={-t * 2} opacity={out(f, 6, 10)} />)}
+    {mark.map((i) => <rect key={i} x={x(i) - w / 2 + 1} y={y - sz * 2.05} width={w - 2} height={sz * (p === undefined ? 2.75 : 4.1)} rx={18} fill="none" stroke={C.red} strokeWidth={8} strokeDasharray="30 16" strokeDashoffset={-t * 2} opacity={out(f, 6, 10)} />)}
     {cursor !== undefined && <path transform={`translate(${x(cursor)},${y - sz * 2.2 + Math.sin(t / 5) * 10})`} d="M-28,-44 H28 L0,0Z" fill={C.amber} />}
   </g>;
 };

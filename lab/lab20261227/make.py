@@ -76,7 +76,8 @@ add("First, a strange alphabet. It starts with K, R, Y, P, T, O, S. Then the res
 add("Slide it one step on every row, and you get twenty-six alphabets stacked like stairs.", "table", table={}, cam=cu(960, 560, 1.0, 1.06), sfx=sfx(("tick", 0.2, 0.3), ("tick", 0.4, 0.3), ("tick", 0.6, 0.3)))
 add("That table is cut into the other half of the sculpture. They put the tool right there.", "court", cam=cu(1420, 520, 1.6, 1.9), people=[P("staff", 1750, 860, 0.7, mood="think", pose="point", flip=True)])
 add("Second, a secret word. For part one, it's PALIMPSEST.", "strip", strip={"c": "EMUFPHZ", "k": "PALIMPS", "names": ["CODE", "SECRET WORD", ""]}, cam=cu(960, 540, 1.0, 1.2), sfx=sfx(("pop", 0.6, 0.3)))
-obj("A palimpsest is a page that was scraped clean and written over. Sanborn is showing off.", "palimpsest", s=1.3, y=570, fg="hands", sfx=sfx(("paper", 0.15, 0.3)))
+room("A palimpsest is a page that was scraped clean and written over. Sanborn is showing off.", "study",
+     [P("sculptor", 420, 650, 1.15, mood="think", mood2="smug", at=0.65, pose="point", look=1)], [O("palimpsest", 1260, 540, 1.2)], cam=cu(960, 530, 1.0, 1.14, 60), sfx=sfx(("paper", 0.1, 0.3), ("creak", 0.2, 0.2), ("pop", 0.68, 0.25)))
 add("Write the word under the code, letter under letter. When it runs out, start again.", "strip", strip={"c": "EMUFPHZLRF", "k": "PALIMPSEST", "names": ["CODE", "KEY", ""]}, cam=cu(960, 480, 1.05, 1.12, 40))
 add("Now your first letter. The code says E. The key says P.", "strip", strip={"c": "EMUFPHZ", "k": "PALIMPS", "p": "BETWEEN", "mark": [0], "cursor": 0}, cam=cu(770, 500, 1.3, 1.45))
 add("Step one. Find the row that starts with P.", "table", table={"key1": "P", "ch": "E", "step": 0}, cam=cu(960, 470, 1.0, 1.3, -60, -40), sfx=sfx(("whoosh", 0.1, 0.25)))
@@ -107,7 +108,7 @@ obj("He used pencil, paper, and about four hundred hours of lunch breaks.", "lun
 obj("A year later, Jim Gillogly of California did it by computer and told the world.", "oldpc", bg="study", s=1.35, y=570, cam=cu(960, 520, 1.0, 1.2), sfx=sfx(("tick", 0.2, 0.3), ("ding", 0.62, 0.3)))
 room("When Stein showed his work, the Wizard had a note for him.", "hall",
      [P("analyst", 560, 640, 1.15, mood="happy", mood2="shock", at=0.7, look=1), P("wizard", 2100, 660, 1.2, to=[1360, 660], mood="sly", look=-1)], cam=WIDE, desk=False)
-room("The solution is correct, but you didn't do it the way I intended.", "hall", [P("wizard", 960, 660, 1.6, mood="smug", pose="point", look=-0.5)], by="wizard", desk=False, cam=cu(960, 370, 1.3, 1.5))
+room("The solution is correct, but you didn't do it in the way I intended you to do it.", "hall", [P("wizard", 960, 660, 1.6, mood="smug", pose="point", look=-0.5)], by="wizard", desk=False, cam=cu(960, 370, 1.3, 1.5))
 add("Part two gets strange. Something invisible, using the earth's magnetic field.", "wall", wall=W("k2", cols=31, rows=12, solve=0.05), cam=cu(960, 480, 1.0, 1.3, 0, -60), song="sneaky", sfx=sfx(("rumble", 0.1, 0.2)))
 add("Does Langley know about this? They should. It's buried out there somewhere.", "court", "sculptor", hi=2, dark=True, cam=cu(900, 640, 1.2, 1.55, 100, 100), hold=0.4,
     people=[P("sculptor", 260, 850, 0.85, mood="sly", pose="point", look=1)])
@@ -178,7 +179,7 @@ add("Not so fast. The sale is in eleven weeks, and now two strangers have the th
 obj("First, Sanborn asks the Smithsonian to seal his files for fifty years. It does.", "box", bg="vault", s=1.3, y=640, at=2.0, more=[O("stamp", 960, 560, 1.0, t="UNTIL 2075", at=0.55)], sfx=sfx(("stamp", 0.55, 0.4)))
 room("Then the two writers are asked to sign a promise of silence.", "office",
      [P("writerA", 560, 620, 1.1, mood="think", look=1), P("writerB", 1360, 620, 1.1, mood="angry", look=-1)], [O("letter", 960, 820, 0.55, t="NON DISCLOSURE", at=0.5)], cam=cu(960, 560, 1.0, 1.15))
-add("They say no. They also say lawyers for the auction house then warned them about copyright.", "room", bg="office", desk=True, people=[P("writerB", 620, 640, 1.3, mood="angry", pose="shrug"), P("buyer", 1420, 640, 1.2, mood="calm", pose="point", flip=False)], props=[O("stamp", 1020, 640, 0.9, t="NO", at=0.3)], cam=cu(960, 520, 1.1, 1.22, -50))
+add("They say no. They also say lawyers for the auction house then warned them about copyright.", "room", bg="office", desk=True, people=[P("writerB", 620, 640, 1.3, mood="angry", pose="shrug"), P("staff", 1420, 640, 1.2, mood="calm", pose="point", flip=False)], props=[O("stamp", 1020, 640, 0.9, t="NO", at=0.3)], cam=cu(960, 520, 1.1, 1.22, -50))
 room("Still, both men tell the New York Times they won't publish it.", "news",
      [P("writerA", 720, 640, 1.15, mood="calm", pose="hold", item="envelope"), P("writerB", 1240, 640, 1.15, mood="happy")], [O("lock", 960, 850, 0.4, at=0.4)], cam=OUT, sfx=sfx(("snap", 0.45, 0.3)))
 rook("Two people know it, and they won't say? That's torture.", "angry", "clutch")
@@ -193,7 +194,7 @@ add("The leak is public. Everyone knows the answer has been seen. Do the bidders
 add("They do not. It sells for nine hundred sixty-two thousand, five hundred dollars.", "auction", props=[O("price", 960, 280, 1.15, at=0.55), O("gavel", 1010, 660, 1.0, at=0.58)], cam=cu(960, 500, 1.0, 1.18), sfx=sfx(("riser", 0.0, 0.2), ("boom", 0.58, 0.45), ("stamp", 0.59, 0.3)))
 rook("Nearly a million? For something that leaked?", "shock", "clutch", bg="hall")
 add("Nearly double the top estimate. And the winner doesn't give a name.", "room", bg="hall", desk=False, people=[P("buyer", 960, 660, 1.45, mood="sly", pose="think")], props=[O("tag", 960, 900, 1.0, t="ANONYMOUS")], cam=cu(960, 420, 1.15, 1.4))
-add("For seven months, someone out there owns the secret, and nobody knows who.", "sky", people=[P("buyer", 1420, 830, 0.9, mood="smug", pose="hold", item="envelope", look=-1)], props=[O("calendar", 520, 450, 0.8, t="JUNE|12|2026", at=0.05)], cam=cu(960, 540, 1.0, 1.15, 60), song="piano")
+add("For seven months, someone out there owns the secret, and nobody knows who.", "sky", people=[P("buyer", 1420, 830, 0.9, mood="smug", pose="hold", item="envelope", look=-1)], props=[O("months", 520, 450, 0.95), O("question", 1420, 290, 0.5)], cam=cu(960, 540, 1.0, 1.15, 60), song="piano")
 
 # ---------------- 7: the box nobody opens
 room("In June twenty twenty-six, the winner steps forward. A technology investment firm called Paradigm.", "lab",
@@ -207,7 +208,7 @@ add("Send a guess, and the machine compares fingerprints. It can say yes or no."
 obj("One guess costs one dollar, to stop machines from trying millions of them.", "coin", bg="lab", s=1.3, y=560, at=0.35, sfx=sfx(("tick", 0.35, 0.3), ("ding", 0.6, 0.3)))
 rook("I have one dollar.", "smug", "hold", bg="lab", items=[O("coin", 640, 640, 0.6, at=2.0)])
 add("You need ninety-seven letters, with East, Northeast, Berlin and Clock in the right seats.", "wall", wall=W("k4", cols=20, rows=5, hi=[[21, 4, "#ffd98a"], [25, 9, "#ffd98a"], [63, 6, "#59e0c8"], [69, 5, "#59e0c8"]], num=True), cam=cu(960, 540, 1.0, 1.15), sfx=sfx(("pop", 0.3, 0.25), ("pop", 0.6, 0.25)))
-add("And one tiny hint. The seventy-fourth letter is a K, and it stays a K.", "strip", strip={"c": "K", "p": "K", "go": 1, "s": 190, "names": ["CODE", "", "PLAIN"]}, cam=cu(960, 540, 1.1, 1.3), sfx=sfx(("ding", 0.3, 0.3)))
+add("And one tiny hint. The seventy-fourth letter is a K, and it stays a K.", "strip", strip={"c": "MZFPK", "p": "CLOCK", "have": 4, "go": 1, "mark": [4], "s": 140, "names": ["CODE", "", "PLAIN"]}, cam=cu(960, 540, 1.1, 1.3), sfx=sfx(("ding", 0.3, 0.3)))
 add("As of tonight, nobody has shown the method. Not codebreakers, not machines, not anyone at lunch.", "court", hi=4, cam=cu(960, 560, 1.3, 1.0), people=[P("staff", 270, 880, 0.75, mood="think", pose="think", to=[470, 880]), P("analyst", 1760, 880, 0.75, mood="sad", pose="facepalm")], song="piano")
 obj("So, what did nearly a million dollars buy? Not the answer. They chose never to see it.", "envelope", bg="vault", s=1.4, y=630, at=2.0, t="97 letters", cam=cu(960, 610, 1.3, 1.05), hold=0.4)
 add("They bought the job of keeping it. A secret that can tell you you're right, without ever telling you the answer.", "room", bg="vault", desk=True, people=[P("buyer", 960, 620, 1.25, mood="calm", pose="hold", item="lock", look=0)], cam=cu(960, 480, 1.0, 1.25), hold=0.3)
@@ -269,8 +270,8 @@ tue[0]["say"] = "Guesses were a problem long before this. In twenty twenty, Sanb
 i = at_("I have one dollar") + 1
 B[i:i] = tue
 B[at_("So Sanborn starts handing out")]["say"] = "Still nobody can crack part four. So Sanborn gives answers away. In twenty ten, these six letters become Berlin."
-B.insert(at_("August, twenty twenty-five"), {"say": "Still the guesses pour in. He says artificial intelligence alone has sent a flood of nonsense.", "k": "room", "bg": "home", "desk": True, "people": [], "props": [O("mail", 960, 640, 1.2)], "cam": cu(960, 540, 1.15, 1.0), "sfx": sfx(("paper", 0.1, 0.3), ("paper", 0.5, 0.3))})
-B.insert(at_("Analysts at the National Security"), {"say": "The first people to manage it had no secret words at all.", "k": "room", "bg": "study", "desk": True, "people": [], "props": [O("question", 960, 520, 1.1), O("stack", 360, 740, 0.55)], "cam": OUT})
+B.insert(at_("August, twenty twenty-five"), {"say": "Still the guesses pour in. He says artificial intelligence has added a flood of nonsense.", "k": "room", "bg": "home", "desk": True, "people": [], "props": [O("mail", 960, 640, 1.2)], "cam": cu(960, 540, 1.15, 1.0), "sfx": sfx(("paper", 0.1, 0.3), ("paper", 0.5, 0.3))})
+B.insert(at_("Analysts at the National Security"), {"say": "The first people to manage it had no secret words at all.", "k": "wall", "bg": "cafe", "wall": W("k1", cols=16, rows=4, style="paper", solve=0.15, label=["SECRET WORD", "? ? ? ? ?"]), "cam": cu(960, 580, 1.12, 1.0), "sfx": sfx(("paper", 0.05, 0.3), ("tick", 0.3, 0.3), ("tick", 0.55, 0.3))})
 print("turn at", at_("August, twenty twenty-five"), "leak at", at_("Then two writers"), "of", len(B))
 W0 = [len(b["say"].split()) for b in B]
 print("by words: turn %.2f leak %.2f" % (sum(W0[:at_("August, twenty twenty-five")]) / sum(W0), sum(W0[:at_("Then two writers")]) / sum(W0)))
@@ -307,7 +308,7 @@ for b in B:
             c[i] = max(c[i], 540 / c[i + 1] - 180)
 
 P_ = {"title": "Nobody Could Crack His CIA Code. Then He Made One Mistake.",
-      "description": "A copper wall at CIA headquarters held a ninety-seven letter secret that beat codebreakers for thirty-five years, and then it slipped out in a way nobody planned. Learn to break part of Kryptos yourself, and find out why someone paid $962,500 for a secret they chose never to read.\n\nWould you have looked in that box? And what do you think part four says?\n\nSources:\nWikipedia, Kryptos: https://en.wikipedia.org/wiki/Kryptos\nCIA, Kryptos sculpture: https://www.cia.gov/legacy/headquarters/kryptos-sculpture/\nElonka Dunin's Kryptos pages: https://www.elonka.com/kryptos/\nJim Sanborn's open letter, August 2025: https://www.elonka.com/kryptos/OpenLetterAug2025.html\nScientific American: https://www.scientificamerican.com/article/a-solution-to-the-cias-kryptos-code-is-found-after-35-years/\nParadigm: https://www.paradigm.xyz/2026/06/kryptos\nWired: https://www.wired.com/2005/01/questions-for-kryptos-creator/ and https://www.wired.com/2013/06/analyst-who-cracked-kryptos/\nCNN: https://edition.cnn.com/2020/07/25/us/kryptos-secret-message-code-trnd/index.html\nWashington Post, 19 July 1999",
+      "description": "A copper wall at CIA headquarters held a ninety-seven letter secret that beat codebreakers for thirty-five years, and then it slipped out in a way nobody planned. Learn to break part of Kryptos yourself, and find out why someone paid $962,500 for a secret they chose never to read.\n\nWould you have looked in that box? And what do you think part four says?\n\nSources:\nWikipedia, Kryptos: https://en.wikipedia.org/wiki/Kryptos\nCIA, Kryptos sculpture: https://www.cia.gov/legacy/headquarters/kryptos-sculpture/\nElonka Dunin's Kryptos pages: https://www.elonka.com/kryptos/\nJim Sanborn's open letter, August 2025: https://www.elonka.com/kryptos/OpenLetterAug2025.html\nScientific American: https://www.scientificamerican.com/article/a-solution-to-the-cias-kryptos-code-is-found-after-35-years/\nParadigm: https://www.paradigm.xyz/2026/06/kryptos\nWired: https://www.wired.com/2005/01/questions-for-kryptos-creator/ and https://www.wired.com/2013/06/analyst-who-cracked-kryptos/\nCNN: https://edition.cnn.com/2020/07/25/us/kryptos-secret-message-code-trnd/index.html\nWashington Post, 19 July 1999: https://www.washingtonpost.com/wp-srv/national/daily/july99/kryptos19.htm",
       "tags": ["Kryptos", "unsolved codes", "CIA sculpture", "cipher", "Vigenere cipher", "codebreaking", "unsolved mysteries", "Jim Sanborn", "K4", "secret messages", "puzzles"],
       "hashtags": ["#Kryptos", "#UnsolvedCodes", "#Mystery"],
       "voice": "am_michael", "speed": 1.04,
