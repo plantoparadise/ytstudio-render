@@ -1,0 +1,257 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261224c",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 31,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Kid's Christmas vs Adult's Christmas",
+ "caption": "Tag the one who makes Christmas happen at your house 🎄",
+ "description": "Tag the one who makes Christmas happen at your house 🎄",
+ "hashtags": [
+  "#christmas",
+  "#animation",
+  "#funny",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "christmas",
+  "kid vs adult",
+  "funny animation",
+  "roblox animation"
+ ],
+ "segments": [
+  {
+   "pause": 1.85
+  },
+  {
+   "pause": 1.85
+  },
+  {
+   "pause": 1.85
+  },
+  {
+   "pause": 1.85
+  },
+  {
+   "pause": 1.85
+  },
+  {
+   "pause": 1.85
+  },
+  {
+   "pause": 1.85
+  },
+  {
+   "pause": 1.85
+  },
+  {
+   "pause": 4.9
+  }
+ ],
+ "story": [
+  "Kid's Christmas: at 5 AM a little farmer jumps for joy by the Christmas tree. Adult's Christmas: at 5 AM the grown farmer is still sitting on the floor building the toy horse and has one screw left over.",
+  "The little farmer rides a red sled through the snow. The grown farmer shovels a lot of snow and his back hurts, the red sled leaning beside him.",
+  "The little farmer eats a big Christmas dinner. The grown farmer washes a huge tower of plates with foam on his chin.",
+  "The little farmer tears the paper off a present and finds a giant teddy bear. The grown farmer opens a small box with socks and is truly happy.",
+  "The label says Kid's Christmas again, but it is the tired grown farmer on the little red sled, waving his new sock. Hussly calmly walks in the snow pulling him, while the trees rush past: Hussly gives him a kid's Christmas."
+ ],
+ "labels": [
+  {
+   "from": 0.0,
+   "to": 1.85,
+   "text": "Kid's Christmas"
+  },
+  {
+   "from": 1.85,
+   "to": 3.7,
+   "text": "Adult's Christmas",
+   "color": "red"
+  },
+  {
+   "from": 3.7,
+   "to": 5.55,
+   "text": "Kid's Christmas"
+  },
+  {
+   "from": 5.55,
+   "to": 7.4,
+   "text": "Adult's Christmas",
+   "color": "red"
+  },
+  {
+   "from": 7.4,
+   "to": 9.25,
+   "text": "Kid's Christmas"
+  },
+  {
+   "from": 9.25,
+   "to": 11.1,
+   "text": "Adult's Christmas",
+   "color": "red"
+  },
+  {
+   "from": 11.1,
+   "to": 12.95,
+   "text": "Kid's Christmas"
+  },
+  {
+   "from": 12.95,
+   "to": 14.8,
+   "text": "Adult's Christmas",
+   "color": "red"
+  },
+  {
+   "from": 14.8,
+   "to": 18.0,
+   "text": "Kid's Christmas"
+  }
+ ],
+ "song": "whistle",
+ "turn": [
+  14.8,
+  "sunny"
+ ],
+ "calls": [
+  [
+   0.15,
+   "It's Christmas!",
+   "kid"
+  ],
+  [
+   2.45,
+   "Oh no.",
+   "react"
+  ],
+  [
+   3.9,
+   "Wheee!",
+   "kid"
+  ],
+  [
+   5.8,
+   "My back!",
+   "react"
+  ],
+  [
+   9.45,
+   "So many plates.",
+   "react"
+  ],
+  [
+   11.75,
+   "Wow!",
+   "kid"
+  ],
+  [
+   13.25,
+   "Socks! Yes!",
+   "react"
+  ],
+  [
+   15.55,
+   "Whee!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.02,
+   "real/boing",
+   0.45
+  ],
+  [
+   0.95,
+   "real/boing2",
+   0.35
+  ],
+  [
+   1.86,
+   "real/clock",
+   0.45
+  ],
+  [
+   3.2,
+   "real/clang",
+   0.35
+  ],
+  [
+   3.72,
+   "real/whoosh",
+   0.5
+  ],
+  [
+   6.15,
+   "real/crunch",
+   0.4
+  ],
+  [
+   6.55,
+   "real/swoosh",
+   0.45
+  ],
+  [
+   7.75,
+   "real/bite",
+   0.8
+  ],
+  [
+   8.3,
+   "real/chew",
+   0.7
+  ],
+  [
+   9.28,
+   "real/clang",
+   0.55
+  ],
+  [
+   10.7,
+   "real/bubble",
+   0.45
+  ],
+  [
+   11.45,
+   "real/chipbag",
+   0.85
+  ],
+  [
+   11.75,
+   "real/chimes",
+   0.4
+  ],
+  [
+   13.0,
+   "pop",
+   0.5
+  ],
+  [
+   13.3,
+   "sparkle",
+   0.4
+  ],
+  [
+   14.82,
+   "real/whoosh",
+   0.6
+  ],
+  [
+   16.3,
+   "real/swoosh",
+   0.45
+  ],
+  [
+   17.0,
+   "real/chimes",
+   0.45
+  ]
+ ],
+ "postAt": "2026-12-24T22:00:00Z"
+}
