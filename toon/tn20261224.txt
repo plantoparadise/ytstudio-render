@@ -1,0 +1,202 @@
+{"title": "What If You Could See Every Promise You Forgot?", "speed": 1.04, "tags": ["what if", "promises", "animation", "story for kids", "school story"], "categoryId": "27", "hashtags": ["#whatif", "#animation", "#promise"], "thumb": {"layout": "tiny", "a": "you said", "b": "“tomorrow”..", "place": "hall", "cast": "bully@1330,1500*2.5:sad:sad:-.4 #oldpromise=TOMORROW@1330,247*2.7 #promise=CAKE@210,362*1.7 hero@520,1110*1.35:shock:point:.6!"}, "description": "What if you could see every promise you forgot? One Monday, little yellow papers appear over people's heads, and every one of them has your own words on it. Somebody is still waiting.\n\nYour little sister has thirty-seven of them, and they all say the same word. The meanest kid in school has one that is six years old and almost brown. And your bus driver retires on Friday. There are five rules, and you have to learn them before the papers turn to dust.\n\nWould you want to see your forgotten promises? Tell us in the comments.\n\nIs any of this real? The facts in this episode:\n- In the 1880s, Hermann Ebbinghaus tested his own memory and found that most forgetting happens soon after learning. Wikipedia, \"Forgetting curve.\"\n- In the 1920s, Bluma Zeigarnik reported that people remember unfinished tasks better than finished ones. Wikipedia, \"Zeigarnik effect.\""}
+---
+=businside
+On Friday, the meanest kid in school is going to cry on a bus. | w | driver@300:happy:idle:.3 bully@1150,960:sad:sit:-.3 hero@1650:neutral:idle:-.5 | Swhoosh.1
+And it's because of something you said when you were six. | c1150 | 
+You don't remember saying it. | c1650 | driver@300:happy:idle:.3 bully@1150,960:sad:sit:-.3 hero@1650:shock:idle:-.5
+But today is Monday. And on Monday, you can suddenly see it. | i1150,520,1.8 | bully@1150,960:sad:sit:-.3 #oldpromise=?@1150,422*1.3 | Sding.14 H.3
+=hall
+You're standing at your locker, when a yellow paper pops up over your sister's head. | w | sister@1150:happy:wave:-.4 hero@650:shock:idle:.5 #promise=TOMORROW@1150,532 crowd:3@1450-1800:neutral | Spop
+It says one word. Tomorrow. | i1150,500,2.6 | #promise=TOMORROW@1150,532*1.2
+You know that handwriting. It's yours. | c650 | sister@1150:happy:idle:-.4 hero@650:shock:point:.5 #promise=TOMORROW@1150,532
+HERO: Pip, there's something on your head. | m900 | 
+SISTER: Is it a bug? Is it a big one? | c1150 | sister@1150:scared:panic:-.4 hero@650:shock:idle:.5 #promise=TOMORROW@1150,532
+She can't see it. Nobody can. | w2 | sister@1150:neutral:idle:-.4 hero@650:scared:idle:.5 #promise=TOMORROW@1150,532 crowd:4@1450-1820:neutral
+You try to grab it. Your fingers go straight through. | m900 | sister@1150:neutral:idle:-.4 hero@850:scared:reach:.5 #promise=TOMORROW@1150,532 | Swhoosh.1
+Then another one pops up behind it. And another one. | m1150 | sister@1150:neutral:idle:-.4 hero@650:shock:idle:.5 #promise=TOMORROW@1110,552 #promise=TOMORROW@1180,432 #promise=TOMORROW@1100,322 | Spop.2
+Thirty-seven papers. All of them say tomorrow. | w | sister@1150:happy:idle:-.4 hero@650:shock:idle:.5 #promise=TOMORROW@1050,552 #promise=TOMORROW@1300,512 #promise=TOMORROW@1150,422 #promise=TOMORROW@920,362 #promise=TOMORROW@1400,332 #promise=TOMORROW@1180,262 | Spop.3
+SISTER: Will you play catch with me today? | c1150 | sister@1150:happy:holdout:-.4+ball hero@650:neutral:idle:.5 #promise=TOMORROW@1150,532
+HERO: Tomorrow. | c650 | 
+Thirty-eight. | i1150,450,2.2 | #promise=TOMORROW@1150,532 #promise=TOMORROW@1150,422 | Sding.14 H.4
+=class day=RULE_1
+Here is rule number one, and you work it out before lunch. | w2 | teacher@400:smug:holdout:.4+paper #desk@960,1000 hero@960:scared:idle:-.3 crowd:3@1400-1800:neutral | Swhoosh.1
+If somebody is still waiting for something you promised, it floats over their head. | w | teacher@400:neutral:idle:.4 hero@960:shock:idle:.3 crowd:4@1150-1800:neutral #promise=PENCIL@1150,452 #promise=STICKER@1580,432
+The boy by the window is waiting for a pencil. | c1450 | hero@900:shock:idle:.4 friend@1450:neutral:idle:-.3 #promise=PENCIL@1450,462
+The girl next to him is waiting for half a sticker. | c1000 | girl@1000:neutral:idle:.2 friend@1450:neutral:idle:-.3 #promise=HALF_A/STICKER@1000,440
+Your teacher is waiting for a book report. From last year. | m500 | teacher@500:angry:cross:.4 hero@1100:scared:idle:-.4 #promise=BOOK/REPORT@500,390
+TEACHER: Why are you staring at my hair? | c500 | 
+HERO: No reason! | c1100 | teacher@500:angry:cross:.4 hero@1100:scared:panic:-.4 #promise=BOOK/REPORT@500,390 | shake
+=cafe day=RULE_2
+At lunch, you decide to fix all of it. How hard can it be? | w2 | #table@960,980 hero@760:smug:hips:.4 #paper=blank@960,790 crowd:3@1400-1750:happy
+You give the boy a pencil. His paper goes pop. | w2 | friend@1150:happy:holdout:-.4+pencil hero@700:smug:reach:.4 #promise=PENCIL@1150,462 | Spop.3
+You give the girl half a sticker. Pop. | c1100 | girl@1100:happy:idle:-.4 hero@700:smug:reach:.4 #promise=HALF_A/STICKER@1100,440 | Spop.3
+This is easy. You're a genius. | c700 | girl@1100:happy:idle:-.4 hero@700:smug:hips:.2 | Sding.12
+Then you try to cheat. | c700 | hero@700:smug:idle:.5
+You owe the lunch lady a drawing of a cat. | m1200 | grandma@1200:happy:idle:-.4 hero@700:neutral:idle:.4 #promise=DRAW_ME/A_CAT@1200,410
+You hand over a circle with two ears. | i960,700,1.8 | grandma@1200:neutral:holdout:-.4+paper=^o^ hero@700:smug:reach:.4 #promise=DRAW_ME/A_CAT@1200,410
+The paper doesn't move. Not one inch. | i1200,390,2.4 | #promise=DRAW_ME/A_CAT@1200,410 | H.4
+Rule number two. It only goes away when you really do it. Almost doesn't count. | w2 | grandma@1200:sad:idle:-.4 hero@700:sad:sad:.3 #promise=DRAW_ME/A_CAT@1200,410
+So you draw the whiskers, the tail, and all four paws. | m900 | #table@900,980 hero@760:angry:reach:.4 #paper=CAT@900,790 grandma@1350:happy:idle:-.4
+Pop. | c1350 | grandma@1350:happy:cheer:-.4 hero@760:chill:idle:.4 | Spop.4
+GRANDMA: Now that is a cat. | c1350 | 
+One paper down. You try not to think about how many are left. | w2 | grandma@1350:happy:idle:-.4 hero@760:scared:sad:.3 #table@900,980 #promise=SKETCH@420,362 #promise=RULER@960,292
+=gym
+And then you see Duke. | w | hero@500:scared:idle:.5 bully@1400:angry:cross:-.5 crowd:3@150-320:scared | Srumble.12
+Duke steals erasers. Duke growls at people. Duke once bit a ruler. | m1400 | bully@1400:angry:fork:-.3 hero@600:scared:idle:.4
+Over his head, there's only one paper. | i1400,420,2 | #oldpromise=?@1400,452*1.2 | H.3
+It isn't yellow anymore. It's brown, and curled, and very old. | m1400 | bully@1400:angry:idle:-.3 hero@600:shock:idle:.4 #oldpromise=?@1400,452
+You're too far away to read it. So you sneak closer. | w | hero@500:scared:walk:.5>900 bully@1400:angry:cross:-.3 #oldpromise=?@1400,452 | Screak.2
+BULLY: What are you looking at? | c1400 | bully@1400:angry:reach:-.6 hero@900:scared:panic:.5 #oldpromise=?@1400,452 | shake
+HERO: Nothing! I love the ceiling! | c900 | 
+That brown paper is the most important one. Remember it. | i1400,420,2.4 | #oldpromise=?@1400,452
+=kitchen day=RULE_3
+At home, Mom shows you an old box of your things. | w2 | mom@1300:happy:holdout:-.4+paper hero@700:neutral:idle:.4 sister@420:happy:idle:.3 #promise=TOMORROW@420,552 #table@1000,980 | Swhoosh.1
+There's a photo of you at six, with no front teeth. | i960,640,1.8 | mom@1300:happy:holdout:-.4+paper=^_^ hero@700:shock:idle:.4
+MOM: You promised a lot of things back then. You promised me a castle. | c1300 | mom@1300:smug:hips:-.4 hero@700:neutral:idle:.4
+You look up. Mom has no castle paper. | m1300 | mom@1300:happy:idle:-.4 hero@700:shock:idle:.4
+HERO: Don't you still want the castle? | c700 | 
+MOM: Oh, honey. I stopped waiting for that a long time ago. | c1300 | mom@1300:chill:idle:-.4 hero@700:sad:idle:.4
+So a paper only stays while somebody hopes. | w2 | mom@1300:happy:idle:-.4 hero@700:neutral/sad:idle:.3 sister@420:happy:holdout:.3+ball #promise=TOMORROW@420,552
+And the longer they hope, the browner it gets. That's rule three. | i960,540,1.6 | #promise=1_DAY@500,572*1.2 #promise=1_MONTH@900,572*1.2 #oldpromise=YEARS@1360,572*1.2 | Spaper.3
+In the 1920s, a scientist named Bluma Zeigarnik reported something strange. | w2 | hero@600:neutral:holdout:.4+paper #sign=1920s@1250,300 | Stick.2
+People remember unfinished things better than finished ones. | w2 | hero@600:shock:idle:.4 #sign=NOT_DONE_YET@1250,300
+An unfinished promise just sits there, tapping its foot. | c600 | hero@600:scared:idle:.4 #promise=HELLO?@860,552 | Stick.3
+=living day=RULE_4
+After dinner, Pip brings you the ball again. | w2 | sister@760:happy:holdout:.4+ball hero@1250:neutral:idle:-.4 #promise=TOMORROW@760,552 #promise=TOMORROW@700,432 | Swhoosh.08
+SISTER: Catch? You said tomorrow. It's tomorrow now. | c760 | 
+You're busy. You're reading your new comic about space frogs. | m1250 | sister@760:neutral:idle:.4 hero@1250:chill:holdout:-.2+paper=FROGS #promise=TOMORROW@760,552 #promise=TOMORROW@700,432
+HERO: Tomorrow, Pip. | c1250 | 
+She waits. She looks at the ball. She looks at you. | m760 | sister@760:sad:holdout:.4+ball hero@1250:chill:holdout:-.2+paper=FROGS #promise=TOMORROW@760,552 #promise=TOMORROW@700,432 | H.3
+SISTER: Okay. That's okay. | c760 | sister@760:sad:sad:.1 hero@1250:neutral:holdout:-.3+paper=FROGS #promise=TOMORROW@760,552 #promise=TOMORROW@700,432
+And one of the papers lets go. | i740,400,2 | #promise=TOMORROW@700,432 | Screak.25
+It floats down, turns brown, and breaks into dust. | i760,600,1.7 | sister@760:sad:sad:.1 #dust@700,600*1.3 | Spoof.35
+You grab at it. Your hand goes right through. | m960 | sister@760:sad:sad:.1 hero@1050:scared:reach:-.6 #dust@830,720 | shake
+SISTER: I'm going to stop asking now. I'm not mad. | c760 | sister@760:neutral:idle:.3 hero@1100:shock:idle:-.4 #promise=TOMORROW@760,552 | H.3
+Rule number four. When they stop hoping, the paper is gone, and you can never keep it. | w2 | hero@1100:sad:sad:-.4 #dust@760,850*1.4 #promise=TOMORROW@420,332 | H.5
+=bedroom night
+That night, you count every paper you've seen. Forty-nine are still waiting. | w | #bed@900,960 hero@760,1120:scared:lie #blanket@900,960^ #promise=49@1000,362*1.3 | Stick.2
+In the 1880s, a man named Ebbinghaus tested his own memory. | m760 | #bed@900,960 hero@760,1120:neutral:lie #blanket@900,960^ #sign=1880s@1100,300
+He found that we forget most things fast, often within a day. | w2 | #bed@900,960 hero@760,1120:sad:lie #blanket@900,960^ #sign=FORGOTTEN@1100,300 #dust@1100,450
+So you forget a promise by Tuesday. But the other person doesn't. | i1000,400,1.6 | #promise=STILL_WAITING@1000,432*1.4
+=street day=TUESDAY
+Tuesday morning, you get on the school bus with a plan. | w | #bus@1150,1010 hero@450:smug:walk:.3 driver@760:happy:wave:-.3 | Swhoosh.1
+Mr. Gus has driven this bus for thirty-one years. | m760 | #bus@1150,1010 hero@450:neutral:idle:.4 driver@760:happy:hips:-.3
+He knows every kid's name, and which ones forgot their lunch. | m760 | #bus@1150,1010 hero@450:neutral:idle:.4 driver@760:happy:holdout:-.3+pizza
+He has a moustache of worry, a blue cap, and a horn that goes meep. | c760 | #bus@1150,1010 hero@450:neutral:idle:.4 driver@760:happy:idle:-.3 | Sbuzz.15
+DRIVER: Morning, Captain! Big week. Friday is my last drive. | m760 | #bus@1150,1010 hero@450:shock:idle:.4 driver@760:happy:cheer:-.3
+And over his cap floats a paper. A brown one. | i760,330,2.2 | #oldpromise=CAKE/LAST_DAY@760,340*1.1 | Sding.12
+It says, cake on your last day. | m760 | #bus@1150,1010 hero@450:shock:point:.4 driver@760:happy:idle:-.3 #oldpromise=CAKE/LAST_DAY@760,330
+HERO: Did I promise you a cake? | c450 | 
+DRIVER: You were six! You said three layers. With a bus on top. | c760 | #bus@1150,1010 hero@450:shock:idle:.4 driver@760:smug:hips:-.3 #oldpromise=CAKE/LAST_DAY@760,330
+DRIVER: Don't worry about it, Captain. Little kids say things. | m760 | #bus@1150,1010 hero@450:neutral:idle:.4 driver@760:neutral:idle:-.3 #oldpromise=CAKE/LAST_DAY@760,330
+But the paper is still there. He says don't worry. He is still hoping. | c450 | #bus@1150,1010 hero@450:sad:idle:.2 driver@760:neutral:idle:-.3 #oldpromise=CAKE/LAST_DAY@760,330
+And Friday is three days away. | i1300,650,1.4 | #bus@1150,1010 | Srumble.1
+=cafe day=TUESDAY
+But that's not the weird part. | c960 | #table@960,980 hero@960:neutral:idle | H.3
+Duke sits down across from you. Nobody has ever seen him sit near anyone. | w2 | #table@960,980 hero@640:scared:idle:.4 bully@1300:angry:cross:-.4 crowd:3@1620-1800:shock #oldpromise=?@1300,452 | Sboom.15
+BULLY: You've been staring at my head. | c1300 | 
+HERO: I like your... hair? | c640 | #table@960,980 hero@640:scared:wave:.4 bully@1300:angry:cross:-.4 #oldpromise=?@1300,452
+BULLY: You see the papers. Don't you? | c1300 | #table@960,980 hero@640:shock:idle:.4 bully@1300:neutral:idle:-.4 #oldpromise=?@1300,452 | Sriser.2 H.4
+Your spoon stops halfway to your mouth. | i760,720,2 | #table@960,980 hero@640:shock:holdout:.4+soup bully@1300:neutral:idle:-.4
+BULLY: I've seen them since September. Mine and everybody else's. | m1300 | #table@960,980 hero@640:shock:idle:.4 bully@1300:sad:idle:-.4 #oldpromise=?@1300,452
+BULLY: Why do you think I growl at people? Everyone's waiting for something, and nobody gets it. | c1300 | 
+BULLY: And I've been looking at yours for weeks. | m1300 | #table@960,980 hero@640:scared:idle:.4 bully@1300:neutral:point:-.5 #oldpromise=?@1300,452
+HERO: My what? | c640 | 
+BULLY: The one over your head. | c1300 | #table@960,980 hero@640:shock:idle:.4 bully@1300:neutral:point:-.5 #oldpromise=?@1300,452
+You look up. There's nothing there. | m640 | #table@960,980 hero@640:scared:idle:.1 bully@1300:neutral:idle:-.4
+BULLY: You can't see your own. And it's almost dust. | c1300 | #table@960,980 hero@640:scared:idle:.4 bully@1300:sad:idle:-.4 #oldpromise=?@640,482 | Screak.2
+HERO: What does it say? | c640 | 
+BULLY: Fix mine first. Then I'll read you yours. | m1300 | #table@960,980 hero@640:neutral:idle:.4 bully@1300:smug:cross:-.4 #oldpromise=?@1300,452 #oldpromise=?@640,482
+HERO: What did I even promise you? | c640 | 
+Duke looks away. For a second, he looks about six years old. | c1300 | #table@960,980 hero@640:neutral:idle:.4 bully@1300:sad:sad:.3 #oldpromise=?@1300,452 | H.4
+BULLY: If you don't remember, it doesn't count. | m1300 | #table@960,980 hero@640:sad:idle:.4 bully@1300:angry:idle:.5 #oldpromise=?@1300,452
+=hall day=WEDNESDAY
+So now you have a cake to bake, a sister to win back, and a mystery. | w2 | hero@960:scared:panic crowd:3@200-500:neutral crowd:3@1450-1750:neutral #promise=SKETCH@320,412 #promise=MY_TURN@1600,422 | Ssiren.08
+You keep the small ones first. You hand back a ruler. Pop. | m700 | hero@700:angry:holdout:.4+paper friend@1150:happy:idle:-.4 #promise=RULER@1150,462 | Spop.3
+You hold a door for a teacher. Pop. | m960 | teacher@1150:happy:walk:-.4 hero@760:smug:reach:.4 #door@600,940*.8 | Spop.3
+You sing happy birthday to the janitor, in July. Pop. | m700 | hero@700:happy:cheer:.4 mayor@1150:shock:idle:-.4 #cake@930,930*.7 | Spop.3
+By Wednesday night, you've kept nine promises and slept zero minutes. | w2 | hero@960:scared:sad #sign=9_DONE@500,330 #clock=3:00@1450,350 | Stick.2
+But Duke's paper doesn't move, because you still can't read it. | i1400,420,2.2 | #oldpromise=?@1400,452*1.2 | H.3
+=kitchen day=THURSDAY
+Then you find the clue, on the back of your own photo. | w2 | hero@800:shock:holdout:.3+paper #table@1100,980 #sign=CLUE@1350,300 | Sding.15
+It's in your mom's handwriting. First day on the bus. | i960,600,1.8 | #note=FIRST_DAY_ON_THE_BUS./YOU_GOT_HOME_AND_SAID:/"A_BOY_CRIED./I_PROMISED_HIM/SOMETHING."@960,600*1.1 | Spaper.3
+And then you remember it. All of it. | c800 | hero@800:shock:idle:.1 | Sriser.2 H.3
+=businside day=6_YEARS_AGO
+A tiny Duke, alone on the big seat, crying into his backpack. | w2 | bully@960,900*.7:sad:sit | Swhoosh.15
+You, with no front teeth, sitting down next to him. | m960 | bully@800,900*.7:sad:sit:.4 hero@1180,900*.7:happy:sit:-.4
+HERO: Don't cry. I'll save you a seat tomorrow. And every day. | c1180 | 
+BULLY: Promise? | c800 | bully@800,900*.7:shock:sit:.4 hero@1180,900*.7:happy:sit:-.4
+HERO: Promise. | c1180 | bully@800,900*.7:happy:sit:.4 hero@1180,900*.7:happy:wave:-.4 | Sding.12
+=bedroom day=6_YEARS_AGO
+The next day, you had chicken pox. You stayed home for nine days. | w2 | #bed@900,960 hero@760,1120*.6:sad:lie #blanket@900,960^ #sign=ITCHY@1300,350
+=businside day=6_YEARS_AGO
+When you came back, you sat with someone else. | m700 | hero@700,900*.7:happy:sit:.4 friend@960,900*.7:happy:sit:-.4 bully@1550,900*.7:sad:idle:-.5
+Duke saved you the seat anyway. Every morning. For a month. | c1200 | bully@1200,900*.7:sad:sit:-.3 #promise=SAVE_A/SEAT@1200,540 | H.5
+=gym day=THURSDAY
+You find Duke alone, throwing a ball at the wall. | w | bully@1200:angry:reach:.6 #ball@1600,600>1300 hero@300:neutral:walk:.4>600 | Sboom.12
+HERO: It was the seat. I said I'd save you a seat. | c600 | bully@1200:shock:idle:-.5 hero@600:sad:idle:.4 #oldpromise=SAVE_A/SEAT@1200,440
+The ball rolls away. | i960,880,2 | #ball@960,880>1500 | H.3
+BULLY: Too late. It's a stupid old seat. I don't care anymore. | c1200 | bully@1200:angry:cross:.5 hero@600:sad:idle:.4 #oldpromise=SAVE_A/SEAT@1200,440
+A corner of his paper crumbles. | i1200,450,2.3 | #oldpromise=SAVE_A/SEAT@1200,440 #dust@1290,520*.7 | Screak.3
+HERO: Duke, I'm really sorry. | c600 | bully@1200:angry:idle:-.3 hero@600:sad:sad:.3 #oldpromise=SAVE_A/SEAT@1200,440
+But you know rule two. Sorry is nice. Sorry is not a seat. | w2 | bully@1200:sad:walk:.5>1700 hero@600:sad:idle:.4 #oldpromise=SAVE_A/SEAT@1200,440>1700
+BULLY: And I'm not reading you yours. | c1550 | bully@1550:angry:idle:-.6 hero@600:sad:idle:.4 #oldpromise=SAVE_A/SEAT@1550,440
+=kitchen night day=THURSDAY
+Cake time. You have never baked anything in your life. | w2 | hero@800:scared:panic #table@1000,980 #dishes@1100,790 | Swhoosh.1
+Your first cake looks like a shoe. Your second cake is on fire. | m960 | #table@960,980 hero@640:shock:idle:.4 #cake@960,790 #cloud=fog@960,300*.5 | Srumble.15
+Your third cake is perfect, until you sit on it. | m640 | #table@960,980 hero@640:shock:sit:.2 #cake@640,900*.8 | Sboom.15
+Then somebody small drags a chair into the kitchen. | w2 | sister@450:neutral:walk:.4>600 hero@1100:sad:idle:-.4 #chair@300,960*.6 #table@1200,980 | Screak.15
+SISTER: I'm not asking to play. I'm just good at frosting. | c600 | sister@600:neutral:idle:.4 hero@1100:shock:idle:-.4 #promise=TOMORROW@600,552 #table@1200,980
+HERO: Pip, I prom... | c1100 | sister@600:shock:panic:.4 hero@1100:neutral:reach:-.4 #promise=TOMORROW@600,552
+SISTER: Don't. Just hold the bowl. | c600 | sister@600:angry:point:.5 hero@1100:shock:holdout:-.4+soup #promise=TOMORROW@600,552 | H.3
+So you don't promise anything. You hold the bowl until midnight. | w2 | sister@700:happy:reach:.4 hero@1150:happy:holdout:-.4+soup #cake@920,790 #table@920,980 #clock=12:00@1500,330
+The cake has three layers, a toy bus on top, and it leans a lot. | i960,600,1.5 | #table@960,858 #cake@960,720*1.5 #cake@960,580*1.1 #cake@960,470*.8 #bus@960,400*.16 | Sding.15
+=living day=FRIDAY
+Friday morning, you wake up early, and go to the mirror. | w2 | #mirror@700,500 hero@1200:neutral:idle:-.5 | Swhoosh.08
+If you can't see your own paper, maybe a mirror can. | c1200 | #mirror@700,500 hero@1200:smug:point:-.6
+Nothing. Just your own face, and very bad hair. | i700,500,1.8 | #mirror@700,500 hero@700,780:shock:idle | H.3
+Rule number five. You can't read your own. Somebody has to read it to you. | m960 | #mirror@700,500 hero@700,780:sad:idle hero@1250:sad:idle:-.5
+=street day=FRIDAY
+At the bus stop, you're holding the cake with both arms. | w2 | #bus@1250,1010 hero@450:scared:carry:.3 #cake@540,640*.9^ driver@850:happy:wave:-.4 #oldpromise=CAKE/LAST_DAY@850,330 | Swhoosh.1
+DRIVER: Is that... Captain, is that a bus on top? | c850 | #bus@1250,1010 hero@450:happy:carry:.3 #cake@540,640*.9^ driver@850:shock:idle:-.4 #oldpromise=CAKE/LAST_DAY@850,330
+Mr. Gus takes off his cap. He doesn't say anything for a long time. | m850 | #bus@1250,1010 hero@450:neutral:idle:.3 driver@850:sad:holdout:-.4+cake #oldpromise=CAKE/LAST_DAY@850,330 | H.5
+Pop. | i850,320,2.2 | #oldpromise=CAKE/LAST_DAY@850,330 | Spop.5
+DRIVER: Thirty-one years. Nobody ever brought me three layers. | c850 | #bus@1250,1010 hero@450:happy:idle:.3 driver@850:happy:holdout:-.4+cake | H.3
+=businside day=FRIDAY
+You climb on the bus. Duke is in the last seat, looking out the window. | w | hero@350:scared:walk:.4>550 bully@1350,960:sad:sit:.4 #oldpromise=SAVE_A/SEAT@1350,440 | Swhoosh.08
+Half his paper is gone. | i1350,420,2.4 | #oldpromise=SAVE@1350,452 #dust@1430,500*.8 | Screak.3
+You don't make a speech. You don't promise anything. | c550 | hero@550:neutral:idle:.4 bully@1350,960:sad:sit:.4
+You sit down, put your backpack on the seat next to you, and wait. | m760 | hero@760,960:neutral:sit:.3 #sign=SAVED@1040,720*.8 bully@1550,960:sad:sit:.4
+BULLY: What are you doing? | c1550 | hero@760,960:neutral:sit:.4 #sign=SAVED@1040,720*.8 bully@1550,960:angry:sit:-.4
+HERO: Saving a seat. | c760 | 
+BULLY: There are twenty empty seats. | c1550 | 
+HERO: Not like this one. | c760 | 
+BULLY: For who? | c1550 | 
+HERO: I'll wait till you figure it out. | c760 | hero@760,960:smug:sit:.4 #sign=SAVED@1040,720*.8 bully@1550,960:shock:sit:-.4 | H.4
+One stop. Two stops. A girl tries to sit there, and you say no. | w2 | hero@760,960:angry:sit:.6 girl@1180:shock:idle:-.5 #sign=SAVED@1040,720*.8 bully@1550,960:neutral:sit:-.4
+Three stops. Four. You would wait a month if you had to. | m760 | hero@760,960:sad:sit:.3 #sign=SAVED@1040,720*.8 bully@1550,960:neutral/sad:sit:-.4 | Stick.2 H.3
+At stop five, Duke gets up. | w2 | hero@760,960:shock:sit:.4 bully@1400:neutral:walk:-.5>1200 | Screak.15
+He sits down. He stares straight ahead. | m960 | hero@760,960:neutral:sit:.4 bully@1100,960:neutral:sit | H.4
+Then his chin starts to wobble. | c1100 | hero@760,960:shock:sit:.4 bully@1100,960:sad:sit
+And the meanest kid in school cries on a bus. | w | hero@760,960:happy:sit:.4 bully@1100,960:sad:sit driver@350:happy:idle:.4 crowd:4@1500-1850:shock | H.3
+BULLY: Took you long enough. | c1100 | hero@760,960:happy:sit:.4 bully@1100,960:happy/sad:sit:-.4
+Pop. | i1100,420,2.2 | #oldpromise=SAVE@1100,452 | Spop.5
+BULLY: Okay. A deal's a deal. Don't move. | m960 | hero@760,960:scared:sit:.4 bully@1100,960:neutral:sit:-.5
+He squints at the air over your head. | c1100 | hero@760,960:scared:sit:.4 bully@1100,960:smug:sit:-.5 #oldpromise=?@760,552
+BULLY: It says, I will never be somebody people give up waiting for. | c1100 | | H.3
+HERO: I wrote that? | c760 | 
+BULLY: You spelled never with three Vs. | c1100 | 
+You were six. You wrote it in crayon, to yourself. | i760,520,2.3 | #oldpromise=NEVER_MAKE/THEM_GIVE_UP@760,540 | H.5
+It's been waiting for you the whole time. | c760 | hero@760,960:sad:sit bully@1100,960:neutral:sit:-.4 #oldpromise=NEVER_MAKE/THEM_GIVE_UP@760,540
+BULLY: Huh. It just turned a little bit yellow. | c1100 | hero@760,960:happy:sit:.4 bully@1100,960:shock:sit:-.5 #promise=NEVER_MAKE/THEM_GIVE_UP@760,540 | Sding.15
+It won't ever pop. It's the kind you keep every day. | w2 | hero@760,960:happy:sit:.4 bully@1100,960:happy:sit:-.4 #promise=NEVER_MAKE/THEM_GIVE_UP@760,540
+=living
+When you get home, Pip is on the floor, playing alone. | w | sister@700:neutral:holdout:.2+ball hero@1500:neutral:walk:-.4>1300 #promise=TOMORROW@700,552 | Swhoosh.08
+You don't say tomorrow. You don't say I promise. | c1300 | sister@700:neutral:holdout:.2+ball hero@1300:neutral:idle:-.4 #promise=TOMORROW@700,552
+You don't look at the comic. The space frogs can wait. | i1500,850,1.8 | #paper=FROGS@1500,850 sister@700:neutral:holdout:.2+ball hero@1300:neutral:idle:-.4
+HERO: Do you want to play right now? | m1300 | sister@700:neutral:idle:.4 hero@1300:happy:reach:-.5 #promise=TOMORROW@700,552
+Pip looks at you like you've grown a second nose. | c700 | sister@700:shock:idle:.5 hero@1300:happy:idle:-.4 #promise=TOMORROW@700,552 | H.3
+SISTER: Right now, right now? | c700 | 
+The ball hits you in the face. You've never been happier. | w2 | sister@700:happy:cheer:.4 hero@1300:happy:panic:-.4 #ball@1240,600 | Sboom.2 shake
+And every paper over her head pops, one after another, like popcorn. | w | sister@700:happy:cheer:.4 hero@1300:happy:cheer:-.4 #promise=TOMORROW@400,382 #promise=TOMORROW@1000,272 #promise=TOMORROW@1550,402 #dust@700,300 | Spop.4
+So, would you want to see every promise you forgot? | m960 | sister@760:happy:holdout:.4+ball hero@1200:happy:idle:-.4 | H.6
