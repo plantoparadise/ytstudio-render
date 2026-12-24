@@ -156,7 +156,18 @@
    "rendered": "2026-12-23T20:31+00:00",
    "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261224/thumb.jpg",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f8d68f2ac735f6fa09ca571cef22d720672c0cf8/lab20261224.mp4"
+  },
+  {
+   "jid": "hx20261223a_2",
+   "title": "In this town, nobody touches the Dragon",
+   "format": "short",
+   "postAt": "2026-12-24T13:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261223a_2/video.mp4",
+   "duration": 42.025,
+   "status": "ready",
+   "rendered": "2026-12-24T00:28+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/e2d1aa13341022f3e90241edf3ed558b0cb4100a/hx20261223a_2.mp4"
   }
  ],
- "updated": "2026-12-23T23:51+00:00"
+ "updated": "2026-12-24T00:28+00:00"
 }
