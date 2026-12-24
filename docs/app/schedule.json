@@ -228,7 +228,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/87f907426307290cd789899d9d96996e8384e3c5/lab20261229.mp4",
    "size": 35131886,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/87f907426307290cd789899d9d96996e8384e3c5/lab20261229.jpg"
+  },
+  {
+   "jid": "hx20261224c",
+   "title": "Kid's Christmas vs Adult's Christmas",
+   "format": "short",
+   "postAt": "2026-12-24T22:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261224c/video.mp4",
+   "duration": 20.099999999999998,
+   "status": "ready",
+   "rendered": "2026-12-24T18:09+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/97ab317dbd5e4a25ee6cbf23fe9935b1e247f91f/hx20261224c.mp4",
+   "size": 1773078,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/97ab317dbd5e4a25ee6cbf23fe9935b1e247f91f/hx20261224c.jpg"
   }
  ],
- "updated": "2026-12-24T18:07+00:00"
+ "updated": "2026-12-24T18:09+00:00"
 }
