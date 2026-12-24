@@ -167,7 +167,19 @@
    "rendered": "2026-12-24T05:41+00:00",
    "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/tn20261224/thumb.jpg",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/24474b1a4220c0ab150a2865e5d7bbc98468e65a/tn20261224.mp4"
+  },
+  {
+   "jid": "lab20261225",
+   "title": "They Escaped the Greedy Ones. Then One Washed Ashore.",
+   "format": "long",
+   "postAt": "2026-12-25T17:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261225/video.mp4",
+   "duration": 581.1666666666666,
+   "status": "ready",
+   "rendered": "2026-12-24T08:08+00:00",
+   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261225/thumb.jpg",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/a392dccfbb44b324d87055f045495b138d2c4264/lab20261225.mp4"
   }
  ],
- "updated": "2026-12-24T07:56+00:00"
+ "updated": "2026-12-24T08:08+00:00"
 }
