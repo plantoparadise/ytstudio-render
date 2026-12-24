@@ -183,7 +183,21 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/d607e1612b0cde63edd5ece6d033b0709d8f2c06/hx20261224b.mp4",
    "size": 2153648,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/d607e1612b0cde63edd5ece6d033b0709d8f2c06/hx20261224b.jpg"
+  },
+  {
+   "jid": "lab20261227",
+   "title": "Nobody Could Crack His CIA Code. Then He Made One Mistake.",
+   "format": "long",
+   "postAt": "2026-12-27T17:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261227/video.mp4",
+   "duration": 605.7333333333333,
+   "status": "ready",
+   "rendered": "2026-12-24T09:56+00:00",
+   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261227/thumb.jpg",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/fa5e7ed56195475c400618a732e6cc988c3e5f3c/lab20261227.mp4",
+   "size": 29850003,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/fa5e7ed56195475c400618a732e6cc988c3e5f3c/lab20261227.jpg"
   }
  ],
- "updated": "2026-12-24T09:14+00:00"
+ "updated": "2026-12-24T09:56+00:00"
 }
