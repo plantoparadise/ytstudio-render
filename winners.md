@@ -1,6 +1,5 @@
 # Proven formats for slot b (one line per Short; the robot takes the first one each night and removes it)
 Studied 2026-12-22 from a channel with 5.7 billion Shorts views. Number = views of the original. We remake the IDEA with our cast, our places, our own last joke. No brands, no copied shots.
-- [batch] 25M | "Popcorn 1s / 1m / 10m / 1h": nothing happens, two sad pops, a perfect bowl, then it does not stop: the kitchen, the house, the street. Our own ending, planted in step one.
 - [batch] 17M | "Why you need glasses": he comes in without glasses, squints, kindly picks up the "cable" on the floor, the "hat", the "cat" and tidies them away, proud. He puts his glasses on, and we see what he really touched (a big friendly snake, a crab, a skunk). Hussly saw it all and says nothing.
 - [batch] 5M+ | "Egg 1s / 1m / 10m / 1h" in a pan or a pot: runs through his fingers, soft and perfect, bouncing like a rubber ball, and after one hour something hatches or bounces back that was planted in step one.
 - [batch] 20M | "Real costume vs Imagined costume": he puts on a cheap home-made costume (box, bed sheet, pan on the head) and in his head becomes the real epic knight, astronaut, dragon; hard cut back to the box each time. Last: Hussly's box is real.

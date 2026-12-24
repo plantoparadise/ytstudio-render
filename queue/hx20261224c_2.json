@@ -1,0 +1,309 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261224c_2",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 31,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Popcorn: 1 second vs 1 hour",
+ "caption": "1 second or 1 hour? Send this to the friend who never stops the popcorn.",
+ "description": "1 second or 1 hour? Send this to the friend who never stops the popcorn.",
+ "hashtags": [
+  "#popcorn",
+  "#1svs1h",
+  "#animation",
+  "#funny",
+  "#hussly"
+ ],
+ "tags": [
+  "hussly",
+  "popcorn",
+  "1s vs 1h",
+  "funny animation",
+  "popcorn animation"
+ ],
+ "segments": [
+  {
+   "pause": 2.1
+  },
+  {
+   "pause": 5.5
+  },
+  {
+   "pause": 6.2
+  },
+  {
+   "pause": 6.8
+  },
+  {
+   "pause": 11.6
+  },
+  {
+   "pause": 8.8
+  }
+ ],
+ "story": [
+  "Four little pots of popcorn kernels labelled 1s, 1m, 10m, 1h stand ready on a kitchen table. The farmer walks in happily. Outside the window Hussly waits on the green grass with a carrot, looking up at the sky: no snow this Christmas.",
+  "1 second: nothing happens. The farmer shakes the pot at his ear, the kernels are still raw, he is sad.",
+  "1 minute: only two sad pops. He eats one, the other is all that is left.",
+  "10 minutes: a perfect full pot of popcorn. He eats a handful and is in love. Popcorn stays on his chin and hat.",
+  "1 hour: it does not stop. He holds the lid down, it blows off, popcorn fills the kitchen up to his chin, bursts out of the house and covers the whole street white like snow.",
+  "Only the farmer's head sticks out of the popcorn. Hussly calmly walks up and puts his carrot on the farmer's nose, then stick arms and coal buttons: the farmer is the snowman. The farmer is happy: Merry Christmas."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 7.6,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 0
+  },
+  {
+   "from": 7.6,
+   "to": 13.8,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 1
+  },
+  {
+   "from": 13.8,
+   "to": 20.6,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 2
+  },
+  {
+   "from": 20.6,
+   "to": 39.3,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 3
+  }
+ ],
+ "song": "whistle",
+ "turn": [
+  33.0,
+  "tender"
+ ],
+ "calls": [
+  [
+   0.7,
+   "Ooh!",
+   "react"
+  ],
+  [
+   2.45,
+   "One second!",
+   "say"
+  ],
+  [
+   5.9,
+   "Nothing?",
+   "react"
+  ],
+  [
+   7.95,
+   "One minute!",
+   "say"
+  ],
+  [
+   12.55,
+   "That's it?",
+   "react"
+  ],
+  [
+   14.15,
+   "Ten minutes!",
+   "say"
+  ],
+  [
+   18.55,
+   "Mmm, so good.",
+   "react"
+  ],
+  [
+   21.1,
+   "One hour.",
+   "say"
+  ],
+  [
+   25.55,
+   "Whoa!",
+   "react"
+  ],
+  [
+   26.9,
+   "No, no, no, no!",
+   "react"
+  ],
+  [
+   32.5,
+   "Oh no.",
+   "react"
+  ],
+  [
+   36.0,
+   "Huh?",
+   "react"
+  ],
+  [
+   37.75,
+   "Merry Christmas!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "real/steps_short",
+   0.5
+  ],
+  [
+   4.0,
+   "real/ignite",
+   0.45
+  ],
+  [
+   4.6,
+   "real/crickets",
+   0.45
+  ],
+  [
+   5.9,
+   "tick",
+   0.6
+  ],
+  [
+   7.9,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   9.25,
+   "real/sizzle_short",
+   0.35
+  ],
+  [
+   9.8,
+   "real/cork",
+   0.8
+  ],
+  [
+   10.65,
+   "real/cork",
+   0.8
+  ],
+  [
+   12.15,
+   "real/chew",
+   0.8
+  ],
+  [
+   14.1,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   15.45,
+   "real/popcorn",
+   0.8
+  ],
+  [
+   17.7,
+   "ding",
+   0.5
+  ],
+  [
+   18.35,
+   "real/crunch",
+   0.9
+  ],
+  [
+   20.9,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   22.35,
+   "real/popcorn",
+   0.9
+  ],
+  [
+   23.1,
+   "rumble",
+   0.45
+  ],
+  [
+   25.5,
+   "real/cork",
+   0.9
+  ],
+  [
+   25.52,
+   "real/whoomp",
+   0.8
+  ],
+  [
+   26.2,
+   "real/popcorn",
+   0.9
+  ],
+  [
+   29.3,
+   "real/popcorn",
+   0.8
+  ],
+  [
+   32.2,
+   "cut",
+   0.9
+  ],
+  [
+   33.0,
+   "real/steps",
+   0.45
+  ],
+  [
+   35.6,
+   "real/boing2",
+   0.7
+  ],
+  [
+   36.55,
+   "pop",
+   0.7
+  ],
+  [
+   37.2,
+   "pop",
+   0.6
+  ],
+  [
+   37.65,
+   "real/chimes",
+   0.5
+  ]
+ ],
+ "postAt": "2026-12-26T22:00:00Z"
+}
