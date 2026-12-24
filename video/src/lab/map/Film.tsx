@@ -44,7 +44,7 @@ export const Shot: React.FC<ShotProps> = ({ b, g, i }) => {
   const sh = b.shake !== undefined && f >= b.shake * dur ? 18 * Math.exp(-(f - b.shake * dur) / 7) : 0;
   let body: React.ReactNode;
   if (k === 'world' || k === 'woods') {
-    const P = { f, t, dur, faces: b.faces, routes: b.routes, lines: b.lines, marks: b.marks, glow: b.glow, by: b.by, amp };
+    const P = { f, t, dur, faces: b.faces, routes: b.routes, lines: b.lines, marks: b.marks, glow: b.glow, lakes: b.lakes, by: b.by, amp };
     body = k === 'world' ? <World {...P} cam={b.cam} /> : <Woods {...P} cam={b.cam} winter={b.winter} line={b.line} cut={b.cut} paint={b.paint} />;
     body = <>{body}{b.weather === 'snow' && <Snow t={t} />}<Props list={b.props} f={f} t={t} dur={dur} /><Cast list={b.cast} by={b.by} amp={amp} f={f} t={t} dur={dur} /></>;
   } else {

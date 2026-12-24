@@ -10,7 +10,7 @@ export type MFace = { c: string; lon: number; lat: number; s?: number; mood?: Mo
 export type Route = { pts: [number, number][]; at?: number; end?: number; v?: string; c?: string; block?: number };
 export type Line = { pts: [number, number][]; at?: number; end?: number; c?: string; w?: number; dash?: boolean };
 export type Mark = { lon: number; lat: number; at?: number; t?: string; r?: number; c?: string; x?: boolean };
-export type MapP = { f: number; t: number; dur: number; faces?: MFace[]; routes?: Route[]; lines?: Line[]; marks?: Mark[]; glow?: string[]; by?: string; amp?: number; weather?: string };
+export type MapP = { f: number; t: number; dur: number; faces?: MFace[]; routes?: Route[]; lines?: Line[]; marks?: Mark[]; glow?: string[]; lakes?: [number, number][][]; by?: string; amp?: number; weather?: string };
 
 const faceSkin: Record<string, string> = { usa: COL.usa, can: COL.can, angle: COL.angle, gbr: COL.gbr, mb: COL.can, mn: COL.usa, mex: '#4fb86a', fra: '#7d6bff' };
 /** Position on a polyline, k in 0..1. */
@@ -62,6 +62,7 @@ export const World: React.FC<MapP & { cam: number[] }> = (p) => {
     <g transform={`translate(960,540) scale(${k}) translate(${-cx},${-cy})`}>
       {near && lo < -120 ? <>{land(near.can, COL.can, 'can')}{land(near.usa, COL.usa, 'usa')}{glow.includes('tip') && <path d={near.tip} fill="#ffe14a" stroke="#fff" strokeWidth={(7 + 3 * Math.sin(t / 5)) * u} />}</>
         : <>{land(S.rest, '#d8cfa8', 'rest')}{land(S.mex, '#5cbf74', 'mex')}{land(S.can, COL.can, 'can')}{land(S.usa, COL.usa, 'usa')}{land(S.gbr, COL.gbr, 'gbr')}{land(S.fra, '#7d6bff', 'fra')}</>}
+      {p.lakes?.map((l, i) => <path key={i} d={path(l.map(([a, b]) => XY(a, b)))} fill="#2f9fc0" stroke={INK} strokeWidth={4 * u} strokeLinejoin="round" />)}
       <Overlay {...p} P={XY} u={u} />
       {faces?.map((q, i) => <MapFace key={i} late={f >= (q.at ?? 0.55) * dur} a={q} p={XY(q.lon, q.lat)} t={t} unit={u * 2.3} i={i} f={f} talk={p.by === q.c ? p.amp ?? 0 : 0} />)}
     </g>

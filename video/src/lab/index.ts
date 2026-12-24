@@ -4,9 +4,11 @@ import * as companies from './companies/Film';
 import * as evolution from './evolution/Film';
 import * as dinosaurs from './dinosaurs/Film';
 import * as codes from './codes/Film';
+import * as map from './map/Film';
 export const FORMATS: Record<string, LabFormat> = {
   companies: { Shot: companies.Shot, Thumb: companies.Thumb },
   evolution: { Shot: evolution.Shot, Thumb: evolution.Thumb },
   dinosaurs: { Shot: dinosaurs.Shot, Thumb: dinosaurs.Thumb },
   codes: { Shot: codes.Shot, Thumb: codes.Thumb },
+  map: { Shot: map.Shot, Thumb: map.Thumb },
 };

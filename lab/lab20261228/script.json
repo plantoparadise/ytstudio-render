@@ -1,6 +1,6 @@
 {
-"title": "One Wrong Map Locked These Americans Out Of America",
-"description": "A tiny piece of the United States is stuck on the wrong side of a lake, because of a line drawn with a map that was wrong. In twenty twenty-one, its own country was suddenly behind a closed door, and people paid to drive across the ice.\n\nWould you keep the Angle, or hand it to Canada?\n\nSources:\nWikipedia, Northwest Angle: https://en.wikipedia.org/wiki/Northwest_Angle\nAngle Inlet: https://en.wikipedia.org/wiki/Angle_Inlet,_Minnesota\nMitchell Map: https://en.wikipedia.org/wiki/Mitchell_Map\nTreaty of Paris: https://en.wikipedia.org/wiki/Treaty_of_Paris_(1783)\nTreaty of 1818: https://en.wikipedia.org/wiki/Treaty_of_1818\nWebster-Ashburton Treaty: https://en.wikipedia.org/wiki/Webster%E2%80%93Ashburton_Treaty\nJohann Ludwig Tiarks: https://en.wikipedia.org/wiki/Johann_Ludwig_Tiarks\nDavid Thompson: https://en.wikipedia.org/wiki/David_Thompson_(explorer)\nLake of the Woods: https://en.wikipedia.org/wiki/Lake_of_the_Woods\nLake Itasca: https://en.wikipedia.org/wiki/Lake_Itasca\nOregon Treaty: https://en.wikipedia.org/wiki/Oregon_Treaty\nPig War: https://en.wikipedia.org/wiki/Pig_War_(1859)\nPoint Roberts: https://en.wikipedia.org/wiki/Point_Roberts,_Washington",
+"title": "These Americans Paid To Drive From America To America",
+"description": "A tiny piece of the United States is stuck on the wrong side of a lake, because of a line drawn with a map that was wrong. In twenty twenty, the road through Canada closed to ordinary trips. That winter, people paid to drive across the ice.\n\nWould you keep the Angle, or hand it to Canada?\n\nSources:\nWikipedia, Northwest Angle: https://en.wikipedia.org/wiki/Northwest_Angle\nAngle Inlet: https://en.wikipedia.org/wiki/Angle_Inlet,_Minnesota\nMitchell Map: https://en.wikipedia.org/wiki/Mitchell_Map\nTreaty of Paris: https://en.wikipedia.org/wiki/Treaty_of_Paris_(1783)\nTreaty of 1818: https://en.wikipedia.org/wiki/Treaty_of_1818\nWebster-Ashburton Treaty: https://en.wikipedia.org/wiki/Webster%E2%80%93Ashburton_Treaty\nJohann Ludwig Tiarks: https://en.wikipedia.org/wiki/Johann_Ludwig_Tiarks\nDavid Thompson: https://en.wikipedia.org/wiki/David_Thompson_(explorer)\nLake of the Woods: https://en.wikipedia.org/wiki/Lake_of_the_Woods\nLake Itasca: https://en.wikipedia.org/wiki/Lake_Itasca\nOregon Treaty: https://en.wikipedia.org/wiki/Oregon_Treaty\nPig War: https://en.wikipedia.org/wiki/Pig_War_(1859)\nPoint Roberts: https://en.wikipedia.org/wiki/Point_Roberts,_Washington",
 "tags": [
 "Northwest Angle",
 "US Canada border",
@@ -41,7 +41,7 @@
 },
 "song": "sneaky",
 "thumb": {
-"words": "LET ME HOME!",
+"words": "LET ME THROUGH!",
 "v": 1
 },
 "beats": [
@@ -85,15 +85,15 @@
 ]
 },
 {
-"say": "It was the only way to drive into their own country.",
+"say": "From America to America. For an ordinary trip, it was the only road left.",
 "k": "woods",
 "cam": [
 -94.93,
-49.1,
-1.0,
--94.98,
-49.13,
-1.18
+49.05,
+0.95,
+-94.97,
+49.08,
+1.08
 ],
 "winter": true,
 "weather": "snow",
@@ -226,7 +226,7 @@
 "by": "angle"
 },
 {
-"say": "The problem was a line. A man drew it using a map, and the map was wrong.",
+"say": "The problem is a line. It was agreed using a map, and the map was wrong.",
 "k": "oldmap",
 "step": "west",
 "cam": [
@@ -401,7 +401,8 @@
 49
 ]
 ],
-"end": 0.75
+"end": 0.75,
+"w": 18
 }
 ],
 "faces": [
@@ -484,6 +485,34 @@
 "r": 70
 }
 ],
+"faces": [
+{
+"c": "can",
+"lon": -97.3,
+"lat": 50.3,
+"s": 0.9,
+"mood": "happy",
+"mood2": "shock",
+"at": 0.65,
+"look": [
+0.8,
+0.6
+]
+},
+{
+"c": "usa",
+"lon": -97.3,
+"lat": 47.8,
+"s": 0.9,
+"mood": "happy",
+"mood2": "shock",
+"at": 0.65,
+"look": [
+0.8,
+-0.6
+]
+}
+],
 "sfx": [
 {
 "n": "boom",
@@ -516,10 +545,10 @@
 "marks": [
 {
 "lon": -95.06,
-"lat": 49.36,
+"lat": 49.16,
 "t": "NORTHWEST ANGLE",
 "at": 0.35,
-"r": 20
+"r": 0
 }
 ]
 },
@@ -688,7 +717,7 @@
 ]
 },
 {
-"say": "So to drive here from the rest of Minnesota, you have to leave the country first.",
+"say": "So to drive here on dry land, you have to leave the country first.",
 "k": "woods",
 "cam": [
 -95.2,
@@ -744,7 +773,7 @@
 ]
 },
 {
-"say": "About sixty-three miles. Through Canada, and then back out of it.",
+"say": "About sixty-three miles, partly through Canada, and then back out of it.",
 "k": "road",
 "cam": [
 960,
@@ -980,10 +1009,10 @@
 "marks": [
 {
 "lon": -95.06,
-"lat": 49.355,
+"lat": 49.15,
 "t": "149 PEOPLE",
 "at": 0.25,
-"r": 15
+"r": 0
 }
 ],
 "sfx": [
@@ -1487,7 +1516,7 @@
 ]
 },
 {
-"say": "They needed a map. The best one had been published back in seventeen fifty-five.",
+"say": "They needed a map. The main one they used was published back in seventeen fifty-five.",
 "k": "oldmap",
 "step": "draw",
 "cam": [
@@ -1584,7 +1613,7 @@
 ]
 },
 {
-"say": "Far to the west, where very few mapmakers had ever been, the map had to guess.",
+"say": "Far to the west, it did not even show where the Mississippi River began.",
 "k": "home",
 "cast": [
 {
@@ -1983,6 +2012,38 @@
 48.1,
 30
 ],
+"lakes": [
+[
+[
+-95.3,
+48.9
+],
+[
+-94.6,
+48.75
+],
+[
+-94.2,
+49.3
+],
+[
+-94.4,
+49.75
+],
+[
+-94.9,
+49.45
+],
+[
+-95.15,
+49.38
+],
+[
+-95.2,
+49.1
+]
+]
+],
 "lines": [
 {
 "pts": [
@@ -2315,7 +2376,7 @@
 ]
 },
 {
-"say": "A mapmaker named David Thompson went looking. He was extremely good at this.",
+"say": "A mapmaker named David Thompson found the answer. He was extremely good at this.",
 "k": "isle",
 "cam": [
 1000,
@@ -2429,6 +2490,38 @@
 -95.5,
 48.1,
 28
+],
+"lakes": [
+[
+[
+-95.3,
+48.9
+],
+[
+-94.6,
+48.75
+],
+[
+-94.2,
+49.3
+],
+[
+-94.4,
+49.75
+],
+[
+-94.9,
+49.45
+],
+[
+-95.15,
+49.38
+],
+[
+-95.2,
+49.1
+]
+]
 ],
 "lines": [
 {
@@ -2620,6 +2713,84 @@
 47.6,
 16
 ],
+"lakes": [
+[
+[
+-92.1,
+46.8
+],
+[
+-90.9,
+46.9
+],
+[
+-89.5,
+47.0
+],
+[
+-88.0,
+47.5
+],
+[
+-86.8,
+46.5
+],
+[
+-84.6,
+46.5
+],
+[
+-84.9,
+47.6
+],
+[
+-86.0,
+48.7
+],
+[
+-88.2,
+49.0
+],
+[
+-89.3,
+48.3
+],
+[
+-90.6,
+47.7
+]
+],
+[
+[
+-95.3,
+48.9
+],
+[
+-94.6,
+48.75
+],
+[
+-94.2,
+49.3
+],
+[
+-94.4,
+49.75
+],
+[
+-94.9,
+49.45
+],
+[
+-95.15,
+49.38
+],
+[
+-95.2,
+49.1
+]
+]
+],
 "lines": [
 {
 "pts": [
@@ -2640,19 +2811,25 @@
 ],
 "marks": [
 {
-"lon": -87.5,
-"lat": 47.6,
+"lon": -88.0,
+"lat": 47.2,
 "t": "SUPERIOR",
-"r": 40,
-"c": "#fff"
+"r": 0
+},
+{
+"lon": -95.2,
+"lat": 47.24,
+"t": "RIVER STARTS",
+"at": 0.6,
+"r": 30
 }
 ],
 "faces": [
 {
 "c": "usa",
-"lon": -97.5,
-"lat": 44,
-"s": 1.1,
+"lon": -96.5,
+"lat": 46.0,
+"s": 1.0,
 "mood": "angry",
 "look": [
 0.8,
@@ -3008,15 +3185,15 @@
 ]
 },
 {
-"say": "In eighteen twenty-four, Thompson came back to the lake and found four possible points.",
+"say": "In eighteen twenty-four, Thompson's team mapped the lake and found four possible points.",
 "k": "woods",
 "cam": [
 -94.85,
-49.38,
-1.05,
+49.46,
+1.0,
 -94.9,
-49.37,
-1.12
+49.46,
+1.07
 ],
 "line": false,
 "faces": [],
@@ -3029,15 +3206,15 @@
 "r": 30
 },
 {
-"lon": -94.6,
-"lat": 49.52,
+"lon": -94.55,
+"lat": 49.68,
 "t": "2",
 "at": 0.25,
 "r": 30
 },
 {
-"lon": -95.19,
-"lat": 49.07,
+"lon": -94.8,
+"lat": 49.6,
 "t": "3",
 "at": 0.4,
 "r": 30
@@ -3504,7 +3681,7 @@
 "by": "angle"
 },
 {
-"say": "Here's the twist. It's easy to blame the old map. The old map did not make this.",
+"say": "Here's the twist. Everyone blames the old map. But the map alone did not cut off this corner.",
 "k": "home",
 "cast": [
 {
@@ -3561,43 +3738,26 @@
 },
 {
 "say": "The map's line west was impossible. It could never be drawn at all.",
-"k": "desk",
+"k": "oldmap",
+"step": "miss",
 "cam": [
-960,
-560,
-1.0,
-960,
-540,
-1.12
+860,
+440,
+1.3,
+640,
+390,
+1.7
 ],
-"props": [
+"sfx": [
 {
-"n": "paper",
-"x": 620,
-"y": 850,
-"s": 2.0,
-"t": "THE MAP"
-},
-{
-"n": "cannon",
-"x": 1300,
-"y": 800,
-"s": 0.01
-}
-],
-"cast": [
-{
-"w": "gbr",
-"x": 1320,
-"y": 940,
-"s": 1.1,
-"mood": "sad",
-"pose": "shrug"
+"n": "pop",
+"at": 0.45,
+"v": 0.3
 }
 ]
 },
 {
-"say": "The fix made the chimney. Straight down to the forty-ninth was a repair job.",
+"say": "The corner came from the repair. Straight down to the forty-ninth was a patch job.",
 "k": "woods",
 "cam": [
 -94.97,
@@ -3756,7 +3916,7 @@
 "by": "britain"
 },
 {
-"say": "And the family loved that straight line. In eighteen forty-six, they ran it all the way to the Pacific.",
+"say": "The family loved that straight line. In eighteen forty-six, they ran it to the Pacific, and nearly started a war.",
 "k": "world",
 "cam": [
 -103,
@@ -3889,9 +4049,9 @@
 "marks": [
 {
 "lon": -123.06,
-"lat": 48.9,
+"lat": 48.93,
 "at": 0.45,
-"r": 14,
+"r": 0,
 "t": "POINT ROBERTS"
 }
 ],
@@ -4374,8 +4534,8 @@
 "props": [
 {
 "n": "bill",
-"x": 1050,
-"y": 780,
+"x": 1040,
+"y": 690,
 "s": 0.8,
 "t": "10"
 }
@@ -4472,22 +4632,22 @@
 "props": [
 {
 "n": "ship",
-"x": -200,
+"x": 180,
 "y": 660,
 "s": 1.0,
 "to": [
-520,
+640,
 660
 ],
 "t1": 0.8
 },
 {
 "n": "ship",
-"x": 2100,
+"x": 1760,
 "y": 640,
 "s": 0.8,
 "to": [
-1420,
+1360,
 640
 ],
 "dir": -1,
@@ -4495,11 +4655,11 @@
 },
 {
 "n": "ship",
-"x": -300,
+"x": 700,
 "y": 590,
 "s": 0.55,
 "to": [
-1000,
+1020,
 590
 ]
 }
@@ -4623,22 +4783,22 @@
 "cam": [
 960,
 700,
-1.3,
+1.15,
 960,
 700,
-1.55
+1.3
 ],
 "sky": "night",
 "props": [
 {
 "n": "stake",
-"x": 960,
+"x": 940,
 "y": 920,
 "s": 1.5
 },
 {
 "n": "sign",
-"x": 1300,
+"x": 1180,
 "y": 930,
 "s": 1.0,
 "t": "THE PIG"
@@ -4647,9 +4807,9 @@
 "cast": [
 {
 "w": "usa",
-"x": 540,
+"x": 600,
 "y": 950,
-"s": 1.0,
+"s": 0.85,
 "mood": "sad",
 "hat": "none",
 "pose": "hips",
@@ -4660,9 +4820,9 @@
 },
 {
 "w": "gbr",
-"x": 1640,
+"x": 1500,
 "y": 950,
-"s": 0.85,
+"s": 0.8,
 "mood": "sad",
 "hat": "none",
 "look": [
@@ -4738,7 +4898,7 @@
 ]
 },
 {
-"say": "In eighteen seventy-two, they let the German Emperor's panel decide. America got the islands.",
+"say": "In eighteen seventy-two, they let the German Emperor's panel decide. America got the islands. Back at the lake, someone was not happy.",
 "k": "home",
 "cast": [
 {
@@ -4847,10 +5007,10 @@
 "cam": [
 960,
 640,
-1.05,
+1.0,
 960,
 650,
-1.3
+1.13
 ],
 "year": "1997",
 "sfx": [
@@ -4901,23 +5061,23 @@
 "cam": [
 960,
 620,
-1.1,
+1.0,
 960,
 620,
-1.25
+1.1
 ],
 "sky": "dusk",
 "cast": [
 {
 "w": "angle",
-"x": 540,
+"x": 420,
 "y": 940,
 "s": 1.15,
 "mood": "happy",
 "pose": "hold",
 "item": "bag",
 "to": [
-1100,
+960,
 940
 ],
 "look": [
@@ -4927,7 +5087,7 @@
 },
 {
 "w": "can",
-"x": 1600,
+"x": 1420,
 "y": 940,
 "s": 0.95,
 "mood": "shock",
@@ -4941,10 +5101,11 @@
 "props": [
 {
 "n": "sign",
-"x": 1320,
-"y": 900,
+"x": 1260,
+"y": 1000,
 "s": 0.9,
-"t": "CANADA"
+"t": "CANADA",
+"front": true
 }
 ],
 "sfx": [
@@ -5142,7 +5303,7 @@
 ]
 },
 {
-"say": "Its Ojibwe leaders were angry. Why they had such a say is something to remember for later.",
+"say": "Its Ojibwe leaders were angry. Why that mattered so much, you will see at the end.",
 "k": "road",
 "cam": [
 960,
@@ -5226,7 +5387,7 @@
 ]
 },
 {
-"say": "The fishing rules on the two sides were brought into line. The kid unpacked.",
+"say": "The fishing rules on the two sides were brought closer together. The kid unpacked.",
 "k": "lake",
 "cam": [
 900,
@@ -5378,6 +5539,32 @@
 "lon": -95.05,
 "lat": 49.2,
 "r": 45
+}
+],
+"faces": [
+{
+"c": "can",
+"lon": -101,
+"lat": 52,
+"s": 1.2,
+"mood": "sad",
+"look": [
+0,
+0.8
+]
+},
+{
+"c": "usa",
+"lon": -101,
+"lat": 46,
+"s": 1.2,
+"mood": "happy",
+"mood2": "shock",
+"at": 0.6,
+"look": [
+0,
+-0.8
+]
 }
 ],
 "sfx": [
@@ -5946,7 +6133,7 @@
 ]
 },
 {
-"say": "And remember who had a say? Most of this famous mistake isn't really Minnesota's to trade.",
+"say": "And remember who had a say? Most of this famous mistake is not empty land anybody can just hand over.",
 "k": "woods",
 "cam": [
 -94.95,
