@@ -156,7 +156,21 @@
    "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261225/thumb.jpg",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/a392dccfbb44b324d87055f045495b138d2c4264/lab20261225.mp4",
    "size": 46942846
+  },
+  {
+   "jid": "lab20261226",
+   "title": "She Raised a T. rex. Now Her Arm Is in Its Mouth.",
+   "format": "long",
+   "postAt": "2026-12-26T17:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261226/video.mp4",
+   "duration": 575.4,
+   "status": "ready",
+   "rendered": "2026-12-24T08:43+00:00",
+   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261226/thumb.jpg",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/82497a7424aa499e56ae790ab1d7c6f325f6afaf/lab20261226.mp4",
+   "size": 25099261,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/82497a7424aa499e56ae790ab1d7c6f325f6afaf/lab20261226.jpg"
   }
  ],
- "updated": "2026-12-24T08:08+00:00"
+ "updated": "2026-12-24T08:43+00:00"
 }
