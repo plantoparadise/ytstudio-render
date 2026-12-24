@@ -120,7 +120,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
     let sm = 0, smP = V(0, 0, 0), st = 0, stP = V(0, 0, 0), star = 0, starP = V(0, 0, 0), sr = 0.3;
     const step = t < T[1] ? 0 : t < T[2] ? 1 : t < T[3] ? 2 : t < REV ? 3 : 4;
     row.forEach((e, i) => { const taken = i < step || (i === step && (step === 0 || t > T[step] + 0.45)); e.visible = !taken; if (!taken) place(e, eggHome(i), 1); });
-    goo.forEach((g) => (g.visible = t > 3.55)); run.forEach((g, i) => { g.visible = t > 3.55; g.scale.y = lerp(0.2, 1, ease.out(seg(t, 3.55 + i * 0.15, 5.6 + i * 0.3))); }); yolkOn.forEach((g) => (g.visible = t > 10.4)); bump.forEach((g) => (g.visible = t > 17.0)); plaster.visible = t > 19.2;
+    goo.forEach((g) => (g.visible = t > 3.55 && t < T[1])); run.forEach((g, i) => { g.visible = t > 3.55 && t < T[1]; g.scale.y = lerp(0.2, 1, ease.out(seg(t, 3.55 + i * 0.15, 5.6 + i * 0.3))); }); yolkOn.forEach((g) => (g.visible = t > 10.4 && t < T[2])); bump.forEach((g) => (g.visible = t > 17.0 && t < T[3])); plaster.visible = false;
     stand(pal, PX, PZ, 0); pal.applyIdleBreathing(t, 1); const J = pal.joints;
     face.position.set(0.1, 1.55, 2.1); face.intensity = 2.3;
 

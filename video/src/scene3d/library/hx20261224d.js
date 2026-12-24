@@ -1,5 +1,5 @@
 // "Pizza 1s 1m 10m 1h": four frozen pizzas stand ready, the farmer bakes and tastes each one.
-// What went wrong stays on him: swollen cheek -> dough on the chin -> a cheese string -> soot and a smoking hat.
+// Every step leaves its own mark, gone when the next one starts: swollen cheek -> dough on the chin -> a cheese string -> soot and a smoking hat.
 // Last: Hussly puts the black disc on the old gramophone that stood there all along. It plays music.
 import { createHusslyGLB } from '../story/hero.js';
 import { createFarmer } from '../story/friend.js';
@@ -138,8 +138,8 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
     pz.forEach((p, i) => { p.visible = i > step; p.bite(0); p.cook(0); if (i > step) place(p, rowPos(i), 1, -0.22); });
     door.rotation.x = 0; needle.rotation.z = 0; glow.intensity = 0.2; plate.rotation.y = 0; tone.rotation.y = 0.15; horn.scale.setScalar(1);
     notes.forEach((n) => (n.visible = false));
-    cheek.visible = t > 5.95; frost.forEach((o) => (o.visible = t > 5.95 && t < 13.2));
-    dough.forEach((o) => (o.visible = t > 15.45)); chz.forEach((o) => (o.visible = t > 23.9)); soot.forEach((o) => (o.visible = t > 30.15));
+    cheek.visible = t > 5.95 && t < T[1]; frost.forEach((o) => (o.visible = t > 5.95 && t < T[1]));
+    dough.forEach((o) => (o.visible = t > 15.45 && t < T[2])); chz.forEach((o) => (o.visible = t > 23.9 && t < T[3])); soot.forEach((o) => (o.visible = t > 30.15));
     stand(pal, 0, PZ, 0); pal.applyIdleBreathing(t, 1); const J = pal.joints;
     face.position.set(0.4, 1.6, 2.1); face.intensity = 2.6;
 

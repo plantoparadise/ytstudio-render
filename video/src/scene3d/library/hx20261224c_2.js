@@ -164,7 +164,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
     let st = 0, stP = V(0, 0, 0), star = 0, starP = V(0, 0, 0);
     const step = t < T[0] ? -1 : t < T[1] ? 0 : t < T[2] ? 1 : t < T[3] ? 2 : 3;
     pots.forEach((p, i) => { p.visible = !outside && i > step; p.fill(0); p.kern.forEach((k) => (k.visible = true)); if (i > step) place(p, rowPos(i)); });
-    stuck1.forEach((o) => (o.visible = t > 12.2)); stuck10.forEach((o) => (o.visible = t > 19.0)); stuck1h.forEach((o) => (o.visible = t > BOOM + 0.2));
+    stuck1.forEach((o) => (o.visible = t > 12.2 && t < T[2])); stuck10.forEach((o) => (o.visible = t > 19.0 && t < T[3])); stuck1h.forEach((o) => (o.visible = t > BOOM + 0.2));
     floodSet(0);
     stand(pal, PX, PZ, 0); pal.applyIdleBreathing(t, 1); const J = pal.joints; J.leftArm.visible = J.rightArm.visible = true;
     face.position.set(0.2, 1.6, 2.1); face.intensity = 2.5;

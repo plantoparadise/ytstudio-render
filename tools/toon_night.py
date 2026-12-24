@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 from director import REPO, notify, sh  # noqa: E402
 from toon import old_thumbs, short_id  # noqa: E402
 
-POST = (10, 45)  # UTC = 11:45 Tunis
+POST = (19, 0)  # UTC = 20:00 Tunis, 2 PM in New York. One long video a day (owner 2026-12-25)
 POST_SHORT = 1  # UTC the next night = 02:00 Tunis, evening in the US, far from the two 3D Shorts (13:00 and 19:00 UTC)
 Q = lambda j: os.path.join(ROOT, "queue", j + ".json")
 
@@ -56,6 +56,11 @@ def write():
     if os.path.exists(Q(jid)) and not test:  # script finished earlier today
         done = subprocess.run(["gh", "release", "view", jid, "-R", REPO], capture_output=True).returncode == 0
         return give("" if done else jid)
+    day = now.replace(hour=POST[0], minute=POST[1], second=0, microsecond=0)
+    if day < now + dt.timedelta(minutes=70): day += dt.timedelta(days=1)
+    taken = [f for f in glob.glob(Q("lab2*")) if json.load(open(f, encoding="utf-8")).get("postAt", "")[:10] == day.strftime("%Y-%m-%d")]
+    if taken and not test:  # one long video a day: today belongs to a new format
+        print("today's long video is", os.path.basename(taken[0])); return give("")
     if given:
         shutil.copy(os.path.join(ROOT, given), os.path.join(ROOT, src))
     else:

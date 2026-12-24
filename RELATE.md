@@ -11,7 +11,7 @@ No human checks it before it is posted. Zero picture mistakes, zero sound mistak
 3. **Faces tell the joke.** Every beat = action (0.7-1.5 s) -> result -> clear face for at least 0.8 s with nothing in front of it.
 4. **A small payoff every 2-5 seconds**, each stronger than the last. Same framing for the repeated steps, so the eye only sees the difference.
 5. **Short:** 14-18 s for lists and comparisons, 30-45 s for four steps with full reactions.
-6. **The last beat must not be guessable** (owner rejected "he holds food to Hussly's mouth and it is gone": everybody saw it coming, and acting shocked made it worse). Best kind: something planted earlier pays off. Reference: the hat smokes since step three, at the end Hussly calmly toasts a marshmallow over it, the farmer enjoys it and only then looks up. Test: could a viewer say the ending 2 seconds before? Then take another one.
+6. **The last beat must not be guessable** (owner rejected "he holds food to Hussly's mouth and it is gone": everybody saw it coming, and acting shocked made it worse). Best kind: something planted earlier pays off. Reference: the hat smokes, at the end Hussly calmly toasts a marshmallow over it, the farmer enjoys it and only then looks up. Test: could a viewer say the ending 2 seconds before? Then take another one.
    **The last beat breaks the pattern:** the viewer expects step four and gets something else. Must be ours: usually Hussly. Then it loops.
 
 7. **Win the first second.** YouTube's own numbers (December 2026): about HALF of the people swipe our Shorts away at once; those who stay watch 63-100%. So frame 0 is the most important picture of the video: the character big, a strong face, something already happening or about to go wrong, the colourful object of the video in front, the label readable, a sound in the first 0.2 s. No walking in from the side for a second, no empty table, no slow start. Look at frame 0 and frame 15 alone, small, and ask: would a stranger's thumb stop? If not, start later in the action.
@@ -19,7 +19,7 @@ No human checks it before it is posted. Zero picture mistakes, zero sound mistak
 ## Staging (owner compared us with the original on 2026-12-23, this was the difference)
 - **Everything is ready in frame 0:** all steps stand in a row on a table, each with its little name block, and the farmer walks in behind it. The viewer sees what is coming and stays for the last one.
 - **Same loop for every step:** pick it up + say it (1.3 s) -> close-up of the thing changing (1-2.4 s, it keeps changing) -> taste / use (0.6 s) -> reaction (1.5-3 s) -> back to the table, one less in the row.
-- **What went wrong stays on him:** goo on the chin, red face, soot, smoking hat, bandage. By the last step he looks like the whole story.
+- **Every step has its OWN mark only** (owner 2026-12-25, he found the pile of old marks on the face bad looking): goo, red cheek, crumbs, string of cheese, soot. It appears at the bite, is seen in the reaction, and is GONE when the next step starts (remove it exactly on the camera cut). At the start of every step face, chin and hat are perfectly clean. Same for lists and comparisons: nothing from one beat is left on him in the next. Only the mark of the last step may stay to the end. Check a still right after every step change.
 - **One small extra gag inside the worst step** (he blows, the flame gets bigger), then a 0.5 s deadpan pause before the bite.
 - 30-45 s is right for four steps told this way; 14-20 s for simple comparisons.
 

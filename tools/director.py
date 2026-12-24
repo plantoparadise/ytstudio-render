@@ -55,7 +55,7 @@ def results():
         return f"(no numbers: {type(e).__name__})"
 
 
-POST_AT = {"a": "13:00", "b": "19:00", "c": "22:00", "d": "22:00", "e": "22:00", "f": "22:00"}  # UTC, next day: 13:00 = 14:00 Tunis = US 8 AM ET, 19:00 = 20:00 Tunis = US 2 PM ET, 22:00 = 23:00 Tunis = US 5 PM ET (extra Shorts: the "[batch]" lines of winners.md, one per day)
+POST_AT = {"a": "16:00", **{k: "23:00" for k in "bcdef"}}  # UTC. Owner 2026-12-25: 2 Shorts a day, far apart, for the US: 16:00 = 11 AM ET, 17:00 Tunis; 23:00 = 6 PM ET, midnight Tunis. b and the extra ones (c-f, "[batch]" lines of winners.md) share 23:00: the next free day; a night whose slot is taken makes nothing
 WORLDS = [  # a starting point per Short, another one every time (they come back after 8 nights)
     "A school: a teacher, a headmaster or the best student owns a rule.",
     "A judge, a court or a police station where one small thing is a crime.",
