@@ -217,20 +217,6 @@
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/31001111f25ec0fdbb66b15e25553485ad064688/lab20261228.jpg"
   },
   {
-   "jid": "lab20261229",
-   "title": "You Raised a Kraken. Years Later, He Came Back.",
-   "format": "long",
-   "postAt": "2026-12-26T17:00:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261229/video.mp4",
-   "duration": 632.6666666666666,
-   "status": "ready",
-   "rendered": "2026-12-24T18:07+00:00",
-   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261229/thumb.jpg",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/87f907426307290cd789899d9d96996e8384e3c5/lab20261229.mp4",
-   "size": 35131886,
-   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/87f907426307290cd789899d9d96996e8384e3c5/lab20261229.jpg"
-  },
-  {
    "jid": "hx20261224c",
    "title": "Kid's Christmas vs Adult's Christmas",
    "format": "short",
@@ -255,7 +241,21 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/e77bc60f6026bb65c70e5c19f12ba9ede5749256/hx20261224d.mp4",
    "size": 3048775,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/e77bc60f6026bb65c70e5c19f12ba9ede5749256/hx20261224d.jpg"
+  },
+  {
+   "jid": "lab20261229",
+   "title": "You Raised a Kraken. Years Later, He Came Back.",
+   "format": "long",
+   "postAt": "2026-12-26T17:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261229/video.mp4",
+   "duration": 632.6666666666666,
+   "status": "ready",
+   "rendered": "2026-12-24T19:03+00:00",
+   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261229/thumb.jpg",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/c3782ad028e397dfe2c30210e477c5493c40f3f3/lab20261229.mp4",
+   "size": 35165047,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/c3782ad028e397dfe2c30210e477c5493c40f3f3/lab20261229.jpg"
   }
  ],
- "updated": "2026-12-24T19:00+00:00"
+ "updated": "2026-12-24T19:03+00:00"
 }
