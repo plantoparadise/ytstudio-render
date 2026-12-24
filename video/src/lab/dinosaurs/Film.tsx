@@ -55,7 +55,7 @@ const manItem = (a: any, c: Ctx, key: number) => {
   return <g key={key}>
     <Shadow x={x} y={y + 2} w={70 * s} />
     <g transform={`translate(${x + shake},${y - j}) scale(${a.flip ? -s : s},${s})`}>
-      <Man k={a.m} t={t + key * 13} mood={mood} talk={talk} look={a.look ?? [0.35, 0]} walk={moving ? Math.abs(x - a.x) / (120 * s) : a.walking ? t / 26 : null} handR={a.reach} handL={a.reachL ?? (a.both ? [a.reach[0] - 20, a.reach[1] + 10] : undefined)} hold={hold} sit={a.sit} lean={val(a.lean, u)} />
+      <Man k={a.m} t={t + key * 13} mood={mood} talk={talk} look={a.look ?? [0.35, 0]} walk={moving ? Math.abs(x - a.x) / (120 * s) : a.walking ? t / 26 : null} handR={a.reach} handL={a.reachL ?? (a.both ? [a.reach[0] - 20, a.reach[1] + 10] : undefined)} hold={hold} sit={a.sit} lean={val(a.lean, u)} noArm={a.noArm} />
     </g>
   </g>;
 };
@@ -133,17 +133,18 @@ export const Shot: React.FC<ShotProps> = ({ b, g, i, beats }) => {
 };
 
 /** The second before: Nora's arm and face at the jaws. */
-export const Thumb: React.FC<any> = ({ words = ["DON'T", 'BITE.'] }) => {
+export const Thumb: React.FC<any> = ({ words = ["DON'T", 'SNEEZE.'] }) => {
   const t = 40;
   return <AbsoluteFill><svg viewBox="0 0 1920 1080">
     <radialGradient id="tbg" cx="0.55" cy="0.55" r="0.75"><stop offset="0" stopColor="#ffd25a" /><stop offset="0.38" stopColor="#f0562a" /><stop offset="0.72" stopColor="#6a1030" /><stop offset="1" stopColor="#140818" /></radialGradient>
     <rect width={1920} height={1080} fill="url(#tbg)" />
     {Array.from({ length: 16 }, (_, i) => <path key={i} d="M0,0L1500,-70L1500,70Z" transform={`translate(1150,620) rotate(${i * 22.5})`} fill="#fff2a0" opacity={0.09} />)}
-    <BigHead a={{ age: 3, x: 190, y: 570, s: 8.5, open: 0.95, eye: 'angry', look: [0.55, 0.45], arm: [1420, 860], deep: [30, 17], armR: 8, head: -3 }} t={t} u={0} f={t} uid="th" />
-    <g transform="translate(1540,1440) scale(-3.25,3.25)"><Man k="nora" t={17} mood="scared" look={[0.9, -0.5]} talk={0} lean={-4} handR={[70, -190]} handL={[84, -150]} /></g>
+    <BigHead a={{ age: 3, x: 190, y: 570, s: 8.5, open: 0.98, eye: 'wide', look: [1, -0.2], arm: [1420, 860], deep: [30, 17], armR: 8, head: -3 }} t={t} u={0} f={t} uid="th" />
+    <g transform="translate(1540,1440) scale(-3.25,3.25)"><Man k="nora" t={17} mood="shock" look={[0.9, -0.5]} talk={0} lean={-4} noArm handL={[-78, -215]} /></g>
+    <g transform="translate(850,372) scale(-2.5,2.5) rotate(-6)"><Pigeon t={t} stare /></g>
     {[[1330, 700, 1.5], [1780, 640, 1.9], [1800, 800, 1.2]].map(([x, y, k], i) => <path key={i} transform={`translate(${x},${y}) rotate(${i ? 24 : -24}) scale(${k * 0.9})`} d="M0,-22C14,0 17,8 17,16A17,17 0 1 1 -17,16C-17,8 -14,0 0,-22Z" fill="#9fe6ff" stroke={INK} strokeWidth={4} />)}
     <g fontFamily={FONT} fontWeight={800} textAnchor="middle" fill="#fff" stroke={INK} strokeWidth={34} strokeLinejoin="round" paintOrder="stroke">
       <text x={1500} y={200} fontSize={210} transform="rotate(3 1500 200)">{words[0]}</text>
-      <text x={1520} y={410} fontSize={232} fill="#ffe23d" transform="rotate(3 1520 410)">{words[1]}</text></g>
+      <text x={1520} y={410} fontSize={words[1].length > 5 ? 200 : 232} fill="#ffe23d" transform="rotate(3 1520 410)">{words[1]}</text></g>
   </svg></AbsoluteFill>;
 };

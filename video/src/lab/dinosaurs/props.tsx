@@ -35,6 +35,18 @@ export const Prop: React.FC<PropProps> = ({ p, t, f, dur, n = 1, text, k = 0, c 
       </g>; }
     case 'shell': return <g {...O} fill="#efe4c4"><path d="M-74,-42L-52,-22L-32,-48L-8,-24L18,-50L40,-28L70,-46Q66,4 0,6Q-68,4 -74,-42Z" /><path d="M84,0L96,-28L112,-14L128,-34L140,2Z" /><path d="M-120,2L-104,-18L-92,2Z" /></g>;
     case 'burger': return <Burger />;
+    case 'footbone': return <g {...O} transform="rotate(-18)"><path d={limb([-150, 0], [150, 0], 46, 56, -28)} fill="#e6d7ae" /><path d="M-120,-10Q0,6 120,-14M-60,18l40,-6M40,20l30,-8" fill="none" strokeWidth={3.5} stroke="#a8925f" /></g>;
+    case 'scale': return <g {...O}><rect x={-110} y={-70} width={220} height={70} rx={14} fill="#cfd6de" /><rect x={-130} y={-92} width={260} height={24} rx={10} fill="#eef2f6" /><circle cy={-36} r={28} fill="#fff" /><path d="M0,-36V-58" stroke="#d9473a" strokeWidth={6} transform={`rotate(${40 + Math.sin(t / 5) * 8} 0 -36)`} /></g>;
+    case 'nerves': { const main = ['M0,0C110,-20 230,-60 470,-55', 'M80,-12C150,-60 230,-105 340,-110', 'M170,-34C250,0 330,10 450,-10', 'M250,-47C300,-90 370,-85 440,-95', 'M60,-6C130,30 260,40 390,35'];
+      return <g fill="none" strokeLinecap="round">{main.map((d, i) => <g key={i}><path d={d} stroke="#3a2410" strokeWidth={16} {...draw(f, 4 + i * 5, 26)} /><path d={d} stroke="#ffe45c" strokeWidth={8} {...draw(f, 4 + i * 5, 26)} /></g>)}
+        {f > 30 && [[470, -55], [340, -110], [450, -10], [440, -95], [390, 35]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={14 + Math.sin(t / 4 + i * 2) * 7} fill="#fff6b0" stroke="#3a2410" strokeWidth={5} />)}</g>; }
+    case 'condor': { const w = Math.sin(t / 13) * 6;
+      return <g {...O}><path d="M-20,-50L-26,0m-18,0h34M30,-50L34,0m-16,0h34" stroke="#c9a79a" strokeWidth={11} fill="none" />
+        <path d="M-90,-90L-175,-40L-120,-40L-70,-60Z" fill="#1c1a22" />
+        <path d="M-105,-105Q-80,-200 30,-190Q105,-170 90,-100Q65,-42 -10,-45Q-80,-52 -105,-105Z" fill="#2a2730" />
+        <g transform={`rotate(${w} 30 -150)`}><path d="M40,-165Q-40,-200 -165,-75Q-90,-75 -20,-85Q50,-95 40,-165Z" fill="#35313c" /><path d="M10,-135Q-50,-130 -110,-92Q-40,-92 14,-112Z" fill="#eeeae2" strokeWidth={3} /></g>
+        <g transform={`translate(${w * 0.6},0)`}><path d="M40,-175Q75,-205 108,-172Q92,-140 58,-145Z" fill="#14121a" /><path d="M76,-178Q70,-250 115,-255Q158,-252 148,-215Q120,-205 108,-170Z" fill="#e8825c" /><path d="M142,-240Q188,-228 172,-196Q165,-210 143,-214Z" fill="#f2e3c4" /><circle cx={122} cy={-230} r={9} fill="#fff" /><circle cx={124} cy={-230} r={4.5} fill={INK} stroke="none" /></g>
+      </g>; }
     case 'burgers': return <g>{Array.from({ length: n }, (_, i) => { const col = i % 12, row = Math.floor(i / 12), s = pop(f, (i / n) * Math.min(40, dur * 0.6), 7); return s > 0.01 && <g key={i} transform={`translate(${(col - 5.5) * 96 + (row % 2) * 34},${-row * 58}) scale(${s})`}><Burger /></g>; })}</g>;
     case 'patty': return <g {...O}><ellipse cy={-16} rx={56} ry={20} fill="#8a4a2c" /><path d="M-30,-22l14,8M0,-26l14,8M22,-18l12,6" fill="none" /></g>;
     case 'pill': return <g transform={`rotate(${-20 + Math.sin(t / 12) * 8})`} {...O}><rect x={-52} y={-24} width={104} height={48} rx={24} fill="#fff" /><path d="M0,-24H28A24,24 0 0 1 28,24H0Z" fill="#e8604f" /></g>;
@@ -101,7 +113,7 @@ export const Prop: React.FC<PropProps> = ({ p, t, f, dur, n = 1, text, k = 0, c 
       <path d="M-520,-460V0H560" {...chalk} {...draw(f, 0, 14)} />
       <path d="M-515,-6C-330,-20 -250,-80 -140,-250C-60,-380 20,-410 520,-418" {...chalk} stroke="#ffd34d" strokeWidth={10} {...draw(f, 8, 34)} />
       <path d="M-515,-4C-300,-20 -120,-150 100,-270C260,-350 380,-390 520,-400" {...chalk} stroke="#7fd9ff" strokeWidth={10} {...draw(f, 22, 34)} />
-      <g fontFamily={CHALK} fill="#f2efe2" fontSize={40}><text x={-540} y={-490}>WEIGHT</text><text x={450} y={56}>AGE</text>{f > 34 && <text x={-200} y={-430} fill="#ffd34d">older studies</text>}{f > 50 && <text x={190} y={-230} fill="#7fd9ff">newer study</text>}</g></g>;
+      <g fontFamily={CHALK} fill="#f2efe2" fontSize={64}><text x={-540} y={-490}>WEIGHT</text><text x={430} y={76}>AGE</text>{f > 34 && <text x={-440} y={-400} fill="#ffd34d">older studies</text>}{f > 50 && <text x={90} y={-190} fill="#7fd9ff">newer study</text>}</g></g>;
     case 'cnum': return <text textAnchor="middle" fontFamily={CHALK} fontSize={96} fill={c ?? '#f2efe2'} transform={`scale(${pop(f, 6, 9)})`}>{text}</text>;
     case 'label': return <text textAnchor="middle" fontFamily={CHALK} fontSize={62} fill={c ?? '#fff'} stroke={INK} strokeWidth={11} paintOrder="stroke" strokeLinejoin="round" transform={`scale(${pop(f, 4, 9)}) rotate(-3)`}>{text}</text>;
     case 'map': { const grow = Math.max(0, Math.min(1, (f - 8) / 26));

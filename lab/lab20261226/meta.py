@@ -4,4 +4,4 @@ script = dict(
     tags=["dinosaurs", "t rex", "tyrannosaurus rex", "dinosaur story", "what dinosaurs were really like", "paleontology", "dinosaur science", "animated story", "t rex growth", "science story"],
     hashtags=["#dinosaurs", "#trex", "#science"],
     voice="am_michael", speed=1.04, cast={"nora": ["af_heart", 1.04], "dale": ["am_onyx", 1.02], "vet": ["bf_emma", 1.02], "chief": ["am_fenrir", 1.02]},
-    song="sneaky", thumb={"words": ["DON'T", "BITE."]}, beats=beats)
+    song="sneaky", thumb={"words": ["DON'T", "SNEEZE."]}, beats=beats)

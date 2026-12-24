@@ -120,9 +120,10 @@ export const Head: React.FC<{ A: Age; open: number; eye: Eye; look: P; t: number
         <circle cx={look[0] * r * 0.4 - r * 0.25} cy={look[1] * r * 0.35 - r * 0.3} r={r * 0.22} fill="#fff" />
         <rect x={-r - 2} y={-r - 2} width={r * 2 + 4} height={(r * 2) * lid + 2} fill={skin} stroke={INK} strokeWidth={2.4 * px} transform={eye === 'angry' ? 'rotate(14)' : eye === 'sad' ? 'rotate(-14)' : ''} />
       </g>
+      {lid >= 1 && <path d={`M${-r * 0.95},0Q0,${r * 0.7} ${r * 0.95},0`} fill="none" stroke={INK} strokeWidth={3 * px} strokeLinecap="round" />}
       <path d={eye === 'angry' ? `M${-r * 1.4},${-r * 1.35}L${r * 1.3},${-r * 0.65}` : eye === 'sad' ? `M${-r * 1.4},${-r * 0.8}Q0,${-r * 1.6} ${r * 1.3},${-r * 1.25}` : `M${-r * 1.35},${-r * 0.95}Q0,${-r * 1.75} ${r * 1.35},${-r * 0.95}`} fill="none" stroke={back} strokeWidth={r * 0.55} strokeLinecap="round" />
     </g>
-    {A.fuzz > 0.05 && Array.from({ length: 13 }, (_, i) => { const u = i / 12, a = A.skull[1], b = A.skull[4], x = lerp(a[0], b[0], u), y = lerp(a[1], b[1], u) - Math.sin(u * 3) * 6 * A.fuzz; return <path key={i} d={`M${x},${y + 4}q${-6 * A.fuzz},${-9 * A.fuzz} ${-11 * A.fuzz + Math.sin(t / 9 + i) * 1.5},${-10 * A.fuzz}`} fill="none" stroke={i % 2 ? A.mid : A.back} strokeWidth={3.4} strokeLinecap="round" />; })}
+    {A.fuzz > 0.25 && Array.from({ length: 13 }, (_, i) => { const u = i / 12, a = A.skull[1], b = A.skull[4], x = lerp(a[0], b[0], u), y = lerp(a[1], b[1], u) - Math.sin(u * 3) * 6 * A.fuzz; return <path key={i} d={`M${x},${y + 4}q${-6 * A.fuzz},${-9 * A.fuzz} ${-11 * A.fuzz + Math.sin(t / 9 + i) * 1.5},${-10 * A.fuzz}`} fill="none" stroke={i % 2 ? A.mid : A.back} strokeWidth={3.4} strokeLinecap="round" />; })}
   </g>;
 };
 

@@ -2,7 +2,9 @@
 import type { LabFormat } from './Lab';
 import * as companies from './companies/Film';
 import * as evolution from './evolution/Film';
+import * as dinosaurs from './dinosaurs/Film';
 export const FORMATS: Record<string, LabFormat> = {
   companies: { Shot: companies.Shot, Thumb: companies.Thumb },
   evolution: { Shot: evolution.Shot, Thumb: evolution.Thumb },
+  dinosaurs: { Shot: dinosaurs.Shot, Thumb: dinosaurs.Thumb },
 };

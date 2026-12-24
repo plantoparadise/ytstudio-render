@@ -57,3 +57,9 @@ Source names are English Wikipedia articles (read 2026-12-24).
 - Sex cannot be told from a T. rex skeleton's shape. Only one specimen ("B-rex") is conclusively female, because of medullary bone, a tissue found only in egg-laying females. Source: Tyrannosaurus; Medullary bone.
 - Clutches might have been a few dozen eggs, covered with earth or debris. Source: Tyrannosaurus.
 - California condors can produce young without a father (facultative parthenogenesis), even with males present. Source: Parthenogenesis.
+
+## Review corrections (2026-12-24)
+- No T. rex egg or embryo is known; the egg weight is worked out from a hatchling foot bone (metatarsus). Source: Tyrannosaurus. (Comparison with bird eggs cut.)
+- Resting calories at about 2 short tons: 70 x 1814^0.75 = about 19,500, said as 'about twenty thousand'. Source: Kleiber's law.
+- Bite, upper estimate 12,814 lbf, said as 'near thirteen thousand'. Source: Tyrannosaurus.
+- Full adult size is not given an age in the script: studies disagree (19 to 35-40 years).

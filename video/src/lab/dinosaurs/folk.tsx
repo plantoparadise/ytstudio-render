@@ -13,14 +13,14 @@ const LOOK: Record<Kind, { skin: string; top: string; low: string; hair: string;
   woman: { skin: '#f2c3a2', top: '#7a5f9e', low: '#50607a', hair: '#c9822f', w: 42, h: 0.96, shoe: '#4a2f3a' },
   kid: { skin: '#e3a983', top: '#3f9fb5', low: '#4f5b76', hair: '#6d3f22', w: 36, h: 0.66, shoe: '#c0483a' },
 };
-export type ManProps = { k: Kind; mood?: Mood; talk?: number; t: number; look?: P; walk?: number | null; handR?: P; handL?: P; hold?: React.ReactNode; holdL?: React.ReactNode; sit?: boolean; px?: number; lean?: number };
+export type ManProps = { k: Kind; mood?: Mood; talk?: number; t: number; look?: P; walk?: number | null; handR?: P; handL?: P; hold?: React.ReactNode; holdL?: React.ReactNode; sit?: boolean; px?: number; lean?: number; /** the front arm is drawn elsewhere (it is in the mouth) */ noArm?: boolean };
 
 const elbow = (s: P, h: P, l: number, bend: number): P => {
   const dx = h[0] - s[0], dy = h[1] - s[1], d = Math.min(Math.hypot(dx, dy), l * 2 - 1), a = Math.atan2(dy, dx), th = Math.acos(Math.max(-1, Math.min(1, d / (2 * l))));
   return [s[0] + Math.cos(a + th * bend) * l, s[1] + Math.sin(a + th * bend) * l];
 };
 
-export const Man: React.FC<ManProps> = ({ k, mood = 'happy', talk = 0, t, look = [0.3, 0], walk = null, handR, handL, hold, holdL, sit, lean = 0 }) => {
+export const Man: React.FC<ManProps> = ({ k, mood = 'happy', talk = 0, t, look = [0.3, 0], walk = null, handR, handL, hold, holdL, sit, lean = 0, noArm }) => {
   const L = LOOK[k], w = L.w, kid = k === 'kid', breathe = Math.sin(t / 16) * 1.6, step = walk === null ? 0 : walk * Math.PI * 2, bob = walk === null ? 0 : -Math.abs(Math.sin(step)) * 7;
   const hipY = sit ? -70 : -112, sh = hipY - 92 + breathe + bob;
   const foot = (s: number): P => (sit ? [s * 14 + 52, 0] : walk === null ? [s * w * 0.42, 0] : [Math.sin(step + (s > 0 ? Math.PI : 0)) * 44, -Math.max(0, Math.cos(step + (s > 0 ? Math.PI : 0))) * 20]);
@@ -57,7 +57,7 @@ export const Man: React.FC<ManProps> = ({ k, mood = 'happy', talk = 0, t, look =
       {k === 'chief' && <><path d="M-52,-24Q-46,-70 4,-68Q52,-68 56,-26Z" fill="#2c4470" stroke={INK} strokeWidth={5} /><path d="M-52,-28H70q4,10 -12,12H-52Z" fill="#1d2c4a" stroke={INK} strokeWidth={5} /><circle cx={6} cy={-46} r={8} fill="#ffd34d" stroke={INK} strokeWidth={3} /></>}
       {(k === 'man' || k === 'kid') && <path d="M-52,-2Q-62,-60 4,-62Q56,-60 54,-18Q30,-40 -4,-34Q-36,-32 -40,2Z" fill={L.hair} stroke={INK} strokeWidth={5} />}
     </g>
-    {arm(1, handR, hold)}
+    {!noArm && arm(1, handR, hold)}
   </g>;
 };
 
