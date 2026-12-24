@@ -1,6 +1,5 @@
 # Proven formats for slot b (one line per Short; the robot takes the first one each night and removes it)
 Studied 2026-12-22 from a channel with 5.7 billion Shorts views. Number = views of the original. We remake the IDEA with our cast, our places, our own last joke. No brands, no copied shots.
-- [batch] 5M+ | "Egg 1s / 1m / 10m / 1h" in a pan or a pot: runs through his fingers, soft and perfect, bouncing like a rubber ball, and after one hour something hatches or bounces back that was planted in step one.
 - [batch] 20M | "Real costume vs Imagined costume": he puts on a cheap home-made costume (box, bed sheet, pan on the head) and in his head becomes the real epic knight, astronaut, dragon; hard cut back to the box each time. Last: Hussly's box is real.
 - [batch] format x ours | "Ice bath 1s / 1m / 10m / 1h": he steps in smiling, teeth, blue face, then a block of ice with a face; Hussly beside him is relaxed the whole time. Damage carries over, the ending is planted at the start.
 - [batch] format x ours | "Chili 1 / 10 / 100 / 1000": same row of labels, four peppers from tiny to glowing. Tear, sweat, steam from the ears, fire. Hussly eats the last one like a carrot; the end is a surprise planted earlier.

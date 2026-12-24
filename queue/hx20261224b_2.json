@@ -1,0 +1,291 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261224b_2",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 41,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Egg: 1 second vs 1 hour",
+ "caption": "1 second or 1 hour? Send this to the friend who can't even boil an egg.",
+ "hashtags": [
+  "#egg",
+  "#1svs1h",
+  "#animation",
+  "#funny",
+  "#hussly"
+ ],
+ "tags": [
+  "hussly",
+  "egg",
+  "1s vs 1h",
+  "boiled egg",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 6.4
+  },
+  {
+   "pause": 6.2
+  },
+  {
+   "pause": 6.6
+  },
+  {
+   "pause": 6.6
+  },
+  {
+   "pause": 8.4
+  }
+ ],
+ "story": [
+  "Four eggs labelled 1s, 1m, 10m, 1h stand ready on a kitchen table. Behind the farmer, Hussly calmly sits on a nest like a hen, and the real hen on the table stares at him.",
+  "1 second: the farmer boils the egg for one second and cracks it: it is all raw and runs down his face.",
+  "1 minute: soft and perfect. He dips toast into the golden yolk and loves it.",
+  "10 minutes: the egg is like a rubber ball. It bounces off the table and hits him in the face, then flies away.",
+  "1 hour: the egg is as hard as a stone. He cannot bite it or break it on the table. He is close to tears.",
+  "Hussly stands up from the nest. The big egg under him hatches: a tiny Hussly with a bit of shell on its head. The tiny one hops to the table and cracks the stone egg open. The farmer is amazed: there are two Husslys."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 6.4,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 0
+  },
+  {
+   "from": 6.4,
+   "to": 12.6,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 1
+  },
+  {
+   "from": 12.6,
+   "to": 19.2,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 2
+  },
+  {
+   "from": 19.2,
+   "to": 25.8,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 3
+  }
+ ],
+ "song": "barn",
+ "turn": [
+  25.8,
+  "sneaky"
+ ],
+ "calls": [
+  [
+   0.15,
+   "One second!",
+   "say"
+  ],
+  [
+   6.75,
+   "One minute!",
+   "say"
+  ],
+  [
+   12.95,
+   "Ten minutes!",
+   "say"
+  ],
+  [
+   19.55,
+   "One hour.",
+   "say"
+  ],
+  [
+   4.45,
+   "Yuck, yuck, yuck!",
+   "react"
+  ],
+  [
+   10.8,
+   "Mmm, so good.",
+   "react"
+  ],
+  [
+   16.05,
+   "Whoa!",
+   "react"
+  ],
+  [
+   17.45,
+   "Ow, ow, ow!",
+   "react"
+  ],
+  [
+   24.45,
+   "Oh no.",
+   "react"
+  ],
+  [
+   26.5,
+   "Huh?",
+   "react"
+  ],
+  [
+   31.35,
+   "There's TWO of you?!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "pop",
+   0.6
+  ],
+  [
+   1.7,
+   "real/bubble",
+   0.7
+  ],
+  [
+   3.5,
+   "real/crunch",
+   0.6
+  ],
+  [
+   3.55,
+   "splat",
+   0.9
+  ],
+  [
+   8.05,
+   "real/bubble",
+   0.7
+  ],
+  [
+   10.35,
+   "real/bite",
+   0.8
+  ],
+  [
+   11.05,
+   "sparkle",
+   0.4
+  ],
+  [
+   14.25,
+   "real/bubble",
+   0.8
+  ],
+  [
+   16.2,
+   "real/boing",
+   0.9
+  ],
+  [
+   16.8,
+   "real/boing2",
+   0.8
+  ],
+  [
+   17.2,
+   "real/slap",
+   0.9
+  ],
+  [
+   17.95,
+   "real/swoosh",
+   0.5
+  ],
+  [
+   20.85,
+   "real/sizzle_mid",
+   0.6
+  ],
+  [
+   23.15,
+   "real/clang",
+   0.9
+  ],
+  [
+   24.4,
+   "impact",
+   0.8
+  ],
+  [
+   24.45,
+   "cut",
+   1.3
+  ],
+  [
+   26.0,
+   "heartbeat",
+   0.8
+  ],
+  [
+   27.05,
+   "real/crunch",
+   0.5
+  ],
+  [
+   27.7,
+   "real/crunch",
+   0.9
+  ],
+  [
+   27.75,
+   "real/chimes",
+   0.4
+  ],
+  [
+   28.8,
+   "real/boing",
+   0.45
+  ],
+  [
+   29.4,
+   "tick",
+   0.6
+  ],
+  [
+   30.35,
+   "crack",
+   1.0
+  ],
+  [
+   30.4,
+   "real/chimes",
+   0.5
+  ],
+  [
+   32.4,
+   "real/joke",
+   0.45
+  ]
+ ],
+ "description": "1 second or 1 hour? Send this to the friend who can't even boil an egg.",
+ "postAt": "2026-12-25T19:00:00Z"
+}
