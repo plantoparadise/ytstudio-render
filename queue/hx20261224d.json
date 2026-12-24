@@ -1,0 +1,339 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261224d",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 57,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Pizza: 1 second vs 1 hour",
+ "caption": "1 second or 1 hour? Send this to the friend who always forgets the pizza.",
+ "description": "1 second or 1 hour? Send this to the friend who always forgets the pizza.",
+ "hashtags": [
+  "#pizza",
+  "#1svs1h",
+  "#animation",
+  "#funny",
+  "#hussly"
+ ],
+ "tags": [
+  "hussly",
+  "pizza",
+  "1s vs 1h",
+  "funny animation",
+  "pizza animation"
+ ],
+ "segments": [
+  {
+   "pause": 2.0
+  },
+  {
+   "pause": 7.0
+  },
+  {
+   "pause": 8.0
+  },
+  {
+   "pause": 8.8
+  },
+  {
+   "pause": 9.2
+  },
+  {
+   "pause": 9.0
+  }
+ ],
+ "story": [
+  "Four frozen pizzas labelled 1s, 1m, 10m, 1h stand ready on a kitchen table. The farmer walks in happily. An old gramophone stands behind him.",
+  "1 second: the pizza is still frozen as hard as a plate. He bites it, hurts his tooth, his cheek swells.",
+  "1 minute: the dough is half raw and stretches from his mouth in a long sticky string. A blob of dough stays on his chin.",
+  "10 minutes: perfect. A very long cheese pull, he is in love. A cheese string stays on his chin.",
+  "1 hour: black smoke hits his face, his hat smokes. He knocks on the black pizza, bites it, it is hard charcoal. He is close to tears.",
+  "Hussly calmly takes the black round pizza, puts it on the old gramophone like a record and sets the needle on it. It plays music. The farmer is stunned, then dances happily."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 9.0,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 0
+  },
+  {
+   "from": 9.0,
+   "to": 17.0,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 1
+  },
+  {
+   "from": 17.0,
+   "to": 25.8,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 2
+  },
+  {
+   "from": 25.8,
+   "to": 42.0,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 3
+  }
+ ],
+ "song": "sunny",
+ "turn": [
+  38.5,
+  "trixie"
+ ],
+ "calls": [
+  [
+   0.8,
+   "Ooh!",
+   "react"
+  ],
+  [
+   2.45,
+   "One second!",
+   "say"
+  ],
+  [
+   6.15,
+   "Ow! My tooth!",
+   "react"
+  ],
+  [
+   9.45,
+   "One minute!",
+   "say"
+  ],
+  [
+   14.35,
+   "Ew, ew, ew!",
+   "react"
+  ],
+  [
+   17.45,
+   "Ten minutes!",
+   "say"
+  ],
+  [
+   22.9,
+   "Mmm, so good.",
+   "react"
+  ],
+  [
+   26.2,
+   "One hour.",
+   "say"
+  ],
+  [
+   30.15,
+   "Whoa!",
+   "react"
+  ],
+  [
+   33.3,
+   "Oh no.",
+   "react"
+  ],
+  [
+   36.5,
+   "Huh?",
+   "react"
+  ],
+  [
+   39.8,
+   "Oh, that's a good pizza!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "real/steps_short",
+   0.5
+  ],
+  [
+   2.35,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   3.75,
+   "real/whoosh",
+   0.3
+  ],
+  [
+   4.65,
+   "real/microwave",
+   0.5
+  ],
+  [
+   5.8,
+   "real/clang",
+   0.9
+  ],
+  [
+   5.82,
+   "crack",
+   0.5
+  ],
+  [
+   9.35,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   10.65,
+   "real/whoosh",
+   0.3
+  ],
+  [
+   11.2,
+   "real/sizzle_short",
+   0.45
+  ],
+  [
+   12.35,
+   "real/microwave",
+   0.45
+  ],
+  [
+   13.3,
+   "real/chew",
+   0.9
+  ],
+  [
+   13.95,
+   "real/boing",
+   0.45
+  ],
+  [
+   17.35,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   18.65,
+   "real/whoosh",
+   0.3
+  ],
+  [
+   19.2,
+   "real/sizzle_mid",
+   0.55
+  ],
+  [
+   20.3,
+   "real/bubble",
+   0.4
+  ],
+  [
+   20.75,
+   "real/microwave",
+   0.45
+  ],
+  [
+   21.7,
+   "real/bite",
+   0.9
+  ],
+  [
+   26.1,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   27.45,
+   "real/whoosh",
+   0.3
+  ],
+  [
+   28.0,
+   "real/sizzle_mid",
+   0.5
+  ],
+  [
+   28.9,
+   "real/whoomp",
+   0.7
+  ],
+  [
+   29.95,
+   "poof",
+   0.9
+  ],
+  [
+   30.96,
+   "real/cork",
+   0.8
+  ],
+  [
+   31.26,
+   "real/cork",
+   0.8
+  ],
+  [
+   31.95,
+   "real/crunch",
+   0.9
+  ],
+  [
+   32.4,
+   "real/cough",
+   0.8
+  ],
+  [
+   35.0,
+   "real/steps_short",
+   0.45
+  ],
+  [
+   36.15,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   36.8,
+   "cut",
+   1.7
+  ],
+  [
+   38.45,
+   "tick",
+   0.8
+  ],
+  [
+   38.5,
+   "real/chimes",
+   0.5
+  ],
+  [
+   39.55,
+   "real/boing2",
+   0.35
+  ]
+ ],
+ "postAt": "2026-12-25T22:00:00Z"
+}
