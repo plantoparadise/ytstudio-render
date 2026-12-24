@@ -4,8 +4,11 @@ on:
   schedule:
     - cron: "0 22 * * *"   # 22:00 UTC: 2 Shorts, posted next day 13:00 + 19:00 UTC (14:00 + 20:00 Tunis)
     - cron: "10 7 * * *"   # second try the same morning: makes only a Short that is still missing (usage limit at night)
+    - cron: "15 9 * * *"   # extra Shorts by day, while "[batch]" lines are left in winners.md (posted 22:00 UTC, one per day)
+    - cron: "0 13 * * *"
   workflow_dispatch:
     inputs:
+      slots: { description: "which Shorts, as a JSON list, e.g. [\"c\",\"d\"] for two extra ones", default: "" }
       test: { description: "test run (rendered, never posted)", default: "no" }
       draft: { description: "free check, no Claude: only watch the draft of this existing job (hx...)", default: "" }
 
@@ -19,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       max-parallel: 1   # one Claude session at a time (plan's 5-hour usage limit)
-      matrix: { slot: "${{ fromJson(github.event.inputs.draft && '[\"a\"]' || '[\"a\",\"b\"]') }}" }
+      matrix: { slot: "${{ fromJson(github.event.inputs.draft && '[\"a\"]' || github.event.inputs.slots || (github.event.schedule == '15 9 * * *' || github.event.schedule == '0 13 * * *') && '[\"c\"]' || '[\"a\",\"b\"]') }}" }
     runs-on: ubuntu-latest
     timeout-minutes: 270
     steps:

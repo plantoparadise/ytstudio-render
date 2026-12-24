@@ -1,6 +1,6 @@
 """Nightly Hussly director: Claude Code (on GitHub, no PC needed) writes + builds + reviews one hand-made Short,
 then this wrapper verifies it, commits it and starts the render (hussly.yml), which posts it.
-Usage: python tools/director.py [--slot=a|b|c] [--test]   (--test = job id test_*, rendered but never posted)
+Usage: python tools/director.py [--slot=a|b|c|d] [--test]   (--test = job id test_*, rendered but never posted)
 Each slot gets another world family every night and its own post time tomorrow (UTC).
 Before the render a draft with sound is watched by Gemini (watch.py); the same Claude session then fixes the real mistakes once.
 Needs: claude CLI + CLAUDE_CODE_OAUTH_TOKEN, GEMINI_API_KEY, GH_TOKEN (push + workflow dispatch).
@@ -55,7 +55,7 @@ def results():
         return f"(no numbers: {type(e).__name__})"
 
 
-POST_AT = {"a": "13:00", "b": "19:00", "c": "20:00"}  # UTC, next day: 13:00 = 14:00 Tunis = US 8 AM ET, 19:00 = 20:00 Tunis = US 2 PM ET
+POST_AT = {"a": "13:00", "b": "19:00", "c": "22:00", "d": "22:00"}  # UTC, next day: 13:00 = 14:00 Tunis = US 8 AM ET, 19:00 = 20:00 Tunis = US 2 PM ET, 22:00 = 23:00 Tunis = US 5 PM ET (extra Shorts: the "[batch]" lines of winners.md, one per day)
 WORLDS = [  # a starting point per Short, another one every time (they come back after 8 nights)
     "A school: a teacher, a headmaster or the best student owns a rule.",
     "A judge, a court or a police station where one small thing is a crime.",
@@ -77,7 +77,7 @@ WORLDS = [  # a starting point per Short, another one every time (they come back
 
 
 def world(slot, day):
-    return WORLDS[(day.toordinal() * 2 + "abc".index(slot)) % len(WORLDS)]
+    return WORLDS[(day.toordinal() * 2 + "abcd".index(slot)) % len(WORLDS)]
 
 
 IDEAS = os.path.join(ROOT, "OWNER_IDEAS.md")  # one idea per "- " line; slot a takes the first one each night and removes it
@@ -86,13 +86,13 @@ IDEAS = os.path.join(ROOT, "OWNER_IDEAS.md")  # one idea per "- " line; slot a t
 WINNERS = os.path.join(ROOT, "winners.md")  # proven formats: slot b (wordless relatable Short, RELATE.md) takes the first one each night and removes it
 
 
-def idea_file(slot): return WINNERS if slot == "b" else IDEAS
+def idea_file(slot): return WINNERS if slot in "bcd" else IDEAS
 
 
 def owner_idea(slot):
     f = idea_file(slot)
-    lines = open(f, encoding="utf-8").read().splitlines() if slot in "ab" and os.path.exists(f) else []
-    return next((l for l in lines if l.startswith("- ")), None)
+    lines = open(f, encoding="utf-8").read().splitlines() if os.path.exists(f) else []
+    return next((l for l in lines if l.startswith("- [batch]" if slot in "cd" else "- ")), None)
 
 
 T0 = time.time()
@@ -170,20 +170,26 @@ def main():
     idea = owner_idea(slot)
     now = dt.datetime.now(dt.timezone.utc)
     day = now.strftime("%Y%m%d")
-    relate = slot == "b"
+    relate = slot in "bcd"
+    if slot in "cd" and not idea:
+        print("no extra Shorts left in winners.md: nothing to do"); return
     theme = f"THE OWNER'S OWN IDEA, build exactly this premise and make it great: {idea[2:]}" if idea else world(slot, now)
     slot_t = now.replace(hour=int(hhmm[:2]), minute=int(hhmm[3:]), second=0, microsecond=0)
     if slot_t < now + dt.timedelta(hours=2):  # not enough time to render: same slot tomorrow
         slot_t += dt.timedelta(days=1)
+    if slot in "cd":  # extra Shorts queue up behind each other, one per day
+        taken = {json.load(open(f, encoding="utf-8")).get("postAt") for f in glob.glob(os.path.join(ROOT, "queue", "hx*.json"))}
+        while slot_t.strftime("%Y-%m-%dT%H:%M:00Z") in taken:
+            slot_t += dt.timedelta(days=1)
     post_at = slot_t.strftime("%Y-%m-%dT%H:%M:00Z")
     jid = ("test_dir_" if test else "hx") + day + slot
     n = 2
     while os.path.exists(os.path.join(ROOT, "queue", jid + ".json")):
         jid = re.sub(r"_\d+$", "", jid) + f"_{n}"; n += 1
-    if not test and any(p.get("handmade") and p.get("postAt") == post_at for p in (json.load(open(f, encoding="utf-8")) for f in glob.glob(os.path.join(ROOT, "queue", "hx*.json")))):
-        print("this post time already has a hand-made Short: nothing to do"); return
+    if not test and any(p.get("postAt") == post_at for p in (json.load(open(f, encoding="utf-8")) for f in glob.glob(os.path.join(ROOT, "queue", "hx*.json")))):
+        print("this post time already has a Short: nothing to do"); return
     if relate:
-        theme = f"THE PROVEN FORMAT TO REMAKE (views of the original | the idea): {idea[2:]}" if idea else "The list of proven formats is empty: invent a new one of the same kind (steps, A / B, 'When I...', 'How X works inside'), not done before."
+        theme = f"THE PROVEN FORMAT TO REMAKE (views of the original | the idea): {idea[2:].replace('[batch] ', '')}" if idea else "The list of proven formats is empty: invent a new one of the same kind (steps, A / B, 'When I...', 'How X works inside'), not done before."
     brief = open(os.path.join(ROOT, "RELATE.md" if relate else "DIRECTOR.md"), encoding="utf-8").read()
     prompt = (f"{brief}\n\n---\nJID = {jid}\nToday is {day}.\n{'' if relate else 'World family for this Short: '}{theme}\nRecent Shorts, all their lines (do NOT repeat premises, jokes or endings):\n{recent()}\n\nHow our Shorts did:\n{results()}\n\n"
               f"Go. Make tonight's Short {jid} now, following every step above.")
