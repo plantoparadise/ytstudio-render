@@ -1,0 +1,132 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261223a_2",
+ "format": "short",
+ "handmade": true,
+ "music": "titan",
+ "voices": "gemini",
+ "seed": 57,
+ "chunk": 72,
+ "tail": 0.5,
+ "captionStyle": "aura",
+ "ambience": 0.04,
+ "title": "In this town, nobody touches the Dragon",
+ "caption": "Nobody touches the Dragon. My friend had to sneeze. Who's your friend that would do this?",
+ "description": "Nobody touches the Dragon. My friend had to sneeze. Who's your friend that would do this?",
+ "hashtags": [
+  "#inthistown",
+  "#museum",
+  "#animation",
+  "#funny",
+  "#shorts"
+ ],
+ "segments": [
+  {
+   "say": "In this town, nobody touches the DRAGON.",
+   "who": "hero"
+  },
+  {
+   "say": "My friend has to SNEEZE.",
+   "who": "hero"
+  },
+  {
+   "pause": 4.25
+  },
+  {
+   "pause": 3.4
+  },
+  {
+   "say": "FIFTY years I guarded that DRAGON!",
+   "who": "king",
+   "style": "a furious old museum keeper, loud, deep, dramatic and offended"
+  },
+  {
+   "say": "I didn't TOUCH it...",
+   "who": "farmer",
+   "style": "a shy, gentle young farmer, scared, small shaky voice, very innocent"
+  },
+  {
+   "say": "You point. I'll LIFT.",
+   "who": "hero",
+   "style": "a very calm, deep young man, quiet, warm and sure"
+  },
+  {
+   "pause": 6.3
+  },
+  {
+   "say": "Sir... that's a CHICKEN.",
+   "who": "farmer",
+   "style": "a shy, gentle young farmer, polite and completely sure, a little surprised, plain and innocent"
+  },
+  {
+   "pause": 8.6
+  }
+ ],
+ "sfx": [
+  [
+   1.2,
+   "impact",
+   0.5
+  ],
+  [
+   "s2+0.9",
+   "real/sneeze_dragon",
+   0.9
+  ],
+  [
+   "s2+3.6",
+   "cut",
+   "s2e"
+  ],
+  [
+   "s3+0.03",
+   "wall",
+   0.85
+  ],
+  [
+   "s7+0.35",
+   "whoosh",
+   0.6
+  ],
+  [
+   "s7+5.3",
+   "shing",
+   0.45
+  ],
+  [
+   "s9+0.2",
+   "real/whoomp",
+   0.7
+  ],
+  [
+   "s9+1.7",
+   "real/bawk_dragon",
+   0.6
+  ],
+  [
+   "s9+4.2",
+   "impact",
+   0.55
+  ],
+  [
+   "s9+5.9",
+   "pop",
+   0.6
+  ]
+ ],
+ "postAt": "2026-12-24T13:00:00Z",
+ "story": [
+  "In the night museum nobody may touch the great Dragon skeleton, guarded by a tall old curator. The farmer has to sneeze.",
+  "He holds it, turns red, then sneezes: the whole skeleton explodes into bones that hang in the air.",
+  "The curator rages: fifty years he guarded that Dragon. The farmer says he didn't touch it. Hussly: you point, I'll lift.",
+  "Hussly lifts the bones with his aura and the farmer shows where they go.",
+  "It was never a dragon. 'Sir, that's a chicken.' The red flame was its comb. It sprouts feathers, clucks, sits on the curator and lays an egg; the chick gets the farmer's hat."
+ ],
+ "drop": "s3+0.02",
+ "musicMap": {
+  "drop": "s3+0.02",
+  "quiet": "s8-0.1",
+  "drop2": "s9+0.15"
+ }
+}
