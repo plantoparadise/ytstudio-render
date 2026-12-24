@@ -78,6 +78,12 @@ def story(channel, job, plan):
     else:
         npx("render", "Story", os.path.join(job, "video.mp4"), f"--props={pp}", "--concurrency=100%")
     desc = plan.get("description", "").strip() + "\n\n" + " ".join(plan.get("hashtags", ["#shorts"]))
+    if any(b.get("chapter") for b in beats):  # YouTube chapters, from the real length of the voice
+        t, ch_ = 0, []
+        for b in beats:
+            if b.get("chapter"): ch_.append(f"{ts(t / FPS)} {b['chapter']}")
+            t += b["dur"]
+        desc = plan.get("description", "").strip() + "\n\n" + "\n".join(ch_) + "\n\n" + " ".join(plan.get("hashtags", []))
     if plan["kind"] == "toon" and plan.get("format") != "short":
         tp = os.path.join(job, "thumb_props.json"); json.dump(plan.get("thumb") or {}, open(tp, "w", encoding="utf-8"))
         npx("still", "ToonThumb", os.path.join(job, "thumb.jpg"), f"--props={tp}", "--image-format=jpeg", "--jpeg-quality=92")

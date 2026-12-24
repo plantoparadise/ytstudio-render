@@ -12,7 +12,8 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 from director import REPO, notify  # noqa: E402
 from toon_night import git_push  # noqa: E402
 
-ORDER = ["companies", "evolution", "dinosaurs", "codes", "map"]
+ORDER = ["companies", "evolution", "dinosaurs", "codes", "map", "monster"]
+POST_ON = {"lab20261229": "20261226"}  # the owner wants the Kraken first; the T. rex moved to the 29th
 POST = 17  # UTC = 18:00 Tunis, noon in New York, 17:00 in London; far from the What-if (10:45) and the Shorts (13:00, 19:00)
 SFX = "whoosh pop ding boom splash rumble siren buzz tick creak paper stamp riser poof snap timestop jet".split()
 Q = lambda j: os.path.join(ROOT, "queue", j + ".json")
@@ -181,7 +182,7 @@ def write():
     bad = problems(jid)
     if bad: stop("; ".join(bad))
     p = load(jid); p["beats"][-1].update(hold=2.2, sfx=[dict(n="pop", at=48, v=.35), dict(n="ding", at=52, v=.3)])  # button press sounds
-    plan = {**p, "kind": "lab", "lab": fmt, "channel": "toon", "format": "long", "madeAt": now().isoformat(timespec="minutes"), "postAt": at.strftime("%Y-%m-%dT%H:%M:00Z"), "cfg": {"voice": p["voice"], "speed": p["speed"], "cast": p.get("cast", {})}}
+    plan = {**p, "kind": "lab", "lab": fmt, "channel": "toon", "format": "long", "madeAt": now().isoformat(timespec="minutes"), "postAt": dt.datetime.strptime(POST_ON.get(jid, at.strftime("%Y%m%d")), "%Y%m%d").strftime(f"%Y-%m-%dT{POST:02d}:00:00Z"), "cfg": {"voice": p["voice"], "speed": p["speed"], "cast": p.get("cast", {})}}
     for k in ("voice", "speed", "cast"): plan.pop(k, None)
     json.dump(plan, open(Q(jid), "w", encoding="utf-8"), ensure_ascii=False); register(fmt)
     git_push(f"lab: {jid} {plan['title']}", *keep, f"queue/{jid}.json", "video/src/lab/index.ts"); give(jid)

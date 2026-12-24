@@ -217,7 +217,7 @@ const when = iso => { if (!iso) return "now"; const d = new Date(iso), s = (d - 
 const clock = d => new Date(d).toLocaleTimeString([], {hour:"2-digit", minute:"2-digit", hour12:false});
 let PR = {}, RUNS = JSON.parse(localStorage.runs || "[]"), busy = false;
 // the daily plan, UTC. until = last day of a trial
-const PLAN = [["10:45","What-if video","toon"],["13:00","Short","director"],["17:00","New format trial","lab","2026-12-28"],["19:00","Short","director"]];
+const PLAN = [["10:45","What-if video","toon"],["13:00","Short","director"],["17:00","New format trial","lab","2026-12-29"],["19:00","Short","director"]];
 const ROBOTS = {director:"Shorts", toon:"What-if video", lab:"New format trials"}, DOING = {director:"Making the Shorts", toon:"Making a What-if video", lab:"Making a new-format video", hussly:"Final render of a Short"};
 function today(){
   const live = RUNS.filter(r => r.status !== "completed" && DOING[r.name]), seen = new Set();
