@@ -32,7 +32,7 @@ export const Berries: React.FC<P> = ({ b, f, t, dur }) => {
       if (from < to && i >= from) { s = pop(f, start, 9); if (s <= 0) return null; }
       return <g key={i} transform={`translate(${X},${Y}) scale(${s})`}><circle r={42} fill="#ff2f6d" stroke={INK} strokeWidth={8} /><circle cx={-13} cy={-14} r={11} fill="#fff" /><path d="M0,-42 q6,-16 20,-18" stroke="#1d6b3a" strokeWidth={7} fill="none" /></g>;
     })}
-    {b.count !== false && <g transform={`translate(${x0},${y0 - 600})`}><Label x={0} y={0} s={96} c={dead ? '#ff8a7a' : '#fff'}>{dead ? 'DEAD' : (() => { const p = clamp((f - t0) / (t1 - t0)); return `${Math.round(lerp(from, to, p))} left`; })()}</Label></g>}
+    {b.count !== false && <g transform={`translate(${x0},${y0 - 600})`}><Label x={0} y={0} s={96} c={dead ? '#ff8a7a' : '#fff'}>{dead ? 'DEAD' : (() => { const p = clamp((f - t0) / (t1 - t0)); return p >= 1 && b.end ? b.end : `${Math.round(lerp(from, to, p))} left`; })()}</Label></g>}
   </g>;
 };
 
@@ -64,7 +64,7 @@ export const Graph: React.FC<P> = ({ b, f, t, dur, uid }) => {
 };
 
 /** The one family line, growing as a vine from the founder to the last one. step = how many knots are lit. */
-const KNOTS: [number, number, string, string, string][] = [[240, 850, 'moss', 'Moss', 'day 0'], [560, 690, 'pip', 'Pip', 'day 112'], [900, 790, 'biggs', 'Biggs', 'day 1,973'], [1240, 600, 'blue', 'a traveller', 'day 2,707'], [1620, 500, 'last', 'the last one', 'day 4,728']];
+const KNOTS: [number, number, string, string, string][] = [[240, 850, 'moss', 'Moss', 'day 0'], [560, 690, 'pip', 'Pip', 'day 112'], [900, 790, 'biggs', 'Biggs', 'day 1,973'], [1240, 600, 'back', 'back to the rock', 'day 2,717'], [1620, 500, 'last', 'the last one', 'day 4,728']];
 export const Tree: React.FC<P> = ({ b, f, t, dur, uid }) => {
   const from: number = b.from ?? 0, step: number = b.step ?? 5, grow = lerp(from, step, ease((f / dur) * 1.25));
   return <g>

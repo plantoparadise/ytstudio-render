@@ -4,7 +4,7 @@ import { AbsoluteFill, useCurrentFrame } from 'remotion';
 import type { ShotProps } from '../Lab';
 import { Mood, mix, pop } from '../../atlas/Atlas';
 import { Backdrop, Bush, Creature, FAM, FONT, Gene, INK, Raft, SKY, SkyK, Sign, WHO, clamp, ease, hash, lerp } from './kit';
-import { Isle, Land, POS, SeaMap } from './world';
+import { Isle, Land, POS, SeaMap, liveBushes } from './world';
 import { Berries, Deer, Graph, GeneCard, Tree, Worlds } from './extra';
 
 type Actor = { who?: string; gene?: Gene; x: number; y?: number; s?: number; to?: number; yto?: number; t0?: number; t1?: number; mood?: Mood; mood2?: Mood; when?: number; look?: [number, number]; sleep?: boolean; wake?: number; eat?: boolean; walk?: boolean; hop?: number; baby?: boolean; flip?: boolean; pop?: number; say?: string; tag?: string; raft?: boolean; cap?: boolean; z?: number; fall?: number; fade?: number };
@@ -50,7 +50,8 @@ export const Shot: React.FC<ShotProps> = ({ b, g, i }) => {
   const e = ease(f / dur), punch = b.punch !== undefined && f > b.punch * dur ? 1 + 0.08 * pop(f, b.punch * dur, 8) : 1;
   const shake = b.quake !== undefined && f > b.quake * dur ? Math.sin(f * 2.4) * 18 * Math.exp(-(f - b.quake * dur) / 14) : 0;
   const cam = `translate(${960 + shake},${540 + shake * 0.6}) scale(${lerp(c0[2], c1[2], e) * punch}) translate(${-lerp(c0[0], c1[0], e)},${-lerp(c0[1], c1[1], e)})`;
-  const talk = b.amp?.[f] ?? 0, d: number = Math.round(b.day2 !== undefined ? lerp(b.day, b.day2, ease((f / dur - 0.08) / 0.8)) : b.day ?? 0);
+  const step: number[] | undefined = b.steps?.filter((s: number[]) => f >= s[0] * dur).pop();
+  const talk = b.amp?.[f] ?? 0, d: number = step ? step[1] : Math.round(b.day2 !== undefined ? lerp(b.day, b.day2, ease((f / dur - 0.08) / 0.8)) : b.day ?? 0);
   const actors: Actor[] = b.actors ?? [], bushes: B[] = b.bushes ?? [];
   const acts = actors.map((a, n) => <Act key={n} a={a} f={f} t={t} dur={dur} talk={b.by && (a.say ?? a.who) === b.by ? talk : 0} k={n} />);
   const plants = (front: boolean) => bushes.filter((o) => ((o.y ?? 800) > 900) === front).map((o, n) => {
@@ -76,7 +77,7 @@ export const Shot: React.FC<ShotProps> = ({ b, g, i }) => {
   if (k === 'worlds') body = <g transform={cam}><Worlds b={b} f={f} t={t} dur={dur} /></g>;
   if (k === 'deer') body = <g transform={cam}><Deer b={b} f={f} t={t} dur={dur} uid={uid} /></g>;
 
-  const sign = b.sign ?? (b.day !== undefined && b.clock !== false ? ['DAY', `${d.toLocaleString('en-US')}`] : null);
+  const sign = b.bush_count ? ['BUSHES', `${liveBushes(d, b.isle)}`] : b.sign ?? (b.day !== undefined && b.clock !== false ? ['DAY', `${d.toLocaleString('en-US')}`] : null);
   return <AbsoluteFill><svg viewBox="0 0 1920 1080" width="100%" height="100%">
     <radialGradient id={`vg${uid}`} r="0.75"><stop offset="0.6" stopColor="#0a1030" stopOpacity={0} /><stop offset="1" stopColor="#0a1030" stopOpacity={0.4} /></radialGradient>
     {body}

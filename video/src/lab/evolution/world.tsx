@@ -58,7 +58,7 @@ export const SeaMap: React.FC<{ d: number; sky: SkyK; t: number; hi?: number; na
         <Land rx={rx} ry={ry} sky={sky} seed={i + 9} t={t + i * 20} thick={22} />
         {BU[i].map(([x, y], k) => { const v = S.b[i][k], X2 = (x / r) * rx * 0.85, Y2 = (y / r) * ry * 0.82 - 8; return v === 'x' ? <path key={k} d={`M${X2 - 5},${Y2 - 5} l10,10 m0,-10 l-10,10`} stroke="#7a5536" strokeWidth={3.5} /> : <g key={k}><circle cx={X2} cy={Y2} r={6 + +v} fill="#23804a" stroke={INK} strokeWidth={2.5} />{+v > 2 && <circle cx={X2 + 2} cy={Y2 - 2} r={3.5} fill="#ff2f6d" />}</g>; })}
         {cr.map((o) => { const [x, y, fam, g, , , id] = o, ph = t / 30 + id, X2 = (x / 100 / r) * rx * 0.85 + Math.sin(ph) * 9, Y2 = (y / 100 / r) * ry * 0.82 - 8 + Math.cos(ph * 1.4) * 7, rr = cr.length < 8 ? 19 : 13; return <g key={id} transform={`translate(${X2},${Y2})`}><circle r={rr * (1 + g / 400)} fill={FAM[fam]} stroke={INK} strokeWidth={3.5} /><circle cx={-4.5} cy={-3} r={4} fill="#fff" /><circle cx={4.5} cy={-3} r={4} fill="#fff" /><circle cx={-4} cy={-3} r={2} fill={INK} /><circle cx={5} cy={-3} r={2} fill={INK} /></g>; })}
-        {(names || nums) && <text y={nums ? 24 : [ry + 72, -ry - 26, -ry * 0.62, ry + 52][i]} textAnchor="middle" fontFamily={FONT} fontSize={nums ? 96 : 50} fill="#fff" stroke={INK} strokeWidth={nums ? 18 : 10} paintOrder="stroke">{nums ? `${cr.length}` : ISLE_NAME[i]}</text>}
+        {(names || nums) && <text y={nums ? 24 : [ry + 72, -ry - 26, -ry * 0.62, -ry * 0.55][i]} textAnchor="middle" fontFamily={FONT} fontSize={nums ? 96 : 50} fill="#fff" stroke={INK} strokeWidth={nums ? 18 : 10} paintOrder="stroke">{nums ? `${cr.length}` : ISLE_NAME[i]}</text>}
       </g>;
     })}
   </g>;

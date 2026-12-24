@@ -1,6 +1,6 @@
 // Re-runs the filmed world and saves what the film draws: every creature and every bush, every ten days.
 const fs=require('fs'),path=require('path');const {run,P,SEED}=require('./sim.js');
-const want=new Set([35,111,112,113,515,943,944,945,1842,1843,1844,1973,2707,4727,4728]);
+const want=new Set([34,35,111,112,113,515,943,944,945,993,1842,1843,1844,1973,2707,4715,4727,4728]);
 const snaps={},bushes=[];let prev={};const marks={};
 const r=run(SEED,{...P,noBreak:true,days:5601},(d,I)=>{
   if(!bushes.length)I.forEach(i=>bushes.push(i.bush.map(b=>[Math.round(b.x*1000)/1000,Math.round(b.y*1000)/1000])));

@@ -11,7 +11,7 @@ for part in sorted(glob.glob(os.path.join(HERE, 'part*.py'))):
     exec(open(part, encoding='utf-8').read())
 script = dict(
     title="They Escaped the Greedy Ones. Then One Washed Ashore.",
-    description="We built four islands of tiny creatures, let them evolve, and never touched them again. One family got away from the hungry ones and built a paradise. Then a stranger washed up on the beach.\n\nWhich family would you have bet on?\n\nSources:\nOur own simulation: four islands, 3,018 creatures, then 1,000 repeat runs.\nhttps://en.wikipedia.org/wiki/St._Matthew_Island\nhttps://en.wikipedia.org/wiki/Evolutionary_suicide",
+    description="We built four islands of tiny creatures, let them evolve, and never touched them again. Out of thousands of runs, we filmed the most dramatic one. One family got away from the hungry ones and built a paradise. Then a stranger washed up on the beach.\n\nWhich family would you have bet on?\n\nSources:\nOur own simulation: four islands, 3,018 creatures, then 1,000 repeat runs.\nhttps://en.wikipedia.org/wiki/St._Matthew_Island\nhttps://en.wikipedia.org/wiki/Evolutionary_suicide",
     tags=["evolution", "evolution simulator", "natural selection", "simulation", "tragedy of the commons", "science story", "nature documentary", "genetics", "survival", "artificial life"],
     hashtags=["#evolution", "#simulation", "#science"],
     voice="bm_george", speed=1.04,
