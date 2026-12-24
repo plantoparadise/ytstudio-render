@@ -10,7 +10,8 @@
    "status": "posting",
    "rendered": "2026-12-20T23:12+00:00",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/3c422147691a904e6cbe722a508d6b5238cfe8aa/hx20261220a_2.mp4",
-   "postedAt": "2026-12-21T13:40+00:00"
+   "postedAt": "2026-12-21T13:40+00:00",
+   "size": 6463337
   },
   {
    "jid": "hx20261220b_2",
@@ -22,19 +23,8 @@
    "status": "posting",
    "rendered": "2026-12-20T23:41+00:00",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/c85f7e798e9d3cb8431ace24b9e313785c410487/hx20261220b_2.mp4",
-   "postedAt": "2026-12-21T19:35+00:00"
-  },
-  {
-   "jid": "test_tn20261221",
-   "title": "What If You Could Pause Time Whenever You Wanted?",
-   "format": "long",
-   "postAt": "2026-12-22T10:45:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/test_tn20261221/video.mp4",
-   "duration": 415.5,
-   "status": "test",
-   "rendered": "2026-12-21T14:29+00:00",
-   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/test_tn20261221/thumb.jpg",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/806e4e00752ae5661f5ba6c6b1b6df18a2b31d0e/test_tn20261221.mp4"
+   "postedAt": "2026-12-21T19:35+00:00",
+   "size": 5520426
   },
   {
    "jid": "hx20261221a",
@@ -46,7 +36,8 @@
    "status": "posting",
    "rendered": "2026-12-21T23:20+00:00",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/18b3876a19c976dbd13185ea190142123795bcfd/hx20261221a.mp4",
-   "postedAt": "2026-12-22T13:50+00:00"
+   "postedAt": "2026-12-22T13:50+00:00",
+   "size": 4128058
   },
   {
    "jid": "hx20261221b",
@@ -58,7 +49,8 @@
    "status": "posting",
    "rendered": "2026-12-22T00:10+00:00",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f8cb0aa02c78cf7e35caf4644dd604e97f61977f/hx20261221b.mp4",
-   "postedAt": "2026-12-22T19:00+00:00"
+   "postedAt": "2026-12-22T19:00+00:00",
+   "size": 4907668
   },
   {
    "jid": "tn20261222",
@@ -71,7 +63,8 @@
    "rendered": "2026-12-22T06:06+00:00",
    "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/tn20261222/thumb.jpg",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/556327eca9d6bde7af10a6553f673d0ca03d142b/tn20261222.mp4",
-   "postedAt": "2026-12-22T11:18+00:00"
+   "postedAt": "2026-12-22T11:18+00:00",
+   "size": 65009862
   },
   {
    "jid": "hx20261222b",
@@ -83,7 +76,8 @@
    "status": "posting",
    "rendered": "2026-12-23T00:22+00:00",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/c2082d5f32a32925bbe65a7ae1c4da8ad8a9c16e/hx20261222b.mp4",
-   "postedAt": "2026-12-23T19:00+00:00"
+   "postedAt": "2026-12-23T19:00+00:00",
+   "size": 3948454
   },
   {
    "jid": "hx20261223a",
@@ -95,7 +89,8 @@
    "status": "posting",
    "rendered": "2026-12-23T03:26+00:00",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/64eb4b6b521d4b198e5f4342f34b43144d39cda5/hx20261223a.mp4",
-   "postedAt": "2026-12-23T13:00+00:00"
+   "postedAt": "2026-12-23T13:00+00:00",
+   "size": 6117392
   },
   {
    "jid": "tn20261223",
@@ -108,30 +103,8 @@
    "rendered": "2026-12-23T05:52+00:00",
    "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/tn20261223/thumb.jpg",
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/4d4fbae79ac78fc6a58ce1a1e0a6011517a98546/tn20261223.mp4",
-   "postedAt": "2026-12-23T10:45+00:00"
-  },
-  {
-   "jid": "test_tn20261223",
-   "title": "What If You Could Pause Time Whenever You Wanted?",
-   "format": "long",
-   "postAt": "2026-12-24T10:45:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/test_tn20261223/video.mp4",
-   "duration": 415.5,
-   "status": "test",
-   "rendered": "2026-12-23T15:16+00:00",
-   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/test_tn20261223/thumb.jpg",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/25dad763046c69eac48e959b72593764c222335f/test_tn20261223.mp4"
-  },
-  {
-   "jid": "ts20261223",
-   "title": "You can pause time. But there's a catch...",
-   "format": "short",
-   "postAt": null,
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/ts20261223/video.mp4",
-   "duration": 44.56666666666667,
-   "status": "test",
-   "rendered": "2026-12-23T15:00+00:00",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/b63a3f451c1a67d9e2420a1996e0362b1ab56c93/test_ts20261223.mp4"
+   "postedAt": "2026-12-23T10:45+00:00",
+   "size": 58704475
   },
   {
    "jid": "lab20261224",
@@ -143,7 +116,8 @@
    "status": "ready",
    "rendered": "2026-12-23T20:31+00:00",
    "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261224/thumb.jpg",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f8d68f2ac735f6fa09ca571cef22d720672c0cf8/lab20261224.mp4"
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f8d68f2ac735f6fa09ca571cef22d720672c0cf8/lab20261224.mp4",
+   "size": 39902874
   },
   {
    "jid": "hx20261223a_2",
@@ -154,7 +128,8 @@
    "duration": 42.025,
    "status": "ready",
    "rendered": "2026-12-24T00:28+00:00",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/e2d1aa13341022f3e90241edf3ed558b0cb4100a/hx20261223a_2.mp4"
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/e2d1aa13341022f3e90241edf3ed558b0cb4100a/hx20261223a_2.mp4",
+   "size": 4886979
   },
   {
    "jid": "tn20261224",
@@ -166,7 +141,8 @@
    "status": "ready",
    "rendered": "2026-12-24T05:41+00:00",
    "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/tn20261224/thumb.jpg",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/24474b1a4220c0ab150a2865e5d7bbc98468e65a/tn20261224.mp4"
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/24474b1a4220c0ab150a2865e5d7bbc98468e65a/tn20261224.mp4",
+   "size": 26393993
   },
   {
    "jid": "lab20261225",
@@ -178,7 +154,8 @@
    "status": "ready",
    "rendered": "2026-12-24T08:08+00:00",
    "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261225/thumb.jpg",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/a392dccfbb44b324d87055f045495b138d2c4264/lab20261225.mp4"
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/a392dccfbb44b324d87055f045495b138d2c4264/lab20261225.mp4",
+   "size": 46942846
   }
  ],
  "updated": "2026-12-24T08:08+00:00"
