@@ -1,0 +1,7581 @@
+{
+"title": "She Raised a T. rex. Now Her Arm Is in Its Mouth.",
+"description": "A school bus driver in a small Ohio town hatches a Tyrannosaurus rex in her garage and raises it from three and a half pounds to several tons, using real dinosaur science: how fast it grows, what it eats, how hard it bites, what it can hear, and who could stop it. The town expects trouble. The trouble that arrives is not the one anybody was watching for.\n\nWould you have let Gary stay on your street?\n\nGary, Nora and the town are invented. The science is not.\n\nSources:\nhttps://en.wikipedia.org/wiki/Tyrannosaurus\nhttps://en.wikipedia.org/wiki/Specimens_of_Tyrannosaurus\nhttps://en.wikipedia.org/wiki/Physiology_of_dinosaurs\nhttps://en.wikipedia.org/wiki/Feathered_dinosaur\nhttps://en.wikipedia.org/wiki/Trichomonas_gallinae\nhttps://en.wikipedia.org/wiki/Medullary_bone\nhttps://en.wikipedia.org/wiki/Parthenogenesis\nhttps://en.wikipedia.org/wiki/Kleiber%27s_law\nhttps://en.wikipedia.org/wiki/School_bus\nhttps://en.wikipedia.org/wiki/Rock_dove\nhttps://en.wikipedia.org/wiki/Footspeed\nhttps://en.wikipedia.org/wiki/Atmosphere_of_Earth\nhttps://en.wikipedia.org/wiki/Geological_history_of_oxygen",
+"tags": [
+"dinosaurs",
+"t rex",
+"tyrannosaurus rex",
+"dinosaur story",
+"what dinosaurs were really like",
+"paleontology",
+"dinosaur science",
+"animated story",
+"t rex growth",
+"science story"
+],
+"hashtags": [
+"#dinosaurs",
+"#trex",
+"#science"
+],
+"voice": "am_michael",
+"speed": 1.04,
+"cast": {
+"nora": [
+"af_heart",
+1.04
+],
+"dale": [
+"am_onyx",
+1.02
+],
+"vet": [
+"bf_emma",
+1.02
+],
+"chief": [
+"am_fenrir",
+1.02
+]
+},
+"song": "sneaky",
+"thumb": {
+"words": [
+"DON'T",
+"BITE."
+]
+},
+"beats": [
+{
+"say": "Nora's arm is inside a Tyrannosaurus rex, all the way to the shoulder.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 270,
+"y": 500,
+"s": 9.0,
+"arm": [
+1250,
+800
+],
+"deep": [
+30,
+14
+],
+"open": 0.9,
+"eye": "calm",
+"look": [
+0.6,
+0.4
+]
+},
+{
+"m": "nora",
+"x": 1390,
+"y": 1370,
+"s": 3.0,
+"flip": 1,
+"mood": "scared",
+"look": [
+0.8,
+-0.2
+],
+"reachL": [
+60,
+-120
+]
+}
+],
+"time": "night",
+"cam": [
+900,
+540,
+1.16
+],
+"cam2": [
+960,
+540,
+1.0
+],
+"sfx": [
+{
+"n": "rumble",
+"at": 0.0,
+"v": 0.35
+}
+],
+"song": "sneaky",
+"lamp": 1300
+},
+{
+"say": "The eye watching her is bigger than a baseball.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 640,
+"y": 800,
+"s": 15.0,
+"open": 0.12,
+"eye": "calm",
+"look": [
+0.6,
+0.2
+]
+},
+{
+"p": "ball",
+"x": 1620,
+"y": 480,
+"s": 2.0,
+"at": 0.45
+}
+],
+"time": "night",
+"cam": [
+1020,
+420,
+1.0
+],
+"cam2": [
+960,
+400,
+1.14
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.45,
+"v": 0.2
+}
+]
+},
+{
+"say": "The biggest T. rex tooth was about twelve inches long, root and all.",
+"set": "board",
+"act": [
+{
+"p": "tooth",
+"x": 760,
+"y": 790,
+"s": 2.0
+},
+{
+"p": "ruler",
+"x": 1240,
+"y": 940,
+"s": 1.7,
+"text": "12 inches",
+"at": 0.3
+}
+],
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+960,
+500,
+1.1
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.3,
+"v": 0.2
+}
+]
+},
+{
+"say": "Don't sneeze. Please. Whatever you do, don't sneeze.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 270,
+"y": 500,
+"s": 9.0,
+"arm": [
+1250,
+800
+],
+"deep": [
+30,
+14
+],
+"open": [
+[
+0,
+0.9
+],
+[
+0.5,
+0.78
+],
+[
+1,
+0.9
+]
+],
+"eye": "calm",
+"look": [
+0.6,
+0.4
+]
+},
+{
+"m": "nora",
+"x": 1390,
+"y": 1370,
+"s": 3.0,
+"flip": 1,
+"mood": "scared",
+"look": [
+0.8,
+-0.2
+],
+"reachL": [
+60,
+-120
+],
+"shake": 1
+}
+],
+"time": "night",
+"cam": [
+1180,
+600,
+1.45
+],
+"cam2": [
+1150,
+590,
+1.55
+],
+"lamp": 1300,
+"by": "nora"
+},
+{
+"say": "Nora drives a school bus. She raised this animal from an egg.",
+"set": "street",
+"act": [
+{
+"p": "bus",
+"x": 900,
+"y": 1010,
+"s": 0.95,
+"to": [
+1180,
+1010
+],
+"k": 1
+},
+{
+"m": "nora",
+"x": 1525,
+"y": 832,
+"s": 0.42,
+"mood": "happy"
+},
+{
+"r": 1,
+"age": 2.3,
+"x": 400,
+"y": 850,
+"s": 1.5,
+"pose": "stand",
+"eye": "happy"
+}
+],
+"time": "dusk",
+"cam": [
+960,
+640,
+1.05
+],
+"cam2": [
+960,
+640,
+1.15
+]
+},
+{
+"say": "So why is her arm in there? And what happens when the mouth starts to close?",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 270,
+"y": 500,
+"s": 9.0,
+"arm": [
+1250,
+800
+],
+"deep": [
+30,
+14
+],
+"open": [
+[
+0,
+0.9
+],
+[
+0.55,
+0.9
+],
+[
+1,
+0.45
+]
+],
+"eye": "sly",
+"look": [
+0.6,
+0.4
+]
+},
+{
+"m": "nora",
+"x": 1390,
+"y": 1370,
+"s": 3.0,
+"flip": 1,
+"mood": "shock",
+"look": [
+0.8,
+-0.2
+],
+"reachL": [
+60,
+-120
+]
+}
+],
+"time": "night",
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+900,
+540,
+1.12
+],
+"sfx": [
+{
+"n": "creak",
+"at": 0.55,
+"v": 0.35
+},
+{
+"n": "riser",
+"at": 0.4,
+"v": 0.25
+}
+],
+"lamp": 1300,
+"hold": 0.5
+},
+{
+"say": "It starts with an egg in Nora's garage, weighing about five and a half pounds.",
+"set": "garage",
+"act": [
+{
+"p": "blanket",
+"x": 940,
+"y": 930,
+"s": 2.0
+},
+{
+"p": "egg",
+"x": 940,
+"y": 900,
+"s": 1.5
+},
+{
+"m": "nora",
+"x": 1480,
+"y": 930,
+"s": 1.35,
+"flip": 1,
+"mood": "bored",
+"reach": [
+60,
+-130
+],
+"hold": "clipboard"
+}
+],
+"tag": [
+"DAY ONE",
+"egg: 5.5 lb"
+],
+"cam": [
+1020,
+700,
+1.3
+],
+"cam2": [
+980,
+730,
+1.45
+],
+"wipe": 1,
+"song": "tender",
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.0,
+"v": 0.2
+}
+],
+"lamp": 940
+},
+{
+"say": "That is smaller than the biggest bird eggs alive today.",
+"set": "board",
+"act": [
+{
+"p": "cline",
+"x": 960,
+"y": 860,
+"s": 1.0
+},
+{
+"p": "egg",
+"x": 640,
+"y": 860,
+"s": 1.5
+},
+{
+"p": "egg",
+"x": 1300,
+"y": 860,
+"s": 1.75,
+"c": "x"
+},
+{
+"p": "label",
+"x": 640,
+"y": 960,
+"s": 1,
+"text": "T. rex"
+},
+{
+"p": "label",
+"x": 1300,
+"y": 960,
+"s": 1,
+"text": "biggest bird egg"
+}
+],
+"cam": [
+960,
+640,
+1.1
+],
+"cam2": [
+960,
+660,
+1.18
+]
+},
+{
+"say": "At six fifteen in the morning, it moves.",
+"set": "garage",
+"act": [
+{
+"p": "blanket",
+"x": 940,
+"y": 930,
+"s": 2.0
+},
+{
+"p": "egg",
+"x": 940,
+"y": 900,
+"s": 1.5,
+"k": 1
+},
+{
+"p": "clock",
+"x": 1500,
+"y": 380,
+"s": 1.3
+}
+],
+"cam": [
+960,
+720,
+1.5
+],
+"cam2": [
+940,
+760,
+1.75
+],
+"time": "dawn",
+"sfx": [
+{
+"n": "tick",
+"at": 0.1,
+"v": 0.3
+},
+{
+"n": "creak",
+"at": 0.55,
+"v": 0.3
+}
+],
+"lamp": 940
+},
+{
+"say": "Then out comes three point seven pounds of T. rex.",
+"set": "garage",
+"act": [
+{
+"p": "blanket",
+"x": 940,
+"y": 930,
+"s": 2.0
+},
+{
+"p": "shell",
+"x": 900,
+"y": 915,
+"s": 1.5
+},
+{
+"r": 1,
+"age": 0,
+"x": 960,
+"y": 890,
+"s": 1.5,
+"pop": 0.2,
+"eye": "wide",
+"chirp": 1,
+"head": [
+[
+0,
+20
+],
+[
+0.45,
+-20
+],
+[
+0.7,
+14
+],
+[
+1,
+-4
+]
+]
+},
+{
+"p": "feathers",
+"x": 940,
+"y": 790,
+"s": 1,
+"c": "x",
+"at": 2
+}
+],
+"cam": [
+970,
+740,
+1.6
+],
+"cam2": [
+970,
+730,
+1.75
+],
+"time": "dawn",
+"sfx": [
+{
+"n": "poof",
+"at": 0.2,
+"v": 0.35
+},
+{
+"n": "pop",
+"at": 0.2,
+"v": 0.3
+}
+],
+"lamp": 940
+},
+{
+"say": "He is fluffy. He is mostly eyes. He weighs less than a bag of potatoes.",
+"set": "garage",
+"act": [
+{
+"p": "blanket",
+"x": 940,
+"y": 930,
+"s": 2.0
+},
+{
+"r": 1,
+"age": 0,
+"x": 940,
+"y": 890,
+"s": 2.3,
+"eye": "happy",
+"look": [
+0.6,
+-0.4
+],
+"head": [
+[
+0,
+0
+],
+[
+0.3,
+-18
+],
+[
+0.6,
+14
+],
+[
+1,
+-6
+]
+]
+}
+],
+"cam": [
+1000,
+640,
+1.5
+],
+"cam2": [
+1010,
+620,
+1.65
+],
+"time": "dawn",
+"lamp": 940
+},
+{
+"say": "Scientists think big tyrannosaurs may have hatched in fuzz and lost most of it later.",
+"set": "board",
+"act": [
+{
+"r": 1,
+"age": 0,
+"x": 420,
+"y": 800,
+"s": 2.4,
+"eye": "happy",
+"look": [
+1,
+0
+]
+},
+{
+"r": 1,
+"age": 3,
+"x": 1340,
+"y": 820,
+"s": 2.5,
+"eye": "sly"
+},
+{
+"p": "quest",
+"x": 1350,
+"y": 250,
+"s": 1.0
+},
+{
+"p": "cline",
+"x": 960,
+"y": 850,
+"s": 1.0
+}
+],
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+960,
+560,
+1.07
+]
+},
+{
+"say": "I'm going to call you Gary.",
+"set": "garage",
+"act": [
+{
+"r": 1,
+"age": 0,
+"x": 800,
+"y": 910,
+"s": 2.0,
+"eye": "happy",
+"look": [
+1,
+-0.6
+],
+"neck": 14,
+"chirp": 1
+},
+{
+"m": "nora",
+"x": 1220,
+"y": 930,
+"s": 1.3,
+"flip": 1,
+"mood": "cute",
+"sit": 1,
+"look": [
+0.8,
+0.4
+]
+}
+],
+"cam": [
+1010,
+750,
+1.45
+],
+"cam2": [
+990,
+750,
+1.55
+],
+"time": "dawn",
+"sfx": [
+{
+"n": "pop",
+"at": 0.6,
+"v": 0.2
+}
+],
+"lamp": 940,
+"by": "nora"
+},
+{
+"say": "Gary bites her finger.",
+"set": "garage",
+"act": [
+{
+"r": 1,
+"age": 0,
+"x": 850,
+"y": 910,
+"s": 2.0,
+"eye": "angry",
+"open": [
+[
+0,
+0.7
+],
+[
+0.3,
+0.7
+],
+[
+0.4,
+0.1
+]
+],
+"neck": 6
+},
+{
+"m": "nora",
+"x": 1180,
+"y": 930,
+"s": 1.3,
+"flip": 1,
+"mood": "happy",
+"mood2": "shock",
+"when": 0.4,
+"sit": 1,
+"reach": [
+150,
+-130
+],
+"jump": 0.4
+},
+{
+"p": "bang",
+"x": 985,
+"y": 790,
+"s": 0.6,
+"at": 0.4,
+"until": 0.75
+}
+],
+"cam": [
+1010,
+750,
+1.6
+],
+"time": "dawn",
+"sfx": [
+{
+"n": "snap",
+"at": 0.4,
+"v": 0.35
+}
+],
+"lamp": 940
+},
+{
+"say": "Babies like him seem to have hunted almost at once. Nobody had to teach him.",
+"set": "garage",
+"act": [
+{
+"r": 1,
+"age": 0,
+"x": 260,
+"y": 920,
+"s": 1.8,
+"to": [
+1180,
+920
+],
+"t1": 0.75,
+"eye": "angry",
+"pace": 14
+},
+{
+"g": 1,
+"x": 1400,
+"y": 920,
+"s": 0.9,
+"flip": 1,
+"stare": 1,
+"to": [
+1700,
+500
+],
+"t0": 0.7,
+"t1": 1,
+"fly": 0,
+"flying": 1
+}
+],
+"cam": [
+960,
+720,
+1.25
+],
+"cam2": [
+1060,
+720,
+1.3
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.7,
+"v": 0.2
+}
+],
+"lamp": 940
+},
+{
+"say": "Outside, a pigeon takes note.",
+"set": "yard",
+"act": [
+{
+"p": "birdbath",
+"x": 1220,
+"y": 940,
+"s": 1.6
+},
+{
+"g": 1,
+"x": 1210,
+"y": 646,
+"s": 1.9,
+"flip": 1,
+"stare": 1
+}
+],
+"cam": [
+1200,
+640,
+1.7
+],
+"cam2": [
+1200,
+630,
+2.0
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.4,
+"v": 0.12
+}
+]
+},
+{
+"say": "Now, the neighbor. This is Dale.",
+"set": "yard",
+"act": [
+{
+"m": "dale",
+"x": 1100,
+"y": 960,
+"s": 1.55,
+"mood": "bored",
+"reach": [
+80,
+-150
+],
+"hold": "bowl",
+"hs": 0.34,
+"look": [
+-0.7,
+0.2
+]
+}
+],
+"cam": [
+1080,
+640,
+1.2
+],
+"cam2": [
+1090,
+610,
+1.4
+],
+"song": "silly"
+},
+{
+"say": "Nora. There is a dinosaur in your garage.",
+"set": "yard",
+"act": [
+{
+"m": "dale",
+"x": 1400,
+"y": 960,
+"s": 1.35,
+"flip": 1,
+"mood": "shock",
+"reach": [
+70,
+-200
+]
+},
+{
+"m": "nora",
+"x": 560,
+"y": 960,
+"s": 1.35,
+"mood": "bored",
+"reach": [
+90,
+-130
+]
+},
+{
+"r": 1,
+"age": 0,
+"x": 745,
+"y": 815,
+"s": 0.8,
+"eye": "happy",
+"shadow": 0
+}
+],
+"cam": [
+980,
+650,
+1.15
+],
+"by": "dale"
+},
+{
+"say": "He's three pounds, Dale.",
+"set": "yard",
+"act": [
+{
+"m": "nora",
+"x": 900,
+"y": 960,
+"s": 1.7,
+"mood": "bored",
+"reach": [
+70,
+-130
+],
+"reachL": [
+10,
+-110
+]
+},
+{
+"r": 1,
+"age": 0,
+"x": 1100,
+"y": 800,
+"s": 1.1,
+"eye": "happy",
+"shadow": 0,
+"chirp": 1
+}
+],
+"cam": [
+960,
+640,
+1.35
+],
+"cam2": [
+970,
+620,
+1.45
+],
+"by": "nora"
+},
+{
+"say": "For now! What is he in a year? What does he eat? Who does he eat?",
+"set": "yard",
+"act": [
+{
+"m": "dale",
+"x": 960,
+"y": 1000,
+"s": 2.1,
+"mood": "scared",
+"reach": [
+90,
+-190
+],
+"reachL": [
+-90,
+-200
+],
+"shake": 1
+}
+],
+"cam": [
+960,
+600,
+1.05
+],
+"cam2": [
+960,
+560,
+1.35
+],
+"by": "dale"
+},
+{
+"say": "Dale's questions are all fair. Only one of them turns out to matter, and he never asks it.",
+"set": "yard",
+"act": [
+{
+"m": "dale",
+"x": 1500,
+"y": 940,
+"s": 1.1,
+"flip": 1,
+"mood": "scared",
+"look": [
+0.8,
+0
+]
+},
+{
+"r": 1,
+"age": 0,
+"x": 960,
+"y": 900,
+"s": 0.9,
+"eye": "happy",
+"look": [
+-1,
+0
+]
+},
+{
+"p": "birdbath",
+"x": 420,
+"y": 940,
+"s": 1.5
+},
+{
+"g": 1,
+"x": 410,
+"y": 670,
+"s": 1.7,
+"stare": 1
+}
+],
+"cam": [
+960,
+700,
+1.15
+],
+"cam2": [
+760,
+690,
+1.3
+],
+"hold": 0.4
+},
+{
+"say": "By week six he has eaten a slipper, a phone charger, and most of a chicken dinner.",
+"set": "kitchen",
+"act": [
+{
+"r": 1,
+"age": 0,
+"x": 760,
+"y": 900,
+"s": 2.6,
+"eye": "happy",
+"chew": 1,
+"neck": -6
+},
+{
+"p": "table",
+"x": 1300,
+"y": 930,
+"s": 1.1
+},
+{
+"p": "bowl",
+"x": 1300,
+"y": 718,
+"s": 1.0
+},
+{
+"p": "phone",
+"x": 1150,
+"y": 700,
+"s": 0.9,
+"to": [
+900,
+660
+],
+"t0": 0.25,
+"t1": 0.55,
+"spin": 8,
+"until": 0.6
+}
+],
+"tag": [
+"WEEK SIX",
+"always hungry"
+],
+"cam": [
+960,
+660,
+1.2
+],
+"cam2": [
+900,
+660,
+1.3
+],
+"wipe": 1,
+"song": "ukulele",
+"sfx": [
+{
+"n": "snap",
+"at": 0.55,
+"v": 0.25
+}
+]
+},
+{
+"say": "He is not being bad. He is building a very large animal, very fast.",
+"set": "kitchen",
+"act": [
+{
+"r": 1,
+"age": 0,
+"x": 660,
+"y": 900,
+"s": 2.0,
+"eye": "wide",
+"look": [
+1,
+-0.3
+]
+},
+{
+"p": "fridge",
+"x": 1250,
+"y": 930,
+"s": 1.6
+},
+{
+"p": "quest",
+"x": 850,
+"y": 430,
+"s": 1.0,
+"at": 0.5
+}
+],
+"cam": [
+960,
+640,
+1.15
+],
+"cam2": [
+1060,
+660,
+1.35
+]
+},
+{
+"say": "How fast? Here the scientists start arguing.",
+"set": "board",
+"act": [
+{
+"p": "ccurve",
+"x": 960,
+"y": 780,
+"s": 1.0
+}
+],
+"cam": [
+900,
+520,
+1.12
+],
+"cam2": [
+960,
+540,
+1.0
+],
+"sfx": [
+{
+"n": "creak",
+"at": 0.1,
+"v": 0.2
+}
+]
+},
+{
+"say": "Older studies of the bone rings say that at his peak he gains nearly two thousand pounds a year.",
+"set": "board",
+"act": [
+{
+"p": "ccurve",
+"x": 960,
+"y": 780,
+"s": 1.0
+},
+{
+"p": "cnum",
+"x": 1600,
+"y": 250,
+"s": 1.0,
+"text": "1,900 lb",
+"c": "#ffd34d"
+}
+],
+"cam": [
+880,
+470,
+1.05
+],
+"cam2": [
+840,
+450,
+1.2
+]
+},
+{
+"say": "A newer one says about eight hundred. So let's be polite and use the small number.",
+"set": "board",
+"act": [
+{
+"p": "ccurve",
+"x": 960,
+"y": 780,
+"s": 1.0
+},
+{
+"p": "cnum",
+"x": 1600,
+"y": 620,
+"s": 1.0,
+"text": "800 lb",
+"c": "#7fd9ff"
+}
+],
+"cam": [
+1120,
+600,
+1.2
+],
+"cam2": [
+1150,
+610,
+1.3
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.3,
+"v": 0.2
+}
+]
+},
+{
+"say": "The small number is two pounds of new dinosaur. Every single day.",
+"set": "kitchen",
+"act": [
+{
+"p": "table",
+"x": 960,
+"y": 930,
+"s": 1.6
+},
+{
+"p": "patty",
+"x": 700,
+"y": 626,
+"s": 1.3,
+"at": 0.15
+},
+{
+"p": "patty",
+"x": 850,
+"y": 626,
+"s": 1.3,
+"at": 0.2
+},
+{
+"p": "patty",
+"x": 1000,
+"y": 626,
+"s": 1.3,
+"at": 0.25
+},
+{
+"p": "patty",
+"x": 1150,
+"y": 626,
+"s": 1.3,
+"at": 0.3
+},
+{
+"p": "patty",
+"x": 775,
+"y": 590,
+"s": 1.3,
+"at": 0.35
+},
+{
+"p": "patty",
+"x": 925,
+"y": 590,
+"s": 1.3,
+"at": 0.4
+},
+{
+"p": "patty",
+"x": 1075,
+"y": 590,
+"s": 1.3,
+"at": 0.45
+},
+{
+"p": "patty",
+"x": 850,
+"y": 554,
+"s": 1.3,
+"at": 0.5
+},
+{
+"p": "cnum",
+"x": 960,
+"y": 400,
+"s": 1.0,
+"text": "+2 lb",
+"at": 0.55
+}
+],
+"cam": [
+940,
+620,
+1.3
+],
+"cam2": [
+960,
+600,
+1.45
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.15,
+"v": 0.2
+},
+{
+"n": "pop",
+"at": 0.35,
+"v": 0.2
+},
+{
+"n": "ding",
+"at": 0.55,
+"v": 0.25
+}
+]
+},
+{
+"say": "Nora marks his height on the kitchen wall. She runs out of kitchen.",
+"set": "kitchen",
+"act": [
+{
+"r": 1,
+"age": 1,
+"x": 880,
+"y": 910,
+"s": 2.8,
+"eye": "happy",
+"neck": [
+[
+0,
+-8
+],
+[
+0.7,
+28
+]
+]
+},
+{
+"p": "ruler",
+"x": 1330,
+"y": 930,
+"s": 1.7
+},
+{
+"m": "nora",
+"x": 1640,
+"y": 940,
+"s": 1.2,
+"flip": 1,
+"mood": "bored",
+"mood2": "shock",
+"when": 0.6,
+"reach": [
+80,
+-230
+],
+"hold": "clipboard"
+}
+],
+"tag": [
+"MONTH NINE",
+"taller than the table"
+],
+"cam": [
+960,
+620,
+1.0
+],
+"cam2": [
+960,
+570,
+1.08
+],
+"wipe": 1
+},
+{
+"say": "He needs to stay warm, too. One study put his body at about ninety-seven degrees. Nearly yours.",
+"set": "yard",
+"act": [
+{
+"r": 1,
+"age": 1,
+"x": 820,
+"y": 920,
+"s": 2.6,
+"pose": "stand",
+"eye": "happy",
+"neck": 8
+},
+{
+"p": "thermo",
+"x": 1360,
+"y": 920,
+"s": 1.3,
+"text": "97°F"
+},
+{
+"m": "nora",
+"x": 1730,
+"y": 940,
+"s": 0.95,
+"flip": 1,
+"mood": "happy",
+"hold": "bowl",
+"reach": [
+70,
+-150
+]
+}
+],
+"time": "dawn",
+"cam": [
+1000,
+640,
+1.12
+],
+"cam2": [
+1060,
+640,
+1.25
+]
+},
+{
+"say": "Whether that makes him properly warm-blooded is, naturally, another argument.",
+"set": "museum",
+"act": [
+{
+"m": "man",
+"x": 660,
+"y": 950,
+"s": 1.5,
+"mood": "angry",
+"reach": [
+90,
+-230
+],
+"both": 1,
+"look": [
+1,
+0
+]
+},
+{
+"m": "woman",
+"x": 1260,
+"y": 950,
+"s": 1.5,
+"flip": 1,
+"mood": "smug",
+"reach": [
+50,
+-150
+],
+"hold": "clipboard",
+"look": [
+1,
+0
+]
+},
+{
+"p": "thermo",
+"x": 960,
+"y": 900,
+"s": 1.1
+}
+],
+"cam": [
+960,
+660,
+1.2
+],
+"cam2": [
+960,
+640,
+1.3
+]
+},
+{
+"say": "His eyes face forward, like ours. He can judge distance slightly better than a hawk.",
+"set": "yard",
+"act": [
+{
+"h": 1,
+"age": 1,
+"x": 560,
+"y": 560,
+"s": 7.5,
+"open": 0.0,
+"eye": "calm",
+"look": [
+0.8,
+0.2
+]
+},
+{
+"g": 1,
+"x": 1620,
+"y": 830,
+"s": 1.5,
+"flip": 1,
+"to": [
+1540,
+830
+],
+"peck": 1
+}
+],
+"cam": [
+1000,
+540,
+1.0
+],
+"cam2": [
+840,
+500,
+1.18
+],
+"front": false,
+"sfx": [
+{
+"n": "riser",
+"at": 0.3,
+"v": 0.12
+}
+]
+},
+{
+"say": "His inner ear is long, which suggests he is very good at hearing low sounds.",
+"set": "garage",
+"act": [
+{
+"r": 1,
+"age": 1,
+"x": 900,
+"y": 920,
+"s": 2.7,
+"eye": "shut",
+"head": [
+[
+0,
+0
+],
+[
+0.3,
+0
+],
+[
+0.45,
+16
+],
+[
+1,
+12
+]
+]
+},
+{
+"p": "rings",
+"x": 1700,
+"y": 560,
+"s": 1.0
+},
+{
+"p": "phone",
+"x": 1700,
+"y": 560,
+"s": 1.4
+}
+],
+"time": "night",
+"cam": [
+1100,
+620,
+1.15
+],
+"cam2": [
+1180,
+600,
+1.3
+],
+"sfx": [
+{
+"n": "buzz",
+"at": 0.1,
+"v": 0.2
+}
+]
+},
+{
+"say": "Gary, say something for Grandma.",
+"set": "kitchen",
+"act": [
+{
+"m": "nora",
+"x": 1300,
+"y": 940,
+"s": 1.4,
+"flip": 1,
+"mood": "cute",
+"reach": [
+110,
+-200
+],
+"hold": "phone"
+},
+{
+"r": 1,
+"age": 1,
+"x": 620,
+"y": 920,
+"s": 2.6,
+"eye": "calm",
+"look": [
+1,
+0
+]
+}
+],
+"cam": [
+960,
+640,
+1.15
+],
+"cam2": [
+900,
+640,
+1.25
+],
+"song": "silly",
+"by": "nora"
+},
+{
+"say": "The movies promised a roar. One recent review says he more likely boomed, with his mouth shut.",
+"set": "kitchen",
+"act": [
+{
+"r": 1,
+"age": 1,
+"x": 700,
+"y": 920,
+"s": 3.0,
+"eye": "sly",
+"open": 0,
+"hum": 0.45,
+"neck": -10
+}
+],
+"cam": [
+960,
+620,
+1.3
+],
+"cam2": [
+900,
+620,
+1.1
+],
+"quake": 0.5,
+"sfx": [
+{
+"n": "rumble",
+"at": 0.45,
+"v": 0.5
+}
+]
+},
+{
+"say": "Grandma thinks it's the plumbing.",
+"set": "kitchen",
+"act": [
+{
+"m": "nora",
+"x": 960,
+"y": 960,
+"s": 2.1,
+"mood": "bored",
+"reach": [
+60,
+-170
+],
+"hold": "phone",
+"look": [
+1,
+-0.2
+]
+}
+],
+"cam": [
+960,
+600,
+1.15
+],
+"cam2": [
+960,
+560,
+1.3
+]
+},
+{
+"say": "Year two. He now has the longest legs in the family and nothing to do with them.",
+"set": "street",
+"act": [
+{
+"r": 1,
+"age": 1,
+"x": -100,
+"y": 935,
+"s": 2.9,
+"to": [
+1650,
+935
+],
+"t1": 1,
+"eye": "happy"
+},
+{
+"m": "man",
+"x": 1500,
+"y": 830,
+"s": 0.55,
+"mood": "shock",
+"flip": 1
+}
+],
+"tag": [
+"YEAR TWO",
+"mostly legs"
+],
+"time": "day",
+"cam": [
+880,
+640,
+1.1
+],
+"cam2": [
+1060,
+640,
+1.1
+],
+"wipe": 1,
+"song": "sunny",
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.0,
+"v": 0.2
+}
+]
+},
+{
+"say": "Every morning he chases Nora's bus to the school.",
+"set": "field",
+"act": [
+{
+"r": 1,
+"age": 1,
+"x": -100,
+"y": 940,
+"s": 2.6,
+"to": [
+760,
+940
+],
+"t1": 1
+},
+{
+"p": "bus",
+"x": 1100,
+"y": 960,
+"s": 0.8,
+"to": [
+1780,
+960
+],
+"k": 1,
+"t1": 1
+}
+],
+"time": "dawn",
+"cam": [
+900,
+640,
+1.0
+],
+"cam2": [
+1040,
+640,
+1.08
+]
+},
+{
+"say": "The children love it. The school board has sent a letter.",
+"set": "street",
+"act": [
+{
+"p": "bus",
+"x": 960,
+"y": 1000,
+"s": 1.05
+},
+{
+"m": "kid",
+"x": 540,
+"y": 812,
+"s": 0.6,
+"mood": "happy",
+"reach": [
+60,
+-190
+],
+"jump": 0.2
+},
+{
+"m": "kid",
+"x": 800,
+"y": 812,
+"s": 0.6,
+"mood": "cute",
+"reach": [
+-40,
+-200
+],
+"jump": 0.45
+},
+{
+"m": "kid",
+"x": 1060,
+"y": 812,
+"s": 0.6,
+"mood": "happy",
+"jump": 0.3
+},
+{
+"m": "woman",
+"x": 1620,
+"y": 950,
+"s": 1.15,
+"flip": 1,
+"mood": "angry",
+"reach": [
+90,
+-180
+],
+"hold": "paper",
+"hs": 0.8
+}
+],
+"cam": [
+960,
+700,
+1.15
+],
+"cam2": [
+1040,
+710,
+1.25
+]
+},
+{
+"say": "And every afternoon he drinks from the birdbath. Nora thinks it's sweet.",
+"set": "yard",
+"act": [
+{
+"r": 1,
+"age": 1,
+"x": 720,
+"y": 940,
+"s": 2.6,
+"neck": [
+[
+0,
+0
+],
+[
+0.3,
+-30
+]
+],
+"eye": "happy",
+"chew": 1,
+"head": [
+[
+0,
+0
+],
+[
+0.3,
+22
+]
+]
+},
+{
+"p": "birdbath",
+"x": 1285,
+"y": 945,
+"s": 1.75
+},
+{
+"m": "nora",
+"x": 1660,
+"y": 940,
+"s": 0.95,
+"flip": 1,
+"mood": "cute"
+},
+{
+"g": 1,
+"x": 1800,
+"y": 640,
+"s": 1.0,
+"flip": 1,
+"stare": 1
+}
+],
+"time": "dusk",
+"cam": [
+1140,
+660,
+1.3
+],
+"cam2": [
+1200,
+660,
+1.45
+],
+"song": "tender",
+"sfx": [
+{
+"n": "splash",
+"at": 0.35,
+"v": 0.2
+}
+]
+},
+{
+"say": "Dale, meanwhile, has started a list. It's titled: things that could stop it.",
+"set": "kitchen",
+"act": [
+{
+"m": "dale",
+"x": 880,
+"y": 1010,
+"s": 1.9,
+"mood": "smug",
+"reach": [
+90,
+-170
+],
+"hold": "clipboard",
+"hs": 0.8,
+"look": [
+0.9,
+0.5
+]
+},
+{
+"p": "bottle",
+"x": 1400,
+"y": 800,
+"s": 0.9
+},
+{
+"p": "table",
+"x": 1400,
+"y": 930,
+"s": 0.9
+}
+],
+"time": "night",
+"cam": [
+940,
+620,
+1.2
+],
+"cam2": [
+960,
+580,
+1.4
+],
+"lamp": 900,
+"hold": 0.4,
+"song": "sneaky"
+},
+{
+"say": "Year ten. About half a ton, on the older growth chart. That is a lot of dinosaur for one side yard.",
+"set": "yard",
+"act": [
+{
+"r": 1,
+"age": 2,
+"x": 860,
+"y": 950,
+"s": 3.0,
+"pose": "stand",
+"eye": "calm",
+"neck": 6
+},
+{
+"m": "nora",
+"x": 1620,
+"y": 950,
+"s": 0.85,
+"flip": 1,
+"mood": "happy",
+"reach": [
+60,
+-180
+]
+}
+],
+"tag": [
+"YEAR TEN",
+"about half a ton"
+],
+"time": "dusk",
+"cam": [
+960,
+640,
+1.0
+],
+"cam2": [
+1000,
+620,
+1.1
+],
+"wipe": 1,
+"song": "barn",
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.0,
+"v": 0.2
+}
+],
+"broken": 1
+},
+{
+"say": "Then the real growth spurt hits, and by his mid teens he's around two tons.",
+"set": "board",
+"act": [
+{
+"p": "cline",
+"x": 960,
+"y": 900,
+"s": 1.0
+},
+{
+"r": 1,
+"age": 1,
+"x": 400,
+"y": 900,
+"s": 1.3,
+"eye": "happy"
+},
+{
+"r": 1,
+"age": 2,
+"x": 1160,
+"y": 900,
+"s": 3.0,
+"pop": 0.35,
+"eye": "calm"
+},
+{
+"p": "cman",
+"x": 1760,
+"y": 900,
+"s": 1.6
+}
+],
+"cam": [
+960,
+620,
+1.05
+],
+"cam2": [
+1000,
+600,
+1.12
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.35,
+"v": 0.3
+}
+],
+"quake": 0.38
+},
+{
+"say": "Nobody knows his exact appetite. But you can make a rough guess from his weight.",
+"set": "kitchen",
+"act": [
+{
+"m": "nora",
+"x": 960,
+"y": 1000,
+"s": 1.9,
+"mood": "bored",
+"reach": [
+80,
+-180
+],
+"hold": "clipboard",
+"hs": 0.8,
+"look": [
+0.6,
+0.6
+]
+},
+{
+"p": "quest",
+"x": 1400,
+"y": 500,
+"s": 1.0,
+"at": 0.4
+}
+],
+"time": "night",
+"cam": [
+1020,
+640,
+1.2
+],
+"cam2": [
+1000,
+600,
+1.35
+]
+},
+{
+"say": "At two tons, just lying still, a warm-blooded animal burns about twenty-one thousand calories a day.",
+"set": "barn",
+"act": [
+{
+"p": "haybed",
+"x": 760,
+"y": 945,
+"s": 1.4
+},
+{
+"r": 1,
+"age": 2,
+"x": 820,
+"y": 930,
+"s": 3.0,
+"pose": "lie",
+"eye": "calm"
+},
+{
+"p": "cnum",
+"x": 1500,
+"y": 380,
+"s": 1.0,
+"text": "21,000",
+"c": "#ffd34d"
+},
+{
+"p": "label",
+"x": 1500,
+"y": 480,
+"s": 1,
+"text": "calories a day"
+}
+],
+"tag": [
+"YEAR FOURTEEN",
+"about two tons"
+],
+"cam": [
+960,
+620,
+1.0
+],
+"cam2": [
+1000,
+610,
+1.1
+]
+},
+{
+"say": "That's about forty big burgers. For resting.",
+"set": "barn",
+"act": [
+{
+"p": "burgers",
+"x": 960,
+"y": 930,
+"s": 1.45,
+"n": 40
+}
+],
+"cam": [
+960,
+720,
+1.3
+],
+"cam2": [
+960,
+640,
+1.05
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.0,
+"v": 0.25
+},
+{
+"n": "pop",
+"at": 0.2,
+"v": 0.25
+},
+{
+"n": "pop",
+"at": 0.4,
+"v": 0.25
+}
+]
+},
+{
+"say": "Grown up, it could be well over a hundred. Every day, forever.",
+"set": "barn",
+"act": [
+{
+"r": 1,
+"age": 3,
+"x": 700,
+"y": 940,
+"s": 2.7,
+"eye": "happy",
+"chew": 1,
+"neck": -18
+},
+{
+"p": "burgers",
+"x": 1520,
+"y": 940,
+"s": 0.62,
+"n": 96
+}
+],
+"cam": [
+1000,
+660,
+1.0
+],
+"cam2": [
+1150,
+660,
+1.14
+],
+"sfx": [
+{
+"n": "snap",
+"at": 0.4,
+"v": 0.2
+}
+]
+},
+{
+"say": "I've done the math. It eats like thirty adults. I've met thirty adults. They're expensive.",
+"set": "hall",
+"act": [
+{
+"m": "dale",
+"x": 960,
+"y": 1000,
+"s": 1.9,
+"mood": "angry",
+"reach": [
+110,
+-200
+],
+"reachL": [
+-60,
+-90
+],
+"look": [
+0.3,
+0.1
+]
+}
+],
+"time": "night",
+"crowd": 1,
+"cam": [
+960,
+600,
+1.0
+],
+"cam2": [
+960,
+560,
+1.25
+],
+"song": "sneaky",
+"by": "dale"
+},
+{
+"say": "The town hall has never been this full.",
+"set": "hall",
+"act": [
+{
+"m": "chief",
+"x": 960,
+"y": 920,
+"s": 1.35,
+"mood": "bored",
+"hold": "clipboard",
+"reach": [
+60,
+-130
+]
+},
+{
+"m": "dale",
+"x": 470,
+"y": 920,
+"s": 1.3,
+"mood": "smug",
+"hold": "sign",
+"hs": 0.75,
+"reach": [
+50,
+-160
+]
+},
+{
+"m": "nora",
+"x": 1450,
+"y": 920,
+"s": 1.3,
+"flip": 1,
+"mood": "sad"
+}
+],
+"crowd": 1,
+"time": "night",
+"cam": [
+960,
+660,
+1.15
+],
+"cam2": [
+960,
+640,
+1.0
+]
+},
+{
+"say": "All right. Before we vote, what can actually stop this animal?",
+"set": "hall",
+"act": [
+{
+"m": "chief",
+"x": 900,
+"y": 970,
+"s": 1.7,
+"mood": "bored",
+"reach": [
+100,
+-200
+],
+"look": [
+0.8,
+0
+]
+}
+],
+"crowd": 1,
+"time": "night",
+"cam": [
+960,
+620,
+1.15
+],
+"cam2": [
+940,
+600,
+1.25
+],
+"by": "chief"
+},
+{
+"say": "Our air! Dinosaur air was different. Maybe he'll just run out of breath.",
+"set": "hall",
+"act": [
+{
+"m": "dale",
+"x": 1100,
+"y": 970,
+"s": 1.7,
+"flip": 1,
+"mood": "smug",
+"reach": [
+100,
+-240
+],
+"look": [
+0.6,
+-0.4
+]
+}
+],
+"crowd": 1,
+"time": "night",
+"cam": [
+1000,
+600,
+1.1
+],
+"cam2": [
+1040,
+580,
+1.3
+],
+"by": "dale"
+},
+{
+"say": "Today's air is about twenty-one percent oxygen. Some estimates say his had more. Others disagree.",
+"set": "hellcreek",
+"act": [
+{
+"r": 1,
+"age": 3,
+"x": 760,
+"y": 930,
+"s": 2.5,
+"eye": "calm",
+"pose": "walk",
+"pace": 40
+},
+{
+"p": "bubbles",
+"x": 1480,
+"y": 880,
+"s": 1.3
+}
+],
+"time": "day",
+"cam": [
+1000,
+620,
+1.0
+],
+"cam2": [
+940,
+620,
+1.12
+],
+"thud": 1,
+"song": "piano"
+},
+{
+"say": "Either way, his hollow bones suggest air sacs like a bird's. He breathes beautifully. Sorry, Dale.",
+"set": "board",
+"act": [
+{
+"r": 1,
+"age": 2,
+"x": 920,
+"y": 860,
+"s": 3.3,
+"eye": "happy",
+"breathe": 3
+},
+{
+"p": "rings",
+"x": 1420,
+"y": 420,
+"s": 0.35
+},
+{
+"p": "label",
+"x": 640,
+"y": 300,
+"s": 1,
+"text": "air sacs"
+},
+{
+"p": "bubbles",
+"x": 940,
+"y": 640,
+"s": 0.6
+}
+],
+"cam": [
+960,
+560,
+1.0
+],
+"cam2": [
+900,
+560,
+1.15
+]
+},
+{
+"say": "Fine. Speed. Can it catch me?",
+"set": "hall",
+"act": [
+{
+"m": "dale",
+"x": 960,
+"y": 1060,
+"s": 2.8,
+"mood": "scared",
+"look": [
+0.1,
+0
+]
+}
+],
+"crowd": 1,
+"time": "night",
+"cam": [
+960,
+560,
+1.15
+],
+"cam2": [
+960,
+540,
+1.35
+],
+"song": "sneaky",
+"by": "dale"
+},
+{
+"say": "Bone and muscle limit him. The likeliest top speed is sixteen to eighteen miles an hour.",
+"set": "field",
+"act": [
+{
+"r": 1,
+"age": 2,
+"x": -200,
+"y": 930,
+"s": 3.0,
+"to": [
+1500,
+930
+],
+"t1": 1,
+"eye": "angry"
+},
+{
+"p": "car",
+"x": 1700,
+"y": 1000,
+"s": 0.7,
+"flip": 1
+},
+{
+"p": "label",
+"x": 960,
+"y": 300,
+"s": 1,
+"text": "about 17 mph"
+}
+],
+"time": "day",
+"cam": [
+900,
+620,
+1.0
+],
+"cam2": [
+1000,
+620,
+1.06
+],
+"thud": 1,
+"sfx": [
+{
+"n": "rumble",
+"at": 0.1,
+"v": 0.3
+}
+]
+},
+{
+"say": "That's a very fast walk. He always keeps one foot on the ground.",
+"set": "field",
+"act": [
+{
+"r": 1,
+"age": 2,
+"x": 900,
+"y": 930,
+"s": 3.4,
+"pose": "walk",
+"pace": 26,
+"eye": "calm"
+}
+],
+"time": "day",
+"cam": [
+980,
+760,
+1.6
+],
+"cam2": [
+940,
+790,
+1.8
+],
+"thud": 1
+},
+{
+"say": "Usain Bolt has touched almost twenty-eight.",
+"set": "field",
+"act": [
+{
+"m": "man",
+"x": -100,
+"y": 950,
+"s": 1.3,
+"to": [
+2000,
+950
+],
+"mood": "happy",
+"t1": 0.8
+},
+{
+"r": 1,
+"age": 2,
+"x": -700,
+"y": 950,
+"s": 2.6,
+"to": [
+800,
+950
+],
+"t1": 1,
+"eye": "angry"
+}
+],
+"time": "day",
+"cam": [
+960,
+660,
+1.05
+],
+"cam2": [
+1000,
+660,
+1.1
+],
+"sfx": [
+{
+"n": "jet",
+"at": 0.0,
+"v": 0.2
+}
+]
+},
+{
+"say": "I am not Usain Bolt. I have a knee.",
+"set": "hall",
+"act": [
+{
+"m": "dale",
+"x": 960,
+"y": 990,
+"s": 1.8,
+"mood": "sad",
+"reach": [
+30,
+-80
+],
+"lean": 8,
+"look": [
+0,
+0.7
+]
+}
+],
+"crowd": 1,
+"time": "night",
+"cam": [
+960,
+620,
+1.2
+],
+"cam2": [
+960,
+650,
+1.35
+],
+"by": "dale"
+},
+{
+"say": "And room? One study says an area the size of Washington, D.C. could support only two adults.",
+"set": "kitchen",
+"act": [
+{
+"p": "map",
+"x": 960,
+"y": 560,
+"s": 1.05,
+"k": 1,
+"text": "Washington, D.C."
+}
+],
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+960,
+540,
+1.16
+],
+"sfx": [
+{
+"n": "paper",
+"at": 0.0,
+"v": 0.3
+},
+{
+"n": "pop",
+"at": 0.35,
+"v": 0.25
+}
+]
+},
+{
+"say": "So there's no room for it here!",
+"set": "hall",
+"act": [
+{
+"m": "dale",
+"x": 700,
+"y": 970,
+"s": 1.6,
+"mood": "happy",
+"reach": [
+120,
+-260
+],
+"both": 1,
+"jump": 0.2
+},
+{
+"m": "chief",
+"x": 1360,
+"y": 970,
+"s": 1.5,
+"flip": 1,
+"mood": "bored"
+}
+],
+"crowd": 1,
+"time": "night",
+"cam": [
+980,
+620,
+1.1
+],
+"cam2": [
+900,
+600,
+1.22
+],
+"by": "dale"
+},
+{
+"say": "There's room for two, Dale. We have one.",
+"set": "hall",
+"act": [
+{
+"m": "nora",
+"x": 960,
+"y": 1000,
+"s": 1.9,
+"mood": "smug",
+"reach": [
+60,
+-150
+],
+"look": [
+0.8,
+0
+]
+}
+],
+"crowd": 1,
+"time": "night",
+"cam": [
+960,
+580,
+1.2
+],
+"cam2": [
+960,
+560,
+1.3
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.6,
+"v": 0.2
+}
+],
+"by": "nora"
+},
+{
+"say": "Then the chief reads out the bite. Up to twelve thousand pounds of force, in an adult.",
+"set": "board",
+"act": [
+{
+"h": 1,
+"age": 3,
+"x": 620,
+"y": 500,
+"s": 8.0,
+"open": [
+[
+0,
+0.95
+],
+[
+0.6,
+0.95
+],
+[
+0.72,
+0.06
+]
+],
+"eye": "angry"
+},
+{
+"p": "cnum",
+"x": 1560,
+"y": 200,
+"s": 1.0,
+"text": "12,000 lb",
+"c": "#ffd34d"
+}
+],
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+900,
+540,
+1.1
+],
+"quake": 0.72,
+"sfx": [
+{
+"n": "snap",
+"at": 0.68,
+"v": 0.5
+},
+{
+"n": "boom",
+"at": 0.72,
+"v": 0.3
+}
+]
+},
+{
+"say": "The strongest bite estimated for any land animal, ever. Nobody claps.",
+"set": "hall",
+"act": [
+{
+"m": "man",
+"x": 420,
+"y": 960,
+"s": 1.35,
+"mood": "shock"
+},
+{
+"m": "woman",
+"x": 850,
+"y": 960,
+"s": 1.35,
+"mood": "scared"
+},
+{
+"m": "chief",
+"x": 1280,
+"y": 960,
+"s": 1.35,
+"mood": "sad",
+"flip": 1,
+"hold": "clipboard",
+"reach": [
+60,
+-130
+]
+},
+{
+"m": "kid",
+"x": 1600,
+"y": 960,
+"s": 1.35,
+"mood": "happy",
+"flip": 1,
+"jump": 0.55
+}
+],
+"time": "night",
+"cam": [
+960,
+660,
+1.05
+],
+"cam2": [
+1040,
+660,
+1.14
+],
+"song": "piano"
+},
+{
+"say": "He has never hurt anyone. He gets hiccups. He's afraid of the vacuum.",
+"set": "hall",
+"act": [
+{
+"m": "nora",
+"x": 960,
+"y": 1000,
+"s": 2.0,
+"mood": "sad",
+"reach": [
+20,
+-140
+],
+"reachL": [
+-20,
+-140
+],
+"look": [
+0,
+0
+]
+}
+],
+"crowd": 1,
+"time": "night",
+"cam": [
+960,
+580,
+1.15
+],
+"cam2": [
+960,
+540,
+1.35
+],
+"by": "nora"
+},
+{
+"say": "This is true. Here he is, losing to the vacuum.",
+"set": "kitchen",
+"act": [
+{
+"r": 1,
+"age": 2,
+"x": 700,
+"y": 930,
+"s": 2.6,
+"eye": "wide",
+"neck": 20,
+"shake": 1,
+"to": [
+560,
+930
+],
+"t1": 0.4
+},
+{
+"m": "nora",
+"x": 1500,
+"y": 940,
+"s": 1.2,
+"flip": 1,
+"mood": "bored",
+"reach": [
+130,
+-120
+]
+},
+{
+"p": "vacuum",
+"x": 1120,
+"y": 935,
+"s": 1.2,
+"flip": 1
+}
+],
+"cam": [
+960,
+640,
+1.0
+],
+"cam2": [
+920,
+640,
+1.1
+],
+"sfx": [
+{
+"n": "buzz",
+"at": 0.0,
+"v": 0.3
+}
+]
+},
+{
+"say": "Hands up. Who wants the dinosaur gone?",
+"set": "hall",
+"act": [
+{
+"m": "chief",
+"x": 960,
+"y": 940,
+"s": 1.5,
+"mood": "bored",
+"reach": [
+90,
+-270
+]
+}
+],
+"crowd": 1,
+"cheer": 1,
+"time": "night",
+"cam": [
+960,
+640,
+1.0
+],
+"cam2": [
+960,
+620,
+1.12
+],
+"song": "sneaky",
+"by": "chief"
+},
+{
+"say": "Gary stays, by one vote. It was Dale's wife.",
+"set": "hall",
+"act": [
+{
+"m": "woman",
+"x": 660,
+"y": 970,
+"s": 1.7,
+"mood": "smug",
+"reach": [
+60,
+-290
+]
+},
+{
+"m": "dale",
+"x": 1330,
+"y": 970,
+"s": 1.7,
+"flip": 1,
+"mood": "bored",
+"mood2": "shock",
+"when": 0.5
+}
+],
+"time": "night",
+"cam": [
+960,
+620,
+1.1
+],
+"cam2": [
+1000,
+600,
+1.2
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.2,
+"v": 0.3
+}
+]
+},
+{
+"say": "Linda?",
+"set": "hall",
+"act": [
+{
+"m": "dale",
+"x": 960,
+"y": 1100,
+"s": 3.2,
+"mood": "shock",
+"look": [
+-0.9,
+0
+]
+}
+],
+"time": "night",
+"cam": [
+960,
+560,
+1.0
+],
+"cam2": [
+960,
+540,
+1.3
+],
+"punch": 0.1,
+"by": "dale"
+},
+{
+"say": "Nora drives home to tell him. His breakfast is still in the bowl.",
+"set": "barn",
+"act": [
+{
+"p": "haybed",
+"x": 680,
+"y": 950,
+"s": 1.4
+},
+{
+"r": 1,
+"age": 2,
+"x": 700,
+"y": 935,
+"s": 3.0,
+"pose": "lie",
+"eye": "sad",
+"neck": -22
+},
+{
+"p": "bowl",
+"x": 1480,
+"y": 945,
+"s": 1.7,
+"k": 1
+},
+{
+"m": "nora",
+"x": 1700,
+"y": 950,
+"s": 0.95,
+"flip": 1,
+"mood": "happy",
+"mood2": "scared",
+"when": 0.55
+}
+],
+"time": "night",
+"cam": [
+1100,
+650,
+1.1
+],
+"cam2": [
+1280,
+700,
+1.4
+],
+"song": "piano",
+"hold": 0.7,
+"sfx": [
+{
+"n": "riser",
+"at": 0.4,
+"v": 0.2
+}
+]
+},
+{
+"say": "Day three. He still won't eat. Dale thinks this is wonderful news.",
+"set": "barn",
+"act": [
+{
+"p": "haybed",
+"x": 760,
+"y": 950,
+"s": 1.4
+},
+{
+"r": 1,
+"age": 2,
+"x": 780,
+"y": 935,
+"s": 3.0,
+"sick": 0.4,
+"eye": "sad",
+"pose": "lie",
+"neck": -20
+},
+{
+"p": "bowl",
+"x": 1500,
+"y": 945,
+"s": 1.6,
+"k": 1
+},
+{
+"m": "dale",
+"x": 1720,
+"y": 950,
+"s": 0.95,
+"flip": 1,
+"mood": "happy",
+"jump": 0.55
+}
+],
+"tag": [
+"DAY THREE",
+"not eating"
+],
+"time": "day",
+"cam": [
+1100,
+660,
+1.1
+],
+"cam2": [
+1150,
+660,
+1.2
+],
+"song": "piano",
+"wipe": 1
+},
+{
+"say": "Day six. The bowl goes back untouched, and he drools when he tries to swallow.",
+"set": "barn",
+"act": [
+{
+"h": 1,
+"age": 2,
+"x": 680,
+"y": 620,
+"s": 7.0,
+"open": [
+[
+0,
+0.1
+],
+[
+0.4,
+0.35
+],
+[
+0.6,
+0.05
+],
+[
+1,
+0.2
+]
+],
+"eye": "sad",
+"sick": 0.7
+},
+{
+"p": "sweat",
+"x": 1340,
+"y": 700,
+"s": 1.0
+},
+{
+"p": "bowl",
+"x": 1620,
+"y": 950,
+"s": 1.8,
+"k": 1
+}
+],
+"tag": [
+"DAY SIX",
+"can barely swallow"
+],
+"time": "dusk",
+"cam": [
+960,
+600,
+1.0
+],
+"cam2": [
+1020,
+640,
+1.18
+]
+},
+{
+"say": "Day nine. You can count his ribs, and he no longer lifts his head for the bus.",
+"set": "barn",
+"act": [
+{
+"p": "bus",
+"x": 1560,
+"y": 792,
+"s": 0.24,
+"to": [
+1100,
+792
+],
+"k": 1
+},
+{
+"p": "haybed",
+"x": 760,
+"y": 950,
+"s": 1.4
+},
+{
+"r": 1,
+"age": 2,
+"x": 780,
+"y": 935,
+"s": 3.0,
+"sick": 1,
+"neck": -34,
+"eye": "shut",
+"pose": "lie"
+}
+],
+"tag": [
+"DAY NINE",
+"losing weight"
+],
+"time": "dawn",
+"cam": [
+960,
+660,
+1.15
+],
+"cam2": [
+900,
+700,
+1.3
+],
+"sfx": [
+{
+"n": "siren",
+"at": 0.1,
+"v": 0.06
+}
+]
+},
+{
+"say": "Nora calls the only vet in the county who didn't hang up.",
+"set": "kitchen",
+"act": [
+{
+"m": "nora",
+"x": 860,
+"y": 1010,
+"s": 2.0,
+"mood": "scared",
+"reach": [
+92,
+-215
+],
+"hold": "phone",
+"look": [
+0.6,
+0
+],
+"shake": 1
+}
+],
+"time": "night",
+"cam": [
+900,
+600,
+1.1
+],
+"cam2": [
+880,
+570,
+1.3
+],
+"sfx": [
+{
+"n": "buzz",
+"at": 0.0,
+"v": 0.25
+}
+]
+},
+{
+"say": "Open wide, big man. Let me see.",
+"set": "barn",
+"act": [
+{
+"p": "haybed",
+"x": 620,
+"y": 950,
+"s": 1.4
+},
+{
+"r": 1,
+"age": 2,
+"x": 640,
+"y": 935,
+"s": 3.0,
+"open": [
+[
+0,
+0.1
+],
+[
+0.6,
+0.7
+]
+],
+"neck": -12,
+"eye": "sad",
+"pose": "lie",
+"sick": 0.8
+},
+{
+"m": "vet",
+"x": 1560,
+"y": 950,
+"s": 1.15,
+"flip": 1,
+"mood": "happy",
+"reach": [
+100,
+-200
+]
+}
+],
+"time": "day",
+"cam": [
+1100,
+660,
+1.2
+],
+"cam2": [
+1150,
+660,
+1.35
+],
+"by": "vet"
+},
+{
+"say": "At the back of his mouth are thick, yellow patches.",
+"set": "barn",
+"act": [
+{
+"h": 1,
+"age": 2,
+"x": 420,
+"y": 480,
+"s": 9.6,
+"open": 1.0,
+"eye": "sad",
+"sick": 1
+}
+],
+"time": "day",
+"cam": [
+700,
+580,
+1.15
+],
+"cam2": [
+640,
+600,
+1.5
+],
+"sfx": [
+{
+"n": "rumble",
+"at": 0.3,
+"v": 0.3
+}
+]
+},
+{
+"say": "I know what this is. I've just never seen it this big.",
+"set": "barn",
+"act": [
+{
+"m": "vet",
+"x": 960,
+"y": 1040,
+"s": 2.5,
+"mood": "scared",
+"mood2": "angry",
+"when": 0.6,
+"look": [
+-0.7,
+-0.2
+],
+"reach": [
+60,
+-130
+],
+"hold": "clipboard",
+"hs": 0.7
+}
+],
+"time": "day",
+"cam": [
+960,
+570,
+1.1
+],
+"cam2": [
+960,
+540,
+1.28
+],
+"by": "vet"
+},
+{
+"say": "It isn't Dale. It isn't the police. It isn't a truck.",
+"set": "board",
+"act": [
+{
+"p": "cline",
+"x": 960,
+"y": 850,
+"s": 1.0
+},
+{
+"m": "dale",
+"x": 480,
+"y": 850,
+"s": 1.3,
+"mood": "smug"
+},
+{
+"m": "chief",
+"x": 960,
+"y": 850,
+"s": 1.3,
+"mood": "bored"
+},
+{
+"p": "car",
+"x": 1450,
+"y": 850,
+"s": 1.3
+},
+{
+"p": "bang",
+"x": 480,
+"y": 320,
+"s": 0.01
+}
+],
+"cam": [
+960,
+640,
+1.05
+],
+"cam2": [
+1000,
+640,
+1.12
+],
+"sfx": [
+{
+"n": "tick",
+"at": 0.1,
+"v": 0.3
+},
+{
+"n": "tick",
+"at": 0.45,
+"v": 0.3
+},
+{
+"n": "tick",
+"at": 0.75,
+"v": 0.3
+}
+]
+},
+{
+"say": "It is a single cell.",
+"set": "micro",
+"act": [
+{
+"p": "microbe",
+"x": 900,
+"y": 560,
+"s": 1.9
+}
+],
+"cam": [
+960,
+540,
+0.85
+],
+"cam2": [
+960,
+540,
+1.3
+],
+"song": "sneaky",
+"sfx": [
+{
+"n": "boom",
+"at": 0.0,
+"v": 0.45
+}
+],
+"punch": 0.1,
+"hold": 0.5
+},
+{
+"say": "Its name is Trichomonas, it swims with little whips, and it is about one hundredth of a millimeter long.",
+"set": "micro",
+"act": [
+{
+"p": "microbe",
+"x": 560,
+"y": 460,
+"s": 1.0
+},
+{
+"p": "microbe",
+"x": 1250,
+"y": 700,
+"s": 0.7,
+"flip": 1
+},
+{
+"p": "microbe",
+"x": 1350,
+"y": 280,
+"s": 0.5,
+"at": 0.4
+},
+{
+"p": "label",
+"x": 760,
+"y": 900,
+"s": 1,
+"text": "Trichomonas"
+}
+],
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+900,
+540,
+1.15
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.4,
+"v": 0.2
+}
+]
+},
+{
+"say": "It lives in the mouths and throats of birds. In hawks, the sickness is called frounce.",
+"set": "micro",
+"act": [
+{
+"g": 1,
+"x": 620,
+"y": 900,
+"s": 4.2,
+"stare": 1
+},
+{
+"p": "microbe",
+"x": 1400,
+"y": 480,
+"s": 0.8,
+"flip": 1
+},
+{
+"p": "label",
+"x": 1400,
+"y": 800,
+"s": 1,
+"text": "frounce"
+}
+],
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+1040,
+540,
+1.1
+]
+},
+{
+"say": "And hawks usually get it one way. By eating a pigeon.",
+"set": "board",
+"act": [
+{
+"p": "bigpigeon",
+"x": 960,
+"y": 880,
+"s": 1.0
+}
+],
+"cam": [
+960,
+640,
+1.0
+],
+"cam2": [
+1000,
+480,
+1.7
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.55,
+"v": 0.4
+}
+],
+"quake": 0.55,
+"punch": 0.55,
+"song": "sneaky"
+},
+{
+"say": "Remember the birdbath?",
+"set": "yard",
+"act": [
+{
+"p": "birdbath",
+"x": 960,
+"y": 950,
+"s": 2.3
+},
+{
+"g": 1,
+"x": 1010,
+"y": 540,
+"s": 2.3,
+"flip": 1,
+"stare": 1
+},
+{
+"r": 1,
+"age": 1,
+"x": 200,
+"y": 950,
+"s": 2.4,
+"neck": -20,
+"eye": "happy",
+"alpha": 0.6
+}
+],
+"time": "dusk",
+"cam": [
+960,
+600,
+1.0
+],
+"cam2": [
+1000,
+520,
+1.55
+],
+"dark": 0.75,
+"sfx": [
+{
+"n": "timestop",
+"at": 0.0,
+"v": 0.3
+}
+],
+"hold": 0.4
+},
+{
+"say": "It can pass through shared drinking water. It passes even better when the drinker eats the neighbor.",
+"set": "yard",
+"act": [
+{
+"r": 1,
+"age": 1,
+"x": 620,
+"y": 950,
+"s": 2.6,
+"neck": -14,
+"chew": 1,
+"eye": "happy"
+},
+{
+"p": "birdbath",
+"x": 1190,
+"y": 950,
+"s": 1.75
+},
+{
+"p": "feathers",
+"x": 1090,
+"y": 640,
+"s": 1.4
+},
+{
+"g": 1,
+"x": 1650,
+"y": 720,
+"s": 1.2,
+"fly": 1,
+"to": [
+2100,
+200
+]
+}
+],
+"time": "dusk",
+"cam": [
+980,
+660,
+1.2
+],
+"cam2": [
+1040,
+650,
+1.28
+],
+"sfx": [
+{
+"n": "poof",
+"at": 0.1,
+"v": 0.35
+}
+]
+},
+{
+"say": "A grown pigeon can carry it for a year or more and look perfectly healthy.",
+"set": "street",
+"act": [
+{
+"g": 1,
+"x": 960,
+"y": 930,
+"s": 3.6,
+"peck": 1,
+"to": [
+1060,
+930
+]
+}
+],
+"time": "day",
+"cam": [
+1000,
+720,
+1.4
+],
+"cam2": [
+1040,
+700,
+1.6
+],
+"song": "silly",
+"tag": [
+"THE PIGEON",
+"feels great"
+]
+},
+{
+"say": "It weighs under a pound. Gary weighs two tons.",
+"set": "board",
+"act": [
+{
+"p": "cline",
+"x": 960,
+"y": 900,
+"s": 1.0
+},
+{
+"g": 1,
+"x": 520,
+"y": 900,
+"s": 1.3
+},
+{
+"p": "label",
+"x": 520,
+"y": 700,
+"s": 1,
+"text": "under 1 lb"
+},
+{
+"r": 1,
+"age": 2,
+"x": 1260,
+"y": 900,
+"s": 3.0,
+"eye": "sad",
+"sick": 0.8,
+"neck": -18
+},
+{
+"p": "label",
+"x": 1320,
+"y": 330,
+"s": 1,
+"text": "2 tons"
+}
+],
+"cam": [
+960,
+620,
+1.0
+],
+"cam2": [
+960,
+620,
+1.1
+],
+"song": "piano"
+},
+{
+"say": "So I've been watching the wrong animal for fourteen years?",
+"set": "barn",
+"act": [
+{
+"m": "dale",
+"x": 960,
+"y": 1060,
+"s": 2.6,
+"mood": "sad",
+"mood2": "angry",
+"when": 0.7,
+"look": [
+0.9,
+0.3
+]
+},
+{
+"g": 1,
+"x": 1600,
+"y": 380,
+"s": 1.3,
+"flip": 1,
+"stare": 1
+}
+],
+"time": "dusk",
+"cam": [
+1060,
+580,
+1.0
+],
+"cam2": [
+980,
+560,
+1.2
+],
+"by": "dale"
+},
+{
+"say": "How bad is it?",
+"set": "barn",
+"act": [
+{
+"m": "nora",
+"x": 960,
+"y": 1100,
+"s": 3.2,
+"mood": "scared",
+"look": [
+0.9,
+-0.2
+]
+}
+],
+"time": "dusk",
+"cam": [
+960,
+560,
+1.15
+],
+"cam2": [
+960,
+540,
+1.3
+],
+"song": "piano",
+"by": "nora"
+},
+{
+"say": "In young birds, the sores can block the throat. It can kill in four to eighteen days.",
+"set": "barn",
+"act": [
+{
+"m": "vet",
+"x": 1400,
+"y": 960,
+"s": 1.7,
+"flip": 1,
+"mood": "sad",
+"look": [
+0.8,
+0
+]
+},
+{
+"m": "nora",
+"x": 520,
+"y": 960,
+"s": 1.7,
+"mood": "scared",
+"look": [
+0.8,
+0
+]
+},
+{
+"p": "calendar",
+"x": 960,
+"y": 380,
+"s": 1.2,
+"text": "4-18"
+}
+],
+"time": "dusk",
+"cam": [
+960,
+620,
+1.05
+],
+"cam2": [
+960,
+580,
+1.15
+],
+"by": "vet"
+},
+{
+"say": "This is day nine.",
+"set": "barn",
+"act": [
+{
+"p": "haybed",
+"x": 780,
+"y": 950,
+"s": 1.4
+},
+{
+"r": 1,
+"age": 2,
+"x": 800,
+"y": 935,
+"s": 3.0,
+"sick": 1,
+"neck": -36,
+"eye": "shut",
+"pose": "lie"
+},
+{
+"p": "calendar",
+"x": 1600,
+"y": 380,
+"s": 1.3,
+"text": "9"
+}
+],
+"time": "night",
+"cam": [
+960,
+660,
+1.0
+],
+"cam2": [
+1000,
+680,
+1.25
+],
+"sfx": [
+{
+"n": "tick",
+"at": 0.2,
+"v": 0.4
+},
+{
+"n": "tick",
+"at": 0.6,
+"v": 0.4
+}
+],
+"hold": 0.7
+},
+{
+"say": "And he may not be the first of his family to get it.",
+"set": "museum",
+"act": [
+{
+"p": "plinth",
+"x": 960,
+"y": 960,
+"s": 1.6,
+"text": "T. rex"
+},
+{
+"p": "skull",
+"x": 960,
+"y": 560,
+"s": 1.05
+}
+],
+"cam": [
+960,
+540,
+1.3
+],
+"cam2": [
+960,
+540,
+1.0
+],
+"song": "piano",
+"wipe": 1
+},
+{
+"say": "Several real T. rex skulls have smooth holes in the lower jaw, including the famous one called Sue.",
+"set": "museum",
+"act": [
+{
+"p": "holes",
+"x": 960,
+"y": 520,
+"s": 1.15
+}
+],
+"tag": [
+"SUE",
+"a real T. rex"
+],
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+920,
+640,
+1.3
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.15,
+"v": 0.2
+},
+{
+"n": "pop",
+"at": 0.3,
+"v": 0.2
+},
+{
+"n": "pop",
+"at": 0.45,
+"v": 0.2
+}
+]
+},
+{
+"say": "In two thousand nine, scientists proposed a parasite like this one, and said those animals may have starved.",
+"set": "hellcreek",
+"act": [
+{
+"r": 1,
+"age": 3,
+"x": 700,
+"y": 940,
+"s": 3.0,
+"pose": "lie",
+"sick": 1,
+"eye": "sad",
+"neck": -28
+},
+{
+"g": 1,
+"x": 1560,
+"y": 940,
+"s": 1.4,
+"flip": 1,
+"stare": 1
+},
+{
+"p": "microbe",
+"x": 1500,
+"y": 300,
+"s": 0.45
+}
+],
+"time": "dusk",
+"cam": [
+1000,
+660,
+1.05
+],
+"cam2": [
+960,
+660,
+1.2
+]
+},
+{
+"say": "Others disagree. The holes don't look quite like the bird disease. Another T. rex may have bitten them.",
+"set": "hellcreek",
+"act": [
+{
+"r": 1,
+"age": 3,
+"x": 300,
+"y": 940,
+"s": 2.6,
+"eye": "angry",
+"open": [
+[
+0,
+0.2
+],
+[
+0.5,
+0.7
+],
+[
+1,
+0.2
+]
+],
+"to": [
+520,
+940
+]
+},
+{
+"r": 1,
+"age": 3,
+"x": 1640,
+"y": 940,
+"s": 2.6,
+"flip": 1,
+"eye": "angry",
+"open": [
+[
+0,
+0.5
+],
+[
+0.5,
+0.2
+],
+[
+1,
+0.6
+]
+],
+"to": [
+1420,
+940
+],
+"phase": 20
+}
+],
+"time": "day",
+"cam": [
+960,
+620,
+1.0
+],
+"cam2": [
+960,
+620,
+1.12
+],
+"sfx": [
+{
+"n": "rumble",
+"at": 0.2,
+"v": 0.4
+}
+],
+"quake": 0.5
+},
+{
+"say": "I can't ask Sue. I can treat Gary.",
+"set": "barn",
+"act": [
+{
+"m": "vet",
+"x": 900,
+"y": 1020,
+"s": 2.3,
+"mood": "smug",
+"reach": [
+90,
+-180
+],
+"hold": "bottle",
+"hs": 0.8,
+"look": [
+0.3,
+0
+]
+}
+],
+"time": "day",
+"cam": [
+960,
+580,
+1.2
+],
+"cam2": [
+960,
+560,
+1.35
+],
+"song": "sunny",
+"sfx": [
+{
+"n": "ding",
+"at": 0.4,
+"v": 0.25
+}
+],
+"by": "vet"
+},
+{
+"say": "There is a drug for this, called metronidazole. In birds caught early, it often works in a day or two.",
+"set": "barn",
+"act": [
+{
+"p": "table",
+"x": 960,
+"y": 950,
+"s": 1.5
+},
+{
+"p": "bottle",
+"x": 780,
+"y": 664,
+"s": 1.5
+},
+{
+"p": "pill",
+"x": 1100,
+"y": 610,
+"s": 1.2
+},
+{
+"p": "pill",
+"x": 1240,
+"y": 640,
+"s": 0.9,
+"at": 0.3
+},
+{
+"p": "label",
+"x": 960,
+"y": 360,
+"s": 1,
+"text": "metronidazole"
+}
+],
+"time": "day",
+"cam": [
+960,
+640,
+1.15
+],
+"cam2": [
+960,
+640,
+1.3
+]
+},
+{
+"say": "The dose goes by weight. Most of her patients weigh a few ounces.",
+"set": "barn",
+"act": [
+{
+"m": "vet",
+"x": 560,
+"y": 960,
+"s": 1.6,
+"mood": "scared",
+"hold": "bowl",
+"hs": 0.35,
+"reach": [
+100,
+-180
+],
+"look": [
+0.8,
+0.4
+]
+},
+{
+"g": 1,
+"x": 770,
+"y": 672,
+"s": 0.7,
+"flip": 1,
+"shadow": 0
+},
+{
+"p": "bottle",
+"x": 1360,
+"y": 960,
+"s": 2.6
+},
+{
+"p": "pill",
+"x": 1700,
+"y": 920,
+"s": 1.3
+}
+],
+"time": "day",
+"cam": [
+1000,
+660,
+1.05
+],
+"cam2": [
+900,
+660,
+1.14
+]
+},
+{
+"say": "So they hide the medicine inside a burger.",
+"set": "kitchen",
+"act": [
+{
+"p": "table",
+"x": 960,
+"y": 950,
+"s": 1.8
+},
+{
+"p": "burger",
+"x": 960,
+"y": 604,
+"s": 3.0
+},
+{
+"p": "pill",
+"x": 960,
+"y": 250,
+"s": 1.4,
+"to": [
+960,
+500
+],
+"t0": 0.25,
+"t1": 0.65,
+"until": 0.66
+}
+],
+"time": "day",
+"cam": [
+960,
+540,
+1.1
+],
+"cam2": [
+960,
+540,
+1.3
+],
+"song": "silly",
+"sfx": [
+{
+"n": "poof",
+"at": 0.65,
+"v": 0.3
+}
+]
+},
+{
+"say": "Gary eats the burger.",
+"set": "barn",
+"act": [
+{
+"p": "haybed",
+"x": 660,
+"y": 950,
+"s": 1.4
+},
+{
+"r": 1,
+"age": 2,
+"x": 680,
+"y": 935,
+"s": 3.0,
+"pose": "lie",
+"neck": -14,
+"chew": 1,
+"eye": "calm",
+"sick": 0.9
+},
+{
+"m": "nora",
+"x": 1620,
+"y": 950,
+"s": 1.0,
+"flip": 1,
+"mood": "happy",
+"reach": [
+120,
+-200
+]
+}
+],
+"time": "day",
+"cam": [
+1150,
+660,
+1.3
+],
+"cam2": [
+1150,
+660,
+1.42
+],
+"sfx": [
+{
+"n": "snap",
+"at": 0.25,
+"v": 0.2
+}
+]
+},
+{
+"say": "Then he spits out the pill.",
+"set": "barn",
+"act": [
+{
+"p": "haybed",
+"x": 580,
+"y": 950,
+"s": 1.4
+},
+{
+"r": 1,
+"age": 2,
+"x": 600,
+"y": 935,
+"s": 3.0,
+"neck": -10,
+"open": [
+[
+0,
+0.1
+],
+[
+0.2,
+0.5
+],
+[
+0.6,
+0.1
+]
+],
+"eye": "sly",
+"pose": "lie",
+"sick": 0.8
+},
+{
+"p": "pill",
+"x": 1140,
+"y": 650,
+"s": 0.8,
+"to": [
+1640,
+900
+],
+"t0": 0.2,
+"t1": 0.65,
+"arc": 260,
+"spin": 14
+},
+{
+"m": "nora",
+"x": 1760,
+"y": 950,
+"s": 0.9,
+"flip": 1,
+"mood": "bored"
+}
+],
+"time": "day",
+"cam": [
+1100,
+660,
+1.1
+],
+"cam2": [
+1180,
+680,
+1.2
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.2,
+"v": 0.25
+},
+{
+"n": "pop",
+"at": 0.65,
+"v": 0.3
+}
+]
+},
+{
+"say": "His snout may be full of fine nerves. Scientists argue how sensitive it was.",
+"set": "board",
+"act": [
+{
+"h": 1,
+"age": 2,
+"x": 560,
+"y": 520,
+"s": 8.0,
+"open": 0.0,
+"eye": "sly"
+},
+{
+"p": "rings",
+"x": 1420,
+"y": 560,
+"s": 0.25
+}
+],
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+1180,
+560,
+1.4
+]
+},
+{
+"say": "Gary is doing his best to settle it.",
+"set": "barn",
+"act": [
+{
+"p": "haybed",
+"x": 740,
+"y": 950,
+"s": 1.4
+},
+{
+"r": 1,
+"age": 2,
+"x": 760,
+"y": 935,
+"s": 3.0,
+"neck": -24,
+"eye": "sly",
+"pose": "lie",
+"sick": 0.8
+},
+{
+"p": "pill",
+"x": 1380,
+"y": 935,
+"s": 0.7
+},
+{
+"p": "pill",
+"x": 1500,
+"y": 945,
+"s": 0.7,
+"at": 0.2
+},
+{
+"p": "pill",
+"x": 1250,
+"y": 955,
+"s": 0.7,
+"rot": 30
+},
+{
+"p": "pill",
+"x": 1620,
+"y": 930,
+"s": 0.7,
+"at": 0.4,
+"rot": -20
+}
+],
+"time": "dusk",
+"cam": [
+1100,
+700,
+1.25
+],
+"cam2": [
+1200,
+730,
+1.45
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.2,
+"v": 0.2
+},
+{
+"n": "pop",
+"at": 0.4,
+"v": 0.2
+}
+]
+},
+{
+"say": "I made my meatloaf. Nobody has ever found anything in my meatloaf.",
+"set": "barn",
+"act": [
+{
+"m": "dale",
+"x": 960,
+"y": 1000,
+"s": 1.9,
+"mood": "smug",
+"reach": [
+110,
+-160
+],
+"hold": "bowl",
+"hs": 0.7,
+"k": 1,
+"look": [
+0.5,
+0
+]
+}
+],
+"time": "dusk",
+"cam": [
+980,
+600,
+1.15
+],
+"cam2": [
+980,
+580,
+1.3
+],
+"by": "dale"
+},
+{
+"say": "Gary spits out the meatloaf.",
+"set": "barn",
+"act": [
+{
+"r": 1,
+"age": 2,
+"x": 600,
+"y": 935,
+"s": 3.0,
+"neck": -6,
+"open": [
+[
+0,
+0.1
+],
+[
+0.2,
+0.7
+],
+[
+0.7,
+0.1
+]
+],
+"eye": "angry",
+"pose": "lie",
+"sick": 0.8
+},
+{
+"p": "patty",
+"x": 1140,
+"y": 640,
+"s": 1.6,
+"to": [
+1500,
+560
+],
+"t0": 0.2,
+"t1": 0.5,
+"arc": 200,
+"spin": 9,
+"until": 0.5
+},
+{
+"m": "dale",
+"x": 1560,
+"y": 950,
+"s": 1.25,
+"flip": 1,
+"mood": "happy",
+"mood2": "sad",
+"when": 0.5
+},
+{
+"p": "patty",
+"x": 1520,
+"y": 560,
+"s": 2.0,
+"at": 0.5
+}
+],
+"time": "dusk",
+"cam": [
+1100,
+660,
+1.1
+],
+"cam2": [
+1150,
+660,
+1.2
+],
+"sfx": [
+{
+"n": "splash",
+"at": 0.5,
+"v": 0.35
+}
+],
+"punch": 0.5
+},
+{
+"say": "By night the sores have nearly closed his throat.",
+"set": "barn",
+"act": [
+{
+"h": 1,
+"age": 2,
+"x": 420,
+"y": 560,
+"s": 8.6,
+"open": [
+[
+0,
+0.55
+],
+[
+1,
+0.3
+]
+],
+"eye": "shut",
+"sick": 1
+}
+],
+"time": "night",
+"cam": [
+760,
+640,
+1.2
+],
+"cam2": [
+700,
+660,
+1.45
+],
+"song": "piano",
+"sfx": [
+{
+"n": "rumble",
+"at": 0.1,
+"v": 0.2
+}
+]
+},
+{
+"say": "We can't scrape them off. He'd bleed.",
+"set": "barn",
+"act": [
+{
+"m": "vet",
+"x": 700,
+"y": 1040,
+"s": 2.4,
+"mood": "sad",
+"look": [
+0.6,
+0.2
+],
+"reach": [
+120,
+-170
+]
+},
+{
+"p": "microbe",
+"x": 1450,
+"y": 420,
+"s": 0.5
+}
+],
+"time": "night",
+"cam": [
+900,
+580,
+1.1
+],
+"cam2": [
+860,
+570,
+1.25
+],
+"by": "vet"
+},
+{
+"say": "Someone has to carry the medicine past them. By hand. All the way in.",
+"set": "barn",
+"act": [
+{
+"m": "vet",
+"x": 960,
+"y": 960,
+"s": 1.6,
+"mood": "scared",
+"reach": [
+80,
+-240
+],
+"hold": "pill",
+"hs": 0.55,
+"look": [
+0,
+0
+]
+}
+],
+"time": "night",
+"cam": [
+960,
+600,
+1.0
+],
+"cam2": [
+1020,
+500,
+1.8
+],
+"sfx": [
+{
+"n": "riser",
+"at": 0.2,
+"v": 0.25
+}
+],
+"by": "vet"
+},
+{
+"say": "Everyone takes one large step back.",
+"set": "barn",
+"act": [
+{
+"m": "chief",
+"x": 560,
+"y": 960,
+"s": 1.3,
+"to": [
+360,
+960
+],
+"mood": "scared",
+"t0": 0.2,
+"t1": 0.55
+},
+{
+"m": "woman",
+"x": 920,
+"y": 960,
+"s": 1.3,
+"to": [
+760,
+960
+],
+"mood": "scared",
+"t0": 0.2,
+"t1": 0.55
+},
+{
+"m": "man",
+"x": 1280,
+"y": 960,
+"s": 1.3,
+"to": [
+1440,
+960
+],
+"mood": "scared",
+"t0": 0.2,
+"t1": 0.55,
+"flip": 1
+},
+{
+"m": "dale",
+"x": 1560,
+"y": 960,
+"s": 1.3,
+"to": [
+1760,
+960
+],
+"mood": "scared",
+"t0": 0.2,
+"t1": 0.55,
+"flip": 1
+}
+],
+"time": "night",
+"cam": [
+1060,
+660,
+1.0
+],
+"cam2": [
+1060,
+660,
+1.08
+],
+"sfx": [
+{
+"n": "stamp",
+"at": 0.3,
+"v": 0.35
+}
+]
+},
+{
+"say": "I would love to. I have a thing.",
+"set": "barn",
+"act": [
+{
+"m": "chief",
+"x": 960,
+"y": 1050,
+"s": 2.5,
+"mood": "smug",
+"mood2": "scared",
+"when": 0.6,
+"look": [
+-0.8,
+0.3
+]
+}
+],
+"time": "night",
+"cam": [
+960,
+570,
+1.15
+],
+"cam2": [
+1000,
+570,
+1.25
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.6,
+"v": 0.2
+}
+],
+"by": "chief"
+},
+{
+"say": "Nora is already rolling up her sleeve.",
+"set": "barn",
+"act": [
+{
+"m": "nora",
+"x": 960,
+"y": 1060,
+"s": 2.6,
+"mood": "angry",
+"reach": [
+-10,
+-170
+],
+"reachL": [
+30,
+-150
+],
+"hold": "pill",
+"hs": 0.4,
+"look": [
+0.8,
+-0.3
+]
+}
+],
+"time": "night",
+"cam": [
+960,
+580,
+1.1
+],
+"cam2": [
+960,
+540,
+1.35
+],
+"hold": 0.5,
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.1,
+"v": 0.25
+}
+]
+},
+{
+"say": "So now you know why her arm is in there.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 270,
+"y": 500,
+"s": 9.0,
+"arm": [
+1250,
+800
+],
+"deep": [
+30,
+14
+],
+"open": 0.92,
+"eye": "sly",
+"look": [
+0.6,
+0.4
+],
+"sick": 0.9,
+"pill": 1
+},
+{
+"m": "nora",
+"x": 1390,
+"y": 1370,
+"s": 3.0,
+"flip": 1,
+"mood": "scared",
+"look": [
+0.8,
+-0.2
+],
+"reachL": [
+60,
+-120
+]
+}
+],
+"time": "night",
+"cam": [
+900,
+540,
+1.14
+],
+"cam2": [
+960,
+540,
+1.0
+],
+"lamp": 1300,
+"song": "sneaky",
+"sfx": [
+{
+"n": "boom",
+"at": 0.0,
+"v": 0.35
+}
+],
+"tag": [
+"DAY NINE",
+"11:40 at night"
+]
+},
+{
+"say": "He's fourteen, not fully grown, so the bite is less than the record. Nobody wants to learn how much less.",
+"set": "board",
+"act": [
+{
+"p": "cline",
+"x": 960,
+"y": 900,
+"s": 1.0
+},
+{
+"r": 1,
+"age": 2,
+"x": 520,
+"y": 900,
+"s": 3.0,
+"open": 0.75,
+"eye": "angry",
+"neck": -6
+},
+{
+"m": "nora",
+"x": 1240,
+"y": 900,
+"s": 1.4,
+"flip": 1,
+"mood": "scared",
+"reach": [
+180,
+-190
+]
+},
+{
+"p": "quest",
+"x": 1600,
+"y": 420,
+"s": 1.0
+}
+],
+"cam": [
+960,
+640,
+1.05
+],
+"cam2": [
+900,
+640,
+1.18
+]
+},
+{
+"say": "So, little Tyler threw up on the number nine bus today.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 270,
+"y": 500,
+"s": 9.0,
+"arm": [
+1250,
+800
+],
+"deep": [
+30,
+14
+],
+"open": [
+[
+0,
+0.9
+],
+[
+1,
+0.86
+]
+],
+"eye": "calm",
+"look": [
+0.6,
+0.4
+],
+"sick": 0.9,
+"pill": 1
+},
+{
+"m": "nora",
+"x": 1390,
+"y": 1370,
+"s": 3.0,
+"flip": 1,
+"mood": "happy",
+"look": [
+0.8,
+-0.2
+],
+"reachL": [
+60,
+-120
+]
+}
+],
+"time": "night",
+"cam": [
+1220,
+620,
+1.55
+],
+"cam2": [
+1200,
+610,
+1.65
+],
+"lamp": 1300,
+"song": "tender",
+"by": "nora"
+},
+{
+"say": "She uses the voice. The one she used when he weighed less than a bag of potatoes.",
+"set": "garage",
+"act": [
+{
+"p": "blanket",
+"x": 940,
+"y": 930,
+"s": 2.0
+},
+{
+"r": 1,
+"age": 0,
+"x": 850,
+"y": 890,
+"s": 2.1,
+"eye": "happy",
+"look": [
+1,
+-0.6
+],
+"neck": 14
+},
+{
+"m": "nora",
+"x": 1300,
+"y": 930,
+"s": 1.3,
+"flip": 1,
+"mood": "cute",
+"sit": 1,
+"reach": [
+150,
+-130
+],
+"look": [
+0.8,
+0.3
+]
+},
+{
+"p": "hearts",
+"x": 1060,
+"y": 560,
+"s": 1.0
+}
+],
+"time": "dawn",
+"cam": [
+1020,
+700,
+1.3
+],
+"cam2": [
+1010,
+700,
+1.45
+],
+"dark": 0.6,
+"lamp": 940
+},
+{
+"say": "His eye follows every word.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 640,
+"y": 800,
+"s": 15.0,
+"open": 0.5,
+"eye": "calm",
+"look": [
+0.9,
+0.2
+],
+"sick": 0.6
+}
+],
+"time": "night",
+"cam": [
+1080,
+400,
+1.2
+],
+"cam2": [
+1000,
+390,
+1.45
+]
+},
+{
+"say": "Her fingers find the back of his throat. Two more inches.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 270,
+"y": 500,
+"s": 9.0,
+"arm": [
+1250,
+800
+],
+"deep": [
+30,
+14
+],
+"open": 0.95,
+"eye": "calm",
+"look": [
+0.6,
+0.4
+],
+"sick": 0.9,
+"pill": 1
+},
+{
+"m": "nora",
+"x": 1390,
+"y": 1370,
+"s": 3.0,
+"flip": 1,
+"mood": "angry",
+"look": [
+0.8,
+-0.2
+],
+"reachL": [
+60,
+-120
+]
+}
+],
+"time": "night",
+"cam": [
+640,
+640,
+2.0
+],
+"cam2": [
+600,
+640,
+2.35
+],
+"lamp": 1300,
+"sfx": [
+{
+"n": "tick",
+"at": 0.2,
+"v": 0.3
+},
+{
+"n": "tick",
+"at": 0.65,
+"v": 0.3
+}
+]
+},
+{
+"say": "And then a pigeon lands on his nose.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 270,
+"y": 500,
+"s": 9.0,
+"arm": [
+1250,
+800
+],
+"deep": [
+30,
+14
+],
+"open": 0.92,
+"eye": "wide",
+"look": [
+0.6,
+0.4
+],
+"sick": 0.9,
+"pill": 1
+},
+{
+"m": "nora",
+"x": 1390,
+"y": 1370,
+"s": 3.0,
+"flip": 1,
+"mood": "shock",
+"look": [
+0.8,
+-0.2
+],
+"reachL": [
+60,
+-120
+]
+},
+{
+"g": 1,
+"x": 1500,
+"y": -150,
+"s": 1.6,
+"flip": 1,
+"to": [
+960,
+255
+],
+"t0": 0.05,
+"t1": 0.5,
+"flying": 1,
+"shadow": false
+}
+],
+"time": "night",
+"cam": [
+960,
+500,
+1.1
+],
+"cam2": [
+1000,
+440,
+1.3
+],
+"lamp": 1300,
+"song": "sneaky",
+"sfx": [
+{
+"n": "boom",
+"at": 0.15,
+"v": 0.5
+},
+{
+"n": "poof",
+"at": 0.1,
+"v": 0.25
+}
+],
+"punch": 0.2,
+"hold": 0.4
+},
+{
+"say": "You have got to be kidding me.",
+"set": "garage",
+"act": [
+{
+"m": "nora",
+"x": 960,
+"y": 1100,
+"s": 3.2,
+"mood": "angry",
+"look": [
+-0.7,
+-0.9
+]
+}
+],
+"time": "night",
+"cam": [
+960,
+560,
+1.15
+],
+"cam2": [
+960,
+540,
+1.3
+],
+"lamp": 960,
+"by": "nora"
+},
+{
+"say": "His eyes cross. His nostril twitches.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 380,
+"y": 620,
+"s": 11.0,
+"open": [
+[
+0,
+0.75
+],
+[
+0.5,
+0.8
+],
+[
+1,
+0.95
+]
+],
+"eye": "wide",
+"look": [
+1,
+-0.2
+],
+"sick": 0.5,
+"head": [
+[
+0,
+0
+],
+[
+1,
+-7
+]
+]
+},
+{
+"g": 1,
+"x": 1310,
+"y": 345,
+"s": 1.5,
+"flip": 1,
+"stare": 1
+}
+],
+"time": "night",
+"cam": [
+1100,
+460,
+1.0
+],
+"cam2": [
+1200,
+420,
+1.3
+],
+"sfx": [
+{
+"n": "riser",
+"at": 0.0,
+"v": 0.3
+}
+]
+},
+{
+"say": "A sneeze is coming, and it will end with those jaws shut.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 270,
+"y": 500,
+"s": 9.0,
+"arm": [
+1250,
+800
+],
+"deep": [
+30,
+14
+],
+"open": [
+[
+0,
+0.92
+],
+[
+0.7,
+1.08
+],
+[
+1,
+1.1
+]
+],
+"eye": "shut",
+"look": [
+0.6,
+0.4
+],
+"sick": 0.9,
+"head": [
+[
+0,
+0
+],
+[
+1,
+-9
+]
+],
+"pill": 1
+},
+{
+"m": "nora",
+"x": 1390,
+"y": 1370,
+"s": 3.0,
+"flip": 1,
+"mood": "scared",
+"look": [
+0.8,
+-0.2
+],
+"reachL": [
+60,
+-120
+],
+"shake": 1
+},
+{
+"g": 1,
+"x": 960,
+"y": 250,
+"s": 1.6,
+"flip": 1,
+"to": [
+960,
+215
+]
+}
+],
+"time": "night",
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+900,
+520,
+1.18
+],
+"lamp": 1300,
+"sfx": [
+{
+"n": "riser",
+"at": 0.2,
+"v": 0.35
+}
+]
+},
+{
+"say": "Don't move. I've got it.",
+"set": "garage",
+"act": [
+{
+"m": "dale",
+"x": 960,
+"y": 1060,
+"s": 2.7,
+"mood": "angry",
+"look": [
+0.8,
+-0.4
+],
+"reach": [
+90,
+-250
+],
+"reachL": [
+20,
+-240
+]
+}
+],
+"time": "night",
+"cam": [
+980,
+560,
+1.1
+],
+"cam2": [
+1000,
+540,
+1.3
+],
+"lamp": 960,
+"song": "silly",
+"by": "dale"
+},
+{
+"say": "Dale, who has wanted this animal gone for fourteen years, walks toward its teeth in his slippers.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 270,
+"y": 500,
+"s": 9.0,
+"arm": [
+1250,
+800
+],
+"deep": [
+30,
+14
+],
+"open": 1.05,
+"eye": "shut",
+"look": [
+0.6,
+0.4
+],
+"sick": 0.9,
+"pill": 1
+},
+{
+"m": "nora",
+"x": 1390,
+"y": 1370,
+"s": 3.0,
+"flip": 1,
+"mood": "scared",
+"look": [
+0.8,
+-0.2
+],
+"reachL": [
+60,
+-120
+]
+},
+{
+"g": 1,
+"x": 960,
+"y": 250,
+"s": 1.6,
+"flip": 1
+},
+{
+"m": "dale",
+"x": -150,
+"y": 1180,
+"s": 2.0,
+"to": [
+520,
+1180
+],
+"t1": 0.95,
+"mood": "scared",
+"reach": [
+100,
+-260
+]
+}
+],
+"time": "night",
+"cam": [
+900,
+560,
+1.05
+],
+"cam2": [
+860,
+560,
+1.12
+],
+"lamp": 600
+},
+{
+"say": "He dives. He gets the pigeon.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": -40,
+"y": 700,
+"s": 8.0,
+"open": 0.9,
+"eye": "shut",
+"sick": 0.6
+},
+{
+"m": "dale",
+"x": 1800,
+"y": 1040,
+"s": 2.0,
+"to": [
+1250,
+800
+],
+"t1": 0.45,
+"arc": 220,
+"flip": 1,
+"mood": "angry",
+"reach": [
+160,
+-215
+],
+"reachL": [
+140,
+-185
+],
+"lean": 26
+},
+{
+"g": 1,
+"x": 900,
+"y": 420,
+"s": 2.0,
+"to": [
+1600,
+200
+],
+"t0": 0.35,
+"t1": 0.8,
+"flying": 1
+},
+{
+"p": "feathers",
+"x": 920,
+"y": 410,
+"s": 1.6,
+"at": 0.4
+}
+],
+"time": "night",
+"cam": [
+980,
+560,
+1.0
+],
+"cam2": [
+1040,
+540,
+1.1
+],
+"lamp": 960,
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.05,
+"v": 0.4
+},
+{
+"n": "poof",
+"at": 0.42,
+"v": 0.4
+}
+],
+"quake": 0.45
+},
+{
+"say": "The jaws are already coming down.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 270,
+"y": 500,
+"s": 9.0,
+"arm": [
+1250,
+800
+],
+"deep": [
+30,
+14
+],
+"open": [
+[
+0,
+1.05
+],
+[
+0.3,
+1.0
+],
+[
+1,
+0.42
+]
+],
+"eye": "shut",
+"look": [
+0.6,
+0.4
+],
+"sick": 0.9,
+"pill": 1
+},
+{
+"m": "nora",
+"x": 1390,
+"y": 1370,
+"s": 3.0,
+"flip": 1,
+"mood": "shock",
+"look": [
+0.8,
+-0.2
+],
+"reachL": [
+60,
+-120
+],
+"shake": 1
+},
+{
+"p": "feathers",
+"x": 960,
+"y": 260,
+"s": 1.3
+}
+],
+"time": "night",
+"cam": [
+960,
+560,
+1.0
+],
+"cam2": [
+900,
+580,
+1.25
+],
+"lamp": 1300,
+"song": "piano",
+"sfx": [
+{
+"n": "creak",
+"at": 0.2,
+"v": 0.45
+}
+]
+},
+{
+"say": "They stop on her sleeve.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 270,
+"y": 500,
+"s": 9.0,
+"arm": [
+1250,
+800
+],
+"deep": [
+30,
+14
+],
+"open": 0.36,
+"eye": "sly",
+"look": [
+0.6,
+0.4
+],
+"sick": 0.9,
+"pill": 1
+},
+{
+"m": "nora",
+"x": 1390,
+"y": 1370,
+"s": 3.0,
+"flip": 1,
+"mood": "shock",
+"look": [
+0.8,
+-0.2
+],
+"reachL": [
+60,
+-120
+]
+}
+],
+"time": "night",
+"cam": [
+900,
+600,
+1.45
+],
+"cam2": [
+900,
+600,
+1.55
+],
+"lamp": 1300,
+"sfx": [
+{
+"n": "timestop",
+"at": 0.0,
+"v": 0.35
+}
+],
+"hold": 1.0
+},
+{
+"say": "The strongest mouth in the history of dry land is holding her arm like it's made of soap bubbles.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 270,
+"y": 500,
+"s": 9.0,
+"arm": [
+1250,
+800
+],
+"deep": [
+30,
+14
+],
+"open": 0.36,
+"eye": "happy",
+"look": [
+0.6,
+0.4
+],
+"sick": 0.9,
+"pill": 1
+},
+{
+"m": "nora",
+"x": 1390,
+"y": 1370,
+"s": 3.0,
+"flip": 1,
+"mood": "cute",
+"look": [
+0.8,
+-0.2
+],
+"reachL": [
+60,
+-120
+]
+},
+{
+"p": "hearts",
+"x": 1000,
+"y": 320,
+"s": 1.0
+}
+],
+"time": "night",
+"cam": [
+900,
+580,
+1.3
+],
+"cam2": [
+960,
+540,
+1.0
+],
+"lamp": 1300,
+"song": "tender"
+},
+{
+"say": "One idea is that a sensitive snout let a parent pick up its own babies without hurting them.",
+"set": "hellcreek",
+"act": [
+{
+"r": 1,
+"age": 3,
+"x": 760,
+"y": 940,
+"s": 3.0,
+"neck": -38,
+"head": 20,
+"eye": "happy",
+"open": 0.12
+},
+{
+"r": 1,
+"age": 0,
+"x": 1430,
+"y": 940,
+"s": 0.9,
+"flip": 1,
+"eye": "happy",
+"chirp": 1
+},
+{
+"r": 1,
+"age": 0,
+"x": 1620,
+"y": 940,
+"s": 0.75,
+"flip": 1,
+"eye": "wide",
+"chirp": 1,
+"phase": 15
+},
+{
+"p": "hearts",
+"x": 1340,
+"y": 700,
+"s": 0.8
+}
+],
+"time": "dawn",
+"cam": [
+1100,
+660,
+1.2
+],
+"cam2": [
+1220,
+700,
+1.4
+]
+},
+{
+"say": "Nobody ever taught Gary that. Somebody did pick him up very gently, though.",
+"set": "garage",
+"act": [
+{
+"p": "blanket",
+"x": 940,
+"y": 930,
+"s": 2.0
+},
+{
+"r": 1,
+"age": 0,
+"x": 960,
+"y": 700,
+"s": 1.3,
+"shadow": 0,
+"eye": "happy",
+"look": [
+1,
+-0.3
+],
+"to": [
+960,
+640
+],
+"t1": 0.9
+},
+{
+"m": "nora",
+"x": 1220,
+"y": 960,
+"s": 1.55,
+"flip": 1,
+"mood": "cute",
+"reach": [
+150,
+-210
+],
+"reachL": [
+120,
+-200
+]
+}
+],
+"time": "dawn",
+"cam": [
+1040,
+640,
+1.3
+],
+"cam2": [
+1030,
+610,
+1.45
+],
+"lamp": 940,
+"dark": 0.6
+},
+{
+"say": "He lets go. He swallows.",
+"set": "garage",
+"act": [
+{
+"h": 1,
+"age": 2.3,
+"x": 640,
+"y": 520,
+"s": 8.0,
+"open": [
+[
+0,
+0.4
+],
+[
+0.3,
+0.6
+],
+[
+0.6,
+0.02
+]
+],
+"eye": "shut",
+"sick": 0.4,
+"head": [
+[
+0,
+0
+],
+[
+0.55,
+-10
+],
+[
+0.8,
+6
+],
+[
+1,
+0
+]
+]
+}
+],
+"time": "night",
+"cam": [
+900,
+560,
+1.0
+],
+"cam2": [
+900,
+540,
+1.12
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.65,
+"v": 0.3
+},
+{
+"n": "ding",
+"at": 0.8,
+"v": 0.3
+}
+],
+"hold": 0.6
+},
+{
+"say": "Two mornings later he eats all the breakfast in the barn, and then the bowl.",
+"set": "barn",
+"act": [
+{
+"r": 1,
+"age": 2,
+"x": 700,
+"y": 940,
+"s": 3.2,
+"eye": "happy",
+"chew": 1,
+"neck": [
+[
+0,
+-26
+],
+[
+0.6,
+0
+]
+]
+},
+{
+"p": "burgers",
+"x": 1520,
+"y": 945,
+"s": 0.8,
+"n": 36
+},
+{
+"p": "bowl",
+"x": 1300,
+"y": 930,
+"s": 1.2,
+"to": [
+1090,
+600
+],
+"t0": 0.55,
+"t1": 0.8,
+"until": 0.82
+}
+],
+"tag": [
+"DAY ELEVEN",
+"very hungry"
+],
+"time": "day",
+"cam": [
+1060,
+660,
+1.0
+],
+"cam2": [
+1000,
+640,
+1.12
+],
+"song": "sunny",
+"wipe": 1,
+"sfx": [
+{
+"n": "snap",
+"at": 0.8,
+"v": 0.35
+}
+]
+},
+{
+"say": "The birdbath gets scrubbed and left dry for a week. These parasites generally can't survive drying out.",
+"set": "yard",
+"act": [
+{
+"p": "birdbath",
+"x": 960,
+"y": 950,
+"s": 2.2
+},
+{
+"m": "dale",
+"x": 620,
+"y": 960,
+"s": 1.5,
+"mood": "angry",
+"reach": [
+170,
+-170
+],
+"both": 1,
+"look": [
+1,
+0.3
+]
+},
+{
+"p": "microbe",
+"x": 1400,
+"y": 520,
+"s": 0.4,
+"until": 0.6
+},
+{
+"p": "bang",
+"x": 1400,
+"y": 520,
+"s": 0.8,
+"at": 0.6,
+"until": 0.85
+}
+],
+"time": "day",
+"cam": [
+980,
+650,
+1.15
+],
+"cam2": [
+1000,
+640,
+1.25
+],
+"sfx": [
+{
+"n": "poof",
+"at": 0.6,
+"v": 0.3
+}
+]
+},
+{
+"say": "The pigeon is fine. The pigeon was always fine.",
+"set": "street",
+"act": [
+{
+"g": 1,
+"x": 900,
+"y": 560,
+"s": 3.0,
+"stare": 1,
+"shadow": 0
+},
+{
+"p": "mailbox",
+"x": 900,
+"y": 940,
+"s": 2.1
+}
+],
+"time": "dusk",
+"cam": [
+900,
+500,
+1.3
+],
+"cam2": [
+920,
+440,
+1.75
+],
+"sfx": [
+{
+"n": "ding",
+"at": 0.55,
+"v": 0.15
+}
+],
+"song": "sneaky"
+},
+{
+"say": "Year twenty. Up to forty-three feet, the length of a school bus.",
+"set": "street",
+"act": [
+{
+"p": "bus",
+"x": 1000,
+"y": 880,
+"s": 1.1
+},
+{
+"r": 1,
+"age": 3,
+"x": 880,
+"y": 1030,
+"s": 3.3,
+"eye": "calm",
+"neck": 8
+}
+],
+"tag": [
+"YEAR TWENTY",
+"up to 43 feet"
+],
+"time": "day",
+"cam": [
+960,
+660,
+1.0
+],
+"cam2": [
+900,
+660,
+1.06
+],
+"song": "barn",
+"wipe": 1,
+"sfx": [
+{
+"n": "boom",
+"at": 0.1,
+"v": 0.25
+}
+],
+"quake": 0.1
+},
+{
+"say": "Up to nearly ten tons, or about seventy-seven thousand quarter pound patties.",
+"set": "board",
+"act": [
+{
+"p": "cline",
+"x": 960,
+"y": 930,
+"s": 1.0
+},
+{
+"r": 1,
+"age": 3,
+"x": 720,
+"y": 930,
+"s": 3.0,
+"eye": "happy"
+},
+{
+"p": "patty",
+"x": 1600,
+"y": 930,
+"s": 2.2
+},
+{
+"p": "patty",
+"x": 1600,
+"y": 862,
+"s": 2.2,
+"at": 0.2
+},
+{
+"p": "patty",
+"x": 1600,
+"y": 794,
+"s": 2.2,
+"at": 0.3
+},
+{
+"p": "patty",
+"x": 1600,
+"y": 726,
+"s": 2.2,
+"at": 0.4
+},
+{
+"p": "patty",
+"x": 1600,
+"y": 658,
+"s": 2.2,
+"at": 0.5
+},
+{
+"p": "label",
+"x": 1600,
+"y": 520,
+"s": 1,
+"text": "x 77,000"
+}
+],
+"cam": [
+960,
+620,
+1.0
+],
+"cam2": [
+1060,
+620,
+1.1
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.2,
+"v": 0.2
+},
+{
+"n": "pop",
+"at": 0.4,
+"v": 0.2
+}
+]
+},
+{
+"say": "His footprint is about a yard long. Each stride covers thirteen feet.",
+"set": "field",
+"act": [
+{
+"r": 1,
+"age": 3,
+"x": -200,
+"y": 940,
+"s": 3.6,
+"to": [
+1300,
+940
+],
+"t1": 1,
+"eye": "calm"
+},
+{
+"m": "nora",
+"x": 1700,
+"y": 950,
+"s": 0.55,
+"flip": 1,
+"mood": "happy",
+"reach": [
+40,
+-200
+]
+}
+],
+"time": "dawn",
+"cam": [
+960,
+720,
+1.15
+],
+"cam2": [
+1040,
+720,
+1.2
+],
+"thud": 1,
+"sfx": [
+{
+"n": "rumble",
+"at": 0.0,
+"v": 0.3
+}
+]
+},
+{
+"say": "His walking pace is about three miles an hour. Dale walks him on Sundays.",
+"set": "street",
+"act": [
+{
+"r": 1,
+"age": 3,
+"x": 360,
+"y": 960,
+"s": 2.8,
+"to": [
+820,
+960
+],
+"t1": 1,
+"pace": 50
+},
+{
+"m": "dale",
+"x": 1400,
+"y": 970,
+"s": 0.8,
+"to": [
+1760,
+970
+],
+"t1": 1,
+"mood": "happy",
+"reach": [
+-60,
+-120
+]
+}
+],
+"time": "day",
+"cam": [
+1000,
+660,
+1.0
+],
+"cam2": [
+1100,
+660,
+1.08
+],
+"song": "whistle",
+"thud": 1
+},
+{
+"say": "We're friends. Don't make it a thing.",
+"set": "yard",
+"act": [
+{
+"m": "dale",
+"x": 1100,
+"y": 1040,
+"s": 2.3,
+"mood": "bored",
+"mood2": "happy",
+"when": 0.65,
+"look": [
+-0.6,
+0
+]
+},
+{
+"h": 1,
+"age": 3,
+"x": 260,
+"y": 420,
+"s": 4.4,
+"open": 0.0,
+"eye": "happy"
+}
+],
+"time": "dusk",
+"cam": [
+960,
+600,
+1.05
+],
+"cam2": [
+1000,
+590,
+1.18
+],
+"front": false,
+"by": "dale"
+},
+{
+"say": "Then one spring morning, Gary starts scraping leaves into a very large pile.",
+"set": "hellcreek",
+"act": [
+{
+"r": 1,
+"age": 3,
+"x": 700,
+"y": 940,
+"s": 3.0,
+"neck": -28,
+"head": 14,
+"eye": "calm",
+"to": [
+620,
+940
+],
+"t1": 1,
+"pace": 30
+},
+{
+"p": "haybed",
+"x": 1420,
+"y": 940,
+"s": 0.9
+},
+{
+"p": "feathers",
+"x": 1300,
+"y": 900,
+"s": 1.0
+}
+],
+"time": "dawn",
+"cam": [
+1060,
+660,
+1.1
+],
+"cam2": [
+1150,
+690,
+1.25
+],
+"song": "tender",
+"tag": [
+"SPRING",
+"something is up"
+]
+},
+{
+"say": "The vet scans his leg and goes very quiet.",
+"set": "barn",
+"act": [
+{
+"p": "xray",
+"x": 700,
+"y": 430,
+"s": 1.4,
+"k": 1
+},
+{
+"m": "vet",
+"x": 1420,
+"y": 970,
+"s": 1.7,
+"flip": 1,
+"mood": "bored",
+"mood2": "shock",
+"when": 0.55,
+"look": [
+1,
+-0.4
+]
+}
+],
+"time": "day",
+"cam": [
+960,
+560,
+1.0
+],
+"cam2": [
+880,
+520,
+1.15
+],
+"sfx": [
+{
+"n": "tick",
+"at": 0.2,
+"v": 0.25
+}
+]
+},
+{
+"say": "Inside the bone is a special extra layer. In birds you find it in females that are making eggs.",
+"set": "board",
+"act": [
+{
+"p": "xray",
+"x": 960,
+"y": 460,
+"s": 1.8,
+"k": 1
+},
+{
+"p": "label",
+"x": 960,
+"y": 940,
+"s": 1,
+"text": "medullary bone"
+}
+],
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+960,
+520,
+1.18
+],
+"song": "piano"
+},
+{
+"say": "Among all the T. rex ever dug up, it has settled the question for just one. A skeleton called B-rex.",
+"set": "museum",
+"act": [
+{
+"p": "plinth",
+"x": 960,
+"y": 960,
+"s": 1.6,
+"text": "B-rex"
+},
+{
+"p": "skull",
+"x": 960,
+"y": 560,
+"s": 1.05
+},
+{
+"p": "egg",
+"x": 1560,
+"y": 860,
+"s": 0.9,
+"at": 0.6
+}
+],
+"cam": [
+960,
+560,
+1.0
+],
+"cam2": [
+960,
+560,
+1.12
+]
+},
+{
+"say": "Nora. Gary is a girl.",
+"set": "barn",
+"act": [
+{
+"m": "vet",
+"x": 960,
+"y": 1060,
+"s": 2.6,
+"mood": "smug",
+"look": [
+0.2,
+0
+],
+"reach": [
+70,
+-140
+],
+"hold": "clipboard",
+"hs": 0.6
+}
+],
+"time": "day",
+"cam": [
+960,
+580,
+1.1
+],
+"cam2": [
+960,
+550,
+1.35
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.5,
+"v": 0.45
+}
+],
+"punch": 0.5,
+"song": "silly",
+"hold": 0.5,
+"by": "vet"
+},
+{
+"say": "Gary?",
+"set": "barn",
+"act": [
+{
+"m": "nora",
+"x": 960,
+"y": 1090,
+"s": 2.9,
+"mood": "shock",
+"look": [
+0.9,
+-0.4
+]
+}
+],
+"time": "day",
+"cam": [
+960,
+570,
+1.0
+],
+"cam2": [
+960,
+540,
+1.3
+],
+"by": "nora"
+},
+{
+"say": "Gary looks exactly the same about it.",
+"set": "barn",
+"act": [
+{
+"h": 1,
+"age": 3,
+"x": 620,
+"y": 520,
+"s": 7.6,
+"open": 0.0,
+"eye": "calm",
+"look": [
+0.2,
+0
+]
+}
+],
+"time": "day",
+"cam": [
+900,
+540,
+1.0
+],
+"cam2": [
+880,
+520,
+1.1
+]
+},
+{
+"say": "Under the leaves there's a nest. A few dozen eggs, on the best guess for her kind.",
+"set": "hellcreek",
+"act": [
+{
+"r": 1,
+"age": 3,
+"x": 620,
+"y": 930,
+"s": 2.3,
+"neck": -20,
+"head": 10,
+"eye": "happy"
+},
+{
+"p": "haybed",
+"x": 1360,
+"y": 950,
+"s": 1.3
+},
+{
+"p": "egg",
+"x": 1080,
+"y": 940,
+"s": 0.8
+},
+{
+"p": "egg",
+"x": 1200,
+"y": 960,
+"s": 0.8,
+"at": 0.1
+},
+{
+"p": "egg",
+"x": 1330,
+"y": 930,
+"s": 0.8,
+"at": 0.2
+},
+{
+"p": "egg",
+"x": 1460,
+"y": 965,
+"s": 0.8,
+"at": 0.3
+},
+{
+"p": "egg",
+"x": 1590,
+"y": 935,
+"s": 0.8,
+"at": 0.4
+},
+{
+"p": "egg",
+"x": 1270,
+"y": 990,
+"s": 0.8,
+"at": 0.5
+},
+{
+"p": "egg",
+"x": 1520,
+"y": 995,
+"s": 0.8,
+"at": 0.55
+}
+],
+"time": "dusk",
+"cam": [
+1040,
+700,
+1.1
+],
+"cam2": [
+1160,
+760,
+1.3
+],
+"song": "tender",
+"sfx": [
+{
+"n": "pop",
+"at": 0.1,
+"v": 0.2
+},
+{
+"n": "pop",
+"at": 0.35,
+"v": 0.2
+},
+{
+"n": "pop",
+"at": 0.55,
+"v": 0.2
+}
+]
+},
+{
+"say": "There's no male T. rex within sixty-six million years. So those won't hatch, right?",
+"set": "yard",
+"act": [
+{
+"m": "dale",
+"x": 960,
+"y": 1000,
+"s": 1.9,
+"mood": "scared",
+"look": [
+0.9,
+-0.2
+],
+"reach": [
+70,
+-160
+]
+}
+],
+"time": "dusk",
+"cam": [
+960,
+600,
+1.1
+],
+"cam2": [
+980,
+580,
+1.3
+],
+"song": "sneaky",
+"by": "dale"
+},
+{
+"say": "Probably not.",
+"set": "yard",
+"act": [
+{
+"m": "vet",
+"x": 960,
+"y": 1040,
+"s": 2.5,
+"mood": "smug",
+"look": [
+-0.7,
+0
+]
+}
+],
+"time": "dusk",
+"cam": [
+960,
+570,
+1.15
+],
+"cam2": [
+960,
+560,
+1.25
+],
+"hold": 0.4,
+"by": "vet"
+},
+{
+"say": "Probably?",
+"set": "yard",
+"act": [
+{
+"m": "dale",
+"x": 960,
+"y": 1110,
+"s": 3.0,
+"mood": "shock",
+"look": [
+0.9,
+0
+]
+}
+],
+"time": "dusk",
+"cam": [
+960,
+570,
+1.0
+],
+"cam2": [
+960,
+540,
+1.3
+],
+"punch": 0.1,
+"by": "dale"
+},
+{
+"say": "Some female California condors have had chicks with no father at all. Rare. But real.",
+"set": "board",
+"act": [
+{
+"p": "egg",
+"x": 960,
+"y": 860,
+"s": 2.4,
+"k": 1
+},
+{
+"p": "cline",
+"x": 960,
+"y": 870,
+"s": 1.0
+},
+{
+"g": 1,
+"x": 400,
+"y": 860,
+"s": 2.2,
+"stare": 1
+},
+{
+"p": "label",
+"x": 1480,
+"y": 500,
+"s": 1,
+"text": "no father needed"
+}
+],
+"cam": [
+960,
+620,
+1.0
+],
+"cam2": [
+960,
+660,
+1.2
+]
+},
+{
+"say": "Dale has started packing.",
+"set": "street",
+"act": [
+{
+"p": "car",
+"x": 1100,
+"y": 980,
+"s": 1.5,
+"to": [
+1220,
+980
+],
+"t0": 0.6,
+"t1": 1
+},
+{
+"m": "dale",
+"x": 440,
+"y": 970,
+"s": 1.3,
+"to": [
+760,
+970
+],
+"t1": 0.8,
+"mood": "scared",
+"hold": "bowl",
+"hs": 1.0
+},
+{
+"p": "blanket",
+"x": 1080,
+"y": 724,
+"s": 0.9
+},
+{
+"p": "sweat",
+"x": 700,
+"y": 500,
+"s": 1.0
+}
+],
+"time": "night",
+"cam": [
+960,
+700,
+1.15
+],
+"cam2": [
+1040,
+700,
+1.25
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.2,
+"v": 0.25
+}
+]
+},
+{
+"say": "Subscribe, before the second one hatches.",
+"set": "hellcreek",
+"act": [
+{
+"r": 1,
+"age": 3,
+"x": 290,
+"y": 690,
+"s": 2.2,
+"neck": -26,
+"head": 14,
+"eye": "happy"
+},
+{
+"p": "haybed",
+"x": 1560,
+"y": 720,
+"s": 0.8
+},
+{
+"p": "egg",
+"x": 1430,
+"y": 700,
+"s": 1.0,
+"k": 3
+},
+{
+"p": "egg",
+"x": 1570,
+"y": 720,
+"s": 1.0
+},
+{
+"r": 1,
+"age": 0,
+"x": 1720,
+"y": 700,
+"s": 0.9,
+"flip": 1,
+"pop": 0.4,
+"eye": "wide",
+"chirp": 1
+}
+],
+"time": "dusk",
+"cam": [
+960,
+540,
+1.0
+],
+"cam2": [
+960,
+540,
+1.05
+],
+"front": false,
+"subscribe": true,
+"song": "ukulele",
+"sfx": [
+{
+"n": "creak",
+"at": 0.1,
+"v": 0.3
+},
+{
+"n": "pop",
+"at": 0.4,
+"v": 0.35
+}
+]
+}
+]
+}
