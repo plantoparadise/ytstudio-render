@@ -19,15 +19,23 @@ const val = (v: any, u: number, d: number): number => (v === undefined ? d : typ
 /** [x,y] or keyframes [[share, x, y], ...] */
 const pt = (v: any, u: number): [number, number] | undefined => v === undefined ? undefined : typeof v[0] === 'number' ? v as [number, number] : [val(v.map((k: number[]) => [k[0], k[1]]), u, 0), val(v.map((k: number[]) => [k[0], k[2]]), u, 0)];
 
-/** the hatchling: a small body and a big head */
-const Hatch: React.FC<{ t: number; uid: string; open: number; look: [number, number]; up: number }> = ({ t, uid, open, look, up }) => <g>
-  <g transform="translate(-20,-110) scale(0.3)"><Wing uid={uid + 'w'} spread={0.25 + Math.abs(Math.sin(t / 9)) * 0.2} glow={1} t={t} /></g>
-  <path d="M-30,-40 C-130,-20 -210,10 -250,-40" fill="none" stroke={INK} strokeWidth={40} strokeLinecap="round" /><path d="M-30,-40 C-130,-20 -210,10 -250,-40" fill="none" stroke="#4a2a36" strokeWidth={28} strokeLinecap="round" />
-  <ellipse cx={-20} cy={-52} rx={96} ry={66} fill="#3c2430" stroke={INK} strokeWidth={7} /><ellipse cx={4} cy={-30} rx={64} ry={36} fill="#a85a3a" />
-  {[-70, 40].map((x) => <ellipse key={x} cx={x} cy={4} rx={32} ry={20} fill="#3c2430" stroke={INK} strokeWidth={6} />)}
-  <path d={`M10,-70 Q20,${-130 - up * 30} 60,${-150 - up * 50}`} fill="none" stroke={INK} strokeWidth={70} strokeLinecap="round" /><path d={`M10,-70 Q20,${-130 - up * 30} 60,${-150 - up * 50}`} fill="none" stroke="#3c2430" strokeWidth={56} strokeLinecap="round" />
-  <g transform={`translate(62,${-154 - up * 50}) rotate(${Math.sin(t / 18) * 6 - 4}) scale(0.46)`}><Head t={t} uid={uid + 'h'} eye={open} look={look} slit={0.8} glow={1} smoke={0.3} mood="calm" /></g>
-</g>;
+/** the hatchling: all legs and elbows, a head too big for it */
+const Hatch: React.FC<{ t: number; uid: string; open: number; look: [number, number]; up: number }> = ({ t, uid, open, look, up }) => {
+  const w = Math.sin(t / 7) * 7, skin = '#4a2a36';
+  const leg = (hx: number, kx: number, fx: number, far?: boolean) => { const c = far ? '#321c28' : skin, up1 = `M${hx},-96 L${kx},-62`, down = `M${kx},-62 L${fx},-4`;
+    return <g strokeLinecap="round" fill="none"><path d={up1} stroke={INK} strokeWidth={66} /><path d={down} stroke={INK} strokeWidth={46} /><path d={up1} stroke={c} strokeWidth={52} /><path d={down} stroke={c} strokeWidth={33} /><path d={`M${fx - 30},14 Q${fx - 4},-30 ${fx + 40},6 l-4,12 l-12,-8 l-8,11 l-12,-9Z`} fill={c} stroke={INK} strokeWidth={6} strokeLinejoin="round" /><path d={`M${fx + 30},8 l14,10 M${fx + 10},12 l8,12 M${fx - 12},12 l2,11`} stroke="#e6d3b4" strokeWidth={8} /></g>; };
+  return <g>
+    <g transform="translate(-30,-150) scale(0.36)"><Wing uid={uid + 'w'} spread={0.3 + Math.abs(Math.sin(t / 9)) * 0.3} glow={1} t={t} /></g>
+    <path d={`M-90,-110 C-170,-80 -220,-10 -290,${-70 + w * 3}`} fill="none" stroke={INK} strokeWidth={36} strokeLinecap="round" /><path d={`M-90,-110 C-170,-80 -220,-10 -290,${-70 + w * 3}`} fill="none" stroke={skin} strokeWidth={24} strokeLinecap="round" />
+    <path d={`M-290,${-70 + w * 3} l-38,-20 l8,34Z`} fill="#a85a3a" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+    {leg(-64, -108 + w, -88, true)}{leg(36, 82 - w, 70, true)}
+    <path d="M-110,-100 C-100,-170 -10,-160 40,-130 C90,-100 60,-56 0,-60 C-60,-50 -116,-60 -110,-100Z" fill={skin} stroke={INK} strokeWidth={7} />
+    <path d="M-72,-78 Q-20,-56 44,-78" fill="none" stroke="#c87848" strokeWidth={20} strokeLinecap="round" />
+    {leg(-90, -138 - w, -122)}{leg(18, -16 + w, 6)}
+    <path d={`M20,-130 Q20,${-190 - up * 30} 66,${-196 - up * 50}`} fill="none" stroke={INK} strokeWidth={50} strokeLinecap="round" /><path d={`M20,-130 Q20,${-190 - up * 30} 66,${-196 - up * 50}`} fill="none" stroke={skin} strokeWidth={36} strokeLinecap="round" />
+    <g transform={`translate(58,${-210 - up * 50}) rotate(${Math.sin(t / 18) * 9 - 4}) scale(0.54)`}><Head t={t} uid={uid + 'h'} eye={open} look={look} slit={0.9} glow={1} smoke={0.3} mood="surprise" /></g>
+  </g>;
+};
 
 /** her in the air, facing right; kid = you on her neck */
 const Fly: React.FC<{ t: number; uid: string; glow: number; rider?: number; look?: [number, number] }> = ({ t, uid, glow, rider, look }) => {

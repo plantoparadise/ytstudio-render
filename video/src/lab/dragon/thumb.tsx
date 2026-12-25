@@ -22,7 +22,7 @@ export const Standoff: React.FC<{ t: number; uid: string; glow?: number; jaw?: n
     <Glow id={uid + 'rim'} x={820} y={760} r={480} c="#ffc070" o={0.75} />
     <g transform="translate(850,1050) scale(-1.82,1.82)"><Kid age={16} t={t} mood={mood} talk={talk} open rim /></g>
     <g transform={`translate(${mobdx},0)`}>
-      {[[-60, 1250, 1.55, 'a', 'torch', 0], [150, 1330, 1.45, 'b', 'spear', 1], [330, 1430, 1.4, 'c', 'spear', 2]].map(([x, y, s, who, hold, i]: any) => <g key={i} transform={`translate(${x},${y}) scale(${s})`}><Folk uid={uid + 'm' + i} who={who} t={t + i * 17} hold={hold} aim={0.8} sil={i !== 2} mood="shock" /></g>)}
+      {[[-60, 1250, 1.55, 'a', 'torch', 0], [150, 1330, 1.45, 'b', 'spear', 1], [330, 1430, 1.4, 'c', 'spear', 2]].map(([x, y, s, who, hold, i]: any) => <g key={i} transform={`translate(${x},${y}) scale(${s})`}><Folk uid={uid + 'm' + i} who={who} t={t + i * 17} hold={hold} aim={0.8} sil mood="shock" /></g>)}
       <path d="M-200,830 L400,690 M-200,1040 L440,950" stroke={INK} strokeWidth={30} strokeLinecap="round" />
       <path d="M-200,830 L400,690 M-200,1040 L440,950" stroke="#6a3a22" strokeWidth={12} strokeLinecap="round" />
       <path d="M382,664 L510,664 L404,720Z M424,922 L552,934 L436,982Z" fill="#ffd9a8" stroke={INK} strokeWidth={8} strokeLinejoin="round" />

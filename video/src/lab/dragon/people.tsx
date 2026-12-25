@@ -46,8 +46,10 @@ export const Kid: React.FC<KidP> = ({ age = 16, t, mood = 'calm', talk = 0, hand
   const shR: Pt = [sh[0] + W * 0.75, sh[1] + 16], shL: Pt = [sh[0] - W * 0.75, sh[1] + 16];
   const foot = (side: 1 | -1): Pt => sit ? [side * 24 + leg * 0.95, -6] : walk == null ? [side * W * 0.7, 0] : [Math.sin(ph) * side * leg * 0.42, -Math.max(0, Math.cos(ph) * side) * 22];
   const arm = (s: Pt, h: Pt, side: number, dark?: boolean) => <g><Line pts={[s, limb(s, h, armL, handR || handL || open ? side * 0.35 : side), h]} w={lerp(17, 23, k)} c={dark ? '#633e2b' : coat} />
-    <circle cx={h[0]} cy={h[1]} r={lerp(12, 15, k)} fill={skin} stroke={INK} strokeWidth={4} />
-    {open && [-2, -1, 0, 1, 2].map((i) => <path key={i} d={`M${h[0]},${h[1]} l${side * 12 + i * 1},${i * 8 - 8}`} stroke={skin} strokeWidth={6} strokeLinecap="round" />)}</g>;
+    {open ? <g transform={`translate(${h[0]},${h[1]}) scale(${side * lerp(0.85, 1, k)},${lerp(0.85, 1, k)})`} strokeLinecap="round" fill="none">
+      {[[INK, 15], [skin, 8]].map(([c, w]) => <path key={w} d="M-9,-6 L-13,-29 M-2,-9 L-2,-35 M6,-9 L9,-34 M12,-4 L19,-25 M-10,6 L-25,-4" stroke={c as string} strokeWidth={w as number} />)}
+      <ellipse cx={1} cy={1} rx={15} ry={16} fill={skin} stroke={INK} strokeWidth={3.5} /><path d="M-9,4 Q0,-2 10,-4" stroke="#a86a52" strokeWidth={3} /></g>
+      : <circle cx={h[0]} cy={h[1]} r={lerp(12, 15, k)} fill={skin} stroke={INK} strokeWidth={4} />}</g>;
   return <g>
     {wings > 0 && [-1, 1].map((s) => <g key={s} transform={`translate(${s * 14},${sh[1] + 26}) scale(${s * wings},${wings}) rotate(${Math.sin(t / 5) * 9})`}><path d="M0,0 L30,-80 L130,-110 Q104,-78 116,-44 Q82,-52 80,-8 Q48,-30 32,8Z" fill="#8a3a22" stroke={INK} strokeWidth={5} strokeLinejoin="round" /><path d="M0,0 L30,-80 L130,-110 M30,-80 L116,-44 M30,-80 L80,-8" fill="none" stroke="#e0b070" strokeWidth={5} /></g>)}
     {arm(shL, L, -1, true)}
@@ -86,7 +88,7 @@ export const Baby: React.FC<{ t: number; awake?: boolean; talk?: number; stones?
     <path d="M-92,10 C-100,-40 -30,-62 30,-48 C90,-36 112,10 80,40 C30,66 -70,60 -92,10Z" fill="#d9cdb2" stroke={INK} strokeWidth={6} />
     <path d="M-78,20 C-30,-6 30,44 84,32 M-60,44 C-20,20 10,56 40,54" fill="none" stroke="#a89878" strokeWidth={5} />
     <path d="M-84,-8 C-40,6 10,-22 40,-44" fill="none" stroke="#c0573a" strokeWidth={9} />
-    {stones && [[-34, 30], [8, 38], [48, 22]].map(([x, y], i) => <g key={i}><ellipse cx={x} cy={y} rx={17} ry={12} fill="#c3b599" stroke="#a89878" strokeWidth={3} /><path d={`M${x - 20},${y} h-6 M${x + 20},${y} h6 M${x},${y - 14} v-5`} stroke="#8a6a3a" strokeWidth={3} /></g>)}
+    {stones && [[-34, 30], [8, 38], [48, 22]].map(([x, y], i) => <g key={i}><ellipse cx={x} cy={y} rx={18} ry={13} fill="#1c1520" stroke={INK} strokeWidth={4} /><path d={`M${x - 9},${y - 5} q7,-5 15,-2`} fill="none" stroke="#9ab0d8" strokeWidth={3} strokeLinecap="round" /><path d={`M${x - 20},${y} h-6 M${x + 20},${y} h6 M${x},${y - 14} v-5`} stroke="#8a6a3a" strokeWidth={3} /></g>)}
     <circle cx={38} cy={-30} r={35} fill="#e8b290" stroke={INK} strokeWidth={5} />
     <path d="M14,-55 q22,-22 46,-6 q-8,-2 -10,6" fill="none" stroke="#3a1f18" strokeWidth={6} strokeLinecap="round" />
     <g transform="translate(40,-24) scale(0.55)"><Vis mood={cry ? 'cry' : awake ? 'calm' : 'soft'} talk={cry ? 0.8 : talk} t={t} skin="#e8b290" /></g>
