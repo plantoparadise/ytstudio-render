@@ -504,7 +504,21 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/02397c374b7208b59b8f23c649a58dc9ec33c81d/hx20261225c_6.mp4",
    "size": 2385149,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/02397c374b7208b59b8f23c649a58dc9ec33c81d/hx20261225c_6.jpg"
+  },
+  {
+   "jid": "lab20261230",
+   "title": "What If You Trained in 100x Gravity for 10 Years?",
+   "format": "long",
+   "postAt": "2026-12-29T19:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261230/video.mp4",
+   "duration": 610.5666666666667,
+   "status": "ready",
+   "rendered": "2026-12-25T18:51+00:00",
+   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261230/thumb.jpg",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/e0b9a16a1853c1e9a0587aa3b066537c7fa6a959/lab20261230.mp4",
+   "size": 28872551,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/e0b9a16a1853c1e9a0587aa3b066537c7fa6a959/lab20261230.jpg"
   }
  ],
- "updated": "2026-12-25T18:20+00:00"
+ "updated": "2026-12-25T18:51+00:00"
 }
