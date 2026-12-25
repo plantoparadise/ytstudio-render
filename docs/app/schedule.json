@@ -464,7 +464,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/218f35e1e80039f1b1b1e2fccd12275c1e2fe244/hx20261225c_8.mp4",
    "size": 2178399,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/218f35e1e80039f1b1b1e2fccd12275c1e2fe244/hx20261225c_8.jpg"
+  },
+  {
+   "jid": "hx20261225c_3",
+   "title": "Types of people at 10% battery 🔋",
+   "format": "short",
+   "postAt": "2027-01-11T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225c_3/video.mp4",
+   "duration": 16.599999999999998,
+   "status": "ready",
+   "rendered": "2026-12-25T12:37+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/bec15d924ecea8d6580968a4f86b5ec531ad8ca2/hx20261225c_3.mp4",
+   "size": 1170012,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/bec15d924ecea8d6580968a4f86b5ec531ad8ca2/hx20261225c_3.jpg"
   }
  ],
- "updated": "2026-12-25T12:35+00:00"
+ "updated": "2026-12-25T12:37+00:00"
 }
