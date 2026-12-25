@@ -118,6 +118,24 @@ def draft(jid):
     return mp4
 
 
+# mistakes the owner found himself: they must never come back. Read by the maker AND by the last reviewer.
+OWNER = """THE OWNER FOUND THESE MISTAKES BEFORE. NEVER MAKE THEM AGAIN:
+- Fingers, a fist or a small extra hand on the farmer, Mom, Dad or any blocky person: they have plain Roblox block hands, also in close-ups. A held thing sits on the front of the block. Only Hussly (and a muscular giant) has real hands.
+- The body leaving the legs: bounce with root.position.y / root.scale, never joints.*.position, never += on something that is not reset every frame.
+- Old marks staying on the face: every step shows only its own mark, the face is clean at the first frame of the next step.
+- A big word or sign behind the top caption, or white text on a pale label.
+- A prop or hand that jumps from one place to another between two frames: every move starts exactly where the last one ended (hand down -> hand up needs a path; a thing that goes far is thrown in a clear arc).
+- A season that does not fit the posting day: no Christmas or snow market in a Short that posts after 27 December."""
+
+
+def owner_faults(lib):
+    """The two of them that can be seen in the code itself."""
+    code = re.sub(r"/\*.*?\*/|(?<!:)//[^\n]*", "", open(lib, encoding="utf-8").read(), flags=re.S); bad = []
+    if re.search(r"\b(finger|knuckle|fist)", code, re.I): bad.append("the scene builds fingers or a fist: remove them, unless they belong to Hussly or a muscular giant")
+    if re.search(r"(joints|\bJ\d?)\.\w+\.position", code): bad.append("a joint's position is moved: the body can leave the legs, move the root instead")
+    return bad
+
+
 def second_look(exe, jid, q, lib, keep, pub):
     """Gemini had no time: a new Claude session that did not make the Short hunts for mistakes in the draft pictures and fixes the real ones."""
     shutil.copy(q, os.path.join(keep, "q")); shutil.copy(lib, os.path.join(keep, "lib")); shutil.copytree(pub, os.path.join(keep, "pub"), dirs_exist_ok=True)
@@ -126,6 +144,9 @@ def second_look(exe, jid, q, lib, keep, pub):
 Files: queue/{jid}.json (plan), video/src/scene3d/library/{jid}.js (scene), out/{jid}_draft/s000.jpg ... (2 pictures per second of the draft). If out/{jid}_draft/viewer.txt exists, read it: a viewer who can hear wrote it; check each mistake yourself. Rules: RELATE.md / DIRECTOR.md.
 1. Put the draft pictures into contact sheets with ffmpeg (tile) and look at ALL of them, then larger at every bite, hit, cut, turn, the first and the last second.
 2. Look for: something floating, sinking in or passing through, hands that do not hold the thing, a head or label covered or cut off, a face hidden in a reaction, a prop that jumps or changes between shots, wrong label for the moment, a dark or empty picture, a step nobody would understand, a weak first frame, an ending everybody guesses, a sound cue ([anchor, name, gain] in the plan) that does not match a visible action, two voices at the same time.
+{OWNER}
+Seen in the code of this Short: {'; '.join(owner_faults(lib)) or 'nothing'}
+Check each of these on the pictures of every step, with 8 frames in a row at the start and at every hand-over.
 3. Fix only what is really wrong, small changes, then check with: cd video && node stills.mjs ../jobs/{jid}/props.json ../out/{jid}_fix <frames> --comp=Scene3D --scale=0.4
 Do not commit. No redesign. Finish with the line: POLISH_DONE {jid}""", cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=35 * 60)
     print((r.stdout or "")[-2000:], flush=True)
@@ -151,6 +172,10 @@ def polish(exe, jid, q, lib):
         weight = lambda w: sum({1: 0, 2: 1, 3: 3}.get(int(x.get("severity") or 1), 1) for x in w["mistakes"])
         if os.environ.get("BURST"):  # enough tokens in a burst: a second strict pair of eyes, always
             shutil.copy(q, os.path.join(keep, "q")); shutil.copy(lib, os.path.join(keep, "lib")); shutil.copytree(pub, os.path.join(keep, "pub"), dirs_exist_ok=True)
+            open(os.path.join(ROOT, "out", jid + "_draft", "viewer.txt"), "w", encoding="utf-8").write(watch.report(w))
+            second_look(exe, jid, q, lib, keep, pub); return
+        if owner_faults(lib):
+            print("owner's list:", owner_faults(lib), flush=True)
             open(os.path.join(ROOT, "out", jid + "_draft", "viewer.txt"), "w", encoding="utf-8").write(watch.report(w))
             second_look(exe, jid, q, lib, keep, pub); return
         if weight(w) == 0 and min(int(w.get(k) or 0) for k in ("hook", "ending")) >= 8:
@@ -279,7 +304,7 @@ def main():
     if relate:
         theme = f"THE PROVEN FORMAT TO REMAKE (views of the original | the idea): {idea[2:].replace('[batch] ', '')}" if idea else "The list of proven formats is empty: invent a new one of the same kind (steps, A / B, 'When I...', 'How X works inside'), not done before."
     brief = open(os.path.join(ROOT, "RELATE.md" if relate else "DIRECTOR.md"), encoding="utf-8").read()
-    prompt = (f"{brief}\n\n---\nJID = {jid}\nToday is {day}.\n{'' if relate else 'World family for this Short: '}{theme}\nRecent Shorts, all their lines (do NOT repeat premises, jokes or endings):\n{recent()}\n\nHow our Shorts did (learn from it: most watched % and new subscribers matter more than views; do more of what the best ones have in their first 2 seconds and in their story, avoid what the weak ones share):\n{results()}\n\n"
+    prompt = (f"{brief}\n\n{OWNER}\n\n---\nJID = {jid}\nToday is {day}.\n{'' if relate else 'World family for this Short: '}{theme}\nRecent Shorts, all their lines (do NOT repeat premises, jokes or endings):\n{recent()}\n\nHow our Shorts did (learn from it: most watched % and new subscribers matter more than views; do more of what the best ones have in their first 2 seconds and in their story, avoid what the weak ones share):\n{results()}\n\n"
               + ("Three other Shorts are being made at this moment: do NOT edit home_kit.js or any shared file, keep helpers inside your own scene file. Take your time tonight: rich detailed places, big clear faces, movement in every second.\n\n" if burst else "") +
               f"Go. Make tonight's Short {jid} now, following every step above.")
     exe = shutil.which("claude")
