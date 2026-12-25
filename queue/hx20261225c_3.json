@@ -1,0 +1,201 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225c_3",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 23,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Types of people at 10% battery 🔋",
+ "caption": "Send this to the friend who panics at 10%.",
+ "description": "Send this to the friend who panics at 10%.",
+ "hashtags": [
+  "#battery",
+  "#relatable",
+  "#animation",
+  "#funny",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "low battery",
+  "types of people",
+  "10% battery",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 3.8
+  },
+  {
+   "pause": 2.6
+  },
+  {
+   "pause": 2.8
+  },
+  {
+   "pause": 7.0
+  }
+ ],
+ "story": [
+  "The farmer's phone shows 10 percent. He panics and runs around with a charging cable. Dad, and Hussly with 1 percent, sit on the sofa behind him.",
+  "Dad is also on 10 percent but calmly keeps watching a duck video while the farmer runs past behind him.",
+  "Mom saves power: she turns off the lamp, shuts the blind and sits in the dark. The farmer runs past and bumps into something.",
+  "Hussly is on 1 percent and does not care. The farmer runs to him with the cable, there is no plug.",
+  "Hussly calmly sticks the plug onto the panicking farmer. Sparks: Hussly's phone charges to 100 percent. Now the farmer is empty and sleepy, with a red 1 percent above his head."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 9.2,
+   "text": "Battery at 10%"
+  },
+  {
+   "from": 9.2,
+   "to": 14.6,
+   "text": "Battery at 1%",
+   "color": "red"
+  }
+ ],
+ "song": "silly",
+ "turn": [
+  9.2,
+  "sneaky"
+ ],
+ "calls": [
+  [
+   0.1,
+   "Ten percent?!",
+   "say"
+  ],
+  [
+   2.15,
+   "No, no, no!",
+   "react"
+  ],
+  [
+   3.95,
+   "The chill one."
+  ],
+  [
+   5.05,
+   "Where is it?!",
+   "react"
+  ],
+  [
+   6.55,
+   "The saver."
+  ],
+  [
+   8.5,
+   "Ouch!",
+   "react"
+  ],
+  [
+   9.45,
+   "And Hussly."
+  ],
+  [
+   10.15,
+   "Help! No plug!",
+   "react"
+  ],
+  [
+   12.3,
+   "Whoa!",
+   "react"
+  ],
+  [
+   13.3,
+   "So... tired.",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.02,
+   "ding",
+   0.7
+  ],
+  [
+   1.7,
+   "real/whoosh",
+   0.45
+  ],
+  [
+   3.1,
+   "real/steps_short",
+   0.6
+  ],
+  [
+   4.95,
+   "real/steps_short",
+   0.45
+  ],
+  [
+   5.75,
+   "real/laugh",
+   0.35
+  ],
+  [
+   7.15,
+   "tick",
+   0.8
+  ],
+  [
+   7.55,
+   "tick",
+   0.8
+  ],
+  [
+   8.45,
+   "real/clang",
+   0.55
+  ],
+  [
+   9.22,
+   "ding",
+   0.55
+  ],
+  [
+   10.0,
+   "real/steps_short",
+   0.6
+  ],
+  [
+   11.6,
+   "real/boing2",
+   0.5
+  ],
+  [
+   11.68,
+   "real/ignite",
+   0.6
+  ],
+  [
+   11.75,
+   "rumble",
+   0.5
+  ],
+  [
+   12.86,
+   "real/chimes",
+   0.6
+  ],
+  [
+   13.02,
+   "sadhorn",
+   0.3
+  ],
+  [
+   14.65,
+   "real/snore",
+   0.5
+  ]
+ ],
+ "postAt": "2027-01-11T23:00:00Z"
+}
