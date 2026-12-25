@@ -259,7 +259,13 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
         const down = ease.inOut(seg(c, 0.38, 0.62));
         if (down > 0 && c <= 2.35) { const h = H.reach(pal, 'right', V(-0.42, 0.98, 0.68).lerp(V(-0.55, 0.62, 0.3), down)); p.position.copy(h).add(V(0, 0.05, 0.05)); p.rotation.set(0, 0, 0.45); holdIt(p); if (down > 0.5) p.halo.visible = false; }
         setHot(c < 0 ? 0 : seg(c, 0.2, 0.6) * 0.9 * (1 - seg(c, 2.1, 2.6)));
-        if (c > 2.35) { const back = ease.inOut(seg(c, 2.35, 2.95)); const h = H.reach(pal, 'right', V(-0.42, 0.98, 0.68).lerp(V(X[3] - 0.12, TOP + 0.3, TZ - 0.1), back)); p.position.copy(h).lerp(V(X[3] - 0.01, TOP + BH + 0.012, TZ), back); p.rotation.set(0, 0, lerp(0.2, -0.12, back)); holdIt(p); if (c > 3.0) { onBlock(3); rest('right'); fist.visible = false; } }
+        if (c > 2.35) { // he tosses it back: a clear arc from the hand to its stand
+          const low = V(-0.55, 0.62, 0.3), top = V(-0.34, 1.0, 0.66), home = V(-0.36, TOP + 0.08, 0.56), f = ease.inOut(seg(c, 2.35, 2.53)), r = ease.inOut(seg(c, 2.68, 3.0)), fly = seg(c, 2.5, 3.0);
+          const h = H.reach(pal, 'right', low.clone().lerp(top, f).lerp(home, r));
+          if (fly <= 0) { p.position.copy(h).add(V(0, 0.05, 0.05)); p.rotation.set(0, 0, 0.45); }
+          else { const a = H.reach(pal, 'right', top).clone().add(V(0, 0.05, 0.05)); H.reach(pal, 'right', low.clone().lerp(top, f).lerp(home, r)); p.position.copy(a).lerp(V(X[3] - 0.01, TOP + BH + 0.012, TZ), fly); p.position.y += Math.sin(fly * Math.PI) * 0.42; p.rotation.set(0, 0, lerp(0.45, -0.12 - Math.PI * 2, fly)); }
+          if (c > 3.0) { onBlock(3); rest('right'); }
+        }
         const turn = ease.inOut(seg(c, 0.4, 0.62)) * (1 - ease.inOut(seg(c, 2.0, 2.3)));
         J.head.rotation.y = -0.55 * turn + Math.sin(c * 19) * 0.05 * fireOn; J.head.rotation.x = -0.08 * fireOn; J.torso.rotation.x = -0.1 * fireOn; J.torso.rotation.y = -0.12 * turn;
         if (fireOn > 0) {
