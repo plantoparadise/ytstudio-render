@@ -75,7 +75,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
     g.bite(0); return g;
   }
   const fist = H.group(); { const sk = std('#dba673', { roughness: 0.7 }); put(fist, box(0.105, 0.075, 0.1, 0.03), sk, 0, -0.012, 0); for (let i = 0; i < 3; i++) put(fist, box(0.03, 0.068, 0.03, 0.014), sk, -0.033 + i * 0.033, -0.014, 0.055); put(fist, new THREE.CapsuleGeometry(0.019, 0.045, 4, 10), sk, 0.045, 0.022, 0.045).rotation.z = 1.25; }
-  const holdIt = (p) => { fist.visible = true; fist.position.copy(p.position); fist.quaternion.copy(p.quaternion); };
+  const holdIt = (p) => { fist.visible = false; /* the farmer has plain Roblox block hands: no fingers */ fist.position.copy(p.position); fist.quaternion.copy(p.quaternion); };
   // blocks with the numbers
   const NAMES = ['1', '10', '100', '1000'], X = [-0.48, -0.16, 0.17, 0.52], BH = 0.14;
   X.forEach((x, i) => { const g = H.group(); g.position.set(x, TOP, TZ); put(g, box(0.27, BH, 0.18, 0.035), std('#8a5a32', { roughness: 0.6 }), 0, BH / 2, 0);

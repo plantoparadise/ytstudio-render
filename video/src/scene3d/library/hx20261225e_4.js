@@ -63,8 +63,8 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
   const finger = (skin) => { const g = group(); put(g, new THREE.CapsuleGeometry(0.036, 0.19, 6, 12), std(skin), 0, 0, 0); return g; };
   const momF = finger('#e8b48a'), kidF = finger('#dba673');
   function poke(a, side, target, f, back = 0) { // moves the standing body so the fingertip is exactly on the target
-    let h = H.reach(a, side, target); let d = target.clone().sub(h); d.y = 0; const n = d.clone().normalize(); d.addScaledVector(n, -(0.15 + back));
-    a.root.position.add(d); h = H.reach(a, side, target); const dir = target.clone().sub(h).normalize(); f.visible = true; f.position.copy(h).addScaledVector(dir, 0.11); f.quaternion.setFromUnitVectors(V(0, 1, 0), dir); }
+    let h = H.reach(a, side, target); let d = target.clone().sub(h); d.y = 0; const n = d.clone().normalize(); d.addScaledVector(n, -0.13);
+    a.root.position.add(d); h = H.reach(a, side, target); const dir = target.clone().sub(h).normalize(); f.visible = false; /* plain block hands: no fingers */ f.position.copy(h).addScaledVector(dir, 0.11); f.quaternion.setFromUnitVectors(V(0, 1, 0), dir); }
 
   // ---------- bath ----------
   const tub = group(); tub.position.set(0, 0, 0.3);
@@ -191,7 +191,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
       // the boy: ONE finger, exactly like Mom
       stand(kid, -0.62, 0, 0.3, 1.45); kid.applyIdleBreathing(t, 1); const J = kid.joints; kid.hat.visible = true;
       scene.updateMatrixWorld(true); dad.root.updateMatrixWorld(true); const tg = dad.parts.rightLeg.localToWorld(V(-0.52, -0.25, 0.3));
-      const ready = E(t, 11.5, 12.15); if (t < tap) { const h = H.reach(kid, 'right', tg.clone().add(V(-0.25 * (1 - ready), 0.22 * (1 - ready), 0.15))); kidF.visible = true; kidF.position.copy(h).add(V(0.06, 0.04, 0)); kidF.rotation.set(0, 0, ready < 0.5 ? 0 : -1.4); } else if (t < 12.9) poke(kid, 'right', tg, kidF);
+      const ready = E(t, 11.5, 12.15); if (t < tap) { const h = H.reach(kid, 'right', tg.clone().add(V(-0.25 * (1 - ready), 0.22 * (1 - ready), 0.15))); kidF.visible = false; kidF.position.copy(h).add(V(0.06, 0.04, 0)); kidF.rotation.set(0, 0, ready < 0.5 ? 0 : -1.4); } else if (t < 12.9) poke(kid, 'right', tg, kidF);
       J.head.rotation.y = t < 14.3 ? -0.8 : lerp(-0.8, -1.55, E(t, 14.3, 14.6)); if (t > 14.3) J.head.rotation.z = 0.08;
       say(kid, t, t < tap ? 'smug' : t < 12.9 ? 'happy' : t < 14.3 ? 'blank' : 'deadpan', t > 14.3);
       // Mom, far behind, has seen this before

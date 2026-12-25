@@ -241,7 +241,7 @@ const say = p => p === 1 ? "· on this phone" : p > 0 ? `· saving ${Math.round(
 function prog(id, p){ PR[id] = p; const s = document.querySelector(`[data-s="${id}"]`), b = document.querySelector(`[data-b="${id}"]`); if (s) s.textContent = say(p); if (b) { b.style.display = p > 0 && p < 1 ? "" : "none"; b.firstChild.style.width = p*100 + "%"; } }
 async function ready(){ // everything made: waiting + posted lately (docs/app/schedule.json)
   try { const d = await (await fetch("schedule.json?t=" + Date.now(), {cache:"no-store"})).json(); R = (d.items||[]).filter(x => x.status !== "test"); localStorage.r = JSON.stringify(R); } catch(e){ R = JSON.parse(localStorage.r || "[]"); }
-  for (const x of R) if (x.size) PR[x.jid] = Math.min(1, (await have(x.jid)).size / pieces(x.size));
+  for (const x of R) if (x.size) PR[x.jid] = Math.min(1, (await have(vid(x))).size / pieces(x.size));
   today(); if (S) render(); keep();
 }
 async function robots(){ // what GitHub is doing right now
@@ -255,7 +255,7 @@ hold = async x => { while ($("pl").classList.contains("on") && $("pt").textConte
 async function keep(){ // save every new video, next one to be posted first
   if (busy || !("caches" in window)) return; busy = true;
   try { const w = wanted(R).sort((a,b) => (a.status === "ready" ? 0 : 1) - (b.status === "ready" ? 0 : 1) || (a.postAt||"").localeCompare(b.postAt||""));
-    if (R.length) await forget(new Set(w.map(x => x.jid)));
+    if (R.length) await forget(new Set(w.map(vid)));
     for (const x of w) { if (!auto()) break; for (let t = 0; t < 4; t++) { try { await saveVideo(x, p => prog(x.jid, p)); break; } catch(e) { await new Promise(r => setTimeout(r, 3000 * (t + 1))); } } }
   } finally { busy = false; space(); } }
 async function space(){ let n = 0; for (const x of R) if (PR[x.jid]) n += PR[x.jid] * x.size; $("sv").textContent = n ? `${Math.round(n/1048576)} MB used. Deleted 2 days after posting.` : "Then they open at once, even offline."; }
