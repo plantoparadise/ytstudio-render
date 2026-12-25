@@ -5,7 +5,6 @@ on:
     - cron: "0 22 * * *"   # 22:00 UTC: 2 Shorts, posted next day 13:00 + 19:00 UTC (14:00 + 20:00 Tunis)
     - cron: "10 7 * * *"   # second try the same morning: makes only a Short that is still missing (usage limit at night)
     - cron: "15 9 * * *"   # extra Shorts by day, while "[batch]" lines are left in winners.md (posted 22:00 UTC, one per day)
-    - cron: "10 3 25 12 *"   # one night only: right after the usage limit resets at 03:00 UTC
     - cron: "15 11 * * *"
     - cron: "15 13 * * *"
     - cron: "15 15 * * *"
@@ -13,6 +12,7 @@ on:
     inputs:
       slots: { description: "which Shorts, as a JSON list, e.g. [\"c\",\"d\"] for two extra ones", default: "" }
       test: { description: "test run (rendered, never posted)", default: "no" }
+      burst: { description: "HH:MM (UTC): make the slots at the same time, starting then", default: "" }
       draft: { description: "free check, no Claude: only watch the draft of this existing job (hx...)", default: "" }
 
 permissions:
@@ -24,8 +24,8 @@ jobs:
   direct:
     strategy:
       fail-fast: false
-      max-parallel: 1   # one Claude session at a time (plan's 5-hour usage limit)
-      matrix: { slot: "${{ fromJson(github.event.inputs.draft && '[\"a\"]' || github.event.inputs.slots || (github.event.schedule && contains('10 3 25 12 *|15 9 * * *|15 11 * * *|15 13 * * *|15 15 * * *', github.event.schedule)) && '[\"c\"]' || '[\"a\",\"b\"]') }}" }
+      max-parallel: ${{ github.event.inputs.burst && 4 || 1 }}   # burst = 4 at once; else one Claude session at a time (plan's 5-hour usage limit)
+      matrix: { slot: "${{ fromJson(github.event.inputs.draft && '[\"a\"]' || github.event.inputs.slots || (github.event.schedule && contains('15 9 * * *|15 11 * * *|15 13 * * *|15 15 * * *', github.event.schedule)) && '[\"c\"]' || '[\"a\",\"b\"]') }}" }
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
@@ -54,6 +54,7 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DRAFT: ${{ github.event.inputs.draft }}
+          BURST: ${{ github.event.inputs.burst }}
           GH_TOKEN: ${{ github.token }}
         run: python tools/director.py --slot=${{ matrix.slot }} ${{ github.event.inputs.test == 'yes' && '--test' || '' }} ${DRAFT:+"--draft=$DRAFT"}
       - uses: actions/upload-artifact@v4

@@ -89,13 +89,13 @@ WINNERS = os.path.join(ROOT, "winners.md")  # proven formats: slot b (wordless r
 def idea_file(slot): return WINNERS if slot in "bcdef" else IDEAS
 
 
-def owner_idea(slot):
+def owner_idea(slot, skip=0):
     f = idea_file(slot)
     lines = open(f, encoding="utf-8").read().splitlines() if os.path.exists(f) else []
     dated = lambda l: re.search(r"\{(\d{4}-\d\d-\d\d)\}", l)  # "{2026-12-31}" in a line = must be posted that day
     if slot in "cdef":  # dated lines first, then from the END of the batch (the nightly slot b takes from the top)
         batch = [l for l in lines if l.startswith("- [batch]")]
-        return next((l for l in batch if dated(l)), batch[-1] if batch else None)
+        return next((l for l in batch if dated(l) and not skip), batch[-1 - skip] if len(batch) > skip else None)
     return next((l for l in lines if l.startswith("- ") and not dated(l)), None)
 
 
@@ -120,10 +120,10 @@ def draft(jid):
 
 def second_look(exe, jid, q, lib, keep, pub):
     """Gemini had no time: a new Claude session that did not make the Short hunts for mistakes in the draft pictures and fixes the real ones."""
-    shutil.copy(q, os.path.join(keep, "q")); shutil.copy(lib, os.path.join(keep, "lib")); shutil.copytree(pub, os.path.join(keep, "pub"))
+    shutil.copy(q, os.path.join(keep, "q")); shutil.copy(lib, os.path.join(keep, "lib")); shutil.copytree(pub, os.path.join(keep, "pub"), dirs_exist_ok=True)
     r = subprocess.run([exe, "-p", "--output-format", "text", "--max-turns", "60", "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
                        input=f"""You are the strict last reviewer of the Short {jid}. You did not make it. The owner wants no mistakes at all.
-Files: queue/{jid}.json (plan), video/src/scene3d/library/{jid}.js (scene), out/{jid}_draft/s000.jpg ... (2 pictures per second of the draft). Rules: RELATE.md / DIRECTOR.md.
+Files: queue/{jid}.json (plan), video/src/scene3d/library/{jid}.js (scene), out/{jid}_draft/s000.jpg ... (2 pictures per second of the draft). If out/{jid}_draft/viewer.txt exists, read it: a viewer who can hear wrote it; check each mistake yourself. Rules: RELATE.md / DIRECTOR.md.
 1. Put the draft pictures into contact sheets with ffmpeg (tile) and look at ALL of them, then larger at every bite, hit, cut, turn, the first and the last second.
 2. Look for: something floating, sinking in or passing through, hands that do not hold the thing, a head or label covered or cut off, a face hidden in a reaction, a prop that jumps or changes between shots, wrong label for the moment, a dark or empty picture, a step nobody would understand, a weak first frame, an ending everybody guesses, a sound cue ([anchor, name, gain] in the plan) that does not match a visible action, two voices at the same time.
 3. Fix only what is really wrong, small changes, then check with: cd video && node stills.mjs ../jobs/{jid}/props.json ../out/{jid}_fix <frames> --comp=Scene3D --scale=0.4
@@ -149,6 +149,10 @@ def polish(exe, jid, q, lib):
             second_look(exe, jid, q, lib, keep, pub); return
         print(watch.report(w), flush=True)
         weight = lambda w: sum({1: 0, 2: 1, 3: 3}.get(int(x.get("severity") or 1), 1) for x in w["mistakes"])
+        if os.environ.get("BURST"):  # enough tokens in a burst: a second strict pair of eyes, always
+            shutil.copy(q, os.path.join(keep, "q")); shutil.copy(lib, os.path.join(keep, "lib")); shutil.copytree(pub, os.path.join(keep, "pub"), dirs_exist_ok=True)
+            open(os.path.join(ROOT, "out", jid + "_draft", "viewer.txt"), "w", encoding="utf-8").write(watch.report(w))
+            second_look(exe, jid, q, lib, keep, pub); return
         if weight(w) == 0 and min(int(w.get(k) or 0) for k in ("hook", "ending")) >= 8:
             return
         shutil.copy(q, os.path.join(keep, "q")); shutil.copy(lib, os.path.join(keep, "lib")); shutil.copytree(pub, os.path.join(keep, "pub"))
@@ -176,6 +180,20 @@ Work small: no redesign, no new exploring, re-render only the frames you touched
         if os.path.exists(os.path.join(keep, "pub")):
             shutil.copy(os.path.join(keep, "q"), q); shutil.copy(os.path.join(keep, "lib"), lib)
             shutil.rmtree(pub, ignore_errors=True); shutil.copytree(os.path.join(keep, "pub"), pub)
+
+
+def burst_start():
+    """Burst (tokens that would be lost at a weekly reset): 4 Shorts at the same time from BURST="HH:MM" UTC. Returns how many batch lines to leave for a run that is still working."""
+    h, m = map(int, os.environ["BURST"].split(":")); now = dt.datetime.now(dt.timezone.utc)
+    wait = (now.replace(hour=h, minute=m, second=0, microsecond=0) - now).total_seconds()
+    if 0 < wait < 3 * 3600:
+        print(f"burst: waiting {wait / 60:.0f} min", flush=True); time.sleep(wait)
+    subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT)
+    global T0
+    T0 = time.time()
+    r = subprocess.run(["gh", "run", "list", "-R", REPO, "-w", "director.yml", "-L", "10", "--json", "databaseId,status"], capture_output=True, text=True)
+    busy = [x for x in json.loads(r.stdout or "[]") if x["status"] != "completed" and x["databaseId"] < int(os.environ.get("GITHUB_RUN_ID") or 0)]
+    return 4 * len(busy)
 
 
 def after_others():
@@ -226,10 +244,11 @@ def main():
         print(watch.report(w) if w else "no viewer available"); return
     test = "--test" in sys.argv
     slot = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--slot=")), "a")
-    if slot in "cdef":
-        after_others()
+    burst, skip = slot in "cdef" and bool(os.environ.get("BURST")), 0
+    if burst: skip = burst_start() + "cdef".index(slot)
+    elif slot in "cdef": after_others()
     hhmm = POST_AT[slot]
-    idea = owner_idea(slot)
+    idea = owner_idea(slot, skip)
     now = dt.datetime.now(dt.timezone.utc)
     day = now.strftime("%Y%m%d")
     relate = slot in "bcdef"
@@ -246,9 +265,13 @@ def main():
             slot_t = slot_t.replace(year=int(day0[1]), month=int(day0[2]), day=int(day0[3]))
         while slot_t.strftime("%Y-%m-%dT%H:%M:00Z") in taken:
             slot_t += dt.timedelta(days=1)
+        for _ in range(skip):  # the others of the same burst take the days before
+            slot_t += dt.timedelta(days=1)
+            while slot_t.strftime("%Y-%m-%dT%H:%M:00Z") in taken: slot_t += dt.timedelta(days=1)
     post_at = slot_t.strftime("%Y-%m-%dT%H:%M:00Z")
     jid = ("test_dir_" if test else "hx") + day + slot
-    n = 2
+    n = 5 if burst else 2
+    if burst: jid += "_4"
     while os.path.exists(os.path.join(ROOT, "queue", jid + ".json")):
         jid = re.sub(r"_\d+$", "", jid) + f"_{n}"; n += 1
     if not test and any(p.get("postAt") == post_at for p in (json.load(open(f, encoding="utf-8")) for f in glob.glob(os.path.join(ROOT, "queue", "hx*.json")))):
@@ -257,6 +280,7 @@ def main():
         theme = f"THE PROVEN FORMAT TO REMAKE (views of the original | the idea): {idea[2:].replace('[batch] ', '')}" if idea else "The list of proven formats is empty: invent a new one of the same kind (steps, A / B, 'When I...', 'How X works inside'), not done before."
     brief = open(os.path.join(ROOT, "RELATE.md" if relate else "DIRECTOR.md"), encoding="utf-8").read()
     prompt = (f"{brief}\n\n---\nJID = {jid}\nToday is {day}.\n{'' if relate else 'World family for this Short: '}{theme}\nRecent Shorts, all their lines (do NOT repeat premises, jokes or endings):\n{recent()}\n\nHow our Shorts did (learn from it: most watched % and new subscribers matter more than views; do more of what the best ones have in their first 2 seconds and in their story, avoid what the weak ones share):\n{results()}\n\n"
+              + ("Three other Shorts are being made at this moment: do NOT edit home_kit.js or any shared file, keep helpers inside your own scene file. Take your time tonight: rich detailed places, big clear faces, movement in every second.\n\n" if burst else "") +
               f"Go. Make tonight's Short {jid} now, following every step above.")
     exe = shutil.which("claude")
     r = subprocess.run([exe, "-p", "--output-format", "text", "--max-turns", "160",
@@ -300,15 +324,21 @@ def main():
     plan["postAt"] = post_at  # parked as "ready" in the phone app until then
     json.dump(plan, open(q, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     sh("git", "config", "user.name", "hussly-director"); sh("git", "config", "user.email", "hussly-director@users.noreply.github.com")
-    if idea and not test:
-        left = open(idea_file(slot), encoding="utf-8").read().replace(idea + "\n", "", 1)
-        open(idea_file(slot), "w", encoding="utf-8", newline="\n").write(left); sh("git", "add", idea_file(slot))
     sh("git", "add", q, lib, "shorts_log.md", "video/src/scene3d/story/home_kit.js")
     sh("git", "add", "-f", f"video/public/jobs/{jid}/vo.mp3", f"video/public/jobs/{jid}/timings.json", *([f"video/public/jobs/{jid}/calls"] if os.path.isdir(calls) else []))
     sh("git", "commit", "-qm", f"director: {jid} {plan.get('title', '')}")
+    git = lambda *x: subprocess.run(["git", *x], cwd=ROOT).returncode == 0
     for i in range(8):
-        if subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT).returncode == 0 and subprocess.run(["git", "push", "-q"], cwd=ROOT).returncode == 0:
-            break
+        if git("pull", "-q", "--rebase", "--autostash"):
+            took = False
+            if idea and not test:  # taken out of the newest list, so Shorts made at the same time never clash
+                f = idea_file(slot); text = open(f, encoding="utf-8").read()
+                if idea + "\n" in text:
+                    open(f, "w", encoding="utf-8", newline="\n").write(text.replace(idea + "\n", "", 1))
+                    git("add", f); took = git("commit", "-qm", f"idea used: {jid}")
+            if git("push", "-q"): break
+            if took: git("reset", "-q", "--keep", "HEAD~1")
+        else: git("rebase", "--abort")
         time.sleep(5 + i * 5)
     else:
         notify(f"Short {jid} was made but could not be saved (git push failed). Nothing was posted.")
