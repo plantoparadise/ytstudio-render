@@ -1,0 +1,308 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225c_8",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 58,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Real costume vs Imagined costume",
+ "caption": "Tag the friend who is your hero.",
+ "description": "Tag the friend who is your hero.",
+ "hashtags": [
+  "#costume",
+  "#imagination",
+  "#bestfriend",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "real vs imagined",
+  "costume",
+  "best friend",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 2.8
+  },
+  {
+   "pause": 3.0
+  },
+  {
+   "pause": 2.0
+  },
+  {
+   "pause": 2.4
+  },
+  {
+   "pause": 3.0
+  },
+  {
+   "pause": 2.4
+  },
+  {
+   "pause": 2.4
+  },
+  {
+   "pause": 3.0
+  },
+  {
+   "pause": 2.0
+  },
+  {
+   "pause": 3.0
+  },
+  {
+   "pause": 3.4
+  },
+  {
+   "pause": 3.2
+  }
+ ],
+ "story": [
+  "Real costume: the farmer proudly wears a cooking pot on his head and holds a pot lid and a wooden spoon. Imagined costume: he is a shining knight with a glowing sword before a castle. Back to real: the pot slides over his face.",
+  "Real costume: a glass bowl on his head and oven mitts. Imagined: an astronaut flying over the moon. Back to real: the bowl fogs up and he has to wipe it.",
+  "Real costume: a green blanket dragon. Imagined: a huge dragon with wings breathing fire. Back to real: instead of fire only a little party blower comes out.",
+  "Hussly, who was cutting cardboard in the background the whole time, stands up in a cardboard straw hat, cardboard overalls and cardboard pitchfork: he dressed up as the farmer.",
+  "In Hussly's head that costume is the greatest hero of all: our farmer with a golden straw hat, golden pitchfork and red cape, hens cheering. The real farmer is moved to tears, puts his real straw hat on Hussly and hugs his friend."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 2.8,
+   "text": "Real costume"
+  },
+  {
+   "from": 2.8,
+   "to": 5.8,
+   "text": "Imagined costume"
+  },
+  {
+   "from": 5.8,
+   "to": 10.2,
+   "text": "Real costume"
+  },
+  {
+   "from": 10.2,
+   "to": 13.2,
+   "text": "Imagined costume"
+  },
+  {
+   "from": 13.2,
+   "to": 18.0,
+   "text": "Real costume"
+  },
+  {
+   "from": 18.0,
+   "to": 21.0,
+   "text": "Imagined costume"
+  },
+  {
+   "from": 21.0,
+   "to": 23.0,
+   "text": "Real costume"
+  },
+  {
+   "from": 23.0,
+   "to": 26.0,
+   "text": "Hussly's costume"
+  },
+  {
+   "from": 26.0,
+   "to": 29.4,
+   "text": "In Hussly's head",
+   "color": "red"
+  },
+  {
+   "from": 29.4,
+   "to": 31.0,
+   "text": "Hussly's costume"
+  }
+ ],
+ "song": "barn",
+ "turn": [
+  23.0,
+  "tender"
+ ],
+ "calls": [
+  [
+   0.15,
+   "I'm a knight!",
+   "say"
+  ],
+  [
+   3.5,
+   "Yaaah!",
+   "say"
+  ],
+  [
+   6.55,
+   "Oh no.",
+   "react"
+  ],
+  [
+   8.1,
+   "I'm an astronaut!",
+   "say"
+  ],
+  [
+   11.1,
+   "Whoa!",
+   "react"
+  ],
+  [
+   14.0,
+   "I can't see!",
+   "react"
+  ],
+  [
+   15.75,
+   "I'm a dragon!",
+   "say"
+  ],
+  [
+   18.9,
+   "Raaawr!",
+   "say"
+  ],
+  [
+   22.25,
+   "Aww.",
+   "react"
+  ],
+  [
+   24.3,
+   "Hey, that's me!",
+   "say"
+  ],
+  [
+   29.6,
+   "Aww, buddy!",
+   "say"
+  ]
+ ],
+ "sfx": [
+  [
+   0.02,
+   "real/clang",
+   0.6
+  ],
+  [
+   1.6,
+   "real/swoosh",
+   0.4
+  ],
+  [
+   2.8,
+   "real/chimes",
+   0.55
+  ],
+  [
+   3.3,
+   "real/swoosh",
+   0.6
+  ],
+  [
+   4.0,
+   "real/whoomp",
+   0.4
+  ],
+  [
+   6.3,
+   "real/clang",
+   0.75
+  ],
+  [
+   7.85,
+   "real/boing",
+   0.45
+  ],
+  [
+   10.2,
+   "real/whoosh",
+   0.6
+  ],
+  [
+   11.9,
+   "sparkle",
+   0.35
+  ],
+  [
+   13.35,
+   "real/blow",
+   0.4
+  ],
+  [
+   14.65,
+   "swoosh",
+   0.45
+  ],
+  [
+   15.65,
+   "real/steps_short",
+   0.5
+  ],
+  [
+   18.0,
+   "real/whoomp",
+   0.55
+  ],
+  [
+   18.95,
+   "real/ignite",
+   0.8
+  ],
+  [
+   19.2,
+   "real/fire",
+   0.75
+  ],
+  [
+   21.45,
+   "real/blow",
+   0.8
+  ],
+  [
+   21.55,
+   "pop",
+   0.6
+  ],
+  [
+   23.0,
+   "real/boing2",
+   0.45
+  ],
+  [
+   26.0,
+   "real/chimes",
+   0.7
+  ],
+  [
+   26.95,
+   "real/applause",
+   0.5
+  ],
+  [
+   30.6,
+   "pop",
+   0.5
+  ],
+  [
+   31.2,
+   "sparkle",
+   0.4
+  ],
+  [
+   25.45,
+   "cut",
+   0.55
+  ]
+ ],
+ "postAt": "2027-01-07T23:00:00Z"
+}
