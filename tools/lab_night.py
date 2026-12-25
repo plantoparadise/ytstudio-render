@@ -10,6 +10,7 @@ import datetime as dt, glob, json, os, re, shutil, subprocess, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from director import REPO, notify  # noqa: E402
+import claude_wait  # noqa: E402
 from toon_night import free_day, git_push  # noqa: E402
 
 ORDER = ["companies", "evolution", "dinosaurs", "codes", "map", "monster", "training", "dragon", "ocean", "hundred", "god"]
@@ -106,7 +107,7 @@ def motion(jid, i):
 
 def session(prompt, minutes, turns):
     try:
-        r = subprocess.run([shutil.which("claude"), "-p", "--output-format", "text", "--max-turns", str(turns), "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep,WebFetch"],
+        r = claude_wait.run([shutil.which("claude"), "-p", "--output-format", "text", "--max-turns", str(turns), "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep,WebFetch"],
                            input=prompt, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=minutes * 60)
         print((r.stdout or "")[-2500:]); print((r.stderr or "")[-800:]); return r.stdout or ""
     except subprocess.TimeoutExpired:
@@ -128,7 +129,12 @@ def pick(at, test=False):
         at += dt.timedelta(days=1)
 
 
+def made_today():
+    return any(json.load(open(q, encoding="utf-8")).get("madeAt", "")[:10] == now().strftime("%Y-%m-%d") for q in glob.glob(Q("lab2*")))
+
+
 def chain():
+    return print("one special video a day: the next one starts tomorrow")
     """After a finished script: start the next format at once, but never in the hours of the other Claude robots (Shorts 22:00, IGStudio 00:00 02:00 04:00, What-if 04:30 UTC)."""
     left = [f for f in ORDER if f not in {json.load(open(q, encoding="utf-8")).get("lab") for q in glob.glob(Q("lab2*"))}]
     if left and 6 <= now().hour < 19:
@@ -145,6 +151,7 @@ def shorts_first(minutes=60):
 
 
 def write():
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and made_today(): print("today's special video is written"); return give("")
     shorts_first()
     test = "--test" in sys.argv; at = now().replace(hour=POST, minute=0, second=0, microsecond=0)
     if at < now() + dt.timedelta(minutes=100): at += dt.timedelta(days=1)

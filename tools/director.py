@@ -101,7 +101,18 @@ def owner_idea(slot, skip=0):
     return next((l for l in lines if l.startswith("- ") and not dated(l)), None)
 
 
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import claude_wait  # noqa: E402  (its clock starts with the job)
 T0 = time.time()
+
+
+def claude(args, input, **kw):
+    """Claude session that waits for tokens; waiting is not working time."""
+    global T0
+    r = claude_wait.run(args, input, **kw); T0 += r.waited
+    return r
+
+
 minutes = lambda: (time.time() - T0) / 60
 
 
@@ -143,7 +154,7 @@ def owner_faults(lib):
 def second_look(exe, jid, q, lib, keep, pub):
     """Gemini had no time: a new Claude session that did not make the Short hunts for mistakes in the draft pictures and fixes the real ones."""
     shutil.copy(q, os.path.join(keep, "q")); shutil.copy(lib, os.path.join(keep, "lib")); shutil.copytree(pub, os.path.join(keep, "pub"), dirs_exist_ok=True)
-    r = subprocess.run([exe, "-p", "--output-format", "text", "--max-turns", "60", "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
+    r = claude([exe, "-p", "--output-format", "text", "--max-turns", "60", "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
                        input=f"""You are the strict last reviewer of the Short {jid}. You did not make it. The owner wants no mistakes at all.
 Files: queue/{jid}.json (plan), video/src/scene3d/library/{jid}.js (scene), out/{jid}_draft/s000.jpg ... (2 pictures per second of the draft). If out/{jid}_draft/viewer.txt exists, read it: a viewer who can hear wrote it; check each mistake yourself. Rules: RELATE.md / DIRECTOR.md.
 1. Put the draft pictures into contact sheets with ffmpeg (tile) and look at ALL of them, then larger at every bite, hit, cut, turn, the first and the last second.
@@ -183,7 +194,7 @@ def polish(exe, jid, q, lib):
             open(os.path.join(ROOT, "out", jid + "_draft", "viewer.txt"), "w", encoding="utf-8").write(watch.report(w))
             second_look(exe, jid, q, lib, keep, pub); return
         shutil.copy(q, os.path.join(keep, "q")); shutil.copy(lib, os.path.join(keep, "lib")); shutil.copytree(pub, os.path.join(keep, "pub"))
-        r = subprocess.run([exe, "-p", "--continue", "--output-format", "text", "--max-turns", "60", "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
+        r = claude([exe, "-p", "--continue", "--output-format", "text", "--max-turns", "60", "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
                            input=f"""A viewer who can hear and see movement watched the draft of {jid} (2 pictures per second, real sound) without knowing your intentions:
 
 {watch.report(w)}
@@ -313,7 +324,7 @@ def main():
               + ("Three other Shorts are being made at this moment: do NOT edit home_kit.js or any shared file, keep helpers inside your own scene file. Take your time tonight: rich detailed places, big clear faces, movement in every second.\n\n" if burst else "") +
               f"Go. Make tonight's Short {jid} now, following every step above.")
     exe = shutil.which("claude")
-    r = subprocess.run([exe, "-p", "--output-format", "text", "--max-turns", "160",
+    r = claude([exe, "-p", "--output-format", "text", "--max-turns", "160",
                         "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
                        input=prompt, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=100 * 60)
     tail = (r.stdout or "")[-3000:]

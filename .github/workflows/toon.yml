@@ -3,7 +3,7 @@ name: toon
 # publish.yml posts it on YouTube + Facebook at 19:00 UTC (20:00 Tunis), on days without a new-format video. Until then it waits in the phone app (Schedule page).
 on:
   schedule:
-    - cron: "30 4 * * *"   # after the Shorts, in a fresh Claude usage window
+    - cron: "5 3 * * *"    # 04:05 Tunis (owner): the 5-hour window of the 23:00 Shorts has just reset
     - cron: "0 8 * * *"    # second try: only if the first one did not finish
   workflow_dispatch:
     inputs:
@@ -19,7 +19,7 @@ concurrency: { group: toon, cancel-in-progress: false }
 jobs:
   write:
     runs-on: ubuntu-latest
-    timeout-minutes: 130
+    timeout-minutes: 355
     outputs: { jid: "${{ steps.w.outputs.jid }}", sid: "${{ steps.w.outputs.sid }}" }
     steps:
       - uses: actions/checkout@v4

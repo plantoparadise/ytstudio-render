@@ -5,10 +5,8 @@ on:
   schedule:
     # Daytime only: 19:00-06:00 UTC belongs to the Shorts, IGStudio and the What-if (same Claude limit).
     # A finished script starts the next format at once; these times pick the work up again after a usage limit.
-    - cron: "5 6 * * *"
-    - cron: "5 9 * * *"
-    - cron: "5 12 * * *"
-    - cron: "5 15 * * *"
+    - cron: "10 8 * * *"   # 09:10 Tunis, one special video a day in a fresh 5-hour window
+    - cron: "5 15 * * *"   # only if the morning one did not finish
   workflow_dispatch:
     inputs:
       test: { description: "test run (rendered, never posted)", default: "no" }
@@ -23,7 +21,7 @@ jobs:
   write:
     runs-on: ubuntu-latest
     concurrency: { group: lab-write, cancel-in-progress: false }   # one writer at a time; renders may overlap
-    timeout-minutes: 280
+    timeout-minutes: 355
     outputs: { jid: "${{ steps.w.outputs.jid }}" }
     steps:
       - uses: actions/checkout@v4

@@ -9,6 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from director import REPO, notify, sh  # noqa: E402
 from toon import old_thumbs, short_id  # noqa: E402
+import claude_wait  # noqa: E402
 
 POST = (19, 0)  # UTC = 20:00 Tunis, 2 PM in New York. One long video a day (owner 2026-12-25)
 POST_SHORT = 1  # UTC the next night = 02:00 Tunis, evening in the US, far from the two 3D Shorts (13:00 and 19:00 UTC)
@@ -73,7 +74,7 @@ def write():
         ideas = [l for l in open(NEXT, encoding="utf-8").read().splitlines() if l.startswith("- ")] if os.path.exists(NEXT) else []
         idea = ideas[0] if ideas else ""
         if idea: brief += f"\n\n---\nTONIGHT'S IDEA IS CHOSEN (owner: only proven ideas). Views of the original | its title | our version:\n{idea[2:]}\nSkip the brainstorm of the premise in step 0 and the list of ideas to avoid; still choose shape, people, twist and ending yourself, and test 5 titles that keep the shape of the original title.\n"
-        r = subprocess.run([shutil.which("claude"), "-p", "--output-format", "text", "--max-turns", "45", "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
+        r = claude_wait.run([shutil.which("claude"), "-p", "--output-format", "text", "--max-turns", "45", "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
                            input=f"{brief}\n\n---\nJID = {jid}\nRecent videos (never repeat their idea):\n" + "\n".join("- " + t for t in ["What If You Could Pause Time Whenever You Wanted?", "What If You Controlled the Weather With Your Feelings?"] + old)
                            + "\n\nLast thumbnails, newest first (take another layout, place, colour, pose and face):\n" + "\n".join("- " + json.dumps({k: t.get(k) for k in ("layout", "a", "b", "place", "color") if t.get(k)} | {"cast": [c.get("name", c["who"]) + ":" + str(c.get("mood", "")) for c in t.get("cast", [])][:4]}, ensure_ascii=False) for t in old_thumbs(jid)) + "\n\nGo.",
                            cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=110 * 60)
