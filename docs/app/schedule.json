@@ -321,7 +321,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f9d37d7f0e76e1e73295c733eb872ff04c87e165/hx20261225f.mp4",
    "size": 1871238,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f9d37d7f0e76e1e73295c733eb872ff04c87e165/hx20261225f.jpg"
+  },
+  {
+   "jid": "hx20261225d",
+   "title": "When I'm lucky",
+   "format": "short",
+   "postAt": "2026-12-30T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225d/video.mp4",
+   "duration": 20.599999999999998,
+   "status": "ready",
+   "rendered": "2026-12-25T02:26+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/0d319646a5a081f324df75d80993c26f324e1346/hx20261225d.mp4",
+   "size": 1455173,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/0d319646a5a081f324df75d80993c26f324e1346/hx20261225d.jpg"
   }
  ],
- "updated": "2026-12-25T02:25+00:00"
+ "updated": "2026-12-25T02:26+00:00"
 }
