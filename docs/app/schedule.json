@@ -231,19 +231,6 @@
    "postedAt": "2026-12-24T22:00+00:00"
   },
   {
-   "jid": "hx20261224d",
-   "title": "Pizza: 1 second vs 1 hour",
-   "format": "short",
-   "postAt": "2026-12-27T23:00:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261224d/video.mp4",
-   "duration": 44.4,
-   "status": "ready",
-   "rendered": "2026-12-24T18:33+00:00",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/e77bc60f6026bb65c70e5c19f12ba9ede5749256/hx20261224d.mp4",
-   "size": 3048775,
-   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/e77bc60f6026bb65c70e5c19f12ba9ede5749256/hx20261224d.jpg"
-  },
-  {
    "jid": "lab20261229",
    "title": "You Raised a Kraken. Years Later, He Came Back.",
    "format": "long",
@@ -295,7 +282,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/5de027ab8375c4b54390e0f7e3511a5d0b310b3f/hx20261224c_2.mp4",
    "size": 3046584,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/5de027ab8375c4b54390e0f7e3511a5d0b310b3f/hx20261224c_2.jpg"
+  },
+  {
+   "jid": "hx20261224d",
+   "title": "Pizza: 1 second vs 1 hour",
+   "format": "short",
+   "postAt": "2026-12-27T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261224d/video.mp4",
+   "duration": 44.4,
+   "status": "ready",
+   "rendered": "2026-12-25T00:17+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/8c436515c986cc859c118954ead185a4ff0fafb2/hx20261224d.mp4",
+   "size": 3031194,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/8c436515c986cc859c118954ead185a4ff0fafb2/hx20261224d.jpg"
   }
  ],
- "updated": "2026-12-25T00:15+00:00"
+ "updated": "2026-12-25T00:17+00:00"
 }
