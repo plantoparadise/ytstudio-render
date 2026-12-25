@@ -399,7 +399,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/fbfa9fe5918f1a7d7fdb286f9fd126164c71d1d1/hx20261225e_4.mp4",
    "size": 1545081,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/fbfa9fe5918f1a7d7fdb286f9fd126164c71d1d1/hx20261225e_4.jpg"
+  },
+  {
+   "jid": "hx20261225c_4",
+   "title": "Chili 1 vs 10 vs 100 vs 1000",
+   "format": "short",
+   "postAt": "2027-01-03T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225c_4/video.mp4",
+   "duration": 43.0,
+   "status": "ready",
+   "rendered": "2026-12-25T04:29+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/3142d27b219669d50839c3bd0da5aa6978ea1856/hx20261225c_4.mp4",
+   "size": 3595903,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/3142d27b219669d50839c3bd0da5aa6978ea1856/hx20261225c_4.jpg"
   }
  ],
- "updated": "2026-12-25T04:08+00:00"
+ "updated": "2026-12-25T04:29+00:00"
 }
