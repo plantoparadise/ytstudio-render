@@ -334,7 +334,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/811eafcc43ea6a5cec429faf19a479da1a3a56a3/hx20261224d.mp4",
    "size": 3012957,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/811eafcc43ea6a5cec429faf19a479da1a3a56a3/hx20261224d.jpg"
+  },
+  {
+   "jid": "hx20261225c",
+   "title": "Inside the vending machine",
+   "format": "short",
+   "postAt": "2027-01-02T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225c/video.mp4",
+   "duration": 33.9,
+   "status": "ready",
+   "rendered": "2026-12-25T03:21+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/517dafaaf76cf96ff80a23bb35d59d9bac1ca7ad/hx20261225c.mp4",
+   "size": 2585936,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/517dafaaf76cf96ff80a23bb35d59d9bac1ca7ad/hx20261225c.jpg"
   }
  ],
- "updated": "2026-12-25T02:26+00:00"
+ "updated": "2026-12-25T03:21+00:00"
 }
