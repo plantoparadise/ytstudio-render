@@ -1,0 +1,200 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225f",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 31,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Why I was late: one boot, one alarm clock",
+ "caption": "Send this to the friend who is always late.",
+ "description": "Send this to the friend who is always late.",
+ "hashtags": [
+  "#late",
+  "#animation",
+  "#funny",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "why i was late",
+  "alarm clock",
+  "funny animation",
+  "chain reaction"
+ ],
+ "segments": [
+  {
+   "pause": 26.6
+  }
+ ],
+ "story": [
+  "The alarm clock rings. The farmer sits in bed, grumpy, holds up his boot and says: five more minutes. Hussly waits outside the window in the sun.",
+  "He throws the boot. It knocks the alarm clock on its face, then pulls the curtain shut, then turns off the lamp. He watches, more and more happy.",
+  "The boot hits a shelf and a teddy bear drops into his arms. Then it hits the bed and the blanket tucks him in. He falls asleep.",
+  "He wakes up: the curtain opens and it is night. Hussly is still waiting outside. Oh no.",
+  "Hussly calmly throws the moon away and pulls the sun back up: it is morning again and everything goes back. The farmer is overjoyed.",
+  "Then the alarm clock stands up and rings again. The farmer, annoyed, raises his boot again: Oh, come on!"
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 25.0,
+   "text": "Why I was late"
+  }
+ ],
+ "song": "banjo",
+ "turn": [
+  16.55,
+  "sneaky"
+ ],
+ "calls": [
+  [
+   0.35,
+   "Five more minutes!",
+   "say"
+  ],
+  [
+   3.45,
+   "Ooh!",
+   "react"
+  ],
+  [
+   6.0,
+   "Whoa!",
+   "react"
+  ],
+  [
+   8.4,
+   "Nice.",
+   "react"
+  ],
+  [
+   10.8,
+   "Aww.",
+   "react"
+  ],
+  [
+   13.0,
+   "So cozy.",
+   "react"
+  ],
+  [
+   17.2,
+   "Oh no, it's night!",
+   "react"
+  ],
+  [
+   21.15,
+   "Yay! Morning!",
+   "react"
+  ],
+  [
+   23.6,
+   "Oh, come on!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "ding",
+   0.4
+  ],
+  [
+   0.08,
+   "ding",
+   0.4
+  ],
+  [
+   0.16,
+   "ding",
+   0.4
+  ],
+  [
+   2.0,
+   "real/whoosh",
+   0.5
+  ],
+  [
+   2.45,
+   "real/clang",
+   0.8
+  ],
+  [
+   4.7,
+   "real/boing",
+   0.55
+  ],
+  [
+   7.22,
+   "real/cork",
+   0.8
+  ],
+  [
+   9.57,
+   "real/boing2",
+   0.55
+  ],
+  [
+   10.25,
+   "poof",
+   0.45
+  ],
+  [
+   12.45,
+   "real/boing",
+   0.55
+  ],
+  [
+   14.7,
+   "real/snore",
+   0.55
+  ],
+  [
+   16.6,
+   "real/swoosh",
+   0.45
+  ],
+  [
+   18.95,
+   "pop",
+   0.55
+  ],
+  [
+   19.34,
+   "real/whoosh",
+   0.5
+  ],
+  [
+   21.1,
+   "real/chimes",
+   0.45
+  ],
+  [
+   22.95,
+   "ding",
+   0.45
+  ],
+  [
+   23.03,
+   "ding",
+   0.45
+  ],
+  [
+   23.11,
+   "ding",
+   0.45
+  ],
+  [
+   23.19,
+   "ding",
+   0.45
+  ]
+ ],
+ "postAt": "2027-01-01T23:00:00Z"
+}
