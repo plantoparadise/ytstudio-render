@@ -281,7 +281,8 @@ def main():
     now = dt.datetime.now(dt.timezone.utc)
     day = now.strftime("%Y%m%d")
     relate = slot in "bcdef"
-    if slot in "cdef" and not idea:
+    if slot in "cdef" and not idea and not burst: idea = ""  # list empty: invent one of the same kind, never a day off (owner 2026-12-25)
+    elif slot in "cdef" and not idea:
         print("no extra Shorts left in winners.md: nothing to do"); return
     theme = f"THE OWNER'S OWN IDEA, build exactly this premise and make it great: {idea[2:]}" if idea else world(slot, now)
     slot_t = now.replace(hour=int(hhmm[:2]), minute=int(hhmm[3:]), second=0, microsecond=0)
@@ -289,7 +290,7 @@ def main():
         slot_t += dt.timedelta(days=1)
     if slot in "cdef":  # extra Shorts queue up behind each other, one per day
         taken = {json.load(open(f, encoding="utf-8")).get("postAt") for f in glob.glob(os.path.join(ROOT, "queue", "hx*.json"))}
-        day0 = re.search(r"\{(\d{4})-(\d\d)-(\d\d)\}", idea)
+        day0 = re.search(r"\{(\d{4})-(\d\d)-(\d\d)\}", idea or "")
         if day0:
             slot_t = slot_t.replace(year=int(day0[1]), month=int(day0[2]), day=int(day0[3]))
         while slot_t.strftime("%Y-%m-%dT%H:%M:00Z") in taken:

@@ -85,6 +85,27 @@ It must not repeat our Kraken film (there YOU raise the monster, knock three tim
 Look: the cinematic level of video/src/lab/monster (read it first; you may import from '../monster/...' and must not change those files). Mountain cave, snow light outside, ember light inside; warm red-gold is HER colour and it lives in her throat and between her scales, brighter when she is calm. Spend a third of your work on her: head, neck, wing, claw and eye in close-up, scales with light, real weight, frightening and tender in the same picture.
 Thumbnail: her enormous head coming out of the dark, curled around a small person who stands calmly in front of HER, protecting her with open arms against a line of torches and spears in the foreground. Fire light against blue snow. 0-3 words that somebody there would say. It must look like a frame of a film.
 
+## FORMAT ocean
+"Everybody thinks you are gone, and you were training" (proof checked 2026-12-25: "What If You Secretly Trained in the Bermuda Triangle for 10 Years?" 8.4 million views in 2 days). Take the IDEA and the title shape, never their character, sentences, events or drawings; no Bermuda Triangle, no beard, no ship on a chain, no missing poster in the thumbnail.
+Title: "What If You Secretly Lived at the Bottom of the Ocean for 10 Years?" (keep it, or a stronger one of the same shape, max 70 characters).
+Everything in "## FORMAT training" of LAB.md about why these videos work, look, thumbnail quality and length counts here too: read that section first. You may import people, sets and props from '../training/...' and '../monster/...' (do not change those files), but a different hero (other hair, colour, body), other places, other light: nobody may think it is the same film.
+Chapters by DEPTH and year (Day 1, 30 feet ... Year 10, 36,000 feet). True facts from Wikipedia about pressure, light, cold and animals at every depth, each in facts.md; say openly once that a real body could not do this. Our own twist: something down there kept you alive on purpose, and you only understand why when you come up and the sea follows you. Half of the film is the return: ordinary land life is too bright, too loud, too light.
+Thumbnail: the second you walk out of the sea in front of people, and what is behind you in the water.
+
+## FORMAT hundred
+"A hundred years in one night" (proof checked 2026-12-25: "What If You Simulated 100 YEARS of Training in 1 Day?" 3.4 million views in 12 days). Take the IDEA and the title shape, never their character, sentences, events or drawings; no capsule, no headset, no training machine.
+Title: "What If You Lived 100 Years in One Night?" (keep it, or a stronger one of the same shape).
+Everything in "## FORMAT training" of LAB.md about why these videos work, look, thumbnail quality and length counts here too: read that section first. You may import people, sets and props from '../training/...' and '../monster/...' (do not change those files), but a different hero (other hair, colour, body), other places, other light: nobody may think it is the same film.
+You fall asleep on a normal Monday, live one complete long life somewhere else, die old in a warm bed, and wake up on Tuesday, a child, late for school. You know everything and you miss people who never existed. The fun: a hundred-year-old in a classroom. The heart: the one person of that life you look for in this one. True facts from Wikipedia about sleep, dreams and memory in facts.md. A real reversal at the middle and an ending that makes the first scene look different.
+Thumbnail: a small kid in a normal place with the eyes and the sadness of a very old person, and one thing that proves it.
+
+## FORMAT god
+"Raised by people who never told you" (proof checked 2026-12-25: "What If You Were a God Raised by Humans?" 1.6 million views in 5 days, 57 thousand subscribers). Take the IDEA and the title shape, never their character, sentences, events or drawings; no hoodie, no wings, no crown, no real religion of today: an invented small god of ONE thing (weather over one town, doors, lost things: choose).
+Title: "What If You Were a God Raised by Humans?" or a stronger one of the same shape.
+Everything in "## FORMAT training" of LAB.md about why these videos work, look, thumbnail quality and length counts here too: read that section first. You may import people, sets and props from '../training/...' and '../monster/...' (do not change those files), but a different hero (other hair, colour, body), other places, other light: nobody may think it is the same film.
+Two ordinary people find you and decide not to tell you. Clues in funny house problems. Chapters by age. At the middle somebody comes to take you home, polite and terribly right. The choice is not power against love: both cost something real. The thing your parents were most afraid to say decides the end.
+Thumbnail: an ordinary parent scolding you in an ordinary room while something enormous and divine behind you obeys the parent too.
+
 ## Technical contract
 - `video/src/lab/FMT/Film.tsx` exports `Shot: React.FC<ShotProps>` and `Thumb: React.FC<any>` (types and explanation: video/src/lab/Lab.tsx; read it first, 50 lines). Split big drawings into more files in the same folder. SVG in a 1920x1080 viewBox (Thumb: same viewBox, shown at 1280x720).
 - The shell already does voice, sounds, music, cuts and the subscribe button. Do not add Audio.

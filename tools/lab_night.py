@@ -10,9 +10,9 @@ import datetime as dt, glob, json, os, re, shutil, subprocess, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from director import REPO, notify  # noqa: E402
-from toon_night import git_push  # noqa: E402
+from toon_night import free_day, git_push  # noqa: E402
 
-ORDER = ["companies", "evolution", "dinosaurs", "codes", "map", "monster", "training", "dragon"]
+ORDER = ["companies", "evolution", "dinosaurs", "codes", "map", "monster", "training", "dragon", "ocean", "hundred", "god"]
 POST_ON = {"lab20261225": "20261225", "lab20261229": "20261226", "lab20261227": "20261228", "lab20261228": "20261230", "lab20261230": "20261229"}  # lab20261226 (T. rex) was dropped by the owner on 2026-12-25: the Kraken replaced it
 POST = 19  # UTC = 20:00 Tunis, 2 PM in New York; the only long video of its day (toon_night.py then skips the What-if)
 SFX = "whoosh pop ding boom splash rumble siren buzz tick creak paper stamp riser poof snap timestop jet".split()
@@ -154,7 +154,9 @@ def write():
     else:
         used = {json.load(open(f, encoding="utf-8")).get("lab") for f in glob.glob(Q("lab2*"))}
         fmt = next((f for f in ORDER if f not in used), None)
-        if not fmt: return give("")
+        if not fmt:
+            if now().hour < 8: notify("The special long videos have no idea left. Ask Claude to add new proven ones (LAB.md).")
+            return give("")
         os.makedirs(d, exist_ok=True); open(os.path.join(d, "format.txt"), "w").write(fmt)
         # an earlier night that never got finished: take its work over
         for o in sorted(glob.glob(os.path.join(ROOT, "lab", "lab2*")), reverse=True):
@@ -182,7 +184,7 @@ def write():
     bad = problems(jid)
     if bad: stop("; ".join(bad))
     p = load(jid); p["beats"][-1].update(hold=2.2, sfx=[dict(n="pop", at=48, v=.35), dict(n="ding", at=52, v=.3)])  # button press sounds
-    plan = {**p, "kind": "lab", "lab": fmt, "channel": "toon", "format": "long", "madeAt": now().isoformat(timespec="minutes"), "postAt": dt.datetime.strptime(POST_ON.get(jid, at.strftime("%Y%m%d")), "%Y%m%d").strftime(f"%Y-%m-%dT{POST:02d}:00:00Z"), "cfg": {"voice": p["voice"], "speed": p["speed"], "cast": p.get("cast", {})}}
+    plan = {**p, "kind": "lab", "lab": fmt, "channel": "toon", "format": "long", "madeAt": now().isoformat(timespec="minutes"), "postAt": (dt.datetime.strptime(POST_ON[jid], "%Y%m%d").strftime(f"%Y-%m-%dT{POST:02d}:00:00Z") if jid in POST_ON else free_day(now() + dt.timedelta(hours=4)).strftime("%Y-%m-%dT%H:%M:00Z")), "cfg": {"voice": p["voice"], "speed": p["speed"], "cast": p.get("cast", {})}}
     for k in ("voice", "speed", "cast"): plan.pop(k, None)
     json.dump(plan, open(Q(jid), "w", encoding="utf-8"), ensure_ascii=False); register(fmt)
     git_push(f"lab: {jid} {plan['title']}", *keep, f"queue/{jid}.json", "video/src/lab/index.ts"); give(jid)
