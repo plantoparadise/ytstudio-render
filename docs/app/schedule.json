@@ -451,7 +451,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/564564c474471341d1fc2d6c719501eb32e31f9d/hx20261225c_4.mp4",
    "size": 3579155,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/564564c474471341d1fc2d6c719501eb32e31f9d/hx20261225c_4.jpg"
+  },
+  {
+   "jid": "hx20261225c_2",
+   "title": "Chicken: 1 second vs 1 hour",
+   "format": "short",
+   "postAt": "2027-01-10T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225c_2/video.mp4",
+   "duration": 40.8,
+   "status": "ready",
+   "rendered": "2026-12-25T11:39+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/6d3ea950524ef1cb6f928ba3f94168a430a34fe3/hx20261225c_2.mp4",
+   "size": 3098868,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/6d3ea950524ef1cb6f928ba3f94168a430a34fe3/hx20261225c_2.jpg"
   }
  ],
- "updated": "2026-12-25T11:33+00:00"
+ "updated": "2026-12-25T11:39+00:00"
 }
