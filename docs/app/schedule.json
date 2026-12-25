@@ -295,7 +295,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/8c436515c986cc859c118954ead185a4ff0fafb2/hx20261224d.mp4",
    "size": 3031194,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/8c436515c986cc859c118954ead185a4ff0fafb2/hx20261224d.jpg"
+  },
+  {
+   "jid": "hx20261224b_2",
+   "title": "Egg: 1 second vs 1 hour",
+   "format": "short",
+   "postAt": "2026-12-29T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261224b_2/video.mp4",
+   "duration": 34.6,
+   "status": "ready",
+   "rendered": "2026-12-25T00:19+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/6896c2485de3f30d0a9c9c6490789d081866f890/hx20261224b_2.mp4",
+   "size": 2295970,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/6896c2485de3f30d0a9c9c6490789d081866f890/hx20261224b_2.jpg"
   }
  ],
- "updated": "2026-12-25T00:17+00:00"
+ "updated": "2026-12-25T00:19+00:00"
 }
