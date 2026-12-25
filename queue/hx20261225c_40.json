@@ -1,0 +1,229 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225c_40",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 40,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Toilet door: 2000 vs 2026 vs 2050",
+ "caption": "Send this to the friend who never gets the door open when you really need to go.",
+ "description": "Send this to the friend who never gets the door open when you really need to go.",
+ "hashtags": [
+  "#2000vs2050",
+  "#animation",
+  "#funny",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "2000 vs 2026 vs 2050",
+  "door",
+  "funny animation",
+  "roblox animation"
+ ],
+ "segments": [
+  {
+   "pause": 4.8
+  },
+  {
+   "pause": 4.8
+  },
+  {
+   "pause": 4.4
+  },
+  {
+   "pause": 3.6
+  }
+ ],
+ "story": [
+  "Three toilet doors marked 2000, 2026 and 2050 stand in a row in a sunny garden. The farmer badly needs to go: he holds a toilet roll and squirms. Hussly waits calmly beside him.",
+  "2000: the old key will not turn in the wooden door. He pulls hard and the rusty handle comes off and flies away. Hussly calmly catches it and keeps it.",
+  "2026: he types a code and a camera looks at him. The door's screen starts an update: it climbs to 99 percent and jumps back to 1 percent.",
+  "2050: a door of light scans him and decides it does not like him: a red cross. He is close to tears.",
+  "Hussly calmly walks up and sticks the old rusty handle from 2000 onto the door of light. It opens like any door. The farmer runs in, very happy.",
+  "Then Hussly pulls the handle off again and the farmer is stuck inside."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 4.8,
+   "steps": [
+    "2000",
+    "2026",
+    "2050"
+   ],
+   "on": 0
+  },
+  {
+   "from": 4.8,
+   "to": 9.6,
+   "steps": [
+    "2000",
+    "2026",
+    "2050"
+   ],
+   "on": 1
+  },
+  {
+   "from": 9.6,
+   "to": 15.9,
+   "steps": [
+    "2000",
+    "2026",
+    "2050"
+   ],
+   "on": 2
+  }
+ ],
+ "song": "whistle",
+ "calls": [
+  [
+   0.15,
+   "Year two thousand!",
+   "say"
+  ],
+  [
+   2.95,
+   "No, no, no!",
+   "react"
+  ],
+  [
+   5.0,
+   "Twenty twenty-six!",
+   "say"
+  ],
+  [
+   8.4,
+   "Oh, come on!",
+   "react"
+  ],
+  [
+   9.8,
+   "Twenty fifty!",
+   "say"
+  ],
+  [
+   12.3,
+   "Oh no.",
+   "react"
+  ],
+  [
+   15.0,
+   "Yes!",
+   "react"
+  ],
+  [
+   16.55,
+   "Hello?",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.05,
+   "real/boing2",
+   0.5
+  ],
+  [
+   1.5,
+   "real/clang",
+   0.45
+  ],
+  [
+   2.15,
+   "real/clang",
+   0.4
+  ],
+  [
+   2.85,
+   "real/cork",
+   0.9
+  ],
+  [
+   3.4,
+   "real/slap",
+   0.55
+  ],
+  [
+   4.8,
+   "real/swoosh",
+   0.35
+  ],
+  [
+   6.2,
+   "ding",
+   0.35
+  ],
+  [
+   6.56,
+   "ding",
+   0.35
+  ],
+  [
+   7.9,
+   "real/idea",
+   0.35
+  ],
+  [
+   8.15,
+   "sadhorn",
+   0.6
+  ],
+  [
+   10.85,
+   "real/chimes",
+   0.45
+  ],
+  [
+   12.0,
+   "real/joke",
+   0.3
+  ],
+  [
+   12.0,
+   "cut",
+   1.3
+  ],
+  [
+   13.4,
+   "real/steps_short",
+   0.5
+  ],
+  [
+   14.32,
+   "real/clang",
+   0.7
+  ],
+  [
+   14.75,
+   "real/chimes",
+   0.6
+  ],
+  [
+   15.2,
+   "real/whoosh",
+   0.6
+  ],
+  [
+   15.93,
+   "impact",
+   0.8
+  ],
+  [
+   16.4,
+   "real/cork",
+   0.8
+  ]
+ ],
+ "turn": [
+  13.35,
+  "sunny"
+ ],
+ "postAt": "2027-01-09T23:00:00Z"
+}
