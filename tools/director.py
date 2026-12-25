@@ -95,7 +95,9 @@ def owner_idea(slot, skip=0):
     dated = lambda l: re.search(r"\{(\d{4}-\d\d-\d\d)\}", l)  # "{2026-12-31}" in a line = must be posted that day
     if slot in "cdef":  # dated lines first, then from the END of the batch (the nightly slot b takes from the top)
         batch = [l for l in lines if l.startswith("- [batch]")]
-        return next((l for l in batch if dated(l) and not skip), batch[-1 - skip] if len(batch) > skip else None)
+        if batch: return next((l for l in batch if dated(l) and not skip), batch[-1 - skip] if len(batch) > skip else None)
+        rest = [l for l in lines if l.startswith("- ") and not dated(l)]  # owner 2026-12-25: never stop, also when the calendar is full; best views first
+        return rest[skip] if len(rest) > skip else None
     return next((l for l in lines if l.startswith("- ") and not dated(l)), None)
 
 
