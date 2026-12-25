@@ -17,6 +17,7 @@ Script (spoken lines, [pause] = pictures and music only):
 
 Report only REAL mistakes that a normal viewer would notice, with the exact second:
 - picture: a head or face cut off or covered, a character with his back to us while he matters, a shot of only a dark shape or empty ground, something floating, sinking into or passing through something else, a prop that jumps, vanishes or is missing, text over text, text cut off, flicker, a pose or face that contradicts the line, the wrong character on screen while someone speaks.
+- picture, the owner hates these: fingers or a small extra hand on a blocky person (only the masked hero and a muscular giant have real hands), a body that leaves its legs, an old mark (goo, soot, crumbs) still on the face when the next step starts, a big word behind the top caption, a prop or hand that jumps between two frames.
 - sound: a word cut off, mumbled or drowned by music, a wrong word, a voice that does not fit or changes, a sound without a visible cause, a big visible hit without sound, a sudden click or hole.
 - story: a moment nobody would understand.
 Severity 3 = everybody notices and it looks broken, 2 = many notice, 1 = detail. Do not invent mistakes to fill the list: an empty list is a good answer.

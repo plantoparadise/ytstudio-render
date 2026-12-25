@@ -157,7 +157,7 @@ Do not commit. No redesign. Finish with the line: POLISH_DONE {jid}""", cwd=ROOT
 def polish(exe, jid, q, lib):
     """A viewer with ears (Gemini) watches the draft, the same Claude session fixes the real mistakes, once.
     Anything that goes wrong here keeps the version Claude had already finished."""
-    if minutes() > 95:  # the finished Short is worth more than one more look
+    if minutes() > 95 and not owner_faults(lib):  # the finished Short is worth more than one more look (not when the owner's list is broken)
         print("polish: no time left tonight, keeping the finished version"); return
     pub = os.path.join(ROOT, "video", "public", "jobs", jid)
     keep = tempfile.mkdtemp()
@@ -174,19 +174,19 @@ def polish(exe, jid, q, lib):
             shutil.copy(q, os.path.join(keep, "q")); shutil.copy(lib, os.path.join(keep, "lib")); shutil.copytree(pub, os.path.join(keep, "pub"), dirs_exist_ok=True)
             open(os.path.join(ROOT, "out", jid + "_draft", "viewer.txt"), "w", encoding="utf-8").write(watch.report(w))
             second_look(exe, jid, q, lib, keep, pub); return
-        if owner_faults(lib):
-            print("owner's list:", owner_faults(lib), flush=True)
+        if owner_faults(lib) or (weight(w) == 0 and min(int(w.get(k) or 0) for k in ("hook", "ending")) >= 8):  # the viewer is happy: the strict reviewer still goes through the owner's list
+            print("owner's list, seen in the code:", owner_faults(lib) or "nothing", flush=True)
             open(os.path.join(ROOT, "out", jid + "_draft", "viewer.txt"), "w", encoding="utf-8").write(watch.report(w))
             second_look(exe, jid, q, lib, keep, pub); return
-        if weight(w) == 0 and min(int(w.get(k) or 0) for k in ("hook", "ending")) >= 8:
-            return
         shutil.copy(q, os.path.join(keep, "q")); shutil.copy(lib, os.path.join(keep, "lib")); shutil.copytree(pub, os.path.join(keep, "pub"))
         r = subprocess.run([exe, "-p", "--continue", "--output-format", "text", "--max-turns", "60", "--allowedTools", "Read,Write,Edit,Bash,Glob,Grep"],
                            input=f"""A viewer who can hear and see movement watched the draft of {jid} (2 pictures per second, real sound) without knowing your intentions:
 
 {watch.report(w)}
 
-They can be wrong. For each mistake look at that second yourself (stills around it) or at the cue list / timings, fix the ones that are real and leave the others.
+{OWNER}
+
+The viewer can be wrong. For each mistake look at that second yourself (stills around it) or at the cue list / timings, fix the ones that are real and leave the others.
 If they did not understand the story or saw the ending coming, make the turn, payoff and button clearer or stronger with pictures; change a spoken line only when the line itself is the problem (then delete timings.json, new voice step, voice_check).
 Work small: no redesign, no new exploring, re-render only the frames you touched. Finish with the line: POLISH_DONE {jid}""",
                            cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=35 * 60)
@@ -320,6 +320,8 @@ def main():
         notify(f"Tonight's Short was not made: {why.group(1)[:160] if why else 'director stopped (exit %d)' % r.returncode}. Nothing was posted.")
         raise SystemExit("director did not finish")
     polish(exe, jid, q, lib)
+    if owner_faults(lib):
+        notify(f"Please look at Short {jid} in Schedule before it posts: {owner_faults(lib)[0][:120]}.")
     # wrapper checks: the plan prepares cleanly and the scene renders 12 frames spread over the whole Short
     os.makedirs(os.path.join(ROOT, "jobs", jid), exist_ok=True)
     shutil.copy(q, os.path.join(ROOT, "jobs", jid, "plan.json"))
