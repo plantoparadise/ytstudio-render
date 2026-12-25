@@ -29,6 +29,7 @@ export const Shot: React.FC<ShotProps> = ({ b, g, i }) => {
   let back: React.ReactNode = null, mid: React.ReactNode = null;
   switch (b.k) {
     case 'court': back = <Court {...S} hi={b.hi} build={b.build} />; break;
+    case 'unsolved': back = <Unsolved t={t} id={`s${i}`} />; break;
     case 'map': back = <Map {...S} />; break;
     case 'archive': back = <Archive {...S} />; break;
     case 'auction': back = <Auction {...S} />; break;
@@ -65,7 +66,29 @@ const Alt: React.FC<{ v: number; words: string }> = ({ v, words }) => <AbsoluteF
   <text x={960} y={225} textAnchor="middle" fontFamily={HEAD} fontSize={205} fill="#ffe14a" stroke="#140804" strokeWidth={40} paintOrder="stroke" strokeLinejoin="round">{words}</text>
 </svg></AbsoluteFill>;
 
-export const Thumb: React.FC<any> = ({ words = "DON'T READ THAT!", v }) => v > 1 ? <Alt v={v} words={words} /> : <AbsoluteFill style={{ background: C.night }}><svg viewBox="0 0 1920 1080">
+/** The unbroken part glowing out of the dark copper wall, one man in front of it. First shot of the film and look of the thumbnail. */
+const K4T = 'OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR';
+const Unsolved: React.FC<{ t: number; id: string; text?: boolean }> = ({ t, id, text }) => <g>
+  <linearGradient id={`un${id}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#0a0506" /><stop offset="0.55" stopColor="#4a2110" /><stop offset="1" stopColor="#1a0b08" /></linearGradient>
+  <rect x={-300} y={-300} width={2520} height={1700} fill={`url(#un${id})`} />
+  {text ? null : Array.from({ length: 5 }, (_, r) => <text key={r} x={960} y={-40 + r * 125} textAnchor="middle" fontFamily={MONO} fontSize={112} fill="#120605" opacity={0.75} letterSpacing={44}>{'EMUFPHZLRFAXYUSDJKZLDKRNSHGNFIVJYQTQUXQBQVYUVLLTREVJYQTMKYRDMFDVFPJUDEEHZWETZYVGWHKKQETGFQJNCEGGWHKK'.slice(r * 17, r * 17 + 17)}</text>)}
+  <Glow x={960} y={790} r={1150} ry={430} o={0.75} c="#ff8a1f" id={`ug${id}`} />
+  {Array.from({ length: 6 }, (_, r) => K4T.slice(r * 17, r * 17 + 17).split('').map((ch, c) => { const x = 64 + c * 112, y = 575 + r * 105, on = 0.86 + 0.14 * Math.sin(t / 9 + r * 1.7 + c * 0.6); return <g key={`${r}-${c}`} textAnchor="middle" fontFamily={MONO} fontSize={112}>
+    <text x={x} y={y} fill="none" stroke="#ff7a14" strokeWidth={18} opacity={0.35 * on}>{ch}</text><text x={x} y={y} fill="#ffe2a0" opacity={on}>{ch}</text></g>; }))}
+  <g transform={`translate(1560,1110) rotate(${Math.sin(t / 40) * 0.6})`} fill="#07040a" stroke="#ffb45a" strokeWidth={9} strokeLinejoin="round">
+    <path d="M-92,-520 C-96,-430 -52,-380 0,-380 C52,-380 96,-430 92,-520Z" />
+    <path d="M-250,80 C-262,-190 -236,-290 -120,-338 L-92,-420 Q0,-370 92,-420 L120,-338 C236,-290 262,-190 250,80Z" />
+    <path d="M-92,-420 L-150,-330 L-40,-300 M92,-420 L150,-330 L40,-300" fill="none" strokeWidth={6} opacity={0.7} />
+    <path d="M-120,-530 C-122,-640 -96,-700 -40,-690 Q0,-668 40,-690 C96,-700 122,-640 120,-530Z" />
+    <path d="M-218,-520 Q0,-600 218,-520 Q0,-452 -218,-520Z" /><path d="M-117,-568 Q0,-606 117,-568" fill="none" strokeWidth={14} stroke="#ff4b36" /></g>
+</g>;
+
+/** v 9: the wall that nobody can read. */
+const WallThumb: React.FC = () => <AbsoluteFill><svg viewBox="0 0 1920 1080"><Unsolved t={20} id="th" text /><Vignette s={0.5} />
+  <text x={690} y={235} textAnchor="middle" fontFamily={HEAD} fontSize={225} fill="#fff" stroke="#0a0506" strokeWidth={44} paintOrder="stroke" strokeLinejoin="round">35 YEARS.</text>
+  <text x={690} y={462} textAnchor="middle" fontFamily={HEAD} fontSize={225} fill="#ff4b36" stroke="#0a0506" strokeWidth={44} paintOrder="stroke" strokeLinejoin="round">UNSOLVED.</text></svg></AbsoluteFill>;
+
+export const Thumb: React.FC<any> = ({ words = "DON'T READ THAT!", v }) => v === 9 ? <WallThumb /> : v > 1 ? <Alt v={v} words={words} /> : <AbsoluteFill style={{ background: C.night }}><svg viewBox="0 0 1920 1080">
   <rect width={1920} height={1080} fill="#090b1c" />
   <Glow x={1250} y={700} r={1150} o={0.95} c="#ff9a2e" id="th" />
   {Array.from({ length: 14 }, (_, r) => <text key={r} x={-40} y={70 + r * 80} fontFamily={MONO} fontSize={64} fill="#8a93d8" opacity={0.16} letterSpacing={22}>{'OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZ'.slice(r, r + 32)}</text>)}
