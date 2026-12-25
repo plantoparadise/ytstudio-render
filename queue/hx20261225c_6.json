@@ -1,0 +1,246 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225c_6",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 66,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "When I was a kid: everything was a toy 🍭",
+ "caption": "A lollipop was a microphone, a stick was a sword... send this to the friend you played with.",
+ "description": "A lollipop was a microphone, a stick was a sword... send this to the friend you played with.",
+ "hashtags": [
+  "#childhood",
+  "#wheniwasakid",
+  "#funny",
+  "#animation",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "when i was a kid",
+  "childhood memories",
+  "funny animation",
+  "roblox animation"
+ ],
+ "segments": [
+  {
+   "pause": 33.4
+  }
+ ],
+ "story": [
+  "A little farmer stands behind a table with a lollipop, a bottle cap, a stick and some crackers. Hussly stands calmly in the garden behind, between a little red-roofed house and a blue shed.",
+  "The lollipop is a microphone: he sings like a star on a stage, then licks it, and a pink sticky spot stays on his cheek.",
+  "The bottle cap is a tiny cup: juice overflows, he drinks it very elegantly and gets an orange juice moustache.",
+  "The stick is a sword: it glows like gold, then it swings back and bonks his nose, which turns red.",
+  "The crackers are building blocks: he builds a tiny house and proudly says My house.",
+  "Hussly plays building blocks too: he calmly lifts the farmer's real house and stacks it on top of the shed. The farmer cries Hey, I live there.",
+  "Hussly picks up the little farmer like a toy figure and tosses him onto the roof of the tower. The farmer loves it: Again, again."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 31.3,
+   "text": "When I was a kid"
+  }
+ ],
+ "song": "piano",
+ "turn": [
+  24.7,
+  "silly"
+ ],
+ "calls": [
+  [
+   0.1,
+   "A microphone.",
+   "say"
+  ],
+  [
+   2.1,
+   "La la laaaa!",
+   "react"
+  ],
+  [
+   5.3,
+   "Mmm, so sweet.",
+   "react"
+  ],
+  [
+   7.15,
+   "A tiny cup!",
+   "say"
+  ],
+  [
+   11.2,
+   "Ahh, delicious.",
+   "react"
+  ],
+  [
+   13.15,
+   "A sword!",
+   "say"
+  ],
+  [
+   14.9,
+   "Hi-yaa!",
+   "react"
+  ],
+  [
+   17.15,
+   "Ouch! My nose!",
+   "react"
+  ],
+  [
+   19.12,
+   "Toy blocks!",
+   "say"
+  ],
+  [
+   23.1,
+   "My house!",
+   "react"
+  ],
+  [
+   28.25,
+   "Hey! I live there!",
+   "react"
+  ],
+  [
+   31.35,
+   "Again! Again!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "pop",
+   0.6
+  ],
+  [
+   1.55,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   1.9,
+   "sparkle",
+   0.45
+  ],
+  [
+   3.9,
+   "real/applause",
+   0.3
+  ],
+  [
+   4.75,
+   "real/chew",
+   0.8
+  ],
+  [
+   8.1,
+   "real/cork",
+   0.6
+  ],
+  [
+   8.7,
+   "real/pour",
+   0.8
+  ],
+  [
+   10.55,
+   "real/bubble",
+   0.6
+  ],
+  [
+   11.0,
+   "ding",
+   0.4
+  ],
+  [
+   14.3,
+   "sparkle",
+   0.6
+  ],
+  [
+   15.0,
+   "real/swoosh",
+   0.7
+  ],
+  [
+   15.7,
+   "real/whoosh",
+   0.6
+  ],
+  [
+   16.75,
+   "real/slap",
+   0.9
+  ],
+  [
+   16.8,
+   "real/boing",
+   0.5
+  ],
+  [
+   20.3,
+   "tick",
+   0.8
+  ],
+  [
+   20.9,
+   "tick",
+   0.8
+  ],
+  [
+   21.5,
+   "tick",
+   0.8
+  ],
+  [
+   22.1,
+   "pop",
+   0.7
+  ],
+  [
+   24.6,
+   "rumble",
+   0.8
+  ],
+  [
+   25.9,
+   "real/whoosh",
+   0.45
+  ],
+  [
+   27.7,
+   "impact",
+   0.8
+  ],
+  [
+   27.75,
+   "real/clang",
+   0.5
+  ],
+  [
+   30.0,
+   "real/whoosh",
+   0.7
+  ],
+  [
+   30.95,
+   "real/boing2",
+   0.8
+  ],
+  [
+   31.0,
+   "real/chimes",
+   0.35
+  ]
+ ],
+ "postAt": "2027-01-13T23:00:00Z"
+}
