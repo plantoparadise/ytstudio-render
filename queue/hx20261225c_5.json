@@ -1,0 +1,270 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225c_5",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 41,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Ice bath: 1 second vs 1 hour",
+ "caption": "How long would you last? Send this to the friend who says \"easy\".",
+ "description": "How long would you last? Send this to the friend who says \"easy\".",
+ "hashtags": [
+  "#icebath",
+  "#animation",
+  "#funny",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "ice bath",
+  "1s vs 1h",
+  "ice challenge",
+  "funny animation",
+  "roblox animation"
+ ],
+ "segments": [
+  {
+   "pause": 37.2
+  }
+ ],
+ "story": [
+  "The farmer stands in a red tub full of ice in a sunny garden, grinning, with four sand timers labelled 1s, 1m, 10m, 1h. Hussly sits beside him, hot, with a warm lemonade without ice.",
+  "1 second: he sits down, shocked, and jumps straight back up: cold.",
+  "1 minute: he sits down smug, then turns blue and shivers.",
+  "10 minutes: snow and icicles grow on him; he sneezes and the icicle on his nose shoots into Hussly's hair. Hussly does not react.",
+  "1 hour: he freezes into one big block of ice.",
+  "Hussly gets up, flicks the block, and a perfect ice cube flies into his lemonade. He enjoys his cold drink. The frozen farmer is offended: that's my ice. Hussly takes a second cube."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 5.0,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 0
+  },
+  {
+   "from": 5.0,
+   "to": 11.6,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 1
+  },
+  {
+   "from": 11.6,
+   "to": 19.5,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 2
+  },
+  {
+   "from": 19.5,
+   "to": 35.6,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 3
+  }
+ ],
+ "song": "sunny",
+ "turn": [
+  26.0,
+  "sneaky"
+ ],
+ "calls": [
+  [
+   0.15,
+   "One second!",
+   "say"
+  ],
+  [
+   2.8,
+   "Cold, cold, cold!",
+   "react"
+  ],
+  [
+   5.3,
+   "One minute!",
+   "say"
+  ],
+  [
+   9.0,
+   "Brrr! So cold!",
+   "react"
+  ],
+  [
+   11.95,
+   "Ten minutes!",
+   "say"
+  ],
+  [
+   15.55,
+   "Ah, ah, choo!",
+   "react"
+  ],
+  [
+   19.85,
+   "One hour.",
+   "say"
+  ],
+  [
+   22.2,
+   "Oh no.",
+   "react"
+  ],
+  [
+   31.55,
+   "Hey! That's my ice!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.05,
+   "real/pour",
+   0.5
+  ],
+  [
+   1.65,
+   "real/whoosh",
+   0.5
+  ],
+  [
+   1.7,
+   "splat",
+   0.7
+  ],
+  [
+   2.74,
+   "real/boing",
+   0.6
+  ],
+  [
+   4.05,
+   "pop",
+   0.4
+  ],
+  [
+   5.3,
+   "tick",
+   0.5
+  ],
+  [
+   6.93,
+   "splat",
+   0.55
+  ],
+  [
+   8.3,
+   "real/clock",
+   0.35
+  ],
+  [
+   11.95,
+   "tick",
+   0.5
+  ],
+  [
+   13.53,
+   "splat",
+   0.55
+  ],
+  [
+   14.3,
+   "real/chimes",
+   0.35
+  ],
+  [
+   16.9,
+   "real/whoosh",
+   0.8
+  ],
+  [
+   17.07,
+   "ding",
+   0.6
+  ],
+  [
+   19.85,
+   "tick",
+   0.5
+  ],
+  [
+   21.53,
+   "splat",
+   0.45
+  ],
+  [
+   22.8,
+   "crack",
+   0.5
+  ],
+  [
+   24.45,
+   "real/chimes",
+   0.6
+  ],
+  [
+   24.45,
+   "cut",
+   1.55
+  ],
+  [
+   29.0,
+   "real/clang",
+   0.45
+  ],
+  [
+   29.0,
+   "crack",
+   0.8
+  ],
+  [
+   29.73,
+   "pop",
+   0.8
+  ],
+  [
+   30.6,
+   "sparkle",
+   0.5
+  ],
+  [
+   33.6,
+   "crack",
+   0.8
+  ],
+  [
+   34.33,
+   "pop",
+   0.8
+  ],
+  [
+   35.4,
+   "sparkle",
+   0.4
+  ]
+ ],
+ "postAt": "2027-01-12T23:00:00Z"
+}
