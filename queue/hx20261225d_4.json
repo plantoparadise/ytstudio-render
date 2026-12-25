@@ -1,0 +1,198 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225d_4",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 61,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "What Mom sees vs What I see: bath time",
+ "caption": "Tag the captain who never got out of the bath.",
+ "description": "Tag the captain who never got out of the bath.",
+ "hashtags": [
+  "#bathtime",
+  "#mom",
+  "#imagination",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "what mom sees vs what i see",
+  "bath time",
+  "kids imagination",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 3.6
+  },
+  {
+   "pause": 3.6
+  },
+  {
+   "pause": 3.2
+  },
+  {
+   "pause": 6.2
+  }
+ ],
+ "story": [
+  "Split screen. Top, What Mom sees: a little farmer sits in a bathtub holding a small rubber duck, Mom waits with a towel, Hussly stands there holding a closed umbrella. Bottom, What I see: he sails the tub in a storm and behind him floats a duck as big as a ship.",
+  "He slaps the water: small splashes in the bathroom, huge waves and lightning at sea.",
+  "He gets a foam beard and looks through a shampoo bottle: at sea it is a golden telescope, he is the captain.",
+  "He throws his arms up and shouts Big wave. In the bathroom Hussly calmly opens his umbrella.",
+  "The imagined wave crosses the line and floods the whole screen. In the bathroom Mom is completely drenched with a fish on her head, Hussly is dry under his umbrella. The kid says Uh oh."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 15.0,
+   "text": "What Mom sees"
+  }
+ ],
+ "song": "sunny",
+ "turn": [
+  12.9,
+  "silly"
+ ],
+ "calls": [
+  [
+   0.1,
+   "A giant duck!",
+   "say"
+  ],
+  [
+   2.1,
+   "Whoa!",
+   "react"
+  ],
+  [
+   3.75,
+   "A big storm!",
+   "say"
+  ],
+  [
+   5.9,
+   "Hold on!",
+   "react"
+  ],
+  [
+   7.4,
+   "I'm the captain!",
+   "say"
+  ],
+  [
+   10.45,
+   "Big wave!",
+   "say"
+  ],
+  [
+   13.55,
+   "Uh oh.",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "real/whoomp",
+   0.35
+  ],
+  [
+   1.05,
+   "real/bubble",
+   0.45
+  ],
+  [
+   1.75,
+   "real/boing2",
+   0.7
+  ],
+  [
+   2.0,
+   "splat",
+   0.5
+  ],
+  [
+   3.6,
+   "real/swoosh",
+   0.4
+  ],
+  [
+   4.05,
+   "splat",
+   0.6
+  ],
+  [
+   4.95,
+   "splat",
+   0.6
+  ],
+  [
+   5.5,
+   "crack",
+   0.45
+  ],
+  [
+   6.6,
+   "splat",
+   0.55
+  ],
+  [
+   7.2,
+   "pop",
+   0.6
+  ],
+  [
+   8.9,
+   "real/chimes",
+   0.3
+  ],
+  [
+   11.45,
+   "real/swoosh",
+   0.7
+  ],
+  [
+   11.82,
+   "splat",
+   0.8
+  ],
+  [
+   12.05,
+   "real/whoomp",
+   0.9
+  ],
+  [
+   12.6,
+   "splat",
+   0.9
+  ],
+  [
+   12.62,
+   "cut",
+   0.9
+  ],
+  [
+   12.9,
+   "real/pour",
+   0.8
+  ],
+  [
+   14.62,
+   "real/slap",
+   0.8
+  ],
+  [
+   15.55,
+   "real/joke",
+   0.45
+  ]
+ ],
+ "postAt": "2027-01-04T23:00:00Z"
+}
