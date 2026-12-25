@@ -1,0 +1,228 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225e_4",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 31,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "With Mom vs With Dad",
+ "caption": "Send this to the dad who is brave until it's HIS turn.",
+ "description": "Send this to the dad who is brave until it's HIS turn.",
+ "hashtags": [
+  "#momvsdad",
+  "#dad",
+  "#funny",
+  "#animation",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "mom vs dad",
+  "with mom with dad",
+  "funny animation",
+  "roblox animation"
+ ],
+ "segments": [
+  {
+   "pause": 3.2
+  },
+  {
+   "pause": 3.0
+  },
+  {
+   "pause": 2.5
+  },
+  {
+   "pause": 2.5
+  },
+  {
+   "pause": 6.0
+  }
+ ],
+ "story": [
+  "With Mom: a little farmer in a huge red helmet and a pillow sits on a swing. Mom pushes with one finger, the swing hardly moves and she still gets scared. Hussly sits calmly on the other swing holding a yellow duck swim ring.",
+  "With Dad: Dad pulls the swing far back and lets go. The boy flies up through the clouds into space beside a satellite and loves it.",
+  "With Mom: in the bath he wears the helmet and the duck ring while Mom carefully puts one single drop of water on his nose.",
+  "With Dad: Dad throws him into the tub, a giant splash soaks everybody, the boy and Dad are happy.",
+  "Dad's turn: big brave Dad sits on the swing in the tiny red helmet. The boy pushes him with one finger, it barely moves and Dad screams in terror.",
+  "Hussly calmly walks up and puts the duck swim ring around Dad. Dad is finally happy and safe. The boy looks at us: Really, Dad?"
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 3.2,
+   "text": "With Mom"
+  },
+  {
+   "from": 3.2,
+   "to": 6.2,
+   "text": "With Dad"
+  },
+  {
+   "from": 6.2,
+   "to": 8.7,
+   "text": "With Mom"
+  },
+  {
+   "from": 8.7,
+   "to": 11.2,
+   "text": "With Dad"
+  },
+  {
+   "from": 11.2,
+   "to": 15.7,
+   "text": "Dad's turn",
+   "color": "red"
+  }
+ ],
+ "song": "sunny",
+ "turn": [
+  11.2,
+  "sneaky"
+ ],
+ "calls": [
+  [
+   0.2,
+   "With Mom.",
+   "say"
+  ],
+  [
+   1.55,
+   "Hold on tight!",
+   "woman"
+  ],
+  [
+   3.2,
+   "With Dad!",
+   "say"
+  ],
+  [
+   4.65,
+   "Woohoo!",
+   "react"
+  ],
+  [
+   6.9,
+   "Just one drop?",
+   "react"
+  ],
+  [
+   9.65,
+   "Again! Again!",
+   "react"
+  ],
+  [
+   12.35,
+   "No! Not so high!",
+   "scared"
+  ],
+  [
+   14.45,
+   "Really, Dad?",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.05,
+   "tick",
+   0.8
+  ],
+  [
+   1.15,
+   "tick",
+   0.8
+  ],
+  [
+   2.6,
+   "pop",
+   0.5
+  ],
+  [
+   3.2,
+   "real/drumroll",
+   0.4
+  ],
+  [
+   3.9,
+   "real/swoosh",
+   0.9
+  ],
+  [
+   4.05,
+   "real/boing2",
+   0.5
+  ],
+  [
+   4.5,
+   "real/whoosh",
+   0.45
+  ],
+  [
+   5.4,
+   "real/chimes",
+   0.4
+  ],
+  [
+   6.25,
+   "real/bubble",
+   0.6
+  ],
+  [
+   8.05,
+   "pop",
+   0.7
+  ],
+  [
+   8.75,
+   "real/whoosh",
+   0.3
+  ],
+  [
+   9.35,
+   "real/swoosh",
+   0.7
+  ],
+  [
+   9.75,
+   "splat",
+   0.9
+  ],
+  [
+   9.78,
+   "real/pour",
+   0.8
+  ],
+  [
+   11.25,
+   "heartbeat",
+   0.6
+  ],
+  [
+   12.2,
+   "tick",
+   0.9
+  ],
+  [
+   13.3,
+   "real/steps_short",
+   0.45
+  ],
+  [
+   14.1,
+   "real/boing",
+   0.6
+  ],
+  [
+   15.4,
+   "real/joke",
+   0.4
+  ]
+ ],
+ "postAt": "2027-01-05T23:00:00Z"
+}
