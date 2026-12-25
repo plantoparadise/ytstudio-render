@@ -6,7 +6,6 @@ Studied 2026-12-22 from a channel with 5.7 billion Shorts views. Number = views 
 - [batch] 135M | "What happens inside the vending machine": coin goes in, and inside tiny workers run a whole industry to bring one can. He drinks it in one second and orders again.
 - [batch] 142M | "The reason I was late": chain reaction. A ball kicked in the bedroom bounces off everything, turns off the alarm, the light, closes the curtain, tucks him in, everything conspires so he sleeps on.
 - [batch] 265M | "How parents see it / How I see it": the same play twice, four times: sandbox = digging out a dragon skeleton, puddle = jumping over a sea monster, toy car = a chase, toy dinosaur = the real thing roaring.
-- [batch] 273M | "When I'm lucky": five tiny wins in 15 s, each ends on a smug face: an egg with two yolks, a machine drops two cans, the bottle he throws lands standing, money on the ground, the last one is absurdly lucky.
 - 119M | "When I was a kid": four small things everyone did: a lollipop is a microphone, a bottle cap is a mini cup, a stick is a sword, a snack is a building set. Warm music.
 - 83M | "When your friend is offline": he sits alone everywhere and imagines the friend next to him, the friend fades away each time. Last: the door opens, he is really there. Hug.
 - 76M | "When mom drives / When dad drives": same car seat, two passengers: with one he sleeps like a baby, with the other he flies around the cabin.

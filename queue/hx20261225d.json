@@ -1,0 +1,207 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225d",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 47,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "When I'm lucky",
+ "caption": "Tag your luckiest friend. They know who they are.",
+ "description": "Tag your luckiest friend. They know who they are.",
+ "hashtags": [
+  "#lucky",
+  "#animation",
+  "#funny",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "when i'm lucky",
+  "lucky",
+  "bottle flip",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 3.4
+  },
+  {
+   "pause": 3.4
+  },
+  {
+   "pause": 3.8
+  },
+  {
+   "pause": 3.2
+  },
+  {
+   "pause": 6.4
+  }
+ ],
+ "story": [
+  "In a sunny garden the farmer cracks a big egg over a pan and TWO yolks fall out. He shows the pan and is very smug. Hussly stands calmly in the background.",
+  "He presses the button of a red drink machine and TWO cans drop out instead of one. He holds both beside his face, smug.",
+  "He flips a water bottle high into the air. It spins and lands standing on the table. He is amazed, then smug.",
+  "He finds a thick pile of money lying on the grass, picks it up and is smug.",
+  "Hussly calmly walks up, picks the farmer up and flips him like the bottle. The farmer spins high in the air, screaming, and lands standing on the table right beside the bottle. His hat falls back onto his head. He is still lucky and very smug."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 18.6,
+   "text": "When I'm lucky"
+  }
+ ],
+ "song": "silly",
+ "calls": [
+  [
+   0.75,
+   "Ooh!",
+   "react"
+  ],
+  [
+   1.75,
+   "Two yolks!",
+   "say"
+  ],
+  [
+   5.45,
+   "Two cans!",
+   "say"
+  ],
+  [
+   8.5,
+   "Whoa!",
+   "react"
+  ],
+  [
+   9.45,
+   "First try!",
+   "say"
+  ],
+  [
+   11.85,
+   "Free money!",
+   "say"
+  ],
+  [
+   14.6,
+   "Huh?",
+   "react"
+  ],
+  [
+   15.2,
+   "No, no, no!",
+   "react"
+  ],
+  [
+   17.45,
+   "Still lucky!",
+   "say"
+  ]
+ ],
+ "sfx": [
+  [
+   0.05,
+   "real/cork",
+   0.6
+  ],
+  [
+   0.5,
+   "splat",
+   0.6
+  ],
+  [
+   1.45,
+   "real/chimes",
+   0.35
+  ],
+  [
+   3.65,
+   "tick",
+   0.8
+  ],
+  [
+   3.8,
+   "real/microwave",
+   0.3
+  ],
+  [
+   4.3,
+   "real/clang",
+   0.6
+  ],
+  [
+   4.85,
+   "real/clang",
+   0.7
+  ],
+  [
+   7.2,
+   "real/whoosh",
+   0.5
+  ],
+  [
+   7.65,
+   "real/swoosh",
+   0.4
+  ],
+  [
+   8.25,
+   "impact",
+   0.55
+  ],
+  [
+   10.65,
+   "real/steps_short",
+   0.45
+  ],
+  [
+   11.45,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   11.6,
+   "sparkle",
+   0.35
+  ],
+  [
+   13.85,
+   "real/steps_short",
+   0.5
+  ],
+  [
+   15.2,
+   "cut",
+   1.3
+  ],
+  [
+   15.2,
+   "real/whoosh",
+   0.8
+  ],
+  [
+   15.8,
+   "real/swoosh",
+   0.6
+  ],
+  [
+   16.5,
+   "real/slap",
+   0.8
+  ],
+  [
+   17.3,
+   "pop",
+   0.7
+  ]
+ ],
+ "postAt": "2026-12-30T23:00:00Z"
+}
