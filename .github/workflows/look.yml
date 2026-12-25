@@ -22,8 +22,12 @@ jobs:
             ffmpeg -v error -y -i "$j.mp4" -vf "fps=$r,scale=170:-2,tile=12x$n" -frames:v 1 -q:v 5 "look/${j}_all.jpg"
             ffmpeg -v error -y -t 2.4 -i "$j.mp4" -vf "fps=7.5,scale=210:-2,tile=9x2" -frames:v 1 -q:v 5 "look/${j}_start.jpg"
             { echo "$j $L s"; ffmpeg -hide_banner -i "$j.mp4" -vn -af "loudnorm=print_format=summary,silencedetect=n=-45dB:d=1.5" -f null - 2>&1 | grep -E "Input Integrated|silence_start"; } > "look/$j.txt"
-            for i in 1 2; do timeout 420 python3 tools/watch.py "$j.mp4" "queue/$j.json" > w.$j 2>&1; grep -q "^Hook" w.$j && break; sleep 30; done; grep -v "^  watch" w.$j >> "look/$j.txt"
           }
-          for j in $JOBS; do one "$j" & done; wait; cat look/*.txt
+          see() {  # one after the other: the free viewer has a per-minute limit; its error is shown when it gives no answer
+            j=$1; [ -f "$j.mp4" ] || return 0
+            timeout 420 python3 tools/watch.py "$j.mp4" "queue/$j.json" > w.$j 2>&1 || true
+            if grep -q "^Hook" w.$j; then grep -v "^  watch" w.$j >> "look/$j.txt"; else { echo "no answer from the viewer:"; tail -6 w.$j; } >> "look/$j.txt"; fi
+          }
+          for j in $JOBS; do one "$j" & done; wait; for j in $JOBS; do see "$j"; done; cat look/*.txt
       - uses: actions/upload-artifact@v4
         with: { name: look, path: look, retention-days: 7 }
