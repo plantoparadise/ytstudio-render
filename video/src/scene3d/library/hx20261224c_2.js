@@ -178,7 +178,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
 
     if (step < 0) { // ---- walks in, all four are ready
       if (t < 1.0) { pal.walkAlongPath(t, 0, 1.0, [-0.74, PZ], [PX, PZ], { groundY: 0, endYaw: 0, amplitude: 0.55 }); J.head.rotation.y -= 0.8; mood(t, 'happy'); }
-      else { const w = ease.inOut(seg(t, 1.0, 1.25)); J.head.rotation.x = 0.17 * w; J.head.rotation.y = lerp(-0.45, 0.45, ease.inOut(seg(t, 1.1, 1.85))) * w; rest('left'); rest('right'); J.torso.position.y += Math.abs(Math.sin((t - 1) * 9)) * 0.03; mood(t, 'joy'); }
+      else { const w = ease.inOut(seg(t, 1.0, 1.25)); J.head.rotation.x = 0.17 * w; J.head.rotation.y = lerp(-0.45, 0.45, ease.inOut(seg(t, 1.1, 1.85))) * w; rest('left'); rest('right'); pal.root.position.y += Math.abs(Math.sin((t - 1) * 9)) * 0.03; mood(t, 'joy'); }
       cam(t, mix([0, 1.4, 5.1], WIDE[0], ease.out(seg(t, 0, 2))), WIDE[1], 36);
     } else if (t < GAG) {
       const s = t - T[step], p = pots[step], q = step < 2 ? -1 : 1, side = q < 0 ? 'right' : 'left', other = q < 0 ? 'left' : 'right', [ca, cb] = CU[step];

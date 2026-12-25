@@ -832,6 +832,7 @@ export function createAvatar(specOrPreset = DEFAULT_AVATAR_SPEC, options = {}) {
   }
 
   // Arms: facing +Z, character's left arm is +X, character's right arm is -X
+  const torsoHome = torsoJoint.position.clone();
   const joints = {
     hips,
     torso: torsoJoint,
@@ -953,6 +954,7 @@ export function createAvatar(specOrPreset = DEFAULT_AVATAR_SPEC, options = {}) {
     resetPose() {
       hips.position.set(0, 2.0, 0);
       hips.rotation.set(0, 0, 0);
+      torsoJoint.position.copy(torsoHome); // or a small bounce adds up every frame and the body leaves the legs
       torsoJoint.rotation.set(0, 0, 0);
       torsoJoint.scale.set(1, 1, 1);
       headJoint.rotation.set(0, 0, 0);
