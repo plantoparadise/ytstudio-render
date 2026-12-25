@@ -1,0 +1,237 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225d_9",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 93,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Which type are you on test day? 📝",
+ "caption": "Genius, sleeper, gambler or spy? Tag the friend who rolls a dice on every test.",
+ "hashtags": [
+  "#school",
+  "#test",
+  "#relatable",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "which type are you",
+  "test day",
+  "school",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 2.9
+  },
+  {
+   "pause": 3.3
+  },
+  {
+   "pause": 3.25
+  },
+  {
+   "pause": 2.75
+  },
+  {
+   "pause": 5.4
+  }
+ ],
+ "story": [
+  "A classroom with a big TEST on the chalkboard. The farmer is the genius: he writes so fast that his pencil smokes and his sheet is full and perfect in a second.",
+  "The sleeper: he puts his head on a pillow on the desk, a snot bubble grows and pops, he wakes up with the test stuck to his face.",
+  "The gambler: he blows on a big red die and throws it for his answer, it bonks him on the head and shows six.",
+  "The spy: he looks through binoculars at Hussly's sheet behind him and sees it is completely empty.",
+  "The strict teacher holds up Hussly's empty sheet. Hussly calmly lifts the teacher into the air and sits the teacher down at the student desk, puts the empty test in front and holds a ticking alarm clock. Now the teacher has to take the test, panics and shakes the die, and the farmer laughs."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 2.9,
+   "text": "Test day: the genius"
+  },
+  {
+   "from": 2.9,
+   "to": 6.2,
+   "text": "Test day: the sleeper"
+  },
+  {
+   "from": 6.2,
+   "to": 9.45,
+   "text": "Test day: the gambler"
+  },
+  {
+   "from": 9.45,
+   "to": 12.2,
+   "text": "Test day: the spy"
+  },
+  {
+   "from": 12.2,
+   "to": 16.0,
+   "text": "Test day: Hussly",
+   "color": "red"
+  }
+ ],
+ "song": "sneaky",
+ "turn": [
+  12.2,
+  "silly"
+ ],
+ "calls": [
+  [
+   0.1,
+   "The genius!",
+   "say"
+  ],
+  [
+   2.05,
+   "Easy!",
+   "react"
+  ],
+  [
+   3.0,
+   "The sleeper.",
+   "say"
+  ],
+  [
+   5.15,
+   "Huh? What?",
+   "react"
+  ],
+  [
+   6.3,
+   "The gambler!",
+   "say"
+  ],
+  [
+   8.05,
+   "Ow! Six!",
+   "react"
+  ],
+  [
+   9.55,
+   "The spy.",
+   "say"
+  ],
+  [
+   11.3,
+   "Empty?!",
+   "react"
+  ],
+  [
+   15.3,
+   "Ha ha ha!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "real/ignite",
+   0.45
+  ],
+  [
+   0.05,
+   "swish",
+   0.7
+  ],
+  [
+   1.0,
+   "swish",
+   0.6
+  ],
+  [
+   1.95,
+   "ding",
+   0.6
+  ],
+  [
+   4.05,
+   "real/boing",
+   0.4
+  ],
+  [
+   4.3,
+   "real/snore",
+   0.8
+  ],
+  [
+   5.1,
+   "pop",
+   0.9
+  ],
+  [
+   5.2,
+   "real/slap",
+   0.5
+  ],
+  [
+   7.15,
+   "real/blow",
+   0.7
+  ],
+  [
+   7.65,
+   "real/swoosh",
+   0.6
+  ],
+  [
+   8.0,
+   "real/boing2",
+   0.8
+  ],
+  [
+   8.48,
+   "real/clang",
+   0.5
+  ],
+  [
+   10.5,
+   "real/idea",
+   0.4
+  ],
+  [
+   11.3,
+   "cut",
+   0.7
+  ],
+  [
+   12.2,
+   "real/steps_short",
+   0.5
+  ],
+  [
+   13.2,
+   "real/chimes",
+   0.5
+  ],
+  [
+   13.45,
+   "real/whoosh",
+   0.7
+  ],
+  [
+   14.2,
+   "impact",
+   0.7
+  ],
+  [
+   14.65,
+   "real/slap",
+   0.8
+  ],
+  [
+   14.95,
+   "real/clock",
+   0.6
+  ]
+ ],
+ "description": "Genius, sleeper, gambler or spy? Tag the friend who rolls a dice on every test.",
+ "postAt": "2027-01-08T23:00:00Z"
+}

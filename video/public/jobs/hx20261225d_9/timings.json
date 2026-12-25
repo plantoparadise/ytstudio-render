@@ -1,0 +1,33 @@
+{
+ "words": [],
+ "times": [],
+ "duration": 17.6,
+ "segments": [
+  {
+   "kind": "pause",
+   "t0": 0.0,
+   "t1": 2.9
+  },
+  {
+   "kind": "pause",
+   "t0": 2.9,
+   "t1": 6.2
+  },
+  {
+   "kind": "pause",
+   "t0": 6.2,
+   "t1": 9.45
+  },
+  {
+   "kind": "pause",
+   "t0": 9.45,
+   "t1": 12.2
+  },
+  {
+   "kind": "pause",
+   "t0": 12.2,
+   "t1": 17.6
+  }
+ ],
+ "hussBeats": []
+}
