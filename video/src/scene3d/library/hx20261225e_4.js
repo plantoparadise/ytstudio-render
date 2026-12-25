@@ -1,4 +1,4 @@
-// "With Mom vs With Dad": swing and bath, hard cuts. Then "Dad's turn": the boy pushes with ONE finger (Mom's move) and
+// "With Mom vs With Dad": swing and bath, hard cuts. Then "Dad's turn": the boy pushes with one light push (Mom's move) and
 // big brave Dad screams. Hussly, who held the duck swim ring since frame 0, calmly gives it to Dad.
 import { createHusslyGLB } from '../story/hero.js';
 import { createFarmer } from '../story/friend.js';
@@ -59,12 +59,11 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
   const holdRopes = (a, s, w, y = 0.4) => { H.reach(a, 'left', s.rider.localToWorld(V(w, y, 0))); H.reach(a, 'right', s.rider.localToWorld(V(-w, y, 0))); };
   const stand = (a, x, y, z, ry = 0) => { a.resetPose(); scene.add(a.root); a.root.visible = true; a.root.position.set(x, y, z); a.root.rotation.set(0, ry, 0); if (a.contactShadow) a.contactShadow.visible = y > -0.01 && y < 0.01; };
 
-  // a single pointing finger, always touching what it pushes
-  const finger = (skin) => { const g = group(); put(g, new THREE.CapsuleGeometry(0.036, 0.19, 6, 12), std(skin), 0, 0, 0); return g; };
-  const momF = finger('#e8b48a'), kidF = finger('#dba673');
-  function poke(a, side, target, f, back = 0) { // moves the standing body so the fingertip is exactly on the target
+  // plain Roblox block hands do the poking; momF / kidF stay empty
+  const momF = group(), kidF = group();
+  function poke(a, side, target, f, back = 0) { // moves the standing body so the hand is exactly on the target
     let h = H.reach(a, side, target); let d = target.clone().sub(h); d.y = 0; const n = d.clone().normalize(); d.addScaledVector(n, -0.13);
-    a.root.position.add(d); h = H.reach(a, side, target); const dir = target.clone().sub(h).normalize(); f.visible = false; /* plain block hands: no fingers */ f.position.copy(h).addScaledVector(dir, 0.11); f.quaternion.setFromUnitVectors(V(0, 1, 0), dir); }
+    a.root.position.add(d); h = H.reach(a, side, target); const dir = target.clone().sub(h).normalize(); f.visible = false; f.position.copy(h).addScaledVector(dir, 0.11); f.quaternion.setFromUnitVectors(V(0, 1, 0), dir); }
 
   // ---------- bath ----------
   const tub = group(); tub.position.set(0, 0, 0.3);
@@ -114,7 +113,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
       sitOn(kid, sw); holdRopes(kid, sw, 0.45, 0.34);
       const look = E(t, 1.95, 2.3); kid.joints.head.rotation.y = lerp(-0.95, -0.5, E(t, 1.2, 1.45)) - 0.45 * look; kid.joints.head.rotation.z = -0.06 * look;
       say(kid, t, t < 1.2 ? 'blank' : t < 1.95 ? 'sus' : 'deadpan', t < 1.3);
-      // Mom: one finger on his back, then scared by 3 centimetres
+      // Mom: one light push on his back, then scared by 3 centimetres
       stand(mom, sw.position.x - 0.71, 0, -0.1, YAW); mom.applyIdleBreathing(t, 5); const M = mom.joints; M.torso.rotation.x = 0.1;
       scene.updateMatrixWorld(true); const tg = kid.parts.torso.localToWorld(V(-0.75, 0.55, -1.1));
       const scared = t > 1.5;
@@ -188,7 +187,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
       D.head.rotation.z = shiver; D.head.rotation.y = -0.38 + (t > tap && t < 13.3 ? 0.15 : 0); D.torso.rotation.x = (t > tap && !calm ? -0.12 : 0.04); const kick = 0.22 * Math.sin((t - 14.45) * 7) * E(t, 14.45, 14.8); D.leftLeg.rotation.x += shiver * 3 + kick; D.rightLeg.rotation.x -= shiver * 3 + kick; D.head.rotation.z += 0.09 * Math.sin((t - 14.45) * 3.5) * E(t, 14.45, 14.8);
       say(dad, t, t < tap ? 'worried' : t < 14.0 ? 'terror' : t < 14.45 ? 'teary' : 'joy', t > tap && t < 14.2);
       if (!dad.helm) { dad.helm = makeHelmet(); dad.helm.position.set(0, 0.2, 0); dad.helm.scale.setScalar(0.86); dad.parts.head.add(dad.helm); }
-      // the boy: ONE finger, exactly like Mom
+      // the boy: one light push, exactly like Mom
       stand(kid, -0.62, 0, 0.3, 1.45); kid.applyIdleBreathing(t, 1); const J = kid.joints; kid.hat.visible = true;
       scene.updateMatrixWorld(true); dad.root.updateMatrixWorld(true); const tg = dad.parts.rightLeg.localToWorld(V(-0.52, -0.25, 0.3));
       const ready = E(t, 11.5, 12.15); if (t < tap) { const h = H.reach(kid, 'right', tg.clone().add(V(-0.25 * (1 - ready), 0.22 * (1 - ready), 0.15))); kidF.visible = false; kidF.position.copy(h).add(V(0.06, 0.04, 0)); kidF.rotation.set(0, 0, ready < 0.5 ? 0 : -1.4); } else if (t < 12.9) poke(kid, 'right', tg, kidF);

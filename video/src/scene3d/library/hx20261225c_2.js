@@ -59,13 +59,12 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
     g.cook(0); g.bite(false); return g;
   }
   const RAWIN = std('#ff6f86', { roughness: 0.25, emissive: '#5a0a18', emissiveIntensity: 0.5 }), PALEIN = std('#ffc4bd', { roughness: 0.4 }), BLACKIN = std('#2a201c', { roughness: 0.9 });
-  const fist = H.group(); { const sk = std('#dba673', { roughness: 0.7 }); put(fist, box(0.105, 0.075, 0.1, 0.03), sk, 0, -0.012, 0); for (let i = 0; i < 3; i++) put(fist, box(0.03, 0.068, 0.03, 0.014), sk, -0.033 + i * 0.033, -0.014, 0.055); put(fist, new THREE.CapsuleGeometry(0.019, 0.045, 4, 10), sk, 0.045, 0.022, 0.045).rotation.z = 1.25; }
-  const arm = H.group(); { put(arm, box(0.085, 0.3, 0.085, 0.035), std('#dba673', { roughness: 0.7 }), 0, 0.15, 0); put(arm, box(0.12, 0.45, 0.12, 0.04), std('#9c5a38', { roughness: 0.95 }), 0, 0.5, 0); }
-  const holdIt = (p) => { fist.visible = true; fist.position.copy(p.position); fist.quaternion.copy(p.quaternion); };
+  const arm = H.group(); { put(arm, box(0.2, 0.3, 0.2, 0.035), std('#dba673', { roughness: 0.7 }), 0, 0.2, 0); put(arm, box(0.215, 0.45, 0.215, 0.035), std('#9c5a38', { roughness: 0.95 }), 0, 0.55, 0); }
+  const holdIt = () => {}; // plain Roblox block hands: the thing sits on the front of the block
   // blocks with the times
   const NAMES = ['1s', '1m', '10m', '1h'], X = [-0.48, -0.16, 0.17, 0.52], BH = 0.14;
   X.forEach((x, i) => { const g = H.group(); g.position.set(x, TOP, TZ); put(g, box(0.27, BH, 0.18, 0.035), std('#8a5a32', { roughness: 0.6 }), 0, BH / 2, 0);
-    const lt = H.tex(192, 112, (c, w, h) => { c.fillStyle = '#fff6e2'; c.fillRect(0, 0, w, h); c.fillStyle = i === 3 ? '#d5201c' : '#2a2018'; c.font = '900 78px Fredoka, Baloo, Arial Rounded MT Bold, Arial, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(NAMES[i], w / 2, h / 2 + 5); });
+    const lt = H.tex(192, 112, (c, w, h) => { c.fillStyle = '#3a2a1c'; c.fillRect(0, 0, w, h); c.fillStyle = i === 3 ? '#ff7a66' : '#e8dcc0'; c.font = '900 78px Fredoka, Baloo, Arial Rounded MT Bold, Arial, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(NAMES[i], w / 2, h / 2 + 5); });
     const l = put(g, new THREE.PlaneGeometry(0.21, 0.115), std('#ffffff', { map: lt, emissive: '#ffffff', emissiveMap: lt, emissiveIntensity: 0.3 }), 0, BH / 2, 0.0915); l.castShadow = false; });
   const legs = X.map(() => drumstick());
   const blockPos = (i) => V(X[i], TOP + BH + 0.045, TZ);
@@ -119,7 +118,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
   const UP = V(0, 1, 0), aim = (o, dir) => o.quaternion.setFromUnitVectors(UP, dir.clone().normalize());
   const holdAt = V(-0.5, 1.13, 0.55), showDir = V(-0.12, 1, 0.05);
   const pop = (u) => (u <= 0 ? 0.001 : u >= 1 ? 1 : 1 + 2.7 * (u - 1) ** 3 + 1.7 * (u - 1) ** 2);
-  const inHand = (h) => h.clone().add(V(0, 0.045, 0.1)); // bone in front of the arm end, so the fist closes on it
+  const inHand = (h) => h.clone().add(V(0, 0.045, 0.1)); // bone in front of the arm end, so it sits on the front of the block
   const rest = (side) => H.reach(pal, side, V(side === 'left' ? 0.36 : -0.36, TOP + 0.08, 0.56));
   // drumstick in his right hand (screen left); u = 0 shown beside the face, 1 = the meat at the mouth
   function grip(p, u) {
@@ -144,7 +143,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
 
   function update(t) {
     Object.assign(post, { impact: 0, flash: 0, ca: 0, blur: 0, aperture: 0.001 });
-    light.set(1); setGreen(0); fist.visible = arm.visible = false; gum.visible = false; can.visible = false; rain.forEach((d) => { d.visible = false; });
+    light.set(1); setGreen(0); arm.visible = false; gum.visible = false; can.visible = false; rain.forEach((d) => { d.visible = false; });
     [drip, crumbs, black, dirt].forEach((b) => b.burst(-1, 0, 0, 0)); flare.update(t, 0); flare.visible = false; flare.light.intensity = 0;
     pal.hat.rotation.z = 0.05;
     slime.forEach((o) => { o.visible = false; }); nose.visible = false; face.forEach((o) => { o.visible = false; }); soot.forEach((o) => { o.visible = false; });
@@ -163,7 +162,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
       const p = legs[0], flop = Math.sin(t * 17 + 1.3) * Math.exp(-t * 2.4);
       const lift = 1 - ease.inOut(seg(t, 1.25, 1.75));
       if (lift > 0) { const h = H.reach(pal, 'right', V(-0.46, 0.99, 0.68).lerp(V(X[0] - 0.02, TOP + 0.3, 0.7), 1 - lift)); p.position.copy(blockPos(0)).lerp(inHand(h), lift); p.rotation.set(0, 0, lerp(-0.16, -0.36, lift) + flop * 0.42 * lift); p.scale.setScalar(1 + 0.22 * lift); holdIt(p); } else rest('right');
-      rest('left'); if (lift < 0.02) fist.visible = false;
+      rest('left');
       for (const a of [0.03, 0.55]) if (t > a && t < a + 0.7) drip.burst(t - a, p.position.x + 0.22, p.position.y + 0.1, p.position.z + 0.05, 0.3, TOP);
       J.head.rotation.y = lerp(-0.28, 0, seg(t, 1.3, 1.8)); J.head.rotation.z = 0.08 * (1 - seg(t, 1.2, 1.6)); J.torso.rotation.x = -0.07 * (1 - seg(t, 0.9, 1.4));
       mood(t, t < 1.15 ? 'shock' : 'joy');

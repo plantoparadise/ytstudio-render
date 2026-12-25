@@ -74,8 +74,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
     g.glowAt = (t, u) => { m.emissiveIntensity = s.glow * (1 + 0.25 * Math.sin(t * 9)) + u * 0.3; const h = i === 3 ? 0.55 + 0.12 * Math.sin(t * 7) + u * 0.25 : u * 0.45; halo.material.opacity = h; halo.visible = h > 0.01; halo.scale.set(s.len * 1.25 + u * 0.1, s.len * 1.8 + u * 0.1, 1); };
     g.bite(0); return g;
   }
-  const fist = H.group(); { const sk = std('#dba673', { roughness: 0.7 }); put(fist, box(0.105, 0.075, 0.1, 0.03), sk, 0, -0.012, 0); for (let i = 0; i < 3; i++) put(fist, box(0.03, 0.068, 0.03, 0.014), sk, -0.033 + i * 0.033, -0.014, 0.055); put(fist, new THREE.CapsuleGeometry(0.019, 0.045, 4, 10), sk, 0.045, 0.022, 0.045).rotation.z = 1.25; }
-  const holdIt = (p) => { fist.visible = false; /* the farmer has plain Roblox block hands: no fingers */ fist.position.copy(p.position); fist.quaternion.copy(p.quaternion); };
+  const holdIt = () => {}; // plain Roblox block hands: the thing sits on the front of the block
   // blocks with the numbers
   const NAMES = ['1', '10', '100', '1000'], X = [-0.48, -0.16, 0.17, 0.52], BH = 0.14;
   X.forEach((x, i) => { const g = H.group(); g.position.set(x, TOP, TZ); put(g, box(0.27, BH, 0.18, 0.035), std('#8a5a32', { roughness: 0.6 }), 0, BH / 2, 0);
@@ -145,7 +144,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
 
   function update(t) {
     Object.assign(post, { impact: 0, flash: 0, ca: 0, blur: 0, aperture: 0.0011 });
-    light.set(1); setHot(0); crumbs.list[0].material.color.set(t < 9.4 ? '#6fd648' : t < 16.4 ? '#ff9a20' : '#ff2a18'); fist.visible = false; crumbs.burst(-1, 0, 0, 0); flare.update(t, 0); flare.visible = false; fireL.intensity = 0;
+    light.set(1); setHot(0); crumbs.list[0].material.color.set(t < 9.4 ? '#6fd648' : t < 16.4 ? '#ff9a20' : '#ff2a18'); crumbs.burst(-1, 0, 0, 0); flare.update(t, 0); flare.visible = false; fireL.intensity = 0;
     tear.visible = tearTrail.visible = false; sweat.forEach((d) => { d.visible = false; }); fly.forEach((d) => { d.visible = false; }); gust.forEach((o) => { o.visible = false; }); jets.flat().forEach((o) => { o.visible = false; }); flames.forEach((o) => { o.visible = false; });
     pal.hat.position.y = hatY; pal.hat.rotation.z = 0.05;
     flakes.forEach((f) => f.position.set(-2 + f.k[0] * 4 + Math.sin(t * 0.8 + f.k[2] * 9) * 0.08, 2.9 - ((f.k[1] * 2.9 + t * (0.16 + f.k[2] * 0.12)) % 2.9), -2.4 + f.k[2] * 2.2));

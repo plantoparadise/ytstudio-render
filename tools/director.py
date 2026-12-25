@@ -120,11 +120,12 @@ def draft(jid):
 
 # mistakes the owner found himself: they must never come back. Read by the maker AND by the last reviewer.
 OWNER = """THE OWNER FOUND THESE MISTAKES BEFORE. NEVER MAKE THEM AGAIN:
-- Fingers, a fist or a small extra hand on the farmer, Mom, Dad or any blocky person: they have plain Roblox block hands, also in close-ups. A held thing sits on the front of the block. Only Hussly (and a muscular giant) has real hands.
+- Fingers, a fist or a small extra hand on the farmer, Mom, Dad or any blocky person: they have plain Roblox block hands, also in close-ups. A held thing sits on the front of the block. The arm in a close-up is as thick as on his body, never a thin stick. Only Hussly (and a muscular giant) has real hands.
 - The body leaving the legs: bounce with root.position.y / root.scale, never joints.*.position, never += on something that is not reset every frame.
 - Old marks staying on the face: every step shows only its own mark, the face is clean at the first frame of the next step.
-- A big word or sign behind the top caption, or white text on a pale label.
+- A big word or sign behind the top caption, or pale signs that glow until nobody can read them (dark plate, light text).
 - A prop or hand that jumps from one place to another between two frames: every move starts exactly where the last one ended (hand down -> hand up needs a path; a thing that goes far is thrown in a clear arc).
+- Copying any of this from an older scene file: old files can still contain it.
 - A season that does not fit the posting day: no Christmas or snow market in a Short that posts after 27 December."""
 
 
