@@ -100,7 +100,7 @@ jobs:
           python tools/mixaudio.py "jobs/$J/props.json" out/audio.wav "$(python -c "import json;print(json.load(open('jobs/$J/render.json'))['frames'])")"
           ls out/c_*.mp4 | sort -t_ -k2 -n | sed "s#^#file '$PWD/#; s#\$#'#" > out/list.txt
           cat out/list.txt
-          ffmpeg -loglevel error -y -f concat -safe 0 -i out/list.txt -i out/audio.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest "jobs/$J/video.mp4"
+          ffmpeg -loglevel error -y -f concat -safe 0 -i out/list.txt -i out/audio.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k "jobs/$J/video.mp4"
           ffprobe -v error -show_entries format=duration -of csv=p=0 "jobs/$J/video.mp4"
       - name: safety check (black, frozen, lost frames, sound holes, lines nobody can understand)
         if: github.event.inputs.part != 'yes'
