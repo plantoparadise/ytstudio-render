@@ -388,19 +388,6 @@
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/0cb4b568301c3bdf257300f1e1940f512f82b423/lab20261228.jpg"
   },
   {
-   "jid": "hx20261225c_8",
-   "title": "Real costume vs Imagined costume",
-   "format": "short",
-   "postAt": "2027-01-07T23:00:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225c_8/video.mp4",
-   "duration": 33.0,
-   "status": "ready",
-   "rendered": "2026-12-25T04:34+00:00",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/d9d640ac882b1f724f11eae277df50b5a8eeb383/hx20261225c_8.mp4",
-   "size": 2386801,
-   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/d9d640ac882b1f724f11eae277df50b5a8eeb383/hx20261225c_8.jpg"
-  },
-  {
    "jid": "hx20261225d_9",
    "title": "Which type are you on test day? 📝",
    "format": "short",
@@ -464,7 +451,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/6d3ea950524ef1cb6f928ba3f94168a430a34fe3/hx20261225c_2.mp4",
    "size": 3098868,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/6d3ea950524ef1cb6f928ba3f94168a430a34fe3/hx20261225c_2.jpg"
+  },
+  {
+   "jid": "hx20261225c_8",
+   "title": "Real costume vs Imagined costume",
+   "format": "short",
+   "postAt": "2027-01-07T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225c_8/video.mp4",
+   "duration": 29.5,
+   "status": "ready",
+   "rendered": "2026-12-25T11:53+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/218f35e1e80039f1b1b1e2fccd12275c1e2fe244/hx20261225c_8.mp4",
+   "size": 2178399,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/218f35e1e80039f1b1b1e2fccd12275c1e2fe244/hx20261225c_8.jpg"
   }
  ],
- "updated": "2026-12-25T11:39+00:00"
+ "updated": "2026-12-25T11:53+00:00"
 }
