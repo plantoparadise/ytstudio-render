@@ -1,0 +1,244 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225e",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 51,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "How Mom sees it vs How I see it",
+ "caption": "Tag someone whose Mom never saw the rocket.",
+ "description": "Tag someone whose Mom never saw the rocket.",
+ "hashtags": [
+  "#mom",
+  "#imagination",
+  "#animation",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "how mom sees it",
+  "how i see it",
+  "kids imagination",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 4.4
+  },
+  {
+   "pause": 4.3
+  },
+  {
+   "pause": 4.3
+  },
+  {
+   "pause": 9.0
+  }
+ ],
+ "story": [
+  "How Mom sees it: a little farmer bangs two cooking pots with wooden spoons, Mom is annoyed. How I see it: he is a rock star drumming on a big stage with lights, fire and a cheering crowd.",
+  "How Mom sees it: he hops around on a broom. How I see it: he gallops on a real horse through the desert.",
+  "How Mom sees it: he sits in a laundry basket with a cardboard tube. How I see it: he is a pirate captain on a ship on the big sea and a whale comes up.",
+  "How Mom sees it: he sits in a cardboard box and counts down. Mom sips her coffee. Hussly, who sat calmly on the sofa all the time, walks over and lights a match beside the box.",
+  "The box really is a rocket: it blasts through the roof. Mom is shocked and drops her mug. The boy waves from the sky and says Hi Mom."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 1.6,
+   "text": "How Mom sees it"
+  },
+  {
+   "from": 1.6,
+   "to": 4.4,
+   "text": "How I see it"
+  },
+  {
+   "from": 4.4,
+   "to": 5.9,
+   "text": "How Mom sees it"
+  },
+  {
+   "from": 5.9,
+   "to": 8.7,
+   "text": "How I see it"
+  },
+  {
+   "from": 8.7,
+   "to": 10.2,
+   "text": "How Mom sees it"
+  },
+  {
+   "from": 10.2,
+   "to": 13.0,
+   "text": "How I see it"
+  },
+  {
+   "from": 13.0,
+   "to": 17.9,
+   "text": "How Mom sees it"
+  },
+  {
+   "from": 17.9,
+   "to": 20.45,
+   "text": "How Mom sees it",
+   "color": "red"
+  }
+ ],
+ "song": "ukulele",
+ "turn": [
+  15.0,
+  "sneaky"
+ ],
+ "calls": [
+  [
+   0.35,
+   "Boom, boom!",
+   "react"
+  ],
+  [
+   2.25,
+   "I'm a rock star!",
+   "say"
+  ],
+  [
+   6.6,
+   "Yee-haw!",
+   "say"
+  ],
+  [
+   11.0,
+   "Ahoy!",
+   "say"
+  ],
+  [
+   13.3,
+   "Three, two, one!",
+   "say"
+  ],
+  [
+   16.0,
+   "Huh?",
+   "react"
+  ],
+  [
+   17.3,
+   "Whoa!",
+   "react"
+  ],
+  [
+   19.6,
+   "Hi, Mom!",
+   "say"
+  ]
+ ],
+ "sfx": [
+  [
+   0.02,
+   "real/clang",
+   0.75
+  ],
+  [
+   0.9,
+   "real/clang",
+   0.6
+  ],
+  [
+   1.6,
+   "real/whoosh",
+   0.4
+  ],
+  [
+   1.75,
+   "real/applause",
+   0.45
+  ],
+  [
+   3.35,
+   "real/whoomp",
+   0.6
+  ],
+  [
+   4.4,
+   "real/boing",
+   0.5
+  ],
+  [
+   5.9,
+   "real/whoosh",
+   0.4
+  ],
+  [
+   6.05,
+   "real/steps",
+   0.8
+  ],
+  [
+   8.75,
+   "real/boing2",
+   0.4
+  ],
+  [
+   10.2,
+   "real/pour",
+   0.6
+  ],
+  [
+   11.95,
+   "splat",
+   0.55
+  ],
+  [
+   13.02,
+   "pop",
+   0.6
+  ],
+  [
+   15.05,
+   "real/steps_short",
+   0.5
+  ],
+  [
+   16.4,
+   "real/ignite",
+   0.9
+  ],
+  [
+   16.6,
+   "cut",
+   0.7
+  ],
+  [
+   17.2,
+   "real/whoomp",
+   0.9
+  ],
+  [
+   17.55,
+   "crack",
+   0.8
+  ],
+  [
+   18.7,
+   "real/clang",
+   0.75
+  ],
+  [
+   19.4,
+   "real/whoosh",
+   0.5
+  ],
+  [
+   20.0,
+   "sparkle",
+   0.35
+  ]
+ ],
+ "postAt": "2026-12-31T23:00:00Z"
+}
