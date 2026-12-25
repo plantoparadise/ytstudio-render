@@ -270,8 +270,8 @@ def main():
             while slot_t.strftime("%Y-%m-%dT%H:%M:00Z") in taken: slot_t += dt.timedelta(days=1)
     post_at = slot_t.strftime("%Y-%m-%dT%H:%M:00Z")
     jid = ("test_dir_" if test else "hx") + day + slot
-    n = 5 if burst else 2
-    if burst: jid += "_4"
+    n = 40 if burst else 2
+    if burst: jid += f"_{4 + skip}"  # two bursts at the same time never share a name
     while os.path.exists(os.path.join(ROOT, "queue", jid + ".json")):
         jid = re.sub(r"_\d+$", "", jid) + f"_{n}"; n += 1
     if not test and any(p.get("postAt") == post_at for p in (json.load(open(f, encoding="utf-8")) for f in glob.glob(os.path.join(ROOT, "queue", "hx*.json")))):
