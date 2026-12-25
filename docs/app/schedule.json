@@ -388,19 +388,6 @@
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/0cb4b568301c3bdf257300f1e1940f512f82b423/lab20261228.jpg"
   },
   {
-   "jid": "hx20261225c_4",
-   "title": "Chili 1 vs 10 vs 100 vs 1000",
-   "format": "short",
-   "postAt": "2026-12-26T23:00:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225c_4/video.mp4",
-   "duration": 43.0,
-   "status": "ready",
-   "rendered": "2026-12-25T04:29+00:00",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/3142d27b219669d50839c3bd0da5aa6978ea1856/hx20261225c_4.mp4",
-   "size": 3595903,
-   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/3142d27b219669d50839c3bd0da5aa6978ea1856/hx20261225c_4.jpg"
-  },
-  {
    "jid": "hx20261225c_8",
    "title": "Real costume vs Imagined costume",
    "format": "short",
@@ -451,7 +438,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/363a6cef5c3da8560de33fafd4c9e4c20bc2a3be/hx20261225e_4.mp4",
    "size": 1539340,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/363a6cef5c3da8560de33fafd4c9e4c20bc2a3be/hx20261225e_4.jpg"
+  },
+  {
+   "jid": "hx20261225c_4",
+   "title": "Chili 1 vs 10 vs 100 vs 1000",
+   "format": "short",
+   "postAt": "2026-12-26T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225c_4/video.mp4",
+   "duration": 43.0,
+   "status": "ready",
+   "rendered": "2026-12-25T11:33+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/564564c474471341d1fc2d6c719501eb32e31f9d/hx20261225c_4.mp4",
+   "size": 3579155,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/564564c474471341d1fc2d6c719501eb32e31f9d/hx20261225c_4.jpg"
   }
  ],
- "updated": "2026-12-25T11:18+00:00"
+ "updated": "2026-12-25T11:33+00:00"
 }
