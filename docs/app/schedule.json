@@ -360,7 +360,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/35739f7210cdf574ddf251dc02280e5b7748377f/hx20261225e.mp4",
    "size": 2027872,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/35739f7210cdf574ddf251dc02280e5b7748377f/hx20261225e.jpg"
+  },
+  {
+   "jid": "hx20261225d_4",
+   "title": "What Mom sees vs What I see: bath time",
+   "format": "short",
+   "postAt": "2027-01-04T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225d_4/video.mp4",
+   "duration": 17.0,
+   "status": "ready",
+   "rendered": "2026-12-25T03:40+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/97e237ff2179e1c904c8127542a60d5bcc99b6f3/hx20261225d_4.mp4",
+   "size": 1692768,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/97e237ff2179e1c904c8127542a60d5bcc99b6f3/hx20261225d_4.jpg"
   }
  ],
- "updated": "2026-12-25T03:25+00:00"
+ "updated": "2026-12-25T03:40+00:00"
 }
