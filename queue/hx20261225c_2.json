@@ -1,0 +1,320 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225c_2",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 23,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Chicken: 1 second vs 1 hour",
+ "caption": "Send this to the friend who always burns the chicken.",
+ "description": "Send this to the friend who always burns the chicken.",
+ "hashtags": [
+  "#chicken",
+  "#cooking",
+  "#animation",
+  "#funny",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "chicken",
+  "1s vs 1h",
+  "chicken tree",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 2.0
+  },
+  {
+   "pause": 6.2
+  },
+  {
+   "pause": 6.8
+  },
+  {
+   "pause": 7.6
+  },
+  {
+   "pause": 8.2
+  },
+  {
+   "pause": 9.6
+  }
+ ],
+ "story": [
+  "Four raw chicken drumsticks labelled 1s, 1m, 10m, 1h stand ready on a garden table. The farmer holds the floppy raw one, a grill burns behind him and Hussly waters an empty flower pot.",
+  "1 second: still raw and pink. He bites it, it is slimy and he turns green.",
+  "1 minute: pale and rubbery. It stretches from his mouth, snaps back and hits his nose, which turns red.",
+  "10 minutes: golden and crispy. He loves it.",
+  "1 hour: black and burning. He blows and the flame gets bigger. He bites it, it is as hard as a stone, and he is close to tears.",
+  "Hussly calmly takes the black drumstick, plants it in his flower pot and waters it.",
+  "A whole tree full of golden drumsticks grows. The farmer is amazed, picks one, bites it and is very happy."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 8.2,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 0
+  },
+  {
+   "from": 8.2,
+   "to": 15.0,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 1
+  },
+  {
+   "from": 15.0,
+   "to": 22.6,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 2
+  },
+  {
+   "from": 22.6,
+   "to": 38.7,
+   "steps": [
+    "1s",
+    "1m",
+    "10m",
+    "1h"
+   ],
+   "on": 3
+  }
+ ],
+ "song": "banjo",
+ "turn": [
+  30.8,
+  "sneaky"
+ ],
+ "sfx": [
+  [
+   0.02,
+   "splat",
+   0.7
+  ],
+  [
+   0.55,
+   "splat",
+   0.45
+  ],
+  [
+   1.75,
+   "real/boing",
+   0.3
+  ],
+  [
+   3.95,
+   "real/sizzle_short",
+   0.45
+  ],
+  [
+   4.5,
+   "splat",
+   0.3
+  ],
+  [
+   5.6,
+   "real/bite",
+   0.8
+  ],
+  [
+   5.65,
+   "splat",
+   0.6
+  ],
+  [
+   10.15,
+   "real/sizzle_mid",
+   0.45
+  ],
+  [
+   11.9,
+   "real/bite",
+   0.8
+  ],
+  [
+   12.1,
+   "real/boing2",
+   0.55
+  ],
+  [
+   12.8,
+   "real/slap",
+   0.9
+  ],
+  [
+   17.05,
+   "real/sizzle_mid",
+   0.55
+  ],
+  [
+   18.2,
+   "real/chimes",
+   0.4
+  ],
+  [
+   19.3,
+   "real/crunch",
+   1.0
+  ],
+  [
+   24.65,
+   "real/sizzle",
+   0.5
+  ],
+  [
+   25.4,
+   "real/whoomp",
+   0.6
+  ],
+  [
+   26.3,
+   "real/blow",
+   0.8
+  ],
+  [
+   26.9,
+   "real/whoomp",
+   0.95
+  ],
+  [
+   29.0,
+   "real/clang",
+   0.9
+  ],
+  [
+   29.02,
+   "real/crunch",
+   0.7
+  ],
+  [
+   30.85,
+   "real/steps_short",
+   0.45
+  ],
+  [
+   32.0,
+   "real/whoosh",
+   0.3
+  ],
+  [
+   33.0,
+   "poof",
+   0.5
+  ],
+  [
+   33.3,
+   "real/pour",
+   0.55
+  ],
+  [
+   34.5,
+   "rumble",
+   0.6
+  ],
+  [
+   34.8,
+   "real/boing",
+   0.7
+  ],
+  [
+   34.85,
+   "real/whoomp",
+   0.55
+  ],
+  [
+   35.4,
+   "real/chimes",
+   0.55
+  ],
+  [
+   37.7,
+   "pop",
+   0.6
+  ],
+  [
+   38.2,
+   "real/crunch",
+   1.0
+  ]
+ ],
+ "calls": [
+  [
+   0.3,
+   "Whoa!",
+   "react"
+  ],
+  [
+   2.45,
+   "One second!",
+   "say"
+  ],
+  [
+   6.1,
+   "Ew, ew, ew!",
+   "react"
+  ],
+  [
+   8.65,
+   "One minute!",
+   "say"
+  ],
+  [
+   13.2,
+   "Ow! My nose!",
+   "react"
+  ],
+  [
+   15.45,
+   "Ten minutes!",
+   "say"
+  ],
+  [
+   20.0,
+   "Mmm, so good.",
+   "react"
+  ],
+  [
+   23.05,
+   "One hour.",
+   "say"
+  ],
+  [
+   29.6,
+   "Oh no.",
+   "react"
+  ],
+  [
+   35.6,
+   "A chicken tree?!",
+   "react"
+  ],
+  [
+   38.9,
+   "Mmm! Perfect!",
+   "react"
+  ]
+ ],
+ "postAt": "2027-01-10T23:00:00Z"
+}
