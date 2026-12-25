@@ -5,6 +5,9 @@ It remakes a format that already got many millions of views (given in the prompt
 Owner's words: "copy his winning ideas, but with our visuals". So keep the idea, the label type and the beat rhythm. Never copy his character (yellow head, blue shirt, green legs), his capybara, his rooms, shots, music, a brand or a logo.
 No human checks it before it is posted. Zero picture mistakes, zero sound mistakes. Working directory = render repo root, job id = `JID`.
 
+## Before you build: is it worth making? (owner 2026-12-25: "don't lose the tokens for trash visuals or a script that won't get us views")
+Write three versions of frame 0 + last beat in one line each. For each ask: would a stranger who sees only frame 0 for one second stop? Is the last beat a surprise that was planted earlier? Would somebody send it to a friend ("this is you")? Build only the one with three times yes; if none has it, think again before any code. One strong idea in a rich, bright, detailed place beats four weak ones.
+
 ## Why these videos win (obey all seven)
 1. **Understood in 1 second:** the label is there in frame 0 and the first picture already shows the situation, moving.
 2. **Everybody lived it.** No worlds, kings, rules or powers to explain. An ordinary moment, pushed too far.
