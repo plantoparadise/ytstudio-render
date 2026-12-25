@@ -13,7 +13,7 @@ from director import REPO, notify  # noqa: E402
 from toon_night import git_push  # noqa: E402
 
 ORDER = ["companies", "evolution", "dinosaurs", "codes", "map", "monster"]
-POST_ON = {"lab20261225": "20261225", "lab20261229": "20261226", "lab20261227": "20261228", "lab20261228": "20261230", "lab20261226": "20270101"}  # the owner wants the Kraken first; the T. rex moved to the 29th
+POST_ON = {"lab20261225": "20261225", "lab20261229": "20261226", "lab20261227": "20261228", "lab20261228": "20261230"}  # lab20261226 (T. rex) was dropped by the owner on 2026-12-25: the Kraken replaced it
 POST = 19  # UTC = 20:00 Tunis, 2 PM in New York; the only long video of its day (toon_night.py then skips the What-if)
 SFX = "whoosh pop ding boom splash rumble siren buzz tick creak paper stamp riser poof snap timestop jet".split()
 Q = lambda j: os.path.join(ROOT, "queue", j + ".json")
