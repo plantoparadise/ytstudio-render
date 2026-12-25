@@ -61,6 +61,7 @@ export const Shot: React.FC<ShotProps> = ({ b, g, i }) => {
 
   let body: React.ReactNode = null;
   if (k === 'close') body = <g transform={cam}><Ground sky={sky} t={t} uid={uid} />{b.palm !== false && <><Palm x={b.palm === 'r' ? 1800 : 110} y={720} s={1.1} t={t} flip={b.palm === 'r'} /></>}{plants(false)}{acts}{plants(true)}</g>;
+  if (k === 'end') body = <g transform={cam}><EndWorld uid={uid} t={t} />{acts}</g>;
   if (k === 'isle') body = <g transform={cam}><Backdrop sky={sky} t={t} uid={uid} hz={260} /><Isle isle={b.isle ?? 0} d={d} sky={sky} t={t} scared={b.scared} />{acts}</g>;
   if (k === 'sea') body = <g transform={cam}><SeaMap d={d} sky={sky} t={t} hi={b.hi} names={b.names} nums={b.nums} />
     {b.raft && (() => { const [a, z] = b.raft, p = ease((f / dur) * 1.1), [x0, y0] = POS[a], [x1, y1] = POS[z], x = lerp(x0, x1, p), y = lerp(y0, y1, p) - Math.sin(p * Math.PI) * 60; return <g>
@@ -87,20 +88,49 @@ export const Shot: React.FC<ShotProps> = ({ b, g, i }) => {
   </svg></AbsoluteFill>;
 };
 
-export const Thumb: React.FC<any> = () => <AbsoluteFill><svg viewBox="0 0 1920 1080" width="100%" height="100%">
-  <Backdrop sky="sunset" t={20} uid="th" hz={560} far={false} />
-  <radialGradient id="thglow"><stop offset="0" stopColor="#ffd14d" stopOpacity={0.95} /><stop offset="1" stopColor="#ff5a2a" stopOpacity={0} /></radialGradient>
-  <ellipse cx={1380} cy={470} rx={760} ry={640} fill="url(#thglow)" />
-  <path d="M-100,830 C300,720 800,760 1100,800 C1500,850 1800,800 2020,760 V1200 H-100Z" fill="#6f8f3a" stroke={INK} strokeWidth={10} />
-  {/* the stranger: huge, hungry, stepping off its raft */}
-  <g transform="translate(1420,990) scale(1.35)"><g transform="translate(20,0) scale(2.3)"><Raft t={8} /></g></g>
-  <g transform="translate(1400,960) rotate(-9) scale(5)"><Creature gene={{ f: 2, g: 0.95, s: 0.95, z: 0, v: 0.2 }} mood="angry" look={[-0.8, 0.5]} talk={1} t={28} /></g>
-  {/* the last bush */}
-  <g transform="translate(905,1040) scale(2.3)"><Bush n={10} t={0} seed={2} /></g>
-  {/* the family */}
-  <g transform="translate(470,1080) rotate(-5) scale(4)"><Creature gene={{ f: 0, g: 0.2, s: 1, z: 0, v: 0.2 }} mood="scared" look={[0.9, -0.2]} talk={1} t={24} /></g>
-  <g transform="translate(105,1055) scale(1.55)"><Creature gene={{ f: 0, g: 0.2, s: 1, z: 0.4, v: 0.2 }} t={25} sleep baby={false} /></g>
-  <g transform="translate(620,250) rotate(-5)">
-    <text textAnchor="middle" fontFamily={FONT} fontSize={200} fill="#fff" stroke={INK} strokeWidth={42} paintOrder="stroke" strokeLinejoin="round">HIDE THE</text>
-    <text y={200} textAnchor="middle" fontFamily={FONT} fontSize={220} fill="#fff36b" stroke={INK} strokeWidth={44} paintOrder="stroke" strokeLinejoin="round">BERRIES!</text></g>
+/** Thumbnail text: heavy, dark outline, readable at phone size. */
+const TT: React.FC<{ x: number; y: number; s: number; c: string; r?: number; children: string }> = ({ x, y, s, c, r = 0, children }) => <text transform={`translate(${x},${y}) rotate(${r})`} textAnchor="middle" fontFamily={FONT} fontSize={s} fill={c} stroke="#0a0818" strokeWidth={s * 0.2} paintOrder="stroke" strokeLinejoin="round">{children}</text>;
+const LAST: Gene = { f: 0, g: 0.89, s: 0.8, z: 0.02, v: 0.33 };
+const DeadBush: React.FC<{ x: number; y: number; s: number }> = ({ x, y, s }) => <g transform={`translate(${x},${y}) scale(${s})`}><Bush n={-1} /></g>;
+
+/** The end of the world: dead land under a huge moon. First shot of the film and look of the thumbnail. */
+const EndWorld: React.FC<{ uid: string; t: number }> = ({ uid, t }) => <g>
+  <linearGradient id={`en${uid}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#05060f" /><stop offset="0.75" stopColor="#5a1f24" /><stop offset="1" stopColor="#c4532c" /></linearGradient>
+  <radialGradient id={`em${uid}`}><stop offset="0.45" stopColor="#ffe9c4" stopOpacity={0.55} /><stop offset="1" stopColor="#ffb469" stopOpacity={0} /></radialGradient>
+  <rect x={-300} y={-300} width={2520} height={1700} fill={`url(#en${uid})`} />
+  {Array.from({ length: 50 }, (_, i) => <circle key={i} cx={hash(i) * 1920} cy={hash(i + 99) * 560} r={1.5 + hash(i + 7) * 3} fill="#fff" opacity={0.55 + 0.3 * Math.sin(t / 11 + i)} />)}
+  <circle cx={1330} cy={560} r={760} fill={`url(#em${uid})`} /><circle cx={1330} cy={560} r={400} fill="#ffdfae" />
+  <circle cx={1180} cy={440} r={60} fill="#efc58b" /><circle cx={1500} cy={390} r={42} fill="#efc58b" /><circle cx={1560} cy={650} r={70} fill="#efc58b" />
+  <path d="M-300,920 C300,800 800,850 1300,838 C1600,830 1800,860 2220,850 V1400 H-300Z" fill="#1d1016" stroke="#0a0818" strokeWidth={8} />
+  <DeadBush x={860} y={930} s={4} /><DeadBush x={1780} y={910} s={4.4} /><DeadBush x={260} y={960} s={4.2} /><DeadBush x={1620} y={1060} s={3} /><DeadBush x={560} y={1060} s={3.2} />
+</g>;
+
+/** v 1 = the same land, full on day 34 and dead on day 4,728. v 2 = the last creature alone under a huge moon. */
+export const Thumb: React.FC<any> = ({ v = 1 }) => <AbsoluteFill><svg viewBox="0 0 1920 1080" width="100%" height="100%">
+  <defs>
+    <clipPath id="thl"><path d="M0,0 H930 L850,1080 H0Z" /></clipPath><clipPath id="thr"><path d="M930,0 H1920 V1080 H850Z" /></clipPath>
+    <radialGradient id="thm"><stop offset="0.45" stopColor="#ffe9c4" stopOpacity={0.55} /><stop offset="1" stopColor="#ffb469" stopOpacity={0} /></radialGradient>
+    <linearGradient id="thn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#05060f" /><stop offset="0.75" stopColor="#5a1f24" /><stop offset="1" stopColor="#c4532c" /></linearGradient>
+    <radialGradient id="thv" r="0.75"><stop offset="0.55" stopOpacity={0} /><stop offset="1" stopOpacity={0.6} /></radialGradient>
+  </defs>
+  {v === 1 && <>
+    <g clipPath="url(#thl)"><Backdrop sky="day" t={20} uid="ta" hz={430} far={false} />
+      <path d="M-50,520 C300,440 700,470 1000,500 V1100 H-50Z" fill="#6fcf45" stroke={INK} strokeWidth={8} />
+      {[[90, 600, 1.7], [330, 570, 1.5], [580, 585, 1.6], [810, 580, 1.6]].map(([x, y, s], n) => <g key={n} transform={`translate(${x},${y}) scale(${s})`}><Bush n={10} seed={n} /></g>)}
+      {[[70, 730, 1.5], [230, 700, 1.4], [400, 735, 1.5], [570, 705, 1.4], [740, 735, 1.5], [140, 880, 2.0], [370, 890, 2.1], [600, 880, 2.0], [810, 890, 2.0], [40, 1070, 2.6], [310, 1080, 2.7], [590, 1075, 2.6], [840, 1085, 2.6]].map(([x, y, s], n) => <g key={n} transform={`translate(${x},${y}) scale(${s})`}><Creature gene={{ f: [0, 1, 2, 3, 4, 5][(n * 5 + 1) % 6], g: 0.2, s: 0.9, z: 0, v: 0.2 }} mood="happy" t={20 + n} /></g>)}
+    </g>
+    <g clipPath="url(#thr)"><rect width={1920} height={1080} fill="url(#thn)" />
+      <circle cx={1400} cy={600} r={430} fill="url(#thm)" /><circle cx={1400} cy={600} r={225} fill="#ffdfae" />
+      <path d="M800,790 C1100,730 1300,770 1500,762 C1700,755 1850,780 1950,770 V1100 H800Z" fill="#2a1719" stroke="#0a0818" strokeWidth={8} />
+      <DeadBush x={1040} y={850} s={3.2} /><DeadBush x={1770} y={840} s={3.4} /><DeadBush x={1620} y={1040} s={2.6} /><DeadBush x={1150} y={1050} s={2.4} />
+      <g transform="translate(1400,955) scale(2.7)"><Creature gene={LAST} mood="sad" look={[-0.5, 0.3]} t={24} /></g>
+    </g>
+    <path d="M930,-10 L850,1090" stroke="#fff" strokeWidth={16} />
+    <TT x={440} y={210} s={192} c="#fff">DAY 34</TT><TT x={1410} y={210} s={192} c="#ff4b36">DAY 4,728</TT>
+  </>}
+  {v === 2 && <><EndWorld uid="t2" t={24} />
+    <g transform="translate(1330,1000) scale(4)"><Creature gene={LAST} mood="sad" look={[-0.6, 0.3]} t={24} /></g>
+    <TT x={480} y={330} s={190} c="#fff">DAY 4,728</TT><TT x={480} y={610} s={290} c="#ff4b36">1 LEFT</TT>
+  </>}
+  <rect width={1920} height={1080} fill="url(#thv)" />
 </svg></AbsoluteFill>;
