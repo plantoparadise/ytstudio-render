@@ -1,0 +1,233 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225f_4",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 64,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "What Dad sees vs What I see",
+ "caption": "Tag someone who still steps on your kingdom.",
+ "description": "Tag someone who still steps on your kingdom.",
+ "hashtags": [
+  "#dad",
+  "#imagination",
+  "#animation",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "what parents see vs what i see",
+  "dad",
+  "lego step",
+  "kids imagination",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 3.3
+  },
+  {
+   "pause": 5.0
+  },
+  {
+   "pause": 2.65
+  },
+  {
+   "pause": 2.55
+  },
+  {
+   "pause": 3.9
+  }
+ ],
+ "story": [
+  "What Dad sees: a very messy bedroom. Dad is angry, the little farmer happily sits on a heap of blanket, Hussly sits calmly on the bed with a feather duster, a red toy brick lies on the floor.",
+  "What I see: the blanket is a big mountain with castles, the lamp is a smiling sun, the laundry is a sleeping dragon. The little farmer is the king and whispers: shh, dragon.",
+  "Dad stomps in and steps on the red toy brick. It hurts a lot.",
+  "For a moment Dad sees the kingdom too: the dragon wakes up and roars at him and he screams.",
+  "Back in the bedroom it is only laundry and Dad is relieved. Hussly calmly tickles the laundry with his duster. The laundry sneezes real fire: Dad is covered in soot and the little farmer laughs."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 3.3,
+   "text": "What Dad sees"
+  },
+  {
+   "from": 3.3,
+   "to": 8.3,
+   "text": "What I see"
+  },
+  {
+   "from": 8.3,
+   "to": 10.95,
+   "text": "What Dad sees"
+  },
+  {
+   "from": 10.95,
+   "to": 13.5,
+   "text": "What Dad sees",
+   "color": "red"
+  },
+  {
+   "from": 13.5,
+   "to": 15.9,
+   "text": "What Dad sees"
+  }
+ ],
+ "song": "banjo",
+ "turn": [
+  8.3,
+  "sneaky"
+ ],
+ "calls": [
+  [
+   0.12,
+   "What a mess!",
+   "king"
+  ],
+  [
+   3.6,
+   "This is my castle!",
+   "say"
+  ],
+  [
+   6.3,
+   "Quiet! Dragon.",
+   "say"
+  ],
+  [
+   8.4,
+   "Clean it up!",
+   "king"
+  ],
+  [
+   10.08,
+   "Ow, ow, ow!",
+   "king"
+  ],
+  [
+   11.9,
+   "A real dragon!",
+   "king"
+  ],
+  [
+   13.6,
+   "Just laundry.",
+   "king"
+  ],
+  [
+   15.5,
+   "Oh.",
+   "king"
+  ],
+  [
+   16.35,
+   "Told you!",
+   "say"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "impact",
+   0.4
+  ],
+  [
+   1.45,
+   "real/slap",
+   0.5
+  ],
+  [
+   2.15,
+   "real/boing",
+   0.35
+  ],
+  [
+   3.3,
+   "real/chimes",
+   0.6
+  ],
+  [
+   5.0,
+   "real/snore",
+   0.7
+  ],
+  [
+   7.45,
+   "real/snore",
+   0.75
+  ],
+  [
+   8.3,
+   "real/whoosh",
+   0.4
+  ],
+  [
+   8.75,
+   "step",
+   0.7
+  ],
+  [
+   9.2,
+   "step",
+   0.8
+  ],
+  [
+   10.0,
+   "real/crunch",
+   0.9
+  ],
+  [
+   10.0,
+   "crack",
+   0.7
+  ],
+  [
+   10.95,
+   "real/whoosh",
+   0.5
+  ],
+  [
+   11.45,
+   "rumble",
+   0.6
+  ],
+  [
+   12.35,
+   "real/whoomp",
+   0.55
+  ],
+  [
+   13.5,
+   "pop",
+   0.6
+  ],
+  [
+   14.0,
+   "real/whoosh",
+   0.25
+  ],
+  [
+   14.35,
+   "real/blow",
+   0.6
+  ],
+  [
+   14.72,
+   "real/whoomp",
+   0.9
+  ],
+  [
+   14.75,
+   "real/ignite",
+   0.7
+  ]
+ ],
+ "postAt": "2027-01-06T23:00:00Z"
+}
