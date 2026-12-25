@@ -1,0 +1,272 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261224c_3",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 37,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "New Year's Eve: Kid vs Adult",
+ "caption": "Tag the one who's asleep before midnight 🎆",
+ "description": "Tag the one who's asleep before midnight 🎆",
+ "hashtags": [
+  "#newyearseve",
+  "#newyear",
+  "#funny",
+  "#animation",
+  "#hussly"
+ ],
+ "tags": [
+  "hussly",
+  "new year's eve",
+  "kid vs adult",
+  "funny animation",
+  "fireworks"
+ ],
+ "segments": [
+  {
+   "pause": 1.75
+  },
+  {
+   "pause": 1.75
+  },
+  {
+   "pause": 1.75
+  },
+  {
+   "pause": 1.75
+  },
+  {
+   "pause": 1.75
+  },
+  {
+   "pause": 1.75
+  },
+  {
+   "pause": 1.75
+  },
+  {
+   "pause": 1.75
+  },
+  {
+   "pause": 5.0
+  }
+ ],
+ "story": [
+  "Kid's New Year's Eve: a little farmer hugs a giant firework rocket and fights to stay awake at 11:59. Adult's: the grown farmer cannot stay awake on the sofa at 9 PM.",
+  "The little farmer counts down on a rooftop while fireworks burst. The grown farmer counts down in bed with an alarm clock and pulls up the blanket.",
+  "The little farmer swings a sparkler with joy. The grown farmer sweeps a huge pile of confetti.",
+  "The little farmer closes his eyes and makes a big wish over a cake. The grown farmer holds a slice of cake, says Gym tomorrow and takes a huge bite.",
+  "At midnight the grown farmer is fast asleep in bed. Hussly calmly brings the giant rocket from the first shot, plugs it into the bed and the whole bed flies into the sky. The farmer wakes up among the fireworks and is as happy as a kid, Hussly sitting calmly on the foot of the flying bed."
+ ],
+ "labels": [
+  {
+   "from": 0.0,
+   "to": 1.75,
+   "text": "Kid's New Year's Eve"
+  },
+  {
+   "from": 1.75,
+   "to": 3.5,
+   "text": "Adult's New Year's Eve",
+   "color": "red"
+  },
+  {
+   "from": 3.5,
+   "to": 5.25,
+   "text": "Kid's New Year's Eve"
+  },
+  {
+   "from": 5.25,
+   "to": 7.0,
+   "text": "Adult's New Year's Eve",
+   "color": "red"
+  },
+  {
+   "from": 7.0,
+   "to": 8.75,
+   "text": "Kid's New Year's Eve"
+  },
+  {
+   "from": 8.75,
+   "to": 10.5,
+   "text": "Adult's New Year's Eve",
+   "color": "red"
+  },
+  {
+   "from": 10.5,
+   "to": 12.25,
+   "text": "Kid's New Year's Eve"
+  },
+  {
+   "from": 12.25,
+   "to": 14.0,
+   "text": "Adult's New Year's Eve",
+   "color": "red"
+  },
+  {
+   "from": 14.0,
+   "to": 17.45,
+   "text": "Kid's New Year's Eve"
+  }
+ ],
+ "calls": [
+  [
+   0.08,
+   "Not sleepy!",
+   "kid"
+  ],
+  [
+   1.9,
+   "So tired...",
+   "react"
+  ],
+  [
+   3.6,
+   "Three! Two! One!",
+   "kid"
+  ],
+  [
+   5.52,
+   "Two, one, bed.",
+   "react"
+  ],
+  [
+   7.15,
+   "Woooow!",
+   "kid"
+  ],
+  [
+   8.85,
+   "So much.",
+   "react"
+  ],
+  [
+   10.6,
+   "I wish for a dragon!",
+   "kid"
+  ],
+  [
+   12.35,
+   "Gym tomorrow.",
+   "react"
+  ],
+  [
+   15.5,
+   "Whoa!",
+   "react"
+  ],
+  [
+   16.55,
+   "Happy New Year!",
+   "react"
+  ]
+ ],
+ "song": "trixie",
+ "turn": [
+  14.0,
+  "sunny"
+ ],
+ "sfx": [
+  [
+   0.02,
+   "real/boing",
+   0.4
+  ],
+  [
+   1.2,
+   "real/yawn",
+   0.35
+  ],
+  [
+   1.76,
+   "real/clock",
+   0.45
+  ],
+  [
+   3.0,
+   "real/snore",
+   0.45
+  ],
+  [
+   4.5,
+   "boom",
+   0.4
+  ],
+  [
+   6.6,
+   "real/swoosh",
+   0.4
+  ],
+  [
+   7.02,
+   "real/ignite",
+   0.6
+  ],
+  [
+   7.6,
+   "real/sizzle",
+   0.35
+  ],
+  [
+   8.8,
+   "real/swoosh",
+   0.55
+  ],
+  [
+   10.52,
+   "sparkle",
+   0.45
+  ],
+  [
+   11.55,
+   "real/chimes",
+   0.35
+  ],
+  [
+   13.3,
+   "real/bite",
+   0.85
+  ],
+  [
+   14.02,
+   "real/snore",
+   0.5
+  ],
+  [
+   14.6,
+   "real/ignite",
+   0.75
+  ],
+  [
+   15.05,
+   "real/whoomp",
+   0.8
+  ],
+  [
+   15.1,
+   "real/whoosh",
+   0.7
+  ],
+  [
+   15.85,
+   "boom",
+   0.45
+  ],
+  [
+   16.5,
+   "real/chimes",
+   0.4
+  ],
+  [
+   17.3,
+   "boom",
+   0.4
+  ]
+ ],
+ "postAt": "2026-12-28T23:00:00Z"
+}
