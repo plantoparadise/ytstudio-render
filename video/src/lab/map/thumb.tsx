@@ -4,10 +4,16 @@ import { AbsoluteFill } from 'remotion';
 import { Char, HEAD, INK, Txt } from './kit';
 import { Prop } from './props';
 import { Lake, Isle } from './sets';
+import { NightMap } from './maps';
 
 const Shout: React.FC<{ x: number; y: number; s: number; r?: number; lines: string[] }> = ({ x, y, s, r = -5, lines }) => <g transform={`translate(${x},${y}) rotate(${r})`}>{lines.map((l, i) => <g key={l}><g transform={`translate(10,${i * s * 0.98 + 12})`}><Txt s={s} font={HEAD} c="#000" o="#000" w={s * 0.24}>{l}</Txt></g><g transform={`translate(0,${i * s * 0.98})`}><Txt s={s} font={HEAD} c="#ffe22e" w={s * 0.2}>{l}</Txt></g></g>)}</g>;
 
-export const Thumb: React.FC<any> = ({ words = 'LET ME THROUGH!', v = 1 }) => { const [a, ...b] = String(words).split(' ');
+/** v 4: one glance, one question. */
+const Why: React.FC = () => <AbsoluteFill><svg viewBox="0 0 1920 1080"><NightMap f={0} t={10} dur={100} cam={[-95.42, 49.135, 0.88]} />
+  <Txt x={520} y={185} s={165} font={HEAD} c="#fff" o="#0b0713" w={42}>WHY IS</Txt><Txt x={520} y={355} s={165} font={HEAD} c="#ffe22e" o="#0b0713" w={42}>THIS U.S.?</Txt>
+  <radialGradient id="vg4" r="0.75"><stop offset="0.6" stopOpacity={0} /><stop offset="1" stopOpacity={0.55} /></radialGradient><rect width={1920} height={1080} fill="url(#vg4)" /></svg></AbsoluteFill>;
+
+export const Thumb: React.FC<any> = ({ words = 'LET ME THROUGH!', v = 1 }) => { if (v === 4) return <Why />; const [a, ...b] = String(words).split(' ');
   return <AbsoluteFill><svg viewBox="0 0 1920 1080">
     {v === 3 ? <Isle t={20} f={20} sky="dusk" /> : <Lake t={20} f={20} sky="night" thin={v === 2} />}
     <radialGradient id="hot"><stop offset="0" stopColor="#ff9a2e" stopOpacity={0.95} /><stop offset="0.55" stopColor="#ff4a1f" stopOpacity={0.45} /><stop offset="1" stopColor="#ff4a1f" stopOpacity={0} /></radialGradient>

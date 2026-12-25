@@ -3,7 +3,7 @@ import React from 'react';
 import { AbsoluteFill, useCurrentFrame } from 'remotion';
 import type { ShotProps } from '../Lab';
 import { Char, HEAD, INK, Pose, Txt, Who, ease, pop, BY, rnd, Mood } from './kit';
-import { OldMap, Woods, World } from './maps';
+import { NightMap, OldMap, Woods, World } from './maps';
 import { Desk, Isle, Lake, Road, Room, Snow, Table } from './sets';
 import { Prop } from './props';
 import { sil } from './geo';
@@ -43,7 +43,8 @@ export const Shot: React.FC<ShotProps> = ({ b, g, i }) => {
   const f = useCurrentFrame(), t = g + f, dur = b.dur, amp = b.by ? b.amp?.[f] ?? 0 : 0, k: string = b.k ?? 'home';
   const sh = b.shake !== undefined && f >= b.shake * dur ? 18 * Math.exp(-(f - b.shake * dur) / 7) : 0;
   let body: React.ReactNode;
-  if (k === 'world' || k === 'woods') {
+  if (k === 'night') body = <NightMap f={f} t={t} dur={dur} cam={b.cam} circle={b.circle ?? 1} />;
+  else if (k === 'world' || k === 'woods') {
     const P = { f, t, dur, faces: b.faces, routes: b.routes, lines: b.lines, marks: b.marks, glow: b.glow, lakes: b.lakes, by: b.by, amp };
     body = k === 'world' ? <World {...P} cam={b.cam} /> : <Woods {...P} cam={b.cam} winter={b.winter} line={b.line} cut={b.cut} paint={b.paint} />;
     body = <>{body}{b.weather === 'snow' && <Snow t={t} />}<Props list={b.props} f={f} t={t} dur={dur} /><Cast list={b.cast} by={b.by} amp={amp} f={f} t={t} dur={dur} /></>;

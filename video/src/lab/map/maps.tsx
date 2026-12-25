@@ -126,3 +126,22 @@ export const OldMap: React.FC<{ f: number; t: number; dur: number; step?: string
     {(step === 'west' || step === 'draw') && <g transform={`translate(${step === 'draw' ? along(river, ease(f, 0, dur * 0.85))[0][0] : tip[0]},${step === 'draw' ? along(river, ease(f, 0, dur * 0.85))[0][1] : tip[1]}) rotate(${24 + Math.sin(t / 3) * 6})`}><path d="M0,0 C-40,-60 -20,-170 40,-240 C66,-160 46,-80 10,-10Z" fill="#fdf6e8" stroke={INK} strokeWidth={6} /><path d="M0,0 L30,-200" stroke={INK} strokeWidth={5} /></g>}
   </g>;
 };
+
+/** Night map: the little piece of the U.S. that glows on the wrong side. First shot of the film and look of the thumbnail. cam = [lon, lat, zoom, lon2, lat2, zoom2]. */
+export const NightMap: React.FC<{ f: number; t: number; dur: number; cam: number[]; circle?: number; names?: boolean }> = ({ f, t, dur, cam, circle = 1, names = true }) => {
+  const [lo, la, z1, lo2 = lo, la2 = la, z2 = z1 * 1.08] = cam, e = ease(f, 0, dur), z = z1 * Math.pow(z2 / z1, e), a = LP(lo, la), b = LP(lo2, la2), cx = a[0] + (b[0] - a[0]) * e, cy = a[1] + (b[1] - a[1]) * e, u = 1 / z, ang = path(ANGLE_L), m = LP(-95.07, 49.245), pulse = 0.5 + 0.5 * Math.sin(t / 7);
+  return <g><rect width={1920} height={1080} fill="#571019" />
+    <radialGradient id="nmg"><stop offset="0" stopColor="#58b4ff" stopOpacity={0.95} /><stop offset="0.5" stopColor="#2f7dff" stopOpacity={0.4} /><stop offset="1" stopColor="#2f7dff" stopOpacity={0} /></radialGradient>
+    <g transform={`translate(960,540) scale(${z}) translate(${-cx},${-cy})`}>
+      <rect x={-2500} y={-1900} width={7000} height={5000} fill="#651420" />
+      <path d={path(USLAND)} fill="#1d57c9" stroke="#8fc0ff" strokeWidth={5 * u} />
+      <path d={path(LAKE)} fill="#0a1630" stroke="#c9566a" strokeWidth={4 * u} strokeLinejoin="round" />
+      {ISLES.map((q, i) => <ellipse key={i} cx={q.p[0]} cy={q.p[1]} rx={q.r} ry={q.r * 0.62} fill="#33203a" />)}
+      <circle cx={m[0]} cy={m[1]} r={480 + 40 * pulse} fill="url(#nmg)" />
+      <path d={path(BORDER, false)} fill="none" stroke="#fff" strokeWidth={7 * u} strokeDasharray={`${22 * u} ${16 * u}`} strokeLinejoin="round" opacity={0.9} />
+      <path d={ang} fill="#3d8bff" stroke="#fff" strokeWidth={11 * u} strokeLinejoin="round" />
+      {circle > 0 && <ellipse cx={m[0]} cy={m[1]} rx={222 * circle} ry={345 * circle} fill="none" stroke="#ffe22e" strokeWidth={22 * u} />}
+    </g>
+    {names && <><Txt x={960 + (LP(-95.72, 49.075)[0] - cx) * z} y={540 + (LP(-95.72, 49.075)[1] - cy) * z} s={120} font={HEAD} c="#ff8f9d" o="#2b070d" w={20}>CANADA</Txt><Txt x={960 + (LP(-95.72, 48.855)[0] - cx) * z} y={540 + (LP(-95.72, 48.855)[1] - cy) * z} s={120} font={HEAD} c="#cfe3ff" o="#08183d" w={20}>U.S.A.</Txt></>}
+  </g>;
+};
