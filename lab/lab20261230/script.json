@@ -122,16 +122,6 @@
      "rot": -28
     },
     {
-     "t": "glow",
-     "p": "glow",
-     "x": 1420,
-     "y": 905,
-     "s": 1.0,
-     "r": 130,
-     "c": "#fff0b0",
-     "o": 0.95
-    },
-    {
      "t": "p",
      "p": "impact",
      "x": 1420,
@@ -756,13 +746,6 @@
       ]
      ],
      "fistR": true
-    },
-    {
-     "t": "p",
-     "p": "bed",
-     "x": 1400,
-     "y": 940,
-     "s": 1.0
     }
    ],
    "cam": [
@@ -1074,17 +1057,9 @@
     {
      "t": "p",
      "p": "cup",
-     "x": 1180,
-     "y": 640,
-     "s": 1.1
-    },
-    {
-     "t": "p",
-     "p": "beam",
-     "x": 1190,
-     "y": 660,
-     "s": 1,
-     "len": 500
+     "x": 912,
+     "y": 626,
+     "s": 0.6
     }
    ],
    "cam": [
@@ -2761,7 +2736,7 @@
    ]
   },
   {
-   "say": "The next letter is shorter. Still squeezing. The cat misses you. G.",
+   "say": "The next letter is shorter.",
    "set": "macro",
    "a": [
     {
@@ -2784,15 +2759,48 @@
     540,
     1.05,
     960,
+    530,
+    1.12
+   ],
+   "o": {
+    "tone": "iron",
+    "table": 0
+   },
+   "song": "piano",
+   "hold": 0
+  },
+  {
+   "say": "Still squeezing. The cat misses you. G.",
+   "set": "macro",
+   "a": [
+    {
+     "t": "p",
+     "p": "letter",
+     "x": 960,
+     "y": 540,
+     "s": 1.15,
+     "shaky": true,
+     "lines": [
+      "Still squeezing.",
+      "The cat misses you.",
+      "",
+      "G."
+     ]
+    }
+   ],
+   "cam": [
+    960,
+    530,
+    1.12,
+    960,
     520,
-    1.2
+    1.24
    ],
    "o": {
     "tone": "iron",
     "table": 0
    },
    "by": "grandpa",
-   "song": "piano",
    "hold": 0.3
   },
   {
@@ -6077,7 +6085,8 @@
       130,
       -200
      ],
-     "rim": "#fff"
+     "rim": "#fff",
+     "who": "neighbour"
     }
    ],
    "cam": [
@@ -6151,7 +6160,8 @@
      ],
      "t0": 0.5,
      "t1": 1,
-     "lin": true
+     "lin": true,
+     "who": "neighbour"
     }
    ],
    "cam": [
@@ -8557,7 +8567,7 @@
    "hold": 0.8
   },
   {
-   "say": "He holds his hand out across the table. Best of three.",
+   "say": "He holds his hand out across the table.",
    "set": "macro",
    "a": [
     {
@@ -8576,6 +8586,32 @@
     1000,
     540,
     1.15
+   ],
+   "o": {
+    "tone": "day",
+    "table": 0
+   }
+  },
+  {
+   "say": "Best of three.",
+   "set": "macro",
+   "a": [
+    {
+     "t": "open",
+     "who": "gramps",
+     "x": 960,
+     "y": 520,
+     "s": 1.6,
+     "flip": true
+    }
+   ],
+   "cam": [
+    1000,
+    540,
+    1.15,
+    1010,
+    540,
+    1.2
    ],
    "o": {
     "tone": "day",

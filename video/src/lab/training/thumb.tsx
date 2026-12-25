@@ -23,12 +23,11 @@ export const Thumb: React.FC<any> = ({ words = 'oops.', t = 40 }) => {
     <path d="M-100,800 H2020 L2120,930 H-200Z" fill="#8a5030" stroke={INK} strokeWidth={8} />
     <path d="M-200,930 H2120 V1100 H-200Z" fill="#4a2616" stroke={INK} strokeWidth={8} />
     <path d="M-100,806 H2020" stroke="#e8a060" strokeWidth={8} />
-    <g transform="translate(1420,900) scale(1.3)"><P.crater {...pp({ r: 200 })} /></g>
+    <g transform="translate(1420,900) scale(1.35)"><P.crater {...pp({ r: 230 })} /></g>
     
     {/* the spoon's way down: from his empty fingers straight into the world */}
     <g stroke="#fff4d8" strokeLinecap="round" fill="none">{[[-30, 10, 8], [6, 18, 12], [42, 12, 7]].map(([dx, w, o]) => <path key={dx} d={`M${1322 + dx},${676 + Math.abs(dx) * 0.4} L${1418 + dx * 0.5},${848}`} strokeWidth={w} opacity={0.4 + o / 25} />)}</g>
     <g transform="translate(1424,858) rotate(-28) scale(1.25)"><SpoonShape /></g>
-    <ellipse cx={1420} cy={912} rx={120} ry={30} fill="#ffc24a" /><ellipse cx={1420} cy={914} rx={62} ry={15} fill="#fff4c8" />
     <g transform="translate(640,868) scale(1.05)"><P.mug {...pp({})} /></g>
     <text x={70} y={210} fontFamily={HEAVY} fontSize={190} fill="#fff" stroke={INK} strokeWidth={26} paintOrder="stroke" strokeLinejoin="round">{words}</text>
   </svg></AbsoluteFill>;

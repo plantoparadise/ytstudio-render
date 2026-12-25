@@ -35,7 +35,7 @@ const item = (a: any, c: Ctx, key: number): React.ReactNode => {
     const walk = walking ? Math.hypot(a.to[0] - a.x, a.to[1] - a.y) * e / (a.build === 'big' ? 240 : 150) / s : null;
     const late = a.mood2 && u >= (a.when ?? 0.5);
     const hold = a.hold ? <g transform={`translate(${a.hx ?? 0},${a.hy ?? 0}) scale(${a.hs ?? 0.6}) rotate(${a.hr ?? 0})`}>{React.createElement(PROPS[a.hold], { t, f, u, dur, uid: uid + 'h', o: a.ho ?? {}, talk: 0 })}</g> : undefined;
-    return <g key={key} transform={T} opacity={op}><Person who={a.t === 'h' ? 'hero' : 'gramps'} build={a.build ?? (a.t === 'g' ? 'gramps' : 'big')} t={t + key * 7} talk={talk} mood={late ? a.mood2 : a.mood} look={late && a.look2 ? a.look2 : a.look}
+    return <g key={key} transform={T} opacity={op}><Person who={a.who ?? (a.t === 'h' ? 'hero' : 'gramps')} build={a.build ?? (a.t === 'g' ? 'gramps' : 'big')} t={t + key * 7} talk={talk} mood={late ? a.mood2 : a.mood} look={late && a.look2 ? a.look2 : a.look}
       lh={pt(a.lh, u)} rh={pt(a.rh, u)} walk={walk} sit={a.sit} crouch={val(a.crouch, u, 0)} back={a.back} behind={a.behind} rim={a.rim} sweat={a.sweat} head={val(a.head, u, 0)} shadow={a.shadow} old={a.old} shut={a.shut} num={a.num} fistL={a.fist || a.fistL} fistR={a.fist || a.fistR} hold={hold} /></g>;
   }
   if (a.t === 'p') { const P = PROPS[a.p]; return <g key={key} transform={T} opacity={op}><P t={t} f={age} u={u} dur={dur} uid={uid} o={a} talk={c.by === 'room' ? c.talk : 0} /></g>; }

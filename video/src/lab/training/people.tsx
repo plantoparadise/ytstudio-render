@@ -12,6 +12,7 @@ export const BODY = {
   gramps: { leg: 170, torso: 140, sh: 80, waist: 68, arm: 32, armLen: 90, head: 1.06, legW: 38, hand: 22, stance: 32 },
 };
 const HERO = { skin: '#e9ae86', top: '#139e96', hi: '#62e0d0', dark: '#0a6a6a', legs: '#2e3550', hair: '#8a3f1f', shoe: '#22212b' };
+const NEIGHBOUR = { skin: '#8d5a3c', top: '#e8b430', hi: '#ffe08a', dark: '#a87a14', legs: '#5a3550', hair: '#1e1512', shoe: '#c8443a' };
 const GRAMPS = { skin: '#dfa98c', top: '#8b5836', hi: '#c48a5c', dark: '#5e3a24', legs: '#4a4540', hair: '#eceae4', shoe: '#3a2a20' };
 
 export type Mood = 'happy' | 'shock' | 'scared' | 'angry' | 'sad' | 'smug' | 'bored' | 'cute' | 'calm';
@@ -38,8 +39,8 @@ export const Mitt: React.FC<{ p: Pt; r: number; skin: string; fist?: boolean; s:
 </g>;
 
 /** head centred on (0,0), 124 wide */
-export const Head: React.FC<{ who: 'hero' | 'gramps'; build: Build; t: number; talk: number; mood: Mood; look: Pt; back?: boolean; rim?: string; sweat?: number; old?: boolean; shut?: boolean }> = ({ who, build, t, talk, mood, look, back, rim = '#ffd59a', sweat = 0, old, shut }) => {
-  const c = who === 'hero' ? HERO : GRAMPS, ph = (t + (who === 'hero' ? 30 : 41)) % 108, blink = !shut && ph < 7 ? 1 - Math.abs(ph - 3.5) / 3.5 : 0;
+export const Head: React.FC<{ who: 'hero' | 'gramps' | 'neighbour'; build: Build; t: number; talk: number; mood: Mood; look: Pt; back?: boolean; rim?: string; sweat?: number; old?: boolean; shut?: boolean }> = ({ who, build, t, talk, mood, look, back, rim = '#ffd59a', sweat = 0, old, shut }) => {
+  const c = who === 'hero' ? HERO : who === 'neighbour' ? NEIGHBOUR : GRAMPS, ph = (t + (who === 'hero' ? 30 : 41)) % 108, blink = !shut && ph < 7 ? 1 - Math.abs(ph - 3.5) / 3.5 : 0;
   const m = mood === 'calm' ? 'calm' : mood, big = build === 'big';
   const shape = big ? 'M-58,-18 Q-60,-70 0,-70 Q60,-70 58,-18 L56,34 Q48,66 22,72 L-22,72 Q-48,66 -56,34Z' : build === 'kid' ? 'M-62,-6 Q-64,-68 0,-68 Q64,-68 62,-6 Q60,62 0,66 Q-60,62 -62,-6Z' : 'M-57,-14 Q-58,-70 0,-70 Q58,-70 57,-14 Q56,42 26,64 Q0,76 -26,64 Q-56,42 -57,-14Z';
   return <g>
@@ -50,7 +51,7 @@ export const Head: React.FC<{ who: 'hero' | 'gramps'; build: Build; t: number; t
     {!back && <g transform="translate(0,3) scale(0.96)"><Face mood={m as any} look={look} talk={talk} blink={blink} skin={c.skin} f={t} /></g>}
     {!back && shut && <g transform="translate(0,3) scale(0.96)">{[-25, 25].map((x) => <g key={x}><ellipse cx={x} cy={-14} rx={24} ry={28} fill={c.skin} /><path d={`M${x - 16},-12 Q${x},2 ${x + 16},-12`} fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" /></g>)}</g>}
     {!back && <path d="M-4,6 Q-10,19 2,20" fill="none" stroke={mix(c.skin, INK, 0.45)} strokeWidth={4.5} strokeLinecap="round" />}
-    {who === 'hero' ? <g>
+    {who !== 'gramps' ? <g>
       <path d={back ? 'M-64,30 Q-76,-78 0,-80 Q76,-78 64,30 Q34,58 0,50 Q-34,58 -64,30Z' : build === 'kid' ? 'M-66,-4 Q-78,-80 0,-80 Q76,-80 66,-6 Q58,-38 36,-44 Q34,-30 18,-30 Q22,-42 14,-50 Q-8,-28 -40,-36 Q-58,-28 -66,-4Z' : 'M-62,-14 Q-70,-84 4,-82 Q70,-80 62,-16 Q54,-48 34,-54 Q-2,-44 -32,-56 Q-54,-46 -62,-14Z'} fill={c.hair} stroke={INK} strokeWidth={5.5} strokeLinejoin="round" />
       <path d={`M-4,-76 Q-12,-112 20,-122 Q${8 + Math.sin(t / 19)},-104 16,-78Z`} fill={c.hair} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
       <path d="M14,-72 Q40,-68 52,-48" fill="none" stroke="#e8935a" strokeWidth={7} strokeLinecap="round" opacity={0.8} />
@@ -67,9 +68,9 @@ export const Head: React.FC<{ who: 'hero' | 'gramps'; build: Build; t: number; t
   </g>;
 };
 
-export const Person: React.FC<PersonProps & { who: 'hero' | 'gramps' }> = (p) => {
+export const Person: React.FC<PersonProps & { who: 'hero' | 'gramps' | 'neighbour' }> = (p) => {
   const { who, build, t, talk = 0, mood = 'calm', look = [0, 0.05], walk, sit, crouch = 0, back, rim = '#ffd59a', shadow = 0.45, old, num } = p;
-  const B = BODY[build], c = who === 'hero' ? HERO : GRAMPS, big = build === 'big', stoop = who === 'gramps' && old ? 1 : 0;
+  const B = BODY[build], c = who === 'hero' ? HERO : who === 'neighbour' ? NEIGHBOUR : GRAMPS, big = build === 'big', stoop = who === 'gramps' && old ? 1 : 0;
   const breathe = Math.sin(t / (big ? 27 : 19)) * (big ? 3.4 : 2);
   const ph = walk == null ? 0 : walk * Math.PI * 2, bob = walk == null ? 0 : Math.abs(Math.sin(ph)) * (big ? 4 : 9);
   const legH = sit ? B.leg * 0.42 : B.leg * (1 - crouch * 0.5);
@@ -109,7 +110,7 @@ export const Person: React.FC<PersonProps & { who: 'hero' | 'gramps' }> = (p) =>
     <path d={`M${-W * 0.97},${H + 2} Q0,${H + 26} ${W * 0.97},${H + 2}`} fill="none" stroke={c.dark} strokeWidth={big ? 22 : 15} />
     {big && !back && <path d={`M${-S * 0.66},${T + 82} Q${-S * 0.34},${T + 116} -8,${T + 86} M${S * 0.66},${T + 82} Q${S * 0.34},${T + 116} 8,${T + 86} M0,${T + 46} V${T + 84}`} fill="none" stroke={c.dark} strokeWidth={9} strokeLinecap="round" />}
     {who === 'gramps' && !back && <g><path d={`M-26,${T - 8} L0,${T + 46} L26,${T - 8}Z`} fill="#e9dfc8" stroke={INK} strokeWidth={4} /><path d={`M0,${T + 46} V${H + 16}`} stroke={INK} strokeWidth={4} />{[0, 1, 2].map((i) => <circle key={i} cx={12} cy={T + 60 + i * 30} r={6} fill="#e8c36a" stroke={INK} strokeWidth={3} />)}</g>}
-    {who === 'hero' && !back && <path d={`M${-S * 0.32},${T - (big ? 40 : 8)} Q0,${T + (big ? 14 : 30)} ${S * 0.32},${T - (big ? 40 : 8)}`} fill="none" stroke={c.dark} strokeWidth={big ? 20 : 12} strokeLinecap="round" />}
+    {who !== 'gramps' && !back && <path d={`M${-S * 0.32},${T - (big ? 40 : 8)} Q0,${T + (big ? 14 : 30)} ${S * 0.32},${T - (big ? 40 : 8)}`} fill="none" stroke={c.dark} strokeWidth={big ? 20 : 12} strokeLinecap="round" />}
     {num && <text x={0} y={T + 170} textAnchor="middle" fontSize={76} fontWeight={900} fontFamily="Impact" fill="#fff" opacity={0.92}>100x</text>}
     <path d={`M${-S * 0.2},${headY + 40} L${-S * 0.2},${T} M0,0`} fill="none" />
     <rect x={big ? -44 : -17} y={headY + 34} width={big ? 88 : 34} height={big ? 56 : 32} fill={mix(c.skin, INK, 0.2)} stroke={INK} strokeWidth={5} />

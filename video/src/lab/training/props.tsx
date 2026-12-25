@@ -20,7 +20,13 @@ const Crater: React.FC<PP> = ({ t, uid, o }) => { const r = o.r ?? 190, hot = o.
   <g fill="none" stroke={INK} strokeLinecap="round" strokeLinejoin="round">{Array.from({ length: 11 }, (_, i) => { const a = i * 0.571 + 0.2, l = r * (1.4 + rnd(i) * 1.1); return <path key={i} d={`M${Math.cos(a) * r * 0.8},${Math.sin(a) * r * 0.26} L${Math.cos(a + 0.12) * l * 0.9},${Math.sin(a + 0.12) * l * 0.3} L${Math.cos(a - 0.05) * l * 1.35},${Math.sin(a - 0.05) * l * 0.42}`} strokeWidth={9 - (i % 3) * 2} />; })}</g>
   {Array.from({ length: 13 }, (_, i) => { const a = i * 0.483, x = Math.cos(a) * r * 1.05, y = Math.sin(a) * r * 0.36; return <path key={i} d={`M${x - 34},${y + 8} L${x - 8},${y - 22 - rnd(i) * 30} L${x + 36},${y - 4} L${x + 10},${y + 16}Z`} fill={i % 2 ? '#8a5434' : '#6a3c24'} {...S(5)} />; })}
   <ellipse rx={r} ry={r * 0.34} fill="#1a0806" {...S(7)} />
-  <ellipse rx={r * 0.82} ry={r * 0.26} fill="#ff6a1a" opacity={hot} /><ellipse rx={r * 0.55} ry={r * 0.17} fill="#ffc24a" opacity={hot} /><ellipse rx={r * 0.26} ry={r * 0.08} fill="#fff4c8" opacity={hot} />
+  {/* a deep shaft, not a bowl: the far wall in bricks, lit at the edge, then black, one ember far down */}
+  <defs><clipPath id={`${uid}hole`}><ellipse rx={r * 0.95} ry={r * 0.31} /></clipPath></defs>
+  <g clipPath={`url(#${uid}hole)`}>
+    {[0, 1, 2, 3].map((k) => <ellipse key={k} cy={r * (0.075 + k * 0.075)} rx={r * (0.95 - k * 0.09)} ry={r * (0.31 - k * 0.03)} fill={['#ff9a3a', '#a8481c', '#4a1c0e', '#0c0403'][k]} opacity={k === 0 ? 0.35 + 0.65 * hot : 1} />)}
+    {[0, 1, 2].map((k) => Array.from({ length: 9 }, (_, i) => { const x = (-0.8 + (i + (k % 2) / 2) * 0.19) * r; return <path key={`${k}${i}`} d={`M${x},${-r * (0.3 - k * 0.075)} v${r * 0.075}`} stroke="#2a0e06" strokeWidth={4} opacity={0.7} />; }))}
+    <ellipse cx={r * 0.04} cy={r * 0.24} rx={r * 0.1} ry={r * 0.022} fill="#ffb04a" opacity={0.9 * hot} />
+  </g>
   <Grad id={`${uid}b`} stops={[[0, '#ffb04a', 0], [1, '#ffb04a', 0.5]]} />
   <path d={`M${-r * 0.8},0 L${-r * 1.25},${-r * 2.4} H${r * 1.25} L${r * 0.8},0 Q0,${r * 0.3} ${-r * 0.8},0Z`} fill={`url(#${uid}b)`} opacity={0.55 * hot + 0.05 * Math.sin(t / 5)} />
   {Array.from({ length: 16 }, (_, i) => { const p = ((t * (1 + rnd(i)) + i * 23) % 60) / 60; return <circle key={i} cx={(rnd(i + 2) - 0.5) * r * 1.8 + Math.sin(t / 9 + i) * 14} cy={-p * r * 2.2} r={3 + rnd(i) * 5} fill="#ffd27a" opacity={(1 - p) * hot} />; })}

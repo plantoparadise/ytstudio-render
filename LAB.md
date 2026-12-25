@@ -122,6 +122,7 @@ Print exactly `LAB_DONE JID` on the last line (or `LAB_FAIL JID reason`).
 # REVIEWER
 Another person made this video. You decide whether it may be shown to thousands of people. Be hard, then repair what you find yourself, in the files.
 1. Facts: go through `lab/JID/script.json` line by line. Open the sources again yourself (Wikipedia API) and compare every number, date, name, order of events and cause. Do not trust facts.md. Wrong or unsupported: correct or cut the line. Text in the pictures, title, thumbnail and description count too. Then judge title + thumbnail as a tired person on a phone: if you would scroll past, make a stronger true pair. Nothing may accuse a real person or company of something the source does not say.
+1b. Voices: a line with "by" holds ONLY words that person says aloud. "The next letter is shorter. Still squeezing." or "He holds out his hand. Best of three." is narrator + person: split it into two shots (found in the gravity film, 2026-12-25). A background child or neighbour never looks like the hero.
 2. Story: is the first question answered? Is there a stretch of 30 seconds where a bored viewer leaves? Tighten or rewrite those lines.
 3. Pictures: run `stills` and look at every sheet and at thumb.jpg, then `motion` for 5 shots spread over the film. Fix cut or overlapping things, unreadable text, wrong picture for the line, stiff or empty shots, a shot without movement. Improve the 5 weakest shots.
 4. Run `check` and `stills` again for what you changed.
