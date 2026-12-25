@@ -1,0 +1,315 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225c_4",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 23,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Chili 1 vs 10 vs 100 vs 1000",
+ "caption": "Send this to the friend who eats the hottest chili but blows on their cocoa.",
+ "description": "Send this to the friend who eats the hottest chili but blows on their cocoa.",
+ "hashtags": [
+  "#chili",
+  "#spicy",
+  "#animation",
+  "#funny",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "chili challenge",
+  "1 vs 1000",
+  "spicy",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 2.4
+  },
+  {
+   "pause": 7.0
+  },
+  {
+   "pause": 7.0
+  },
+  {
+   "pause": 7.4
+  },
+  {
+   "pause": 8.8
+  },
+  {
+   "pause": 10.0
+  }
+ ],
+ "story": [
+  "On a snowy Christmas yard four chili peppers from tiny to huge and glowing stand in a row labelled 1, 10, 100, 1000. The farmer sniffs the glowing one and it spits a flame. Behind him Hussly calmly blows on a mug of hot cocoa.",
+  "1: the farmer bites the tiny green pepper and is smug, then one tear rolls down.",
+  "10: he bites the orange pepper, turns red and sweats.",
+  "100: he bites the red pepper, steam shoots from his ears and his hat flies up.",
+  "1000: he blows on the glowing pepper and it flares bigger. One tiny lick and he breathes fire and gets sooty.",
+  "Hussly calmly eats the whole glowing pepper like a carrot, with no reaction.",
+  "Then Hussly tries his cocoa, pulls it back at once because it is too hot, and blows on it carefully. The farmer cannot believe it."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 9.4,
+   "steps": [
+    "1",
+    "10",
+    "100",
+    "1000"
+   ],
+   "on": 0
+  },
+  {
+   "from": 9.4,
+   "to": 16.4,
+   "steps": [
+    "1",
+    "10",
+    "100",
+    "1000"
+   ],
+   "on": 1
+  },
+  {
+   "from": 16.4,
+   "to": 23.8,
+   "steps": [
+    "1",
+    "10",
+    "100",
+    "1000"
+   ],
+   "on": 2
+  },
+  {
+   "from": 23.8,
+   "to": 40.6,
+   "steps": [
+    "1",
+    "10",
+    "100",
+    "1000"
+   ],
+   "on": 3
+  }
+ ],
+ "song": "silly",
+ "turn": [
+  32.6,
+  "sneaky"
+ ],
+ "sfx": [
+  [
+   0.0,
+   "sizzle",
+   0.45
+  ],
+  [
+   0.28,
+   "real/whoomp",
+   0.6
+  ],
+  [
+   4.4,
+   "sparkle",
+   0.45
+  ],
+  [
+   6.0,
+   "real/bite",
+   0.9
+  ],
+  [
+   8.0,
+   "ding",
+   0.45
+  ],
+  [
+   11.5,
+   "real/sizzle_short",
+   0.45
+  ],
+  [
+   13.0,
+   "real/bite",
+   0.9
+  ],
+  [
+   18.6,
+   "real/sizzle_mid",
+   0.45
+  ],
+  [
+   20.1,
+   "real/bite",
+   0.9
+  ],
+  [
+   20.9,
+   "real/boing",
+   0.7
+  ],
+  [
+   20.95,
+   "real/blow",
+   0.5
+  ],
+  [
+   24.9,
+   "heartbeat",
+   0.5
+  ],
+  [
+   26.7,
+   "real/blow",
+   0.8
+  ],
+  [
+   27.35,
+   "real/whoomp",
+   0.9
+  ],
+  [
+   29.4,
+   "tick",
+   0.8
+  ],
+  [
+   30.02,
+   "real/whoomp",
+   0.7
+  ],
+  [
+   30.3,
+   "real/sizzle_mid",
+   0.6
+  ],
+  [
+   32.65,
+   "real/steps",
+   0.4
+  ],
+  [
+   33.9,
+   "real/whoosh",
+   0.3
+  ],
+  [
+   34.75,
+   "real/crunch",
+   0.9
+  ],
+  [
+   35.45,
+   "real/crunch",
+   0.9
+  ],
+  [
+   36.15,
+   "real/crunch",
+   1.0
+  ],
+  [
+   38.9,
+   "real/sizzle_short",
+   0.45
+  ],
+  [
+   38.95,
+   "pop",
+   0.6
+  ],
+  [
+   39.0,
+   "cut",
+   1.2
+  ],
+  [
+   39.65,
+   "real/blow",
+   0.7
+  ],
+  [
+   40.85,
+   "real/blow",
+   0.7
+  ],
+  [
+   42.05,
+   "real/blow",
+   0.7
+  ]
+ ],
+ "calls": [
+  [
+   0.45,
+   "Ooh!",
+   "react"
+  ],
+  [
+   3.05,
+   "One.",
+   "say"
+  ],
+  [
+   6.55,
+   "Easy!",
+   "react"
+  ],
+  [
+   8.15,
+   "Uh oh.",
+   "react"
+  ],
+  [
+   10.05,
+   "Ten!",
+   "say"
+  ],
+  [
+   13.75,
+   "Hot! Hot! Hot!",
+   "react"
+  ],
+  [
+   17.05,
+   "One hundred!",
+   "say"
+  ],
+  [
+   21.0,
+   "Whoaaa!",
+   "react"
+  ],
+  [
+   24.4,
+   "One thousand.",
+   "say"
+  ],
+  [
+   30.2,
+   "No, no, no, no!",
+   "react"
+  ],
+  [
+   36.95,
+   "What?!",
+   "react"
+  ],
+  [
+   39.55,
+   "Too HOT?!",
+   "react"
+  ]
+ ],
+ "postAt": "2027-01-03T23:00:00Z"
+}
