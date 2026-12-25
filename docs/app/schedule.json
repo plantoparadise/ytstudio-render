@@ -412,7 +412,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/3142d27b219669d50839c3bd0da5aa6978ea1856/hx20261225c_4.mp4",
    "size": 3595903,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/3142d27b219669d50839c3bd0da5aa6978ea1856/hx20261225c_4.jpg"
+  },
+  {
+   "jid": "hx20261225c_8",
+   "title": "Real costume vs Imagined costume",
+   "format": "short",
+   "postAt": "2027-01-07T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225c_8/video.mp4",
+   "duration": 33.0,
+   "status": "ready",
+   "rendered": "2026-12-25T04:34+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/d9d640ac882b1f724f11eae277df50b5a8eeb383/hx20261225c_8.mp4",
+   "size": 2386801,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/d9d640ac882b1f724f11eae277df50b5a8eeb383/hx20261225c_8.jpg"
   }
  ],
- "updated": "2026-12-25T04:31+00:00"
+ "updated": "2026-12-25T04:34+00:00"
 }
