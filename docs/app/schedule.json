@@ -148,19 +148,6 @@
    "postedAt": "2026-12-24T10:45+00:00"
   },
   {
-   "jid": "lab20261225",
-   "title": "We Let 3,018 Creatures Evolve. They Ended Their Own World.",
-   "format": "long",
-   "postAt": "2026-12-25T19:00:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261225/video.mp4",
-   "duration": 581.1666666666666,
-   "status": "ready",
-   "rendered": "2026-12-24T08:08+00:00",
-   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261225/thumb.jpg",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/a392dccfbb44b324d87055f045495b138d2c4264/lab20261225.mp4",
-   "size": 46942846
-  },
-  {
    "jid": "hx20261224b",
    "title": "Cookies: 2000 vs 2026 vs 2050",
    "format": "short",
@@ -307,7 +294,21 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/5010c7475b6de5d7d01aa8ce06a1c1ebb50ba86e/hx20261224c_3.mp4",
    "size": 1773545,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/5010c7475b6de5d7d01aa8ce06a1c1ebb50ba86e/hx20261224c_3.jpg"
+  },
+  {
+   "jid": "lab20261225",
+   "title": "We Let 3,018 Creatures Evolve. Only One Was Left.",
+   "format": "long",
+   "postAt": "2026-12-25T19:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261225/video.mp4",
+   "duration": 589.8666666666667,
+   "status": "ready",
+   "rendered": "2026-12-25T01:32+00:00",
+   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261225/thumb.jpg",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/2573a4590d7c165807e88856efd3f9445735b46c/lab20261225.mp4",
+   "size": 38367997,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/2573a4590d7c165807e88856efd3f9445735b46c/lab20261225.jpg"
   }
  ],
- "updated": "2026-12-25T01:28+00:00"
+ "updated": "2026-12-25T01:32+00:00"
 }
