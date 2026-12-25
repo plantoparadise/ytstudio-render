@@ -1,0 +1,250 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261225c",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 47,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Inside the vending machine",
+ "caption": "Send this to the friend who always orders one more.",
+ "description": "Send this to the friend who always orders one more.",
+ "hashtags": [
+  "#vendingmachine",
+  "#animation",
+  "#funny",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "vending machine",
+  "inside the machine",
+  "tiny workers",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 3.2
+  },
+  {
+   "pause": 2.0
+  },
+  {
+   "pause": 2.4
+  },
+  {
+   "pause": 2.6
+  },
+  {
+   "pause": 2.4
+  },
+  {
+   "pause": 2.0
+  },
+  {
+   "pause": 3.4
+  },
+  {
+   "pause": 2.0
+  },
+  {
+   "pause": 3.0
+  },
+  {
+   "pause": 3.3
+  },
+  {
+   "pause": 7.2
+  }
+ ],
+ "story": [
+  "A hot sunny day. The thirsty farmer holds a big gold coin beside his face and orders one orange soda. Behind him Hussly calmly waits in line holding a huge jar of coins. The farmer puts his coin in the machine.",
+  "Inside the machine tiny workers in yellow helmets run a whole factory: one catches the giant coin and one rings a bell, they cut a giant orange off a tree and it lands on a worker's head.",
+  "They squash the orange in a press, juice splashes in their faces, they fill a giant can, drop in ice, and push the can out with all their strength.",
+  "The farmer drinks the whole can in one second, loves it, and puts in another coin: Again!",
+  "The exhausted workers see the new coin and all faint. Nothing comes out. The farmer looks into the slot and says Hello, a tiny hand grabs him and pulls him into the machine.",
+  "Now the farmer is a tiny worker with a yellow helmet. Outside the window giant Hussly calmly tips his whole jar of coins into the machine: the farmer is buried up to his chin and cries No no no."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 31.9,
+   "text": "Inside the vending machine"
+  }
+ ],
+ "song": "trixie",
+ "turn": [
+  23.0,
+  "sneaky"
+ ],
+ "calls": [
+  [
+   0.08,
+   "One orange soda!",
+   "say"
+  ],
+  [
+   16.35,
+   "Mmm, so good.",
+   "react"
+  ],
+  [
+   18.45,
+   "Again!",
+   "say"
+  ],
+  [
+   23.5,
+   "Hello?",
+   "react"
+  ],
+  [
+   25.0,
+   "Whoa!",
+   "react"
+  ],
+  [
+   27.9,
+   "Oh no.",
+   "react"
+  ],
+  [
+   29.95,
+   "No, no, no, no!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "real/whoosh",
+   0.4
+  ],
+  [
+   2.55,
+   "real/clang",
+   0.55
+  ],
+  [
+   3.55,
+   "real/clang",
+   0.75
+  ],
+  [
+   4.3,
+   "real/chimes",
+   0.5
+  ],
+  [
+   6.3,
+   "real/swoosh",
+   0.55
+  ],
+  [
+   6.75,
+   "real/boing",
+   0.7
+  ],
+  [
+   8.45,
+   "splat",
+   0.75
+  ],
+  [
+   9.1,
+   "splat",
+   0.55
+  ],
+  [
+   10.3,
+   "real/pour",
+   0.55
+  ],
+  [
+   11.45,
+   "real/cork",
+   0.8
+  ],
+  [
+   13.0,
+   "real/whoosh",
+   0.55
+  ],
+  [
+   14.75,
+   "real/clang",
+   0.7
+  ],
+  [
+   15.3,
+   "real/pour",
+   0.8
+  ],
+  [
+   16.15,
+   "real/crunch",
+   0.8
+  ],
+  [
+   19.45,
+   "real/clang",
+   0.55
+  ],
+  [
+   20.55,
+   "real/clang",
+   0.75
+  ],
+  [
+   21.9,
+   "impact",
+   0.6
+  ],
+  [
+   22.2,
+   "cut",
+   0.8
+  ],
+  [
+   24.9,
+   "real/boing2",
+   0.7
+  ],
+  [
+   25.6,
+   "real/cork",
+   0.9
+  ],
+  [
+   27.35,
+   "real/clang",
+   0.7
+  ],
+  [
+   29.3,
+   "real/popcorn",
+   0.6
+  ],
+  [
+   29.35,
+   "real/clang",
+   0.8
+  ],
+  [
+   32.45,
+   "ding",
+   0.55
+  ],
+  [
+   26.6,
+   "impact",
+   0.5
+  ]
+ ],
+ "postAt": "2027-01-02T23:00:00Z"
+}
