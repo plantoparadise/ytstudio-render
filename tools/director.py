@@ -125,6 +125,7 @@ OWNER = """THE OWNER FOUND THESE MISTAKES BEFORE. NEVER MAKE THEM AGAIN:
 - Old marks staying on the face: every step shows only its own mark, the face is clean at the first frame of the next step.
 - A big word or sign behind the top caption, or pale signs that glow until nobody can read them (dark plate, light text).
 - A prop or hand that jumps from one place to another between two frames: every move starts exactly where the last one ended (hand down -> hand up needs a path; a thing that goes far is thrown in a clear arc).
+- A red strip on somebody's face or arm: Hussly's hair has a red PointLight (reach 4). When he is right next to or behind another person, set it to 0: hero.root.traverse((o) => { if (o.isPointLight) o.intensity = 0; }).
 - Copying any of this from an older scene file: old files can still contain it.
 - A season that does not fit the posting day: no Christmas or snow market in a Short that posts after 27 December."""
 

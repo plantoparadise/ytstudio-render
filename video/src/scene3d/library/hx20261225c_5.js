@@ -12,6 +12,7 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
   H.yard();
   const pal = createFarmer(avatarKit, THREE, RoundedBoxGeometry); scene.add(pal.root); pal.fork.visible = false;
   const hero = await createHusslyGLB(avatarKit, THREE, { name: 'hussly' }); scene.add(hero.root);
+  hero.root.traverse((o) => { if (o.isPointLight) o.intensity = 0; }); // Hussly sits close: his red hair light must not paint the farmer's cheek
   const FX = -0.14, WY = 0.54, SIT = -0.36;
 
   // ---------- tub, water, ice ----------
