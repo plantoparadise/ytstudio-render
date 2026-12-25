@@ -8,6 +8,7 @@ export const clamp01 = (v) => Math.max(0, Math.min(1, v));
 export const seg = (t, a, b) => clamp01((t - a) / Math.max(1e-4, b - a));
 export const lerp = (a, b, u) => a + (b - a) * u;
 export const ease = {
+  in: (t) => t * t * t,
   inOut: (u) => (u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2),
   out: (u) => 1 - Math.pow(1 - u, 3),
   expo: (u) => (u >= 1 ? 1 : 1 - Math.pow(2, -10 * u)), // fast in, long settle: camera rushes

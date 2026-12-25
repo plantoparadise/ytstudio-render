@@ -24,7 +24,7 @@ def check(video, frames, timings, calls=()):
     for s in [s for s in timings["segments"] if s["kind"] == "say"] + list(calls):
         w = os.path.join(tempfile.mkdtemp(), "l.wav")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(max(0, s["t0"] - 0.15)), "-to", str(s["t1"] + 0.15), "-i", video, "-vn", "-af", "highpass=f=150", w], check=True)
-        heard = " ".join(norm(" ".join(x[0] for x in align(w)))); want = " ".join(norm(s["text"])); r = difflib.SequenceMatcher(None, want, heard).ratio()
+        heard = re.sub(r"\b(one|1) ?000\b", "one thousand", " ".join(norm(" ".join(x[0] for x in align(w))))); want = " ".join(norm(s["text"])); r = difflib.SequenceMatcher(None, want, heard).ratio()
         print(f"  {r:.2f} {s['text']!r} heard {heard!r}", flush=True)
         if r < (0.45 if " " in want else 0.15) and not s.get("soft"): bad.append(f"line not understandable: {s['text']}")
     return bad

@@ -191,7 +191,13 @@ def get(name):
             raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(REAL, name[5:] + ".mp3"), "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
             _cache[name] = np.frombuffer(raw, np.float32).reshape(-1, 2).copy()
         else:
-            _cache[name] = SFX[name]()
+            if name not in SFX:  # a wrong name must never stop a finished Short: same-named recording, else the closest sound
+                import difflib
+                alt = "real/" + name if os.path.exists(os.path.join(REAL, name + ".mp3")) else (difflib.get_close_matches(name, SFX, 1, 0.5) or ["whoosh"])[0]
+                print(f"unknown sound {name!r}: using {alt!r}", flush=True)
+                _cache[name] = get(alt)
+            else:
+                _cache[name] = SFX[name]()
     return _cache[name]
 
 

@@ -295,7 +295,7 @@ def main():
         notify(f"Tonight's Short was not made: {why.group(1)[:160] if why else 'director stopped (exit %d)' % r.returncode}. Nothing was posted.")
         raise SystemExit("director did not finish")
     polish(exe, jid, q, lib)
-    # wrapper checks: the plan prepares cleanly and the scene renders the first and middle frames
+    # wrapper checks: the plan prepares cleanly and the scene renders 12 frames spread over the whole Short
     os.makedirs(os.path.join(ROOT, "jobs", jid), exist_ok=True)
     shutil.copy(q, os.path.join(ROOT, "jobs", jid, "plan.json"))
     pub = os.path.join(ROOT, "video", "public", "jobs", jid)
@@ -318,7 +318,7 @@ def main():
             raise SystemExit("announcer is cut")
         os.remove(os.path.join(calls, "timings.json")); sh(sys.executable, "tools/build.py", "hussly", f"jobs/{jid}", "--prepare")
     frames = json.load(open(os.path.join(ROOT, "jobs", jid, "render.json")))["frames"]
-    subprocess.run(["node", "stills.mjs", f"../jobs/{jid}/props.json", f"../out/{jid}_final", f"0,{frames // 2},{frames - 5}", "--comp=Scene3D"],
+    subprocess.run(["node", "stills.mjs", f"../jobs/{jid}/props.json", f"../out/{jid}_final", ",".join(str(round(k * (frames - 5) / 11)) for k in range(12)), "--comp=Scene3D"],
                    cwd=os.path.join(ROOT, "video"), check=True)
     plan = json.load(open(q, encoding="utf-8"))
     plan["postAt"] = post_at  # parked as "ready" in the phone app until then
