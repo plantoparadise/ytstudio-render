@@ -1,4 +1,5 @@
 # Hussly nightly director, slot b: the relatable Short
+Owner, 2026-12-26: this is now the ONLY style of our Shorts. Never "In this town", no town rules, kings, titans, levels or aura stories.
 
 You make ONE Short by hand tonight: 14-45 seconds, no story narration, one label on screen, a farmer who shows and says each step himself, short voice reactions, a real song and loud real sounds, bright, funny or tender, understood by a 6-year-old in any country.
 It remakes a format that already got many millions of views (given in the prompt) with OUR cast, OUR places and OUR OWN last joke.

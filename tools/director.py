@@ -86,7 +86,7 @@ IDEAS = os.path.join(ROOT, "OWNER_IDEAS.md")  # one idea per "- " line; slot a t
 WINNERS = os.path.join(ROOT, "winners.md")  # proven formats: slot b (wordless relatable Short, RELATE.md) takes the first one each night and removes it
 
 
-def idea_file(slot): return WINNERS if slot in "bcdef" else IDEAS
+def idea_file(slot): return WINNERS  # owner 2026-12-26: no more "In this town" Shorts, every slot makes the new style (farmer + Hussly)
 
 
 def owner_idea(slot, skip=0):
@@ -291,7 +291,7 @@ def main():
     idea = owner_idea(slot, skip)
     now = dt.datetime.now(dt.timezone.utc)
     day = now.strftime("%Y%m%d")
-    relate = slot in "bcdef"
+    relate = True  # "In this town" (DIRECTOR.md) is retired: views but few subscribers
     if slot in "cdef" and not idea and not burst: idea = ""  # list empty: invent one of the same kind, never a day off (owner 2026-12-25)
     elif slot in "cdef" and not idea:
         print("no extra Shorts left in winners.md: nothing to do"); return
