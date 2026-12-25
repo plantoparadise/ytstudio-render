@@ -36,7 +36,7 @@ const item = (a: any, c: Ctx, key: number): React.ReactNode => {
     const late = a.mood2 && u >= (a.when ?? 0.5);
     const hold = a.hold ? <g transform={`translate(${a.hx ?? 0},${a.hy ?? 0}) scale(${a.hs ?? 0.6}) rotate(${a.hr ?? 0})`}>{React.createElement(PROPS[a.hold], { t, f, u, dur, uid: uid + 'h', o: a.ho ?? {}, talk: 0 })}</g> : undefined;
     return <g key={key} transform={T} opacity={op}><Person who={a.t === 'h' ? 'hero' : 'gramps'} build={a.build ?? (a.t === 'g' ? 'gramps' : 'big')} t={t + key * 7} talk={talk} mood={late ? a.mood2 : a.mood} look={late && a.look2 ? a.look2 : a.look}
-      lh={pt(a.lh, u)} rh={pt(a.rh, u)} walk={walk} sit={a.sit} crouch={val(a.crouch, u, 0)} back={a.back} rim={a.rim} sweat={a.sweat} head={val(a.head, u, 0)} shadow={a.shadow} old={a.old} shut={a.shut} num={a.num} fistL={a.fist || a.fistL} fistR={a.fist || a.fistR} hold={hold} /></g>;
+      lh={pt(a.lh, u)} rh={pt(a.rh, u)} walk={walk} sit={a.sit} crouch={val(a.crouch, u, 0)} back={a.back} behind={a.behind} rim={a.rim} sweat={a.sweat} head={val(a.head, u, 0)} shadow={a.shadow} old={a.old} shut={a.shut} num={a.num} fistL={a.fist || a.fistL} fistR={a.fist || a.fistR} hold={hold} /></g>;
   }
   if (a.t === 'p') { const P = PROPS[a.p]; return <g key={key} transform={T} opacity={op}><P t={t} f={age} u={u} dur={dur} uid={uid} o={a} talk={c.by === 'room' ? c.talk : 0} /></g>; }
   if (a.t === 'pinch') return <g key={key} transform={T} opacity={op}><Pinch who={a.who} gap={val(a.gap, u, 130)} press={val(a.press, u, 0)} /></g>;
@@ -74,7 +74,7 @@ export const Shot: React.FC<ShotProps> = ({ b, g, i, beats }) => {
   const fade = b.fade === 'in' ? 1 - clamp(f / 18) : b.fade === 'out' ? clamp((f - dur + 22) / 20) : 0;
   return <AbsoluteFill style={{ background: '#0a0710' }}><svg viewBox="0 0 1920 1080" width="100%" height="100%">
     <g transform={`translate(960,${540 + quake}) scale(${z}) translate(${-x},${-y})`}>
-      {Set && <Set t={t} f={f} dur={dur} uid={c.uid + 'S'} o={b.o ?? {}} px={x - 960} />}
+      {Set && <Set t={t} f={f} dur={dur} uid={c.uid + 'S'} o={{ ...(b.o ?? {}), vl: Math.max(cam[0] - 960 / cam[2], (cam[3] ?? cam[0]) - 960 / (cam[5] ?? cam[2])), vt: Math.max(cam[1] - 540 / cam[2], (cam[4] ?? cam[1]) - 540 / (cam[5] ?? cam[2])) }} px={x - 960} />}
       {(b.a ?? []).map((a: any, k: number) => item(a, c, k))}
     </g>
     <radialGradient id={`${c.uid}v`} r="0.75"><stop offset="0.55" stopColor="#08030a" stopOpacity={0} /><stop offset="1" stopColor="#08030a" stopOpacity={0.7} /></radialGradient>

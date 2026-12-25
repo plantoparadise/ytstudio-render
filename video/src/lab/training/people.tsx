@@ -17,7 +17,7 @@ const GRAMPS = { skin: '#dfa98c', top: '#8b5836', hi: '#c48a5c', dark: '#5e3a24'
 export type Mood = 'happy' | 'shock' | 'scared' | 'angry' | 'sad' | 'smug' | 'bored' | 'cute' | 'calm';
 export type PersonProps = {
   build: Build; t: number; talk?: number; mood?: Mood; look?: Pt; lh?: Pt; rh?: Pt; walk?: number | null; sit?: boolean; crouch?: number; back?: boolean;
-  rim?: string; sweat?: number; head?: number; shadow?: number; hold?: React.ReactNode; holdL?: React.ReactNode; fistL?: boolean; fistR?: boolean; old?: boolean; shut?: boolean; num?: boolean;
+  rim?: string; sweat?: number; head?: number; shadow?: number; hold?: React.ReactNode; holdL?: React.ReactNode; fistL?: boolean; fistR?: boolean; old?: boolean; shut?: boolean; num?: boolean; behind?: boolean;
 };
 
 const limb = (a: Pt, b: Pt, len: number, bend: number): Pt => {
@@ -94,9 +94,14 @@ export const Person: React.FC<PersonProps & { who: 'hero' | 'gramps' }> = (p) =>
     : `M${-S * 0.3},${T - 10} Q${-S},${T - 8} ${-S},${T + 34} L${-W},${H + 14} Q0,${H + 30} ${W},${H + 14} L${S},${T + 34} Q${S},${T - 8} ${S * 0.3},${T - 10}Z`;
   const armW = B.arm, sleeveL = <Limb a={sL} m={eL} b={hL} w={armW} w2={big ? armW * 0.82 : armW * 0.86} c={c.top} hi={rim} />, sleeveR = <Limb a={sR} m={eR} b={hR} w={armW} w2={big ? armW * 0.82 : armW * 0.86} c={c.top} hi={rim} />;
   const cuff = (e: Pt, h: Pt, k: string) => { const a = Math.atan2(h[1] - e[1], h[0] - e[0]) * 180 / Math.PI; return <rect key={k} x={-armW * 0.34} y={-armW * 0.45} width={armW * 0.36} height={armW * 0.9} rx={armW * 0.14} fill={c.dark} stroke={INK} strokeWidth={4} transform={`translate(${h[0]},${h[1]}) rotate(${a}) translate(${-B.hand * 0.6},0)`} />; };
+  const arms = <g>
+    {sleeveL}{cuff(eL, hL, 'l')}<Mitt p={hL} r={B.hand} skin={c.skin} s={1} fist={p.fistL} />{p.holdL && <g transform={`translate(${hL[0]},${hL[1]})`}>{p.holdL}</g>}
+    {sleeveR}{cuff(eR, hR, 'r')}<Mitt p={hR} r={B.hand} skin={c.skin} s={-1} fist={p.fistR} />{p.hold && <g transform={`translate(${hR[0]},${hR[1]})`}>{p.hold}</g>}
+  </g>;
   return <g>
     {shadow > 0 && <ellipse cx={0} cy={2} rx={S * 1.35} ry={big ? 30 : 16} fill="#080306" opacity={shadow} />}
     {leg(-1)}{leg(1)}
+    {p.behind && arms}
     <path d={`M${-W - 2},${H - 6} Q0,${H + 8} ${W + 2},${H - 6} L${W},${H + 26} Q0,${H + 44} ${-W},${H + 26}Z`} fill={c.legs} stroke={INK} strokeWidth={5} />
     <path d={torso} fill={c.top} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
     <path d={`M${S * 0.86},${T + 14} C${S * 1.02},${T + 60} ${S * 0.6},${T + 120} ${W * 0.82},${H - 8}`} fill="none" stroke={rim} strokeWidth={big ? 14 : 9} strokeLinecap="round" opacity={0.7} />
@@ -109,8 +114,7 @@ export const Person: React.FC<PersonProps & { who: 'hero' | 'gramps' }> = (p) =>
     <path d={`M${-S * 0.2},${headY + 40} L${-S * 0.2},${T} M0,0`} fill="none" />
     <rect x={big ? -44 : -17} y={headY + 34} width={big ? 88 : 34} height={big ? 56 : 32} fill={mix(c.skin, INK, 0.2)} stroke={INK} strokeWidth={5} />
     <g transform={`translate(${stoop * 6},${headY}) rotate(${(p.head ?? 0) + (talk > 0.1 ? Math.sin(t / 6) * 1.8 : 0)}) scale(${B.head})`}><Head who={who} build={build} t={t} talk={talk} mood={mood} look={look} back={back} rim={rim} sweat={p.sweat} old={old} shut={p.shut} /></g>
-    {sleeveL}{cuff(eL, hL, 'l')}<Mitt p={hL} r={B.hand} skin={c.skin} s={1} fist={p.fistL} />{p.holdL && <g transform={`translate(${hL[0]},${hL[1]})`}>{p.holdL}</g>}
-    {sleeveR}{cuff(eR, hR, 'r')}<Mitt p={hR} r={B.hand} skin={c.skin} s={-1} fist={p.fistR} />{p.hold && <g transform={`translate(${hR[0]},${hR[1]})`}>{p.hold}</g>}
+    {!p.behind && arms}
   </g>;
 };
 

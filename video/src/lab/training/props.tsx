@@ -103,8 +103,8 @@ const Mug: React.FC<PP> = ({ o, t }) => <g>
       {[0, 1].map((i) => <path key={i} d={`M${-14 + i * 26},-104 q-12,-18 0,-34 q12,-16 0,-34`} fill="none" stroke="#fff" strokeWidth={6} opacity={0.35 + 0.2 * Math.sin(t / 9 + i * 2)} />)}</>}
 </g>;
 const Carton: React.FC<PP> = ({ o, f, dur }) => { const n = o.n ?? 12, gone = Math.floor(clamp((f / dur) * (o.speed ?? 1)) * (o.lose ?? 0)); return <g>
-  <path d="M-250,-70 H250 L232,0 H-232Z" fill="#b8a890" {...S(6)} />
-  {Array.from({ length: n }, (_, i) => { const x = -200 + (i % 6) * 80, y = i < 6 ? -84 : -56; return i >= n - gone ? <ellipse key={i} cx={x} cy={y + 6} rx={26} ry={8} fill="#6a5a48" /> : <g key={i} transform={`translate(${x},${y - 16}) scale(0.62)`}><EggShape /></g>; })}
+  <path d="M-236,-128 H236 L250,-70 L232,0 H-232 L-250,-70Z" fill="#b8a890" {...S(6)} />
+  {Array.from({ length: n }, (_, i) => { const x = -200 + (i % 6) * 80 + (i < 6 ? 0 : 0), y = i < 6 ? -128 : -56; return i >= n - gone ? <ellipse key={i} cx={x} cy={y + 6} rx={26} ry={8} fill="#6a5a48" /> : <g key={i} transform={`translate(${x},${y - 16}) scale(0.62)`}><EggShape /></g>; })}
   <path d="M-244,-46 H244 L232,0 H-232Z" fill="#cbbba2" {...S(5)} />
 </g>; };
 
@@ -151,4 +151,21 @@ const Bone: React.FC<PP> = ({ u, f }) => { const k = clamp((u - 0.2) / 0.6), w =
   <g opacity={k} stroke="#c8a878" strokeWidth={6} strokeLinecap="round">{Array.from({ length: 14 }, (_, i) => <path key={i} d={`M${(rnd(i) - 0.5) * w * 1.4},${-230 + i * 19} l${14},${-10}`} />)}</g>
 </g>; };
 
-export const PROPS: Record<string, React.FC<PP>> = { table: Table, crater: Crater, spoon: Spoon, egg: Egg, cup: Cup, ball: Ball, letter: Letter, drop: Drop, coin: Coin, impact: Impact, print: Print, speaker: Speaker, door: Door, plate: Plate_, mug: Mug, carton: Carton, beam: Beam, stove: Stove, bed: Bed, blanket: Blanket, chair: Chair, barbell: Barbell, ring: Ring, grape: Grape, clock: Clock, sign: Sign, rubble: Rubble, zzz: Zzz, rug: Rug, pillow: Pillow, shirt: Shirt, envelope: Envelope, card: Card, sled: Sled, cast: Cast, bar: Bar, hill: Hill, hoop: Hoop, phone: Phone, bone: Bone };
+/** the coach, up in the air with the barbell: red tracksuit, cap, whistle, legs kicking */
+const Coach: React.FC<PP> = ({ t }) => { const k = Math.sin(t / 3) * 18; return <g>
+  <path d={`M-22,10 L${-44 - k},92 M22,10 L${44 - k},92`} fill="none" stroke={INK} strokeWidth={34} strokeLinecap="round" /><path d={`M-22,10 L${-44 - k},92 M22,10 L${44 - k},92`} fill="none" stroke="#2a2a38" strokeWidth={24} strokeLinecap="round" />
+  <path d={`M-30,-56 L-92,${-100 + k} M30,-56 L92,${-100 - k}`} fill="none" stroke={INK} strokeWidth={30} strokeLinecap="round" /><path d={`M-30,-56 L-92,${-100 + k} M30,-56 L92,${-100 - k}`} fill="none" stroke="#c8402c" strokeWidth={20} strokeLinecap="round" />
+  <rect x={-42} y={-74} width={84} height={96} rx={24} fill="#c8402c" {...S(6)} /><path d="M0,-70 V18" stroke="#fff" strokeWidth={7} />
+  <circle cy={-118} r={46} fill="#b87850" {...S(6)} /><path d="M-46,-132 Q0,-190 46,-132 H74 V-118 H-46Z" fill="#2f4f8a" {...S(5)} />
+  <circle cx={-16} cy={-112} r={11} fill="#fff" {...S(3)} /><circle cx={18} cy={-112} r={11} fill="#fff" {...S(3)} /><circle cx={-16} cy={-112} r={4} fill={INK} /><circle cx={18} cy={-112} r={4} fill={INK} /><ellipse cy={-87} rx={14} ry={11} fill="#3a1010" {...S(4)} />
+  <path d={`M-20,-70 L${k},-36 L20,-70`} fill="none" stroke={INK} strokeWidth={4} /><rect x={k - 13} y={-38} width={26} height={17} rx={6} fill="#d8dce4" {...S(4)} />
+</g>; };
+
+/** a seam that gives up: stitches split at o.hit and a button flies */
+const Rip: React.FC<PP> = ({ f, dur, o }) => { const d = f - (o.hit ?? 0.4) * dur; if (d < 0) return null; const k = clamp(d / 5); return <g>
+  <path d={`M-60,0 L-30,${-22 * k} L0,${6 * k} L28,${-20 * k} L60,0 L28,${16 * k} L0,${34 * k} L-30,${12 * k}Z`} fill="#e9ae86" {...S(6)} />
+  {d < 6 && <path d="M-80,-40 L-104,-62 M0,-50 V-84 M80,-40 L104,-62" stroke="#fff4d8" strokeWidth={10} strokeLinecap="round" />}
+  <g transform={`translate(${d * 14},${-d * 16 + d * d * 0.9}) rotate(${d * 30})`}><circle r={18} fill="#f0c862" {...S(5)} /><circle cx={-6} r={3} fill={INK} /><circle cx={6} r={3} fill={INK} /></g>
+</g>; };
+
+export const PROPS: Record<string, React.FC<PP>> = { table: Table, crater: Crater, spoon: Spoon, egg: Egg, cup: Cup, ball: Ball, letter: Letter, drop: Drop, coin: Coin, impact: Impact, print: Print, speaker: Speaker, door: Door, plate: Plate_, mug: Mug, carton: Carton, beam: Beam, stove: Stove, bed: Bed, blanket: Blanket, chair: Chair, barbell: Barbell, ring: Ring, grape: Grape, clock: Clock, sign: Sign, rubble: Rubble, zzz: Zzz, rug: Rug, pillow: Pillow, shirt: Shirt, envelope: Envelope, card: Card, sled: Sled, cast: Cast, bar: Bar, hill: Hill, hoop: Hoop, phone: Phone, bone: Bone, coach: Coach, rip: Rip };

@@ -6,6 +6,7 @@ import * as dinosaurs from './dinosaurs/Film';
 import * as codes from './codes/Film';
 import * as map from './map/Film';
 import * as monster from './monster/Film';
+import * as training from './training/Film';
 export const FORMATS: Record<string, LabFormat> = {
   companies: { Shot: companies.Shot, Thumb: companies.Thumb },
   evolution: { Shot: evolution.Shot, Thumb: evolution.Thumb },
@@ -13,4 +14,5 @@ export const FORMATS: Record<string, LabFormat> = {
   codes: { Shot: codes.Shot, Thumb: codes.Thumb },
   map: { Shot: map.Shot, Thumb: map.Thumb },
   monster: { Shot: monster.Shot, Thumb: monster.Thumb },
+  training: { Shot: training.Shot, Thumb: training.Thumb },
 };

@@ -1,5 +1,6 @@
 // The places. World units 1920x1080, floor about y = 900; everything overdraws the edges so the camera can move.
 import React from 'react';
+import { Easing } from 'remotion';
 import { Glow, Grad, Motes, rnd, clamp, FONT } from '../monster/fx';
 import { INK } from './people';
 
@@ -25,8 +26,8 @@ export const Dent: React.FC<{ x: number; y: number; r: number; seed: number }> =
   {Array.from({ length: 6 }, (_, i) => { const a = i * 1.05 + seed; return <path key={i} d={`M${Math.cos(a) * r},${Math.sin(a) * r * 0.82} l${Math.cos(a + 0.3) * r * 0.7},${Math.sin(a + 0.3) * r * 0.55}`} stroke="#0c0a0f" strokeWidth={3} />; })}
 </g>;
 
-const Iron: React.FC<SP> = ({ t, uid, o, px, f }) => {
-  const g = o.g ?? 1, dents = o.dents ?? 0, cracks = o.cracks ?? 0, open = o.door === undefined ? 0 : clamp((f - 10) / 50) * o.door;
+const Iron: React.FC<SP> = ({ t, uid, o, px, f, dur }) => {
+  const g = o.g ?? 1, dents = o.dents ?? 0, cracks = o.cracks ?? 0, open = o.close ? 1 - Easing.in(Easing.quad)(clamp((f - 4) / Math.max(1, dur * 0.45 - 4))) : o.door === undefined ? 0 : clamp((f - 10) / 50) * o.door;
   return <g>
     <Grad id={`${uid}w`} stops={[[0, '#14121a'], [0.55, '#35303c'], [1, '#1b1720']]} />
     <rect x={X} y={-500} width={W} height={1400} fill={`url(#${uid}w)`} />
@@ -44,7 +45,7 @@ const Iron: React.FC<SP> = ({ t, uid, o, px, f }) => {
         <rect width={340 * (1 - open)} height={620} fill="#5a5460" stroke={INK} strokeWidth={6} />
         {open < 0.5 && <g><circle cx={170} cy={300} r={70} fill="none" stroke="#2a262f" strokeWidth={20} /><path d="M100,300 H240 M170,230 V370" stroke="#2a262f" strokeWidth={14} />{[60, 180, 440, 560].map((y) => <path key={y} d={`M20,${y} H320`} stroke="#2a262f" strokeWidth={14} />)}</g>}
       </g>
-      {o.dial !== 0 && <Dial x={o.dialX ?? 330} y={o.dialY ?? 450} r={110} g={g} t={t} uid={uid} />}
+      {o.dial !== 0 && (o.vt ?? -999) < 400 && <Dial x={Math.max(o.dialX ?? 330, (o.vl ?? -999) + 170 - px * 0.1)} y={Math.min(660, Math.max(o.dialY ?? 450, (o.vt ?? -999) + 270))} r={110} g={g} t={t} uid={uid} />}
     </Far>
     {/* the red lamp */}
     <path d="M960,-400 V70" stroke={INK} strokeWidth={14} />
@@ -188,7 +189,7 @@ const Macro: React.FC<SP> = ({ t, uid, o }) => {
 
 /** a tall iron meter in the dark: how strong is gravity, from Earth to the neutron star */
 const Ladder: React.FC<SP> = ({ t, uid, o, f, dur }) => {
-  const rows: [string, string, number][] = o.rows ?? [['EARTH', '1x', 0], ['JUPITER', '2.5x', 1], ['FIGHTER PILOT', '9x', 2], ['JOHN STAPP, 1 SECOND', '46x', 3], ['YOU, YEAR 10', '100x', 4]];
+  const rows: [string, string, number][] = o.rows ?? [['EARTH', '1x', 0], ['JUPITER', '2.5x', 1], ['FIGHTER PILOT', '9x', 2], ['JOHN STAPP, PEAK', '46x', 3], ['YOU, YEAR 10', '100x', 4]];
   const hi = o.hi ?? rows.length - 1, k = clamp(f / Math.min(dur * 0.6, 40));
   return <g>
     <rect x={X} y={-500} width={W} height={2100} fill="#100c14" />
