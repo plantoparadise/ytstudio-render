@@ -192,7 +192,10 @@ export async function createScene({ THREE, RoundedBoxGeometry, avatarKit, width,
     if (showHat) at(realHat, showBowl ? V(-0.64, showGreen ? 1.66 : 1.41, -0.74) : V(-0.8, 1.41, -0.72), 0.15, 0.3, 0);
   }
 
-  function update(t) {
+  // faster cut: the slow ends of four shots are skipped (scene times below stay as written)
+  const CUTS = [[1.5, 2.8], [5.1, 5.8], [12.4, 13.2], [20.3, 21.0]];
+  function update(tv) {
+    let t = tv; for (const [a, b] of CUTS) if (t >= a - 1e-6) t += b - a;
     Object.assign(post, { flash: 0, aperture: 0.0007 });
     vis(all, false); vis(props, false); fog.visible = false; pal.hat.visible = false; pal.root.visible = false; pal.root.rotation.set(0, 0, 0);
     for (const g of [room.group, castle, space, volc, field]) g.visible = false;

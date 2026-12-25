@@ -29,10 +29,10 @@
  ],
  "segments": [
   {
-   "pause": 2.8
+   "pause": 1.5
   },
   {
-   "pause": 3.0
+   "pause": 2.3
   },
   {
    "pause": 2.0
@@ -41,7 +41,7 @@
    "pause": 2.4
   },
   {
-   "pause": 3.0
+   "pause": 2.2
   },
   {
    "pause": 2.4
@@ -50,7 +50,7 @@
    "pause": 2.4
   },
   {
-   "pause": 3.0
+   "pause": 2.3
   },
   {
    "pause": 2.0
@@ -75,59 +75,59 @@
  "labels": [
   {
    "from": 0,
-   "to": 2.8,
+   "to": 1.5,
    "text": "Real costume"
   },
   {
-   "from": 2.8,
-   "to": 5.8,
+   "from": 1.5,
+   "to": 3.8,
    "text": "Imagined costume"
   },
   {
-   "from": 5.8,
-   "to": 10.2,
+   "from": 3.8,
+   "to": 8.2,
    "text": "Real costume"
   },
   {
-   "from": 10.2,
-   "to": 13.2,
+   "from": 8.2,
+   "to": 10.4,
    "text": "Imagined costume"
   },
   {
-   "from": 13.2,
-   "to": 18.0,
+   "from": 10.4,
+   "to": 15.2,
    "text": "Real costume"
   },
   {
-   "from": 18.0,
-   "to": 21.0,
+   "from": 15.2,
+   "to": 17.5,
    "text": "Imagined costume"
   },
   {
-   "from": 21.0,
-   "to": 23.0,
+   "from": 17.5,
+   "to": 19.5,
    "text": "Real costume"
   },
   {
-   "from": 23.0,
-   "to": 26.0,
+   "from": 19.5,
+   "to": 22.5,
    "text": "Hussly's costume"
   },
   {
-   "from": 26.0,
-   "to": 29.4,
+   "from": 22.5,
+   "to": 25.9,
    "text": "In Hussly's head",
    "color": "red"
   },
   {
-   "from": 29.4,
-   "to": 31.0,
+   "from": 25.9,
+   "to": 27.5,
    "text": "Hussly's costume"
   }
  ],
  "song": "barn",
  "turn": [
-  23.0,
+  19.5,
   "tender"
  ],
  "calls": [
@@ -137,52 +137,52 @@
    "say"
   ],
   [
-   3.5,
+   2.2,
    "Yaaah!",
    "say"
   ],
   [
-   6.55,
+   4.55,
    "Oh no.",
    "react"
   ],
   [
-   8.1,
+   6.1,
    "I'm an astronaut!",
    "say"
   ],
   [
-   11.1,
+   9.1,
    "Whoa!",
    "react"
   ],
   [
-   14.0,
+   11.2,
    "I can't see!",
    "react"
   ],
   [
-   15.75,
+   12.95,
    "I'm a dragon!",
    "say"
   ],
   [
-   18.9,
+   16.1,
    "Raaawr!",
    "say"
   ],
   [
-   22.25,
+   18.75,
    "Aww.",
    "react"
   ],
   [
-   24.3,
+   20.8,
    "Hey, that's me!",
    "say"
   ],
   [
-   29.6,
+   26.1,
    "Aww, buddy!",
    "say"
   ]
@@ -194,112 +194,107 @@
    0.6
   ],
   [
-   1.6,
-   "real/swoosh",
-   0.4
-  ],
-  [
-   2.8,
+   1.5,
    "real/chimes",
    0.55
   ],
   [
-   3.3,
+   2.0,
    "real/swoosh",
    0.6
   ],
   [
-   4.0,
+   2.7,
    "real/whoomp",
    0.4
   ],
   [
-   6.3,
+   4.3,
    "real/clang",
    0.75
   ],
   [
-   7.85,
+   5.85,
    "real/boing",
    0.45
   ],
   [
-   10.2,
+   8.2,
    "real/whoosh",
    0.6
   ],
   [
-   11.9,
+   9.9,
    "sparkle",
    0.35
   ],
   [
-   13.35,
+   10.55,
    "real/blow",
    0.4
   ],
   [
-   14.65,
+   11.85,
    "swoosh",
    0.45
   ],
   [
-   15.65,
+   12.85,
    "real/steps_short",
    0.5
   ],
   [
-   18.0,
+   15.2,
    "real/whoomp",
    0.55
   ],
   [
-   18.95,
+   16.15,
    "real/ignite",
    0.8
   ],
   [
-   19.2,
+   16.4,
    "real/fire",
    0.75
   ],
   [
-   21.45,
+   17.95,
    "real/blow",
    0.8
   ],
   [
-   21.55,
+   18.05,
    "pop",
    0.6
   ],
   [
-   23.0,
+   19.5,
    "real/boing2",
    0.45
   ],
   [
-   26.0,
+   22.5,
    "real/chimes",
    0.7
   ],
   [
-   26.95,
+   23.45,
    "real/applause",
    0.5
   ],
   [
-   30.6,
+   27.1,
    "pop",
    0.5
   ],
   [
-   31.2,
+   27.7,
    "sparkle",
    0.4
   ],
   [
-   25.45,
+   21.95,
    "cut",
    0.55
   ]
