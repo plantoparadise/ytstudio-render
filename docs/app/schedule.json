@@ -491,7 +491,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/c7d68d9f4830a01ca9f4cc9d84f7bc0ec0fb3563/hx20261225c_5.mp4",
    "size": 2200285,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/c7d68d9f4830a01ca9f4cc9d84f7bc0ec0fb3563/hx20261225c_5.jpg"
+  },
+  {
+   "jid": "hx20261225c_6",
+   "title": "When I was a kid: everything was a toy 🍭",
+   "format": "short",
+   "postAt": "2027-01-13T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225c_6/video.mp4",
+   "duration": 33.8,
+   "status": "ready",
+   "rendered": "2026-12-25T18:20+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/02397c374b7208b59b8f23c649a58dc9ec33c81d/hx20261225c_6.mp4",
+   "size": 2385149,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/02397c374b7208b59b8f23c649a58dc9ec33c81d/hx20261225c_6.jpg"
   }
  ],
- "updated": "2026-12-25T17:32+00:00"
+ "updated": "2026-12-25T18:20+00:00"
 }
