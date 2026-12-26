@@ -547,7 +547,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/a89ae76b58bc303ddb756214204ee25126c6f707/tn20261226.mp4",
    "size": 19846341,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/a89ae76b58bc303ddb756214204ee25126c6f707/tn20261226.jpg"
+  },
+  {
+   "jid": "hx20261226a",
+   "title": "When Dad drives vs Mom vs Hussly 🚗",
+   "format": "short",
+   "postAt": "2026-12-26T16:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261226a/video.mp4",
+   "duration": 22.9,
+   "status": "ready",
+   "rendered": "2026-12-26T09:01+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/25718ca45cb9b407f32177f6df9b6fa37dcbb44a/hx20261226a.mp4",
+   "size": 2025134,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/25718ca45cb9b407f32177f6df9b6fa37dcbb44a/hx20261226a.jpg"
   }
  ],
- "updated": "2026-12-26T08:55+00:00"
+ "updated": "2026-12-26T09:01+00:00"
 }
