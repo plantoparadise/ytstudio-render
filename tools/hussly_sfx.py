@@ -93,6 +93,7 @@ def glitch(d=0.35):
     for i in range(7):
         a, b = int(rng.uniform(0, d - 0.05) * SR), int(rng.uniform(0.02, 0.06) * SR)
         f = rng.uniform(300, 2600)
+        b = min(b, len(x) - a)  # the last blip may run past the end
         x[a:a + b] += np.sign(np.sin(2 * np.pi * f * t[:b])) * rng.uniform(0.3, 0.7)
     return _st(_lp(x, 0.6) * _env(len(t), 0.002, 0.05), 0.01)
 
