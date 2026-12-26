@@ -574,7 +574,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/1efa0649223751a3242920dcba4ea9b4ae6747af/tn20261226.mp4",
    "size": 19918841,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/1efa0649223751a3242920dcba4ea9b4ae6747af/tn20261226.jpg"
+  },
+  {
+   "jid": "hx20261226c_2",
+   "title": "Cleaning 10 minutes before Mom is home 🧦",
+   "format": "short",
+   "postAt": "2027-01-15T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261226c_2/video.mp4",
+   "duration": 40.8,
+   "status": "ready",
+   "rendered": "2026-12-26T14:56+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/8a4415355afda28dd805aab3e6b81abb5e713aa8/hx20261226c_2.mp4",
+   "size": 2835368,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/8a4415355afda28dd805aab3e6b81abb5e713aa8/hx20261226c_2.jpg"
   }
  ],
- "updated": "2026-12-26T14:23+00:00"
+ "updated": "2026-12-26T14:56+00:00"
 }
