@@ -513,14 +513,14 @@
    "format": "long",
    "postAt": "2026-12-29T19:00:00Z",
    "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261230/video.mp4",
-   "duration": 610.5666666666667,
+   "duration": 610.6,
    "status": "ready",
-   "rendered": "2026-12-25T18:51+00:00",
+   "rendered": "2026-12-26T00:23+00:00",
    "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20261230/thumb.jpg",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/e0b9a16a1853c1e9a0587aa3b066537c7fa6a959/lab20261230.mp4",
-   "size": 28872551,
-   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/e0b9a16a1853c1e9a0587aa3b066537c7fa6a959/lab20261230.jpg"
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/8edb1ac2bfd2bd9c01662f41eaef4cb727ceb2ca/lab20261230.mp4",
+   "size": 28824883,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/8edb1ac2bfd2bd9c01662f41eaef4cb727ceb2ca/lab20261230.jpg"
   }
  ],
- "updated": "2026-12-25T23:46+00:00"
+ "updated": "2026-12-26T00:23+00:00"
 }
