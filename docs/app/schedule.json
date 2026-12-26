@@ -535,20 +535,6 @@
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/34b5179eb82d8ea96ed0249276ad7528008d6601/hx20261226c.jpg"
   },
   {
-   "jid": "tn20261226",
-   "title": "What If You Could See How Often Everyone Lied to You?",
-   "format": "long",
-   "postAt": "2026-12-27T19:00:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/tn20261226/video.mp4",
-   "duration": 484.56666666666666,
-   "status": "ready",
-   "rendered": "2026-12-26T04:09+00:00",
-   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/tn20261226/thumb.jpg",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/a89ae76b58bc303ddb756214204ee25126c6f707/tn20261226.mp4",
-   "size": 19846341,
-   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/a89ae76b58bc303ddb756214204ee25126c6f707/tn20261226.jpg"
-  },
-  {
    "jid": "hx20261226a",
    "title": "When Dad drives vs Mom vs Hussly 🚗",
    "format": "short",
@@ -574,7 +560,21 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/cd6c75bbce4e85cc8659f4fdaeea7b67c0c55703/lab20261231.mp4",
    "size": 30377177,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/cd6c75bbce4e85cc8659f4fdaeea7b67c0c55703/lab20261231.jpg"
+  },
+  {
+   "jid": "tn20261226",
+   "title": "What If You Could See How Often Everyone Lied to You?",
+   "format": "long",
+   "postAt": "2026-12-27T19:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/tn20261226/video.mp4",
+   "duration": 484.53333333333336,
+   "status": "ready",
+   "rendered": "2026-12-26T10:44+00:00",
+   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/tn20261226/thumb.jpg",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/1efa0649223751a3242920dcba4ea9b4ae6747af/tn20261226.mp4",
+   "size": 19918841,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/1efa0649223751a3242920dcba4ea9b4ae6747af/tn20261226.jpg"
   }
  ],
- "updated": "2026-12-26T10:10+00:00"
+ "updated": "2026-12-26T10:44+00:00"
 }
