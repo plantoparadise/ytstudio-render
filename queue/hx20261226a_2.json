@@ -1,0 +1,259 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261226a_2",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 23,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Me vs Mom: cutting onions 🧅",
+ "caption": "Send this to your mom who never cries at onions.",
+ "description": "Send this to your mom who never cries at onions.",
+ "hashtags": [
+  "#mom",
+  "#onion",
+  "#relatable",
+  "#funny",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "me vs mom",
+  "cutting onions",
+  "relatable",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 37.4
+  }
+ ],
+ "story": [
+  "The farmer chops one red onion and immediately cries fountains of tears.",
+  "He puts on swimming goggles and chops again: the goggles fill up with tears.",
+  "He puts a fish bowl over his head as a helmet: it fills with tears and a goldfish swims in it. He gives up.",
+  "Mom chops ten onions in a row without blinking and holds one right at her eye: Mmm, fresh. The farmer is shocked.",
+  "Hussly raises the knife at a little onion with a green sprout. It opens its eyes and cries. Now Mom cries, hugs the onion, and the farmer complains. Hussly hands the onion a tissue."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 19.2,
+   "text": "Me"
+  },
+  {
+   "from": 19.2,
+   "to": 27.5,
+   "text": "Mom"
+  }
+ ],
+ "song": "barn",
+ "turn": [
+  27.5,
+  "sneaky"
+ ],
+ "calls": [
+  [
+   0.6,
+   "Ow! My eyes!",
+   "react"
+  ],
+  [
+   4.75,
+   "Goggles!",
+   "react"
+  ],
+  [
+   8.25,
+   "No, no, no!",
+   "react"
+  ],
+  [
+   10.45,
+   "Helmet!",
+   "react"
+  ],
+  [
+   14.15,
+   "Help me!",
+   "react"
+  ],
+  [
+   17.1,
+   "I give up.",
+   "react"
+  ],
+  [
+   24.3,
+   "Mmm. Fresh.",
+   "woman"
+  ],
+  [
+   26.4,
+   "WHAT?!",
+   "react"
+  ],
+  [
+   30.8,
+   "Aww, poor baby!",
+   "woman"
+  ],
+  [
+   33.45,
+   "NOW you cry?!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.17,
+   "real/crunch",
+   0.9
+  ],
+  [
+   0.65,
+   "real/pour",
+   0.4
+  ],
+  [
+   4.6,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   6.25,
+   "real/slap",
+   0.45
+  ],
+  [
+   7.07,
+   "real/crunch",
+   0.8
+  ],
+  [
+   7.7,
+   "real/pour",
+   0.55
+  ],
+  [
+   9.4,
+   "splat",
+   0.5
+  ],
+  [
+   12.05,
+   "real/clang",
+   0.45
+  ],
+  [
+   12.87,
+   "real/crunch",
+   0.8
+  ],
+  [
+   13.65,
+   "real/pour",
+   0.65
+  ],
+  [
+   14.6,
+   "real/bubble",
+   0.6
+  ],
+  [
+   16.6,
+   "splat",
+   0.8
+  ],
+  [
+   20.34,
+   "real/crunch",
+   0.55
+  ],
+  [
+   20.84,
+   "real/crunch",
+   0.55
+  ],
+  [
+   21.34,
+   "real/crunch",
+   0.55
+  ],
+  [
+   21.84,
+   "real/crunch",
+   0.55
+  ],
+  [
+   22.59,
+   "real/crunch",
+   0.6
+  ],
+  [
+   23.3,
+   "real/whoosh",
+   0.3
+  ],
+  [
+   25.3,
+   "real/chimes",
+   0.35
+  ],
+  [
+   26.4,
+   "real/boing",
+   0.5
+  ],
+  [
+   27.55,
+   "real/steps_short",
+   0.4
+  ],
+  [
+   28.0,
+   "real/swoosh",
+   0.4
+  ],
+  [
+   28.62,
+   "pop",
+   0.8
+  ],
+  [
+   29.0,
+   "cut",
+   1.6
+  ],
+  [
+   29.3,
+   "real/pour",
+   0.5
+  ],
+  [
+   29.35,
+   "sadhorn",
+   0.4
+  ],
+  [
+   35.0,
+   "real/swoosh",
+   0.3
+  ],
+  [
+   35.65,
+   "real/blow",
+   0.9
+  ],
+  [
+   36.15,
+   "ding",
+   0.6
+  ]
+ ],
+ "postAt": "2026-12-27T16:00:00Z"
+}
