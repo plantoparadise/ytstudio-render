@@ -1,0 +1,203 @@
+{"title": "What If You Could See How Often Everyone Lied to You?", "speed": 1.04, "tags": ["what if", "lie count", "animation", "story", "school story"], "categoryId": "27", "hashtags": ["#whatif", "#animation", "#liecount"], "thumb": {"layout": "sign", "a": "", "b": "", "place": "kitchen", "cast": "hero@1330,1330*1.9:shock:idle:-.3 mom@840,1560*2.7:happy:carry:.3 #count=2,417@850,150*2.3"}, "description": "What if you could see how often everyone lied to you? On Monday your mom hugs you, and a red number is floating over her head. It says two thousand four hundred and seventeen.\n\nThe meanest girl in your class has a big green zero. Your mom's sleeves smell like lemon. And every night at exactly 8:45, her number goes up by one. To find out why, you have to follow her in your pajamas.\n\nWould you want to see everyone's lie count? Tell us in the comments.\n\nIs any of this real? The facts in this episode:\n- In a 2002 study by Robert Feldman and his team, about 60 percent of people lied at least once during a ten minute conversation. Wikipedia, \"Robert S. Feldman,\" and \"Lie.\"\n- A polygraph, or lie detector, does not detect lies directly. It records things like heart rate, breathing and sweating. Wikipedia, \"Polygraph.\""}
+---
+=kitchen
+Your mom is hugging you, and over her head it says two thousand, four hundred and seventeen. | w2 | hero@1070:shock:idle:-.3 mom@890:happy:carry:.3 #count=2,417@890,360 | Sding.16 H.3
+It's red. It glows. And it was not there when you went to bed. | i900,400,2.2 | #count=2,417@900,360 mom@900:happy:idle:.3
+Then it blinks, and a tiny line appears under it. Times lied to you. | i900,440,2 | #count=2,417@900,360 #sign=LIES_TO_YOU@900,480*.6 mom@900:happy:idle:.3 | Stick.2
+To you. Only you. | w2 | mom@900:happy:carry:.4 hero@1060:scared:idle:-.4 #count=2,417@900,360 | H.3
+MOM: Good morning, my favorite person. | m900 | 
+Her sleeves smell like lemon. Remember that. | i960,640,1.9 | mom@900:happy:carry:.4 hero@1060:neutral:idle:-.4 #count=2,417@900,360
+By Friday night, you'll know what the biggest lie in that number is. | w | mom@700:happy:idle:.3 hero@1250:neutral:idle:-.4 #count=2,417@700,360 #table@1250,980 | Swhoosh.1
+And you'll wish you had guessed it sooner. | m1250 | mom@700:happy:idle:.3 hero@1250:sad:idle:-.4 #count=2,417@700,360
+MOM: I made you pancakes. The last three. | m700 | mom@760:happy:holdout:.4+soup hero@1200:neutral:idle:-.4 #count=2,417@760,360 #table@1200,980
+HERO: What about you? | m1200 | 
+MOM: Oh, I already ate. | m760 | mom@760:happy:wave:.4 hero@1200:neutral:idle:-.4 #count=2,417@760,360 #table@1200,980
+Ding. | i760,450,2.1 | mom@760:happy:idle:.3 #count=2,418@760,360 | Sding.3 H.3
+You almost drop your fork. | m1200 | mom@760:happy:idle:.4 hero@1200:shock:fork:-.4 #count=2,418@760,360 #table@1200,980 | Spop
+HERO: Did you sleep okay? | m1200 | 
+MOM: Like a baby. | m760 | mom@760:chill:hips:.4 hero@1200:scared:idle:-.4 #count=2,418@760,360 #table@1200,980
+Two thousand, four hundred and nineteen. | i760,450,2.1 | mom@760:chill:idle:.3 #count=2,419@760,360 | Sding.3 H.3
+Your mom. The woman who cried when you lost a mitten. | w2 | mom@760:happy:idle:.4 hero@1200:sad:idle:-.4 #count=2,419@760,360 #table@1200,980
+By the door, her shoes are still wet. It didn't rain. | i960,800,2 | #drop=water@830,900*.7 #drop=water@1090,900*.7 | Spop.15
+Next to them is a key with a yellow tag you've never seen. | i960,780,2.4 | #promise=NO._12@960,790*.8
+=bedroom
+You run to the mirror to check your own head. | w2 | #mirror@1150,800 hero@700:scared:walk:.5>850 | Swhoosh.1
+Nothing. No number. The thing only counts what other people tell you. | m900 | #mirror@1150,800 hero@850:neutral/chill:idle:.5 #sign=?@1150,300
+So you're safe. Everybody else is not. | c850 | hero@850:smug:idle:.2 | Sding.12
+=class day=MONDAY
+At school, everybody has a number. | w | teacher@380:happy:idle:.3 #count=31@380,370 friend@900:neutral:idle #count=8@900,470 girl@1550:neutral:idle:-.3 crowd:3@1100-1330,930:happy hero@640:shock:idle | Swhoosh.1
+Your teacher has thirty-one. | m380 | teacher@380:happy:holdout:.3+paper #count=31@380,370 hero@800:neutral:idle:-.4
+TEACHER: I loved reading your essay. | m380 | 
+Thirty-two. | i380,460,2.1 | teacher@380:happy:idle:.3 #count=32@380,370 | Sding.25
+The boy who borrows your eraser has eight. | m900 | friend@900:happy:wave:.2 #count=8@900,470 hero@1350:neutral:idle:-.4
+FRIEND: I'll give it back tomorrow. | m900 | 
+Nine. | i900,560,2.1 | friend@900:happy:idle #count=9@900,470 | Sding.25
+This is normal. In 2002, a scientist named Robert Feldman filmed strangers chatting for ten minutes. | w2 | hero@600:neutral:idle:.4 friend@1150:happy:wave:-.4 girl@1500:happy:idle:-.4 #sign=2002@950,300 | Stick.2
+About six out of ten of them lied at least once. | m1300 | hero@600:shock:idle:.4 friend@1150:happy:hips:-.4 girl@1500:smug:wave:-.4 #sign=6_OF_10@950,300
+So you're ready for one person to have a number as long as a phone number. | w2 | hero@700:smug:hips:.4 crowd:3@1200-1700,930:neutral #sign=VERA?@700,300
+Vera. The meanest girl in your class. | w | girl@1100:angry:cross:-.3 hero@500:scared:idle:.4 crowd:2@1600-1800,930:scared | Srumble.15
+Last week she said your laugh sounds like a goose. | m1100 | girl@1100:smug:point:-.5 hero@600:sad:idle:.4
+You look up. Zero. | i1100,550,2.0 | girl@1100:angry:idle:-.3 #count=0@1100,470 | Sding.3 H.5
+A big, green, perfect zero. | i1100,550,2.1 | girl@1100:angry:idle:-.3 #count=0@1100,470
+GIRL: Stop staring. Your hair looks like a broom. | m1100 | girl@1100:angry:cross:-.5 hero@600:shock:idle:.4 #count=0@1100,470
+You check your hair. It does look like a broom. | m600 | 
+GIRL: And your mom says you're a genius. She's wrong. | m1100 | girl@1100:smug:hips:-.5 hero@600:shock:idle:.4 #count=0@1100,470
+Still zero. | i1100,550,2.1 | girl@1100:smug:idle:-.3 #count=0@1100,470 | H.3
+Wait. How does Vera know what your mom says? | m600 | girl@1100:smug:idle:-.5 hero@600:scared:idle:.4 #count=0@1100,470 | Stick.3
+=gym
+In gym, you almost slip. The floor is shining like a mirror. | w2 | hero@800:shock:panic:.3 girl@1350:neutral:idle:-.4 #count=0@1350,470 #drop=water@760,950*.8 | Swhoosh.2
+It smells like lemon. Just like your mom's sleeves. You don't notice. | i960,860,1.6 | #drop=water@900,900*.8 #drop=water@1100,940*.6 | Stick.2
+GIRL: Careful. Somebody worked really hard on that floor. | m1350 | hero@800:neutral:idle:.4 girl@1350:angry:cross:-.4 #count=0@1350,470
+HERO: It's a floor, Vera. | m800 | hero@800:smug:hips:.4 girl@1350:angry:idle:-.4 #count=0@1350,470
+She throws the ball at you. Hard. | w | hero@700:shock:idle:.5 girl@1450:angry:reach:-.5 #ball@1300,600>800 #count=0@1450,470 | Sboom.2 shake
+=cafe
+At lunch, you try to make her lie. It's for science. | w2 | #table@960,980 girl@1200:neutral:fork:-.4 hero@700:smug:hips:.4 #count=0@1200,470 | Swhoosh.1
+HERO: Do you like my new shirt? | m700 | 
+GIRL: No. | m1200 | girl@1200:neutral:idle:-.4 hero@700:smug:hips:.4 #count=0@1200,470
+HERO: Am I your favorite person? | m700 | girl@1200:neutral:idle:-.4 hero@700:happy:wave:.4 #count=0@1200,470
+GIRL: You're not in my top one hundred. | m1200 | girl@1200:smug:cross:-.4 hero@700:sad:idle:.4 #count=0@1200,470
+Zero, zero, zero. It's the most honest number in the building. | i1200,550,2.0 | girl@1200:smug:idle:-.4 #count=0@1200,470
+Then you open your lunch box. There's a note inside. | m700 | hero@700:neutral:holdout:.3+paper #table@700,980 | Spaper.3
+I had a big lunch too, it says. | i960,540,1.3 | #note=Enjoy!/I_had_a_big/lunch_too._Mom@960,540
+Notes don't ding. But you just saw that kitchen. There was nothing left. | m700 | hero@700:sad:holdout:.3+paper #table@700,980 | H.3
+=hall
+After lunch you notice something worse. | w2 | hero@600:scared:idle:.4 friend@1050:happy:wave:-.3 teacher@1450:happy:idle:-.4 #count=9@1050,470 #count=32@1450,370 | Swhoosh.1
+The nicer somebody is to you, the bigger the number. | m1250 | hero@600:sad:idle:.4 friend@1050:happy:idle:-.3 teacher@1450:happy:wave:-.4 #count=9@1050,470 #count=32@1450,370
+The boy who shares his chips has fifty. The boy who steps on your feet has two. | w | friend@700:happy:holdout:.3+pizza bully@1300:angry:cross:-.3 #count=50@700,470 #count=2@1300,450 | Spop.2
+And nobody in the whole school comes close to your mom. | c600 | hero@600:scared:idle:.3 | H.4
+=living day=MONDAY_NIGHT
+You start a chart. Every ding, you write down the time. | w2 | hero@800:angry:holdout:.4+paper mom@1500:happy:idle:-.4 #count=2,421@1500,370 #clock=5:00@520,300 | Swhoosh.08
+MOM: No, I don't want the last cookie. | m1500 | hero@800:shock:idle:.4 mom@1500:happy:wave:-.4 #count=2,421@1500,370
+Ding. Twenty-two. | i1500,450,2.1 | mom@1500:happy:idle:-.4 #count=2,422@1500,370 | Sding.25
+MOM: Of course your sock puppet is scary. | m1500 | hero@800:neutral:holdout:.4+paper mom@1500:scared:panic:-.4 #count=2,422@1500,370
+Ding. That one hurts a little. | m800 | hero@800:sad:idle:.4 mom@1500:happy:idle:-.4 #count=2,423@1500,370 | Sding.25
+A real lie detector can't actually see lies. It measures your heartbeat, your breathing and your sweat. | w2 | hero@800:neutral:holdout:.4+paper mom@1500:happy:idle:-.4 #count=2,423@1500,370 #sign=BEEP_BEEP@900,300 | Sbuzz.08
+Yours never misses. You hate how good it is. | m800 | hero@800:sad:holdout:.4+paper mom@1500:happy:idle:-.4 #count=2,423@1500,370
+Then, at eight forty-five, she kisses your head and yawns. | w2 | mom@1050:chill:reach:-.4 hero@850:neutral:idle:.4 #count=2,423@1050,370 #clock=8:45@500,300
+MOM: Night, baby. I'm going to bed too. | m1050 | 
+Ding. | i500,300,2 | #clock=8:45@500,300 | Sding.3 H.4
+=kitchen day=TUESDAY
+On Tuesday morning, she pours orange juice into your cereal. | w2 | mom@850:chill:holdout:.4+jar hero@1200:shock:idle:-.4 #table@1100,980 #count=2,431@850,360 | Ssplash.15
+Her eyes are only half open. | m850 | mom@850:chill:idle:.3 #count=2,431@850,330
+MOM: It's a new recipe. I meant to do that. | m850 | mom@850:happy:hips:.4 hero@1200:neutral:idle:-.4 #table@1100,980 #count=2,431@850,360
+Ding, ding. Two for one. | i850,450,2.1 | #count=2,433@850,360 | Sding.3
+HERO: Mom, are you okay? | m1200 | mom@850:happy:idle:.4 hero@1200:sad:idle:-.4 #count=2,433@850,360
+MOM: Me? I've never felt better. | m850 | mom@850:happy:cheer:.2 hero@1200:sad:idle:-.4 #table@1100,980 #count=2,434@850,360 | Sding.25
+=bedroom night day=TUESDAY_NIGHT
+On Tuesday, she says it again, at eight forty-five. Ding. | w2 | mom@760:chill:wave:.3 hero@1200,1120:neutral:lie #bed@1340,960 #blanket@1340,960^ #count=2,436@760,370 #clock=8:45@400,300 | Sding.25
+On Wednesday, same words. Same minute. Ding. | m760 | mom@760:happy:wave:.3 hero@1200,1120:smug:lie #bed@1340,960 #blanket@1340,960^ #count=2,449@760,370 #clock=8:45@400,300 | Sding.25
+A lie on a schedule is not a normal lie. | c1200 | hero@1200,1120:scared:lie #bed@1340,960 #blanket@1340,960^
+So at nine, you tiptoe down the dark hall and open her door. | w2 | #door@500,930 hero@850:scared:walk:-.4>700 | Screak.3
+She's asleep. You can see the big lump under the blanket. | w | #bed@1000,960 #pillows@1010,780 #blanket@1000,960 hero@400:chill:idle:.4
+HERO: Mom? | c400 | #bed@1000,960 #pillows@1010,780 #blanket@1000,960 hero@400:neutral:wave:.4
+You pull the blanket back. Three pillows and a winter coat. | i1000,800,1.5 | #bed@1000,960 #pillows@1010,740 | Spoof.35 H.4
+Her wet shoes are gone. So is the yellow key. | c400 | #bed@1000,960 hero@500:shock:panic:.3
+=street night
+So you pull your coat on over your space pajamas, and you run. | w2 | hero@700:scared:walk:.5>1100 | Swhoosh.15
+Far ahead, under a streetlight, there's a red number, bobbing along. | w | hero@300:shock:idle:.5 mom@1500,850*.6:neutral:walk:.5>1750 #count=2,449@1500,480*.7>1750
+It's the one good thing about this. She is very easy to follow. | m400 | hero@400:smug:walk:.5>600 mom@1650,850*.5:neutral:walk:.5 #count=2,449@1650,540*.6
+She doesn't go to a party. She doesn't go to a secret spy base. | w2 | hero@600:neutral:idle:.4 mom@1350:sad:walk:.4>1500 #count=2,449@1350,360>1500
+She goes to your school. | w | mom@1300:neutral:walk:.4>1600 #count=2,449@1300,360>1600 hero@400:shock:idle:.5 #sign=SCHOOL@1600,250 | Srumble.12
+=hallnight
+The hall is dark, the floor is wet, and everything smells like lemon. | w | mom@1250:sad:holdout:-.3+mop #bucket@1550,880 #count=2,449@1250,360 | Ssplash.12
+Your mom is mopping your school. | m1250 | mom@1250:sad:holdout:-.3+mop #bucket@1550,880 #count=2,449@1250,360 | H.4
+She stops to rub her back. She looks about a hundred years old. | m1250 | mom@1250:sad:sad:-.2 #count=2,449@1250,330
+You're about to run to her. Then somebody else does it first. | w2 | mom@1300:sad:holdout:-.3+mop #count=2,449@1300,360 hero@300:shock:walk:.5>450 | Screak.2
+GIRL: Hi, Mrs. M! Did you bring the sandwich? | w | mom@1300:happy:holdout:-.3+mop girl@850:happy:wave:.4 hero@300:shock:idle:.5 #count=2,449@1300,360 #count=0@850,470 | Spop.3
+MOM: Extra pickles. | m1100 | mom@1250:happy:holdout:-.4+pizza girl@900:happy:reach:.4 #count=2,449@1250,360 #count=0@900,470
+Vera. The goose laugh girl. She's hugging your mom. | i900,600,1.6 | mom@1100:happy:carry:-.4 girl@900:happy:idle:.3 #count=0@900,470 #count=2,449@1180,360
+You make a sound like a kettle. | c300 | hero@350:shock:panic:.3 | Sbuzz.15 shake
+GIRL: Oh no. Not you. Not in the daytime AND the night. | m700 | girl@750:angry:cross:-.5 hero@350:shock:idle:.5 mom@1400:shock:idle:-.4 #count=0@750,470 #count=2,449@1400,360
+Here's what you didn't know. Vera's dad fixes the school boiler at night. | w2 | #chair@800,980 girl@800:neutral:sit:-.3 shopkeeper@1450:happy:wave:-.4 #count=2@1450,370 #count=0@800,500
+There's nobody at home, so she does her homework on the stairs. | m800 | #desk@900,980 girl@800:sad:holdout:.3+paper #count=0@800,470 #clock=9:30@1400,300
+For six weeks, she has had one person to talk to. Yours. | m1150 | #desk@700,980 girl@700:happy:holdout:.4+paper mom@1200:happy:holdout:-.4+mop #count=0@700,470 #count=2,449@1200,360
+GIRL: Around midnight she sits on the stairs and falls asleep. I wake her up. | w2 | #chair@760,960 mom@760:chill:sit:.2 girl@1150:sad:reach:-.5 #clock=12:00@1500,300 #count=2,449@760,420 #count=0@1150,470 | Stick.2
+GIRL: Every single night. Somebody has to. | m1150 | girl@1150:sad:idle:-.3 #count=0@1150,470
+You thought Vera went home and practiced being mean. | m500 | hero@500:shock:idle:.4 girl@1200:neutral:holdout:-.4+paper #count=0@1200,470
+HERO: Then why are you so mean to me? | m400 | hero@450:angry:hips:.4 girl@1000:angry:cross:-.4 #count=0@1000,470
+GIRL: Because she talks about you. All night. Every night. | m1000 | 
+GIRL: My kid draws rockets. My kid reads in the bath. My kid can burp the alphabet. | m1000 | girl@1000:angry:point:-.5 hero@450:shock:sad:.4 #count=0@1000,470
+GIRL: Six weeks of you! I know your shoe size! | m1000 | girl@1000:angry:panic:-.5 hero@450:shock:idle:.4 #count=0@1000,470 | shake
+And the number over her head stays perfectly green. | i1000,550,2.1 | girl@1000:angry:idle:-.3 #count=0@1000,470 | Sding.12
+MOM: Sweetie. You're supposed to be in bed. | m1300 | mom@1300:scared:holdout:-.4+mop hero@700:neutral:idle:.4 #count=2,449@1300,360 #bucket@1620,880
+HERO: So are you. | m700 | mom@1300:sad:holdout:-.4+mop hero@700:angry:cross:.4 #count=2,449@1300,360 | H.4
+HERO: Why are you mopping? | m700 | 
+MOM: Oh, this? I just like it. | m1300 | mom@1300:happy:hips:-.4 hero@700:angry:idle:.4 #count=2,449@1300,360
+Ding. | i1300,450,2.1 | #count=2,450@1300,360 | Sding.35 H.3
+GIRL: She's saving for your space camp, genius. | m900 | girl@900:angry:point:.4 mom@1400:shock:idle:-.4 hero@400:shock:idle:.4 #count=0@900,470 #count=2,450@1400,360 | Sboom.15 H.5
+=kitchen day=SIX_WEEKS_AGO
+And now you remember. | w2 | hero@700:happy:holdout:.4+paper=CAMP mom@1250:happy:idle:-.4 | Swhoosh.15
+It's still on the fridge. Space camp. Six hundred and forty dollars. | i960,540,1.4 | #note=SPACE_CAMP/*_*_*/$640@960,540 | Spaper.3
+HERO: Can we afford it? It's okay if we can't. | c700 | hero@700:scared:idle:.4 mom@1250:happy:idle:-.4 #table@1500,980
+She had just opened a bill. She put a plate on top of it. | i1500,800,2 | #table@1500,980 #paper=BILL@1500,800~15 #dishes@1500,790*.9 | Stick.2
+MOM: Easily. We've got plenty. | c1250 | hero@700:happy:idle:.4 mom@1250:happy:wave:-.4 #table@1500,980
+That's it. That's the big one. | i1250,430,2 | mom@1250:happy:idle:-.4 | Sboom.2 H.4
+You said yay, and went to play. | m700 | hero@700:happy:cheer:.2 mom@1250:sad:idle:-.4 #table@1500,980 | H.3
+=hallnight
+Forty-one nights of mopping since then. Nine more to go. | w2 | mom@1100:sad:holdout:-.3+mop #bucket@1450,880 #count=2,450@1100,360 #sign=41_NIGHTS@500,300 | Stick.2
+MOM: Don't make that face. I'm not even tired. | m1100 | mom@1100:happy:idle:-.3 #count=2,450@1100,360
+Ding. | i1100,450,2.1 | #count=2,451@1100,360 | Sding.3
+And now you see what's in that number. | w | mom@960:happy:idle:.2 #count=2,451@960,360 hero@400:sad:idle:.4 | H.3
+I love the macaroni necklace. I'm not cold, take my jacket. The dentist will be quick. | i960,500,1.3 | #promise=I_LOVE_IT@500,450*1.5 #promise=I'M_NOT/COLD@960,620*1.5 #promise=IT_WON'T/HURT@1420,450*1.5 | Spaper.3
+About a thousand of them are just three words. I'm not tired. | i960,540,1.4 | #promise=I'M_NOT/TIRED@660,480*1.4 #promise=I'M_NOT/TIRED@1000,600*1.6 #promise=I'M_NOT/TIRED@1300,440*1.3 | H.5
+It's not a list of tricks. It's a list of every time she picked you. | m960 | mom@960:sad:holdout:.2+mop #count=2,451@960,360 | H.5
+=street night
+You walk home alone, and you count. | w2 | hero@700:sad:walk:.4>1000 | Swhoosh.08
+She gets home after midnight. She gets up at six to make your pancakes. | m1000 | hero@1000:sad:sad:.2 #clock=6:00@1450,400
+The last three pancakes. And she already ate. | c1000 | hero@1000:sad:idle:.1 | H.5
+=bedroom day=WEDNESDAY_MORNING
+Now you have to stop her. And you have a great idea. | w2 | hero@700:angry:hips:.3 #bed@1340,960 #blanket@1340,960^ | Swhoosh.1
+You'll do what she does. You'll lie. | c700 | hero@700:smug:idle:.3 | Sding.12
+=kitchen
+HERO: Mom, I don't want to go to space camp. | m700 | hero@700:chill:cross:.4 mom@1250:shock:holdout:-.4+soup #table@960,980
+HERO: Space is boring. It's mostly nothing. | c700 | hero@700:chill:wave:.4 mom@1250:shock:idle:-.4 #table@960,980
+You take your rocket drawing and drop it in the trash. | i960,800,1.8 | #bucket@960,900*1.5 #paper=ROCKET@960,740~25 | Spaper.35
+You're amazing. You don't even blink. | c700 | hero@700:smug:idle:.4
+MOM: Oh. Okay. Good. That's totally fine. | m1250 | hero@700:neutral:idle:.4 mom@1250:sad:idle:-.4 #count=2,455@1250,360 | H.3
+Ding. Ding. Ding. | i1250,450,2.1 | #count=2,458@1250,360 | Sding.35
+She believes you. That's the problem. | w2 | #chair@1250,960 hero@700:neutral/sad:idle:.4 mom@1250:sad:sit:-.3 #table@960,980 #count=2,458@1250,420 | H.4
+That night, she doesn't mop. She sits at the table and holds your drawing. | w | #chair@960,960 mom@960:sad:holdout:.1+paper=ROCKET #count=2,458@960,420 #clock=9:00@1450,300 | Stick.3
+=class day=THURSDAY
+GIRL: You lied to her. | m1100 | girl@1100:angry:cross:-.4 hero@600:sad:idle:.4 #desk@600,1000 #count=0@1100,470
+HERO: To help her! | m600 | girl@1100:angry:cross:-.4 hero@600:angry:panic:.4 #count=0@1100,470
+GIRL: She thinks you stopped wanting things because of her. | m1100 | girl@1100:sad:idle:-.4 hero@600:shock:idle:.4 #count=0@1100,470 | H.5
+You open your mouth, and nothing comes out. | c600 | hero@600:sad:sad:.2 | H.5
+GIRL: If she could see numbers, what would yours say? | m1100 | girl@1100:neutral:point:-.4 hero@600:scared:idle:.4 #count=0@1100,470
+I love the sweater. I wasn't scared. I did brush my teeth. | w2 | hero@600:sad:idle:.3 #promise=I_BRUSHED@1100,420*1.3 #promise=GREAT/SWEATER@1450,560*1.3 #promise=NOT/SCARED@1500,330*1.3 | Spaper.3
+It would be a very big number. | i600,550,2.0 | hero@600:sad:idle:.3 #count=?@600,470 | Sding.15 H.4
+=hallnight day=FRIDAY_NIGHT
+So on Friday, you walk into the school at nine, carrying your own mop. | w | hero@400:angry:holdout:.4+mop>750 mom@1350:shock:holdout:-.3+mop #count=2,458@1350,360 #bucket@1620,880 | Sriser.2
+MOM: What are you doing here? | m1350 | hero@750:neutral:holdout:.4+mop mom@1350:shock:idle:-.4 #count=2,458@1350,360
+HERO: I lied. I love space. I love it so much. | m750 | hero@750:sad:idle:.4 mom@1350:shock:idle:-.4 #count=2,458@1350,360
+HERO: I also hate that you're tired. Both. So I'm helping. | m750 | hero@750:angry:holdout:.4+mop mom@1350:sad:idle:-.4 #count=2,458@1350,360 | H.3
+No ding. Not for her, and not inside you. | w2 | hero@750:neutral:idle:.4 mom@1350:sad:idle:-.4 #count=2,458@1350,360 | H.5
+MOM: You have school. Go home. | m1350 | mom@1350:angry:point:-.5 hero@750:angry:cross:.4 #count=2,458@1350,360
+HERO: I'm at school. | m750 | hero@750:smug:hips:.4 mom@1350:shock:idle:-.4 #count=2,458@1350,360 | Spop
+GIRL: She's got you there, Mrs. M. | w | hero@600:smug:holdout:.4+mop girl@1000:smug:holdout:.3+mop mom@1450:chill:idle:-.4 #count=0@1000,470 #count=2,458@1450,360
+So now there are three mops. | w | hero@500:happy:holdout:.4+mop>800 girl@950:neutral:holdout:.3+mop>1200 mom@1450:happy:holdout:-.3+mop #bucket@200,880 | Ssplash.2
+You knock over the bucket in the first minute. | w | hero@600:shock:panic:.3 girl@1000:angry:cross:-.4 mom@1450:shock:idle:-.4 #bucket@760,900 #drop=water@860,900 #drop=water@660,960 #count=0@1000,470 #count=2,458@1450,360 | Ssplash.3 shake
+MOM: That's fine. That happens to me all the time. | m1450 | 
+Ding. | i1450,450,2.1 | #count=2,459@1450,360 | Sding.25
+GIRL: You mop like a worm. | m950 | hero@600:sad:holdout:.4+mop girl@1000:smug:point:-.5 #count=0@1000,470
+Zero. You do mop like a worm. | i1000,550,2.1 | girl@1000:smug:idle:-.3 #count=0@1000,470 | H.3
+MOM: I'm so annoyed that you're both here. | m1300 | mom@1300:happy:holdout:-.3+mop hero@600:happy:idle:.4 girl@950:happy:idle:.3 #count=2,459@1300,360
+Ding. It's the best one you've ever heard. | i1300,450,2.1 | #count=2,460@1300,360 | Sding.35 H.5
+=hallnight day=NINE_NIGHTS_LATER
+Nine nights later, the floor shines like a mirror, and the camp is paid for. | w | hero@600:happy:cheer:.2 girl@1000:happy:cheer:-.2 mom@1400:happy:wave:-.3 #note=PAID!@960,200*.5 | Sding.2
+You sit down on the stairs, with a sandwich each. | w2 | #table@960,1060 hero@650:happy:sit:.4+pizza mom@960:chill:sit:.1 girl@1280:happy:sit:-.4+pizza #count=2,467@960,400 #count=0@1280,500
+HERO: Mom. Are you tired? | m650 | hero@700:neutral:idle:.4 mom@1150:neutral:idle:-.4 #count=2,467@1150,360
+She looks at you for a long time. | m1150 | hero@700:neutral:idle:.4 mom@1150:sad:idle:-.5 #count=2,467@1150,360 | H.6
+MOM: Yes. I'm really tired. | m1150 | hero@700:sad:idle:.4 mom@1150:chill:idle:-.5 #count=2,467@1150,360 | H.4
+The number doesn't move. | i1150,450,2.1 | #count=2,467@1150,360 | H.8
+Then she puts her head on your shoulder, which is much too small for it. | w2 | hero@850:happy:idle:.3 mom@1040:chill:sit:-.4 #count=2,467@1080,430 | H.3
+You hold up your new rocket drawing. You ask Vera if it's good. | m700 | hero@700:happy:holdout:.4+paper=ROCKET girl@1200:neutral:idle:-.4 #count=0@1200,470
+GIRL: It's not bad. | m1200 | girl@1200:chill:cross:-.4 hero@700:shock:holdout:.4+paper=ROCKET #count=0@1200,470
+You watch her number. | i1200,550,2.1 | girl@1200:chill:idle:-.3 #count=0@1200,470 | H.7
+Zero. She means it. | i1200,550,2.1 | girl@1200:happy:idle:-.3 #count=0@1200,470 | Sding.3 H.4
+=kitchen day=SATURDAY
+On Saturday, your mom makes pancakes. Four of them. | w2 | mom@850:happy:holdout:.4+soup hero@1200:happy:idle:-.4 #table@1100,980 #count=2,469@850,360 | Swhoosh.08
+This time you cut them in half, and you don't ask if she already ate. | m1200 | mom@850:shock:idle:.4 hero@1200:smug:fork:-.4 #table@1100,980 #count=2,469@850,360
+You just push the plate across the table. | i1100,780,1.7 | #table@1100,980 #soup@900,780 #soup@1300,780 | Stick.2
+MOM: I'm not hungry. | m850 | mom@850:happy:idle:.4 #count=2,469@850,330
+Ding. You push it closer. She eats. | w2 | mom@850:happy:fork:.4 hero@1200:smug:cross:-.4 #table@1100,980 #count=2,470@850,360 | Sding.25
+So, would you want to see everyone's lie count? | w2 | hero@600:happy:holdout:.4+paper=ROCKET mom@960:happy:wave:.1 girl@1320:smug:wave:-.4 #count=2,470@960,360 #count=0@1320,470 | H.4
