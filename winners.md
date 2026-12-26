@@ -1,7 +1,6 @@
 # Proven formats for slot b (one line per Short; the robot takes the first one each night and removes it)
 Studied 2026-12-22 from a channel with 5.7 billion Shorts views. Number = views of the original. We remake the IDEA with our cast, our places, our own last joke. No brands, no copied shots.
 Checked again 2026-12-25 (last 90 Shorts of that channel): the biggest ones are 16 s comparisons (one idea, one hard cut, two halves, one last laugh), repeated as a series with new situations. Short and perfectly clear beats long. Every line gets its own new situation, jokes and ending.
-- 83M | "When your friend is offline": he sits alone everywhere and imagines the friend next to him, the friend fades away each time. Last: the door opens, he is really there. Hug.
 - 76M | "When mom drives / When dad drives": same car seat, two passengers: with one he sleeps like a baby, with the other he flies around the cabin.
 - 68M | "10 minutes before mom arrives": message on the phone, panic cleaning at impossible speed, everything pushed into one wardrobe, room perfect, mom opens the wardrobe.
 - 65M | "Me / Mom" cutting an onion: he cries, needs goggles, a mask, gives up. She cuts ten without blinking and holds one to her eyes.
