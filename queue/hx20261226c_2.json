@@ -1,0 +1,271 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261226c_2",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 23,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Cleaning 10 minutes before Mom is home 🧦",
+ "caption": "Send this to the friend who cleans only when Mom is coming.",
+ "description": "Send this to the friend who cleans only when Mom is coming.",
+ "hashtags": [
+  "#mom",
+  "#relatable",
+  "#animation",
+  "#funny",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "10 minutes before mom arrives",
+  "cleaning",
+  "relatable",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 40.4
+  }
+ ],
+ "story": [
+  "The farmer's room is a huge mess. His phone says Mom is home in 10 min. Hussly sits calmly eating chips. A picture of Grandma hangs on the wall.",
+  "He panics and cleans at crazy speed: smelly socks, an old pizza slice and box, toys, then everything, all thrown into one wardrobe.",
+  "The wardrobe doors will not close. Hussly calmly shuts them with one hand.",
+  "The room is perfect. Mom walks in, is amazed and reaches for the wardrobe. The farmer is terrified.",
+  "Her phone rings: Grandma is coming in 10 minutes. Now Mom panics, runs with her own things to the wardrobe and opens it: everything falls on her.",
+  "Buried Mom asks for help. The farmer, very smug, shows her the time: nine minutes, Mom."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 31.3,
+   "text": "Mom is home in 10 min"
+  },
+  {
+   "from": 31.3,
+   "to": 38.9,
+   "text": "Grandma in 10 min",
+   "color": "red"
+  }
+ ],
+ "song": "trixie",
+ "turn": [
+  26.0,
+  "sneaky"
+ ],
+ "calls": [
+  [
+   0.1,
+   "Ten minutes?!",
+   "say"
+  ],
+  [
+   2.75,
+   "Socks!",
+   "say"
+  ],
+  [
+   4.55,
+   "Ew, ew!",
+   "react"
+  ],
+  [
+   8.25,
+   "Old pizza!",
+   "say"
+  ],
+  [
+   10.75,
+   "Still good!",
+   "react"
+  ],
+  [
+   14.2,
+   "Toys!",
+   "say"
+  ],
+  [
+   17.95,
+   "Ouch!",
+   "react"
+  ],
+  [
+   20.15,
+   "Everything!",
+   "say"
+  ],
+  [
+   23.0,
+   "No, no, no!",
+   "react"
+  ],
+  [
+   27.5,
+   "So clean!",
+   "woman"
+  ],
+  [
+   29.9,
+   "Oh no.",
+   "react"
+  ],
+  [
+   32.45,
+   "Grandma?!",
+   "woman"
+  ],
+  [
+   36.15,
+   "Help me!",
+   "woman"
+  ],
+  [
+   37.6,
+   "Nine minutes, Mom.",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.02,
+   "ding",
+   0.7
+  ],
+  [
+   1.45,
+   "real/clock",
+   0.5
+  ],
+  [
+   2.65,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   4.0,
+   "real/bubble",
+   0.4
+  ],
+  [
+   5.75,
+   "real/swoosh",
+   0.5
+  ],
+  [
+   6.55,
+   "real/slap",
+   0.6
+  ],
+  [
+   8.1,
+   "real/whoosh",
+   0.35
+  ],
+  [
+   10.2,
+   "real/bite",
+   0.9
+  ],
+  [
+   12.3,
+   "real/swoosh",
+   0.5
+  ],
+  [
+   12.85,
+   "real/clang",
+   0.5
+  ],
+  [
+   15.45,
+   "real/boing2",
+   0.5
+  ],
+  [
+   16.3,
+   "real/whoosh",
+   0.45
+  ],
+  [
+   17.75,
+   "real/slap",
+   0.8
+  ],
+  [
+   21.1,
+   "real/swoosh",
+   0.6
+  ],
+  [
+   21.7,
+   "real/whoosh",
+   0.6
+  ],
+  [
+   22.4,
+   "real/swoosh",
+   0.55
+  ],
+  [
+   24.95,
+   "impact",
+   0.6
+  ],
+  [
+   26.05,
+   "real/chimes",
+   0.45
+  ],
+  [
+   26.45,
+   "real/steps_short",
+   0.5
+  ],
+  [
+   29.3,
+   "cut",
+   2.0
+  ],
+  [
+   29.35,
+   "heartbeat",
+   0.8
+  ],
+  [
+   31.3,
+   "ding",
+   0.9
+  ],
+  [
+   33.5,
+   "real/steps_short",
+   0.7
+  ],
+  [
+   34.85,
+   "real/swoosh",
+   0.5
+  ],
+  [
+   35.05,
+   "real/whoomp",
+   0.8
+  ],
+  [
+   35.35,
+   "real/clang",
+   0.6
+  ],
+  [
+   35.75,
+   "real/boing",
+   0.4
+  ]
+ ],
+ "postAt": "2027-01-15T23:00:00Z"
+}
