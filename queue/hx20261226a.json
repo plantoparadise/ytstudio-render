@@ -1,0 +1,202 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261226a",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 31,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "When Dad drives vs Mom vs Hussly 🚗",
+ "caption": "Tag the friend who drives like this.",
+ "description": "Tag the friend who drives like this.",
+ "hashtags": [
+  "#dadvsmom",
+  "#funny",
+  "#animation",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "when dad drives",
+  "when mom drives",
+  "car ride",
+  "snail",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 7
+  },
+  {
+   "pause": 6.5
+  },
+  {
+   "pause": 9
+  }
+ ],
+ "story": [
+  "Dad drives a red car very fast. The farmer, in the same blue child seat, flies around the cabin, turns upside down and gets orange juice all over his face.",
+  "Mom drives very slowly. The farmer is tucked in with a blanket and falls asleep like a baby. A snail with a red stripe on its shell overtakes the car.",
+  "Hussly drives the snail. The child seat is on the snail's shell and the farmer thinks this will be an easy nap.",
+  "Hussly taps the snail twice. It shoots off like a rocket, the farmer flies behind it like a flag and screams.",
+  "The snail overtakes Dad's car. Dad is shocked. Hussly stays completely calm."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 7.0,
+   "text": "When Dad drives"
+  },
+  {
+   "from": 7.0,
+   "to": 13.5,
+   "text": "When Mom drives"
+  },
+  {
+   "from": 13.5,
+   "to": 20.95,
+   "text": "When Hussly drives",
+   "color": "red"
+  }
+ ],
+ "song": "sunny",
+ "turn": [
+  16.7,
+  "barn"
+ ],
+ "calls": [
+  [
+   0.1,
+   "Dad, slow down!",
+   "say"
+  ],
+  [
+   3.55,
+   "My juice!",
+   "react"
+  ],
+  [
+   5.55,
+   "Ow, ow, ow!",
+   "react"
+  ],
+  [
+   7.5,
+   "So cozy.",
+   "react"
+  ],
+  [
+   13.65,
+   "A snail? Easy.",
+   "say"
+  ],
+  [
+   16.85,
+   "No, no, no, no!",
+   "react"
+  ],
+  [
+   19.75,
+   "Too fast!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "real/whoosh",
+   0.6
+  ],
+  [
+   1.45,
+   "real/boing",
+   0.6
+  ],
+  [
+   2.7,
+   "real/slap",
+   0.5
+  ],
+  [
+   3.0,
+   "splat",
+   0.8
+  ],
+  [
+   4.5,
+   "real/swoosh",
+   0.55
+  ],
+  [
+   5.6,
+   "real/boing2",
+   0.7
+  ],
+  [
+   7.0,
+   "real/chimes",
+   0.3
+  ],
+  [
+   9.45,
+   "real/yawn",
+   0.45
+  ],
+  [
+   10.35,
+   "real/snore",
+   0.6
+  ],
+  [
+   12.2,
+   "real/snore",
+   0.55
+  ],
+  [
+   15.9,
+   "tick",
+   0.8
+  ],
+  [
+   16.2,
+   "tick",
+   0.8
+  ],
+  [
+   16.2,
+   "cut",
+   0.5
+  ],
+  [
+   16.7,
+   "real/whoomp",
+   0.9
+  ],
+  [
+   16.75,
+   "real/whoosh",
+   0.7
+  ],
+  [
+   18.4,
+   "real/swoosh",
+   0.8
+  ],
+  [
+   21.0,
+   "real/whoosh",
+   0.6
+  ],
+  [
+   21.9,
+   "real/boing",
+   0.5
+  ]
+ ],
+ "postAt": "2026-12-26T16:00:00Z"
+}
