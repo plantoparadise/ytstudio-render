@@ -29,6 +29,21 @@ THUMB_LAYOUTS = {
 }
 
 
+def fit_counts(b):
+    """A number over a head is always whole: the camera goes up a little for it, and a number cut by the side of the picture is not shown."""
+    q = b["cam"]; keep, up = [], 0
+    for a in b["cast"]:
+        if a.get("name") == "count":
+            x, y = a.get("to") or [a["x"], a["y"]]; k = a.get("s", 1); w = (27 * len(a.get("text", "")) + 12) * k; cut = False
+            for cx, cy, z in (q[:3], q[3:]):
+                side = x + w - (cx + 960 / z) if x > cx else cx - 960 / z - (x - w)
+                if 0 < side: cut = True
+                else: up = max(up, cy - 540 / z - (y - 60 * k))
+            if cut: continue
+        keep.append(a)
+    b["cast"] = keep; q[1] -= round(up); q[4] -= round(up)
+
+
 def old_thumbs(job, n=4):
     """Thumbnails of the last n long videos (newest first)."""
     qs = sorted(f for f in os.listdir(os.path.join(ROOT, "queue")) if re.match(r"tn\d{8}\.json$", f) and f[:-5] != job)[-n:]
@@ -162,7 +177,7 @@ def main(src, job):
             if a.get("act") == "sit": h += 62
             q = [x, h + 95, 1.5, x, h + 85, 1.62] if cam[0] == "m" else [x, h + 14, 2.35, x, h + 8, 2.55]
         if len(beats) % 3 == 2: q = q[3:] + q[:3]  # some shots pull out instead of pushing in
-        b["cam"] = q; beats.append(b)
+        b["cam"] = q; fit_counts(b); beats.append(b)
         if place not in K["places"]: bad.append(f"line {no}: unknown place {place}")
         for a in c:
             if a["who"] == "item" and a["name"] not in K["items"]: bad.append(f"line {no}: unknown item #{a['name']}")
