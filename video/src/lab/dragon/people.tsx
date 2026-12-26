@@ -12,13 +12,13 @@ const Line: React.FC<{ pts: Pt[]; w: number; c: string }> = ({ pts, w, c }) => {
 
 export type Mood = 'calm' | 'happy' | 'sad' | 'shock' | 'angry' | 'soft' | 'cry' | 'proud' | 'ill';
 /** a face 100 wide, three-quarter to the right */
-export const Vis: React.FC<{ mood: Mood; talk: number; t: number; look?: Pt; beard?: string; old?: boolean; skin: string }> = ({ mood, talk, t, look = [0, 0], beard, old, skin }) => {
+export const Vis: React.FC<{ mood: Mood; talk: number; t: number; look?: Pt; beard?: string; old?: boolean; skin: string; nobrows?: boolean }> = ({ mood, talk, t, look = [0, 0], beard, old, skin, nobrows }) => {
   const blink = (t + 23) % 101 < 5 || mood === 'soft';
   const eye = (x: number) => <g transform={`translate(${x},-6)`}>
     {mood === 'shock' ? <><ellipse rx={10} ry={12} fill="#fff" stroke={INK} strokeWidth={3} /><circle cx={look[0] * 3} cy={look[1] * 3} r={4.5} fill={INK} /></>
       : blink ? <path d={`M-9,0 Q0,${mood === 'soft' || mood === 'happy' ? -9 : 5} 9,0`} fill="none" stroke={INK} strokeWidth={4.5} strokeLinecap="round" />
       : <><ellipse cx={look[0] * 3} cy={look[1] * 3} rx={6} ry={mood === 'angry' || mood === 'ill' ? 5 : 8} fill={INK} /><circle cx={look[0] * 3 - 2} cy={look[1] * 3 - 3} r={2.4} fill="#fff" /></>}
-    <path d={mood === 'sad' || mood === 'cry' || mood === 'ill' ? (x < 10 ? 'M-12,-15 L10,-24' : 'M-10,-24 L12,-15') : mood === 'angry' || mood === 'proud' ? (x < 10 ? 'M-12,-24 L11,-15' : 'M-11,-15 L12,-24') : mood === 'shock' ? 'M-11,-23 Q0,-31 11,-23' : 'M-11,-19 Q0,-24 11,-19'} fill="none" stroke={old ? '#d9d9dd' : '#2a1712'} strokeWidth={old ? 8 : 6} strokeLinecap="round" />
+    {!nobrows && <path d={mood === 'sad' || mood === 'cry' || mood === 'ill' ? (x < 10 ? 'M-12,-15 L10,-24' : 'M-10,-24 L12,-15') : mood === 'angry' || mood === 'proud' ? (x < 10 ? 'M-12,-24 L11,-15' : 'M-11,-15 L12,-24') : mood === 'shock' ? 'M-11,-23 Q0,-31 11,-23' : 'M-11,-19 Q0,-24 11,-19'} fill="none" stroke={old ? '#d9d9dd' : '#2a1712'} strokeWidth={old ? 8 : 6} strokeLinecap="round" />}
   </g>;
   const o = Math.max(0, talk);
   return <g>
@@ -33,9 +33,9 @@ export const Vis: React.FC<{ mood: Mood; talk: number; t: number; look?: Pt; bea
   </g>;
 };
 
-export type KidP = { age?: number; t: number; mood?: Mood; talk?: number; handR?: Pt; handL?: Pt; sit?: boolean; walk?: number | null; open?: boolean; stone?: boolean; wings?: number; look?: Pt; scarf?: boolean; back?: boolean; rim?: boolean };
+export type KidP = { age?: number; t: number; mood?: Mood; talk?: number; handR?: Pt; handL?: Pt; sit?: boolean; walk?: number | null; open?: boolean; stone?: boolean; wings?: number; look?: Pt; scarf?: boolean; back?: boolean; rim?: boolean; nobrows?: boolean };
 /** you: age 1..16 decides size and proportions. Hands are given relative to the feet at adult height 360. */
-export const Kid: React.FC<KidP> = ({ age = 16, t, mood = 'calm', talk = 0, handR, handL, sit, walk, open, stone, wings = 0, look, scarf = true, back, rim = true }) => {
+export const Kid: React.FC<KidP> = ({ age = 16, t, mood = 'calm', talk = 0, handR, handL, sit, walk, open, stone, wings = 0, look, scarf = true, back, rim = true, nobrows }) => {
   const k = clamp((age - 1) / 15), H = lerp(170, 400, Math.pow(k, 0.8)), hr = lerp(46, 50, k), leg = H * lerp(0.26, 0.45, k), torso = H - leg - hr * 1.75;
   const br = Math.sin(t / 19) * 2, ph = walk == null ? 0 : walk * Math.PI * 2, bob = walk == null ? 0 : -Math.abs(Math.sin(ph)) * 7;
   const hip: Pt = [0, (sit ? -H * 0.1 : -leg) + bob], sh: Pt = [4, hip[1] - torso + br], head: Pt = [8, sh[1] - hr * 0.95];
@@ -62,7 +62,7 @@ export const Kid: React.FC<KidP> = ({ age = 16, t, mood = 'calm', talk = 0, hand
     <g transform={`translate(${head[0]},${head[1]}) scale(${hr / 50})`}>
       <path d="M-52,-4 Q-66,-72 2,-70 Q62,-70 56,-2 Q60,40 44,44 L-46,48 Q-66,30 -52,-4Z" fill={hair} stroke={INK} strokeWidth={4.5} />
       <ellipse cx={4} cy={4} rx={45} ry={48} fill={skin} stroke={INK} strokeWidth={4.5} />
-      {back ? <path d="M-48,0 Q-52,-58 4,-58 Q56,-58 52,4 Q40,56 0,52 Q-40,56 -48,0Z" fill={hair} stroke={INK} strokeWidth={4} /> : <g transform="translate(0,6)"><Vis mood={mood} talk={talk} t={t} look={look} skin={skin} /></g>}
+      {back ? <path d="M-48,0 Q-52,-58 4,-58 Q56,-58 52,4 Q40,56 0,52 Q-40,56 -48,0Z" fill={hair} stroke={INK} strokeWidth={4} /> : <g transform="translate(0,6)"><Vis mood={mood} talk={talk} t={t} look={look} skin={skin} nobrows={nobrows} /></g>}
       <path d={`M-48,0 Q-56,-64 8,-62 Q56,-60 52,-10 Q36,-22 28,-36 Q16,-20 -6,-22 Q4,-30 2,-36 Q-22,-16 -34,-8 Q-40,6 -38,18Z`} fill={hair} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
       <path d={`M-4,-62 q8,-26 ${26 + Math.sin(t / 13) * 4},-22 q-16,6 -12,20`} fill={hair} stroke={INK} strokeWidth={3} />
       {rim && <path d="M38,-30 Q56,2 36,38" fill="none" stroke="#ffc890" strokeWidth={6} opacity={0.6} strokeLinecap="round" />}

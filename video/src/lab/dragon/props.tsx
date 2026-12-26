@@ -8,6 +8,8 @@ const P = (d: string, fill: string, w = 6, key?: number) => <path key={key} d={d
 const L = (d: string, c: string, w: number) => <><path d={d} fill="none" stroke={INK} strokeWidth={w + 8} strokeLinecap="round" /><path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" /></>;
 
 export const PROPS: Record<string, React.FC<PropP>> = {
+  /** the path up the mountain: snow rising to the right */
+  slope: () => <g><path d="M-400,1185 L420,1000 L1420,760 L2500,500 V1500 H-400Z" fill="#8fa8d0" /><path d="M-400,1185 L420,1000 L1420,760 L2500,500" fill="none" stroke="#e4eefc" strokeWidth={16} strokeLinejoin="round" />{[0, 1, 2, 3, 4].map((i) => <ellipse key={i} cx={120 + i * 66} cy={1072 - i * 16} rx={17} ry={6} fill="#4a6490" transform={`rotate(-13,${120 + i * 66},${1072 - i * 16})`} />)}</g>,
   goat: ({ t, o }) => { const chew = Math.sin(t / 3.5) * 4, angry = o.mood === 'angry', blink = (t % 77) < 5; return <g>
     {[-60, -30, 36, 64].map((x, i) => <g key={i}>{L(`M${x},-80 L${x + (i % 2 ? 6 : -4)},-6`, o.singed ? '#8a7a70' : '#cfc2ae', 14)}</g>)}
     {P('M-92,-132 Q-116,-156 -108,-112 Q-112,-56 -40,-62 L60,-64 Q96,-78 88,-126 Q30,-154 -92,-132Z', o.singed ? '#a89888' : '#ece2d0')}

@@ -54,6 +54,7 @@ const Cave: React.FC<SetP> = ({ t, uid, o, px }) => {
     {o.nest && <g transform={`translate(${o.nx ?? 960},${fl + 20})`}>
       <ellipse rx={420} ry={96} fill="#3a2620" stroke={INK} strokeWidth={6} />
       {Array.from({ length: 80 }, (_, i) => { const a = rnd(i) * Math.PI * 2, r = 0.55 + rnd(i + 2) * 0.5, x = Math.cos(a) * 400 * r, y = Math.sin(a) * 84 * r; return <path key={i} d={`M${x},${y} q${30},${-24 - rnd(i) * 24} ${70 + rnd(i + 4) * 50},${-6 + rnd(i + 6) * 20}`} fill="none" stroke={i % 3 ? '#7a5a3a' : '#c4a878'} strokeWidth={5} strokeLinecap="round" />; })}
+      {o.burnt && <><ellipse rx={405} ry={90} fill="#0d0709" opacity={0.78} />{Array.from({ length: 26 }, (_, i) => { const x = (rnd(i + 20) - 0.5) * 700, y = (rnd(i + 31) - 0.5) * 130; return <path key={i} d={`M${x},${y} q14,-20 38,-12`} fill="none" stroke={i % 3 ? '#120a0c' : FIRE} strokeWidth={6} strokeLinecap="round" opacity={i % 3 ? 1 : 0.5 + 0.5 * Math.sin(t / 7 + i)} />; })}{Array.from({ length: 7 }, (_, i) => { const q = ((t * 1.2 + i * 17) % 80) / 80; return <circle key={i} cx={-330 + i * 110 + Math.sin(q * 6 + i) * 24} cy={-10 - q * 230} r={14 + q * 36} fill="#9a8a90" opacity={0.4 * (1 - q)} />; })}</>}
       {o.hollow && <><ellipse rx={130} ry={52} fill="#150b10" stroke="#8a6a48" strokeWidth={7} /><Glow id={uid + 'ho'} x={0} y={0} r={130} ry={60} c={FIRE} o={0.2} /></>}
     </g>}
     <Motes t={t} x={-100} y={100} w={2100} h={850} n={40} o={0.6} rise={0.7} />

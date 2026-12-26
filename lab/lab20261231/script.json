@@ -1,6 +1,6 @@
 {
  "title": "You Were Raised by a Dragon. Then Humans Came to Save You.",
- "description": "Sixteen years ago a dragon found you in her nest and decided to raise you. She cannot do anything gently, she has no milk, and every night she stares at one lit window in the valley. Then thirty-one kind people climb the mountain to save you.\n\nAt the end: would you have gone back up, or stayed where the soup is?\n\nSources: Wikipedia articles Crocodile, Crocodilia, Nile crocodile, Interspecies friendship, Dragon, Beowulf.",
+ "description": "Sixteen years ago a dragon found you in her nest and decided to raise you. She cannot do anything gently, she has no milk, and every night she stares at one lit window in the valley. Then thirty-one kind people climb the mountain to save you.\n\nTell us: would you have gone back up, or stayed where the soup is?\n\nSources: Wikipedia articles Crocodile, Crocodilia, Nile crocodile, Interspecies friendship, Dragon, Beowulf.",
  "tags": [
   "raised by a dragon",
   "dragon story",
@@ -778,7 +778,7 @@
    ]
   },
   {
-   "say": "Crocodiles really do this. A Nile crocodile bites with five thousand pounds of force, and carries babies in that mouth.",
+   "say": "Crocodiles really do this. A big Nile crocodile can bite with five thousand pounds of force, yet mothers carry babies in their mouths.",
    "set": "croc",
    "a": [],
    "cam": [
@@ -1481,13 +1481,14 @@
      "s": 1.7,
      "age": 1,
      "sit": true,
-     "mood": "calm"
+     "mood": "shock",
+     "nobrows": true
     },
     {
      "t": "soot",
-     "x": 835,
-     "y": 660,
-     "s": 1.7
+     "x": 850,
+     "y": 720,
+     "s": 1.9
     },
     {
      "t": "goat",
@@ -1500,9 +1501,9 @@
     },
     {
      "t": "puff",
-     "x": 820,
-     "y": 780,
-     "s": 1.0,
+     "x": 900,
+     "y": 900,
+     "s": 1.4,
      "at": 0.02,
      "c": "#5a4a4a"
     },
@@ -1526,6 +1527,7 @@
    "o": {
     "nest": true,
     "nx": 900,
+    "burnt": true,
     "ember": 1.0
    },
    "sfx": [
@@ -2572,14 +2574,14 @@
    ]
   },
   {
-   "say": "A mother raising something so unlike herself? It happens more than you think.",
+   "say": "A mother raising something so unlike herself? It is not only in stories.",
    "set": "wall",
    "a": [],
    "cam": [
-    760,
-    620,
-    1.3,
-    1200,
+    900,
+    640,
+    1.15,
+    1040,
     640,
     1.35
    ],
@@ -2588,7 +2590,7 @@
    }
   },
   {
-   "say": "Capuchin monkeys have been seen to adopt a baby marmoset, and protect it like family.",
+   "say": "Capuchin monkeys once adopted a baby marmoset, and protected it in their group.",
    "set": "monkey",
    "a": [],
    "cam": [
@@ -3353,12 +3355,12 @@
     }
    ],
    "cam": [
-    960,
-    540,
-    1.0,
-    1060,
-    480,
-    1.15
+    640,
+    600,
+    1.5,
+    1180,
+    330,
+    1.65
    ],
    "o": {
     "cave": true,
@@ -3695,7 +3697,7 @@
    "a": [
     {
      "t": "k",
-     "x": 1150,
+     "x": 1450,
      "y": 940,
      "s": 1.1,
      "age": 11,
@@ -3705,19 +3707,19 @@
     },
     {
      "t": "d",
-     "x": 360,
+     "x": 200,
      "y": 930,
      "s": 1.0,
      "head": [
       [
        0,
-       460,
-       -420
+       330,
+       -450
       ],
       [
        1,
-       540,
-       -330
+       400,
+       -390
       ]
      ],
      "ha": 18,
@@ -3726,19 +3728,19 @@
     }
    ],
    "cam": [
-    1100,
-    700,
-    1.25,
-    1180,
-    740,
-    1.5
+    1150,
+    690,
+    1.2,
+    1280,
+    730,
+    1.4
    ],
    "o": {
     "marks": 4,
-    "markx": 1600,
+    "markx": 1760,
     "nest": true,
-    "nx": 1150,
-    "mx": 1750
+    "nx": 1450,
+    "mx": 1800
    },
    "chapter": "Year 11",
    "song": "piano",
@@ -4953,31 +4955,87 @@
   },
   {
    "say": "A calm dragon glows. When the light leaves her throat, she is about to breathe fire.",
-   "set": "throat",
-   "a": [],
+   "set": "cave",
+   "a": [
+    {
+     "t": "d",
+     "x": 640,
+     "y": 930,
+     "s": 1.1,
+     "head": [
+      [
+       0,
+       520,
+       -430
+      ],
+      [
+       0.45,
+       520,
+       -430
+      ],
+      [
+       1,
+       600,
+       -500
+      ]
+     ],
+     "ha": [
+      [
+       0,
+       14
+      ],
+      [
+       0.5,
+       14
+      ],
+      [
+       1,
+       -6
+      ]
+     ],
+     "glow": [
+      [
+       0,
+       1
+      ],
+      [
+       0.45,
+       1
+      ],
+      [
+       0.75,
+       0
+      ]
+     ],
+     "jaw": [
+      [
+       0,
+       0
+      ],
+      [
+       0.6,
+       0
+      ],
+      [
+       1,
+       0.5
+      ]
+     ],
+     "mood": "soft",
+     "mood2": "angry",
+     "when": 0.6
+    }
+   ],
    "cam": [
-    960,
-    600,
-    1.0,
-    960,
+    1060,
     620,
-    1.3
+    1.15,
+    1180,
+    520,
+    1.45
    ],
    "o": {
-    "glow": [
-     [
-      0,
-      1
-     ],
-     [
-      0.45,
-      1
-     ],
-     [
-      0.75,
-      0
-     ]
-    ]
+    "ember": 0.35
    },
    "noplate": true,
    "sfx": [
@@ -5207,39 +5265,48 @@
    "set": "ledge",
    "a": [
     {
+     "t": "slope",
+     "x": 0,
+     "y": 0,
+     "s": 1.0
+    },
+    {
      "t": "k",
-     "x": 300,
-     "y": 930,
-     "s": 1.0,
+     "x": 420,
+     "y": 1000,
+     "s": 1.15,
      "age": 16,
+     "run": true,
      "walk": true,
      "to": [
-      1500,
-      880
+      1420,
+      760
      ],
      "lin": true,
-     "mood": "shock"
+     "mood": "angry",
+     "rot": 9
     },
     {
      "t": "snow",
      "x": 0,
      "y": 0,
      "s": 1.0,
-     "wind": -5,
-     "n": 150
+     "wind": -7,
+     "n": 170
     }
    ],
    "cam": [
-    700,
-    700,
-    1.4,
-    1200,
-    700,
-    1.4
+    760,
+    780,
+    1.35,
+    1210,
+    610,
+    1.45
    ],
    "o": {
     "sky": "night",
-    "py": 560
+    "py": 520,
+    "floor": 1300
    },
    "chapter": "The Choice",
    "song": "sneaky",
@@ -6418,26 +6485,49 @@
   },
   {
    "say": "And everyone knew that a dragon's egg stays warm as a stove, for years.",
-   "set": "wall",
+   "set": "cave",
    "a": [
     {
      "t": "egg",
-     "x": 960,
-     "y": 600,
+     "x": 900,
+     "y": 800,
      "s": 1.5,
-     "glow": 1
+     "glow": [
+      [
+       0,
+       0.3
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       1,
+       0.8
+      ]
+     ]
+    },
+    {
+     "t": "snow",
+     "x": 0,
+     "y": 0,
+     "s": 1.0,
+     "o": 0.35,
+     "n": 40
     }
    ],
    "cam": [
-    960,
-    580,
-    1.0,
-    960,
-    600,
-    1.35
+    900,
+    760,
+    1.3,
+    900,
+    780,
+    1.75
    ],
    "o": {
-    "draw": "none"
+    "nest": true,
+    "nx": 900,
+    "ember": 0.5
    },
    "noplate": true,
    "sfx": [
@@ -8013,78 +8103,112 @@
    "a": [
     {
      "t": "hatch",
-     "x": 720,
+     "x": 600,
      "y": 900,
-     "s": 1.9,
+     "s": 1.45,
      "up": [
       [
        0,
-       0.5
+       0.3
       ],
       [
        0.3,
-       1
+       0
       ],
       [
-       0.6,
+       0.55,
+       0.6
+      ],
+      [
+       1,
        0.2
       ]
      ]
     },
     {
      "t": "k",
-     "x": 1350,
+     "x": 1340,
      "y": 940,
      "s": 1.2,
      "age": 16,
      "sit": true,
      "mood": "happy",
+     "mood2": "soft",
+     "when": 0.65,
      "handR": [
-      -190,
-      -190
+      [
+       0,
+       -150,
+       -175
+      ],
+      [
+       0.35,
+       -150,
+       -175
+      ],
+      [
+       0.6,
+       -70,
+       -90
+      ]
      ]
     },
     {
      "t": "stone",
-     "x": 1080,
-     "y": 690,
+     "x": 1135,
+     "y": 715,
      "s": 0.9,
-     "glow": 0.6,
+     "glow": 0.8,
      "to": [
-      940,
-      620
+      1000,
+      625
      ],
-     "t1": 0.3,
+     "t1": 0.25,
      "op": [
       [
        0,
        1
       ],
       [
-       0.35,
+       0.27,
        1
       ],
       [
-       0.4,
+       0.3,
        0
       ]
      ]
     },
     {
      "t": "puff",
-     "x": 930,
-     "y": 590,
-     "s": 0.5,
-     "at": 0.6
+     "x": 1040,
+     "y": 610,
+     "s": 0.45,
+     "at": 0.55
+    },
+    {
+     "t": "stone",
+     "x": 1040,
+     "y": 630,
+     "s": 0.9,
+     "glow": 0,
+     "at": 0.6,
+     "to": [
+      1100,
+      925
+     ],
+     "t0": 0.6,
+     "t1": 0.82,
+     "arc": 60
     }
    ],
    "cam": [
-    1000,
-    720,
-    1.5,
     960,
-    700,
-    1.8
+    690,
+    1.3,
+    980,
+    720,
+    1.45
    ],
    "o": {
     "sky": "dawn"
@@ -8092,12 +8216,17 @@
    "sfx": [
     {
      "n": "tick",
-     "at": 0.35,
+     "at": 0.3,
      "v": 0.3
     },
     {
      "n": "poof",
-     "at": 0.6,
+     "at": 0.55,
+     "v": 0.2
+    },
+    {
+     "n": "stamp",
+     "at": 0.82,
      "v": 0.2
     }
    ]
@@ -8133,7 +8262,7 @@
     },
     {
      "t": "hatch",
-     "x": 1430,
+     "x": 1360,
      "y": 900,
      "s": 0.95,
      "up": 0.8,
@@ -8144,7 +8273,7 @@
     },
     {
      "t": "k",
-     "x": 1720,
+     "x": 1780,
      "y": 930,
      "s": 1.0,
      "age": 16,
@@ -8190,10 +8319,10 @@
      "y": 960,
      "s": 1.1,
      "head": [
-      220,
-      -460
+      230,
+      -580
      ],
-     "ha": 24,
+     "ha": 20,
      "flip": true,
      "mood": "soft",
      "glow": 1,
@@ -8225,7 +8354,7 @@
     },
     {
      "t": "hatch",
-     "x": 320,
+     "x": 250,
      "y": 950,
      "s": 0.85,
      "look": [
@@ -8282,10 +8411,10 @@
      "y": 960,
      "s": 1.1,
      "head": [
-      220,
-      -460
+      230,
+      -580
      ],
-     "ha": 24,
+     "ha": 20,
      "flip": true,
      "mood": "soft",
      "glow": [
@@ -8317,7 +8446,7 @@
     },
     {
      "t": "hatch",
-     "x": 320,
+     "x": 250,
      "y": 950,
      "s": 0.85,
      "look": [

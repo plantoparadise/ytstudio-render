@@ -72,14 +72,14 @@ const item = (a: any, c: Ctx, key: number): React.ReactNode => {
   const T = `translate(${x},${y}) rotate(${rot}) scale(${(a.flip ? -1 : 1) * s},${s})`;
   const talk = c.by && c.by === a.who ? c.talk : 0;
   const walking = a.to && e > 0.01 && e < 0.99 && a.walk;
-  const walk = walking ? (Math.hypot(a.to[0] - a.x, a.to[1] - a.y) * e) / (150 * s) : null;
+  const walk = walking ? (Math.hypot(a.to[0] - a.x, a.to[1] - a.y) * e) / ((a.run ? 100 : 150) * s) : null;
   const wrap = (n: React.ReactNode) => <g key={key} transform={T} opacity={op}>{n}</g>;
   switch (a.t) {
     case 'd': return wrap(<Dragon t={t} uid={uid} head={pt(a.head, u)} ha={val(a.ha, u, 0)} hs={a.hs} glow={val(a.glow, u, 0.65)} jaw={val(a.jaw, u, 0)} eye={val(a.eye, u, 1)} look={pt(a.look, u)} slit={val(a.slit, u, 0.35)} mood={a.mood2 && u >= (a.when ?? 0.5) ? a.mood2 : a.mood} wing={val(a.wing, u, 0.05)} body={a.body !== false} claw={a.claw !== false} cup={val(a.cup, u, 0)} tail={a.tail !== false} smoke={a.smoke} fire={val(a.fire, u, 0)} />);
     case 'head': return wrap(<Head t={t} uid={uid} jaw={val(a.jaw, u, 0)} eye={val(a.eye, u, 1)} look={pt(a.look, u)} slit={val(a.slit, u, 0.35)} mood={a.mood2 && u >= (a.when ?? 0.5) ? a.mood2 : a.mood} glow={val(a.glow, u, 0.65)} smoke={a.smoke} fire={val(a.fire, u, 0)} />);
     case 'claw': return wrap(<Claw glow={val(a.glow, u, 0.7)} cup={val(a.cup, u, 0)} t={t} uid={uid} />);
     case 'wing': return wrap(<Wing spread={val(a.spread, u, 1)} glow={val(a.glow, u, 0.7)} t={t} uid={uid} />);
-    case 'k': return wrap(<Kid age={a.age} t={t + key * 7} mood={a.mood2 && u >= (a.when ?? 0.5) ? a.mood2 : a.mood} talk={talk} handR={pt(a.handR, u)} handL={pt(a.handL, u)} sit={a.sit} walk={walk} open={a.open} stone={a.stone} wings={val(a.wings, u, 0)} look={a.lk} scarf={a.scarf} back={a.back} />);
+    case 'k': return wrap(<Kid age={a.age} t={t + key * 7} mood={a.mood2 && u >= (a.when ?? 0.5) ? a.mood2 : a.mood} talk={talk} handR={pt(a.handR, u)} handL={pt(a.handL, u)} sit={a.sit} walk={walk} open={a.open} stone={a.stone} wings={val(a.wings, u, 0)} look={a.lk} scarf={a.scarf} back={a.back} nobrows={a.nobrows} />);
     case 'baby': return wrap(<Baby t={t} awake={a.awake} talk={talk} stones={a.stones} uid={uid} cry={a.cry} />);
     case 'f': return wrap(<Folk who={a.who} t={t + key * 9} mood={a.mood2 && u >= (a.when ?? 0.5) ? a.mood2 : a.mood} talk={talk} hold={a.hold} aim={val(a.aim, u, 0)} walk={walk} kneel={a.kneel} hand={pt(a.hand, u)} young={a.young} sil={a.sil} uid={uid} />);
     case 'standoff': return <g key={key}><Standoff t={t} uid={uid} glow={val(a.glow, u, 0.8)} jaw={val(a.jaw, u, 0.35)} mobdx={val(a.mobdx, u, 0)} talk={talk} mood={a.mood} /></g>;
