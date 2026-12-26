@@ -1,7 +1,6 @@
 # Proven formats for slot b (one line per Short; the robot takes the first one each night and removes it)
 Studied 2026-12-22 from a channel with 5.7 billion Shorts views. Number = views of the original. We remake the IDEA with our cast, our places, our own last joke. No brands, no copied shots.
 Checked again 2026-12-25 (last 90 Shorts of that channel): the biggest ones are 16 s comparisons (one idea, one hard cut, two halves, one last laugh), repeated as a series with new situations. Short and perfectly clear beats long. Every line gets its own new situation, jokes and ending.
-- 68M | "10 minutes before mom arrives": message on the phone, panic cleaning at impossible speed, everything pushed into one wardrobe, room perfect, mom opens the wardrobe.
 - 65M | "Me / Mom" cutting an onion: he cries, needs goggles, a mask, gives up. She cuts ten without blinking and holds one to her eyes.
 - 60M | "When dad steps in": he fails to open a jar, change a bulb, light the grill, build a toy. The expert walks in and does each in one second, too well.
 - 58M | "Mom's love" (umbrella): mom holds the umbrella over the child and gets wet; years later he holds it over her; the ending is quiet. Slow, tender, 40-55 s is fine here.
