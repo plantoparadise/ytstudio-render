@@ -1,0 +1,216 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261226c",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 26,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "When my friend is offline 🥲",
+ "caption": "Tag the friend who only comes for your Wi-Fi.",
+ "description": "Tag the friend who only comes for your Wi-Fi.",
+ "hashtags": [
+  "#friends",
+  "#offline",
+  "#funny",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "when your friend is offline",
+  "best friend",
+  "wifi",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 5
+  },
+  {
+   "pause": 6.5
+  },
+  {
+   "pause": 7
+  },
+  {
+   "pause": 5.7
+  },
+  {
+   "pause": 3.2
+  }
+ ],
+ "story": [
+  "The farmer is high up on a seesaw and imagines his friend Hussly as a see-through blue ghost on the other end. A Wi-Fi router stands on a stool behind. The ghost fades with an offline sign and the farmer crashes down.",
+  "He goes for a high five with the imagined friend. The friend fades, the farmer swings through and falls face first into a cake. His face is full of cream.",
+  "He stands on a crate for a trust fall: Catch me. The imagined friend fades and he falls into a tub of mud.",
+  "The friend comes online for real and walks in. The farmer opens his arms for a hug. Hussly walks right past him and hugs the Wi-Fi router. The Wi-Fi?!",
+  "Hussly sits on the seesaw with the router, so the farmer flies up high again and is happy."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 25.6,
+   "text": "When my friend is offline"
+  }
+ ],
+ "song": "whistle",
+ "turn": [
+  18.5,
+  "banjo"
+ ],
+ "calls": [
+  [
+   0.1,
+   "Higher, Hussly!",
+   "say"
+  ],
+  [
+   2.6,
+   "Ouch!",
+   "react"
+  ],
+  [
+   5.25,
+   "High five!",
+   "say"
+  ],
+  [
+   7.55,
+   "Whoa!",
+   "react"
+  ],
+  [
+   9.25,
+   "Mmm.",
+   "react"
+  ],
+  [
+   11.9,
+   "Catch me!",
+   "say"
+  ],
+  [
+   14.0,
+   "No, no, no!",
+   "react"
+  ],
+  [
+   16.4,
+   "So lonely.",
+   "react"
+  ],
+  [
+   19.15,
+   "You're back!",
+   "say"
+  ],
+  [
+   22.65,
+   "The Wi-Fi?!",
+   "react"
+  ],
+  [
+   25.3,
+   "Wheee!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "real/swoosh",
+   0.45
+  ],
+  [
+   1.75,
+   "glitch",
+   0.45
+  ],
+  [
+   2.45,
+   "real/slap",
+   0.6
+  ],
+  [
+   2.47,
+   "boing",
+   0.6
+  ],
+  [
+   6.95,
+   "glitch",
+   0.45
+  ],
+  [
+   7.15,
+   "real/whoosh",
+   0.45
+  ],
+  [
+   7.55,
+   "splat",
+   0.9
+  ],
+  [
+   8.4,
+   "pop",
+   0.5
+  ],
+  [
+   13.75,
+   "glitch",
+   0.45
+  ],
+  [
+   13.9,
+   "real/swoosh",
+   0.5
+  ],
+  [
+   14.6,
+   "splat",
+   0.9
+  ],
+  [
+   14.95,
+   "real/bubble",
+   0.5
+  ],
+  [
+   18.65,
+   "ding",
+   0.7
+  ],
+  [
+   18.9,
+   "real/steps_short",
+   0.45
+  ],
+  [
+   21.35,
+   "real/chimes",
+   0.45
+  ],
+  [
+   21.35,
+   "cut",
+   1.3
+  ],
+  [
+   24.75,
+   "real/boing2",
+   0.8
+  ],
+  [
+   24.95,
+   "real/whoosh",
+   0.45
+  ]
+ ],
+ "postAt": "2027-01-14T23:00:00Z"
+}
