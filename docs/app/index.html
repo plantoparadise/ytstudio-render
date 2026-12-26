@@ -13,7 +13,7 @@
 <link rel="icon" href="icon-192.png">
 <style>
 :root{--bg:#0b0b0c;--line:#202024;--ink:#f4f4f5;--mute:#8b8b93;--dim:#5c5c64;--red:#ff3b30;
-  --yt:#ff3b30;--fb:#4f8cff;--ig:#c29000}
+  --yt:#ff3b30;--fb:#4f8cff}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html,body{background:var(--bg);color:var(--ink)}
 body{font:15px/1.35 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;
@@ -134,7 +134,7 @@ button.sl{cursor:pointer}button.sl:active{background:#141417}
 <div class="sheet" id="sheet"><div id="sh"></div></div>
 <script src="vid.js"></script>
 <script>
-const P = [["youtube","YouTube","var(--yt)"],["facebook","Facebook","var(--fb)"],["instagram","Instagram","var(--ig)"]];
+const P = [["youtube","YouTube","var(--yt)"],["facebook","Facebook","var(--fb)"]];
 let S = null, R = [], F = "all", SORT = "new";
 const $ = id => document.getElementById(id);
 const fmt = n => n == null ? "–" : n >= 1e6 ? (n/1e6).toFixed(n>=1e7?0:1).replace(/\.0$/,"")+"M" : n >= 1e4 ? Math.round(n/1e3)+"K" : n >= 1e3 ? (n/1e3).toFixed(1).replace(/\.0$/,"")+"K" : String(n);

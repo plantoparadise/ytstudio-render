@@ -1,5 +1,5 @@
 importScripts("vid.js");
-const C = "hussly-v7", SHELL = ["./", "index.html", "vid.js", "manifest.webmanifest", "logo-96.png", "icon-192.png"];
+const C = "hussly-v8", SHELL = ["./", "index.html", "vid.js", "manifest.webmanifest", "logo-96.png", "icon-192.png"];
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(SHELL))); });
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C && k !== VC).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 // play while it downloads: v/<id>.mp4?size=..&src=.. is put together from saved pieces and the network

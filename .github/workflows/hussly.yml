@@ -106,7 +106,7 @@ jobs:
         if: github.event.inputs.part != 'yes'
         env: { GH_TOKEN: "${{ github.token }}" }
         run: pip install -q faster-whisper edge-tts && python tools/short_check.py "${{ github.event.inputs.job }}"
-      - name: publish files (public link for Instagram/Facebook)
+      - name: publish files (public link for Facebook)
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           J="${{ github.event.inputs.job }}"
