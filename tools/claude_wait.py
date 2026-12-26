@@ -5,6 +5,9 @@ START = time.time()
 JOB = 335 * 60  # a GitHub job lives 6 h at most: never wait past this
 GO_ON = "The usage limit has reset. Continue exactly where you stopped, finish every step that is left, and end with the final line you were asked for."
 
+FINISH = "Your working time is over. Do not start anything new or polish more: fix only what is broken, make sure every file is saved and complete, run the last required checks, and end with the final line you were asked for within 25 minutes."
+EXTRA = 35 * 60  # once, so 100 minutes of work are never thrown away
+
 
 def reset_in(text, now=None):
     """Seconds until the reset named in "You've hit your 5-hour limit · resets 7:50pm (UTC)", else None (weekly limit, other text)."""
@@ -19,9 +22,17 @@ def reset_in(text, now=None):
 
 def run(args, input, **kw):
     """Same result as subprocess.run; .waited = seconds spent waiting for tokens."""
-    waited, out = 0, ""
-    for _ in range(4):
-        r = subprocess.run(args, input=input, **kw); out += r.stdout or ""
+    waited, out, late = 0, "", False
+    for _ in range(5):
+        try: r = subprocess.run(args, input=input, **kw)
+        except subprocess.TimeoutExpired as e:
+            got = e.stdout or ""; out += got if isinstance(got, str) else got.decode("utf-8", "replace")
+            if late or time.time() - START + EXTRA > JOB: raise
+            print("time is up: finishing with what is there", flush=True)
+            late, input, kw = True, FINISH, {**kw, "timeout": EXTRA}
+            if "--continue" not in args: args = [*args[:2], "--continue", *args[2:]]
+            continue
+        out += r.stdout or ""
         s = reset_in((r.stdout or "") + (r.stderr or ""))
         if s is None: break
         if time.time() - START + s > JOB: print("limit reached and the reset is too late for this job", flush=True); break
