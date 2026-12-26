@@ -590,7 +590,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/8a4415355afda28dd805aab3e6b81abb5e713aa8/hx20261226c_2.mp4",
    "size": 2835368,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/8a4415355afda28dd805aab3e6b81abb5e713aa8/hx20261226c_2.jpg"
+  },
+  {
+   "jid": "hx20261226a_2",
+   "title": "Me vs Mom: cutting onions 🧅",
+   "format": "short",
+   "postAt": "2026-12-27T16:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261226a_2/video.mp4",
+   "duration": 37.8,
+   "status": "ready",
+   "rendered": "2026-12-26T23:20+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f54967ddce119569fbd539de7f7c574b496fc1be/hx20261226a_2.mp4",
+   "size": 2162711,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f54967ddce119569fbd539de7f7c574b496fc1be/hx20261226a_2.jpg"
   }
  ],
- "updated": "2026-12-26T23:05+00:00"
+ "updated": "2026-12-26T23:20+00:00"
 }
