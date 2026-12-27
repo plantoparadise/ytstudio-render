@@ -1,0 +1,295 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261227a",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 27,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "When I faint: Mom vs Dad 😵",
+ "caption": "Send this to the dad who would sit on you.",
+ "description": "Send this to the dad who would sit on you.\n\nMusic: \"Also Sprach Zarathustra\" Kevin MacLeod (incompetech.com), CC BY 3.0",
+ "hashtags": [
+  "#momvsdad",
+  "#relatable",
+  "#animation",
+  "#funny",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "when i faint",
+  "mom vs dad",
+  "funny animation",
+  "relatable"
+ ],
+ "segments": [
+  {
+   "pause": 2.6
+  },
+  {
+   "pause": 2.4
+  },
+  {
+   "pause": 3.2
+  },
+  {
+   "pause": 3.0
+  },
+  {
+   "pause": 3.2
+  },
+  {
+   "pause": 3.0
+  },
+  {
+   "pause": 3.2
+  },
+  {
+   "pause": 4.6
+  }
+ ],
+ "story": [
+  "The farmer pretends to faint. Mom panics and cries for her baby.",
+  "He faints again. Dad calmly sits down on him and reads the newspaper.",
+  "Mom throws a bucket of water on his face, then later carries him in her arms calling for a doctor.",
+  "Dad sits on him eating popcorn, then drops onto him so hard that he is as flat as a pancake.",
+  "Hussly, who was pumping up balloons in the background the whole time, puts the pump on the flat farmer and pumps him up.",
+  "The farmer becomes a round balloon and floats. Hussly calmly holds him on a string with the other balloons."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 2.6,
+   "text": "When I faint: Mom"
+  },
+  {
+   "from": 2.6,
+   "to": 5.0,
+   "text": "When I faint: Dad"
+  },
+  {
+   "from": 5.0,
+   "to": 8.2,
+   "text": "When I faint: Mom"
+  },
+  {
+   "from": 8.2,
+   "to": 11.2,
+   "text": "When I faint: Dad"
+  },
+  {
+   "from": 11.2,
+   "to": 14.4,
+   "text": "When I faint: Mom"
+  },
+  {
+   "from": 14.4,
+   "to": 17.4,
+   "text": "When I faint: Dad"
+  },
+  {
+   "from": 17.4,
+   "to": 23.65,
+   "text": "When I faint: Hussly"
+  }
+ ],
+ "song": "whistle",
+ "calls": [
+  [
+   0.05,
+   "Ohhh...",
+   "react"
+  ],
+  [
+   1.05,
+   "My baby!",
+   "woman"
+  ],
+  [
+   3.9,
+   "Oof!",
+   "react"
+  ],
+  [
+   6.45,
+   "Cold! Cold!",
+   "react"
+  ],
+  [
+   9.7,
+   "Hey!",
+   "react"
+  ],
+  [
+   11.35,
+   "Doctor!",
+   "woman"
+  ],
+  [
+   12.3,
+   "Mmm, so nice.",
+   "react"
+  ],
+  [
+   16.3,
+   "Oh no.",
+   "react"
+  ],
+  [
+   20.75,
+   "Whoa!",
+   "react"
+  ],
+  [
+   22.0,
+   "Let me down!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.02,
+   "real/swoosh",
+   0.5
+  ],
+  [
+   0.55,
+   "real/boing2",
+   0.55
+  ],
+  [
+   2.62,
+   "real/swoosh",
+   0.35
+  ],
+  [
+   3.55,
+   "boing",
+   0.7
+  ],
+  [
+   5.95,
+   "splat",
+   0.8
+  ],
+  [
+   5.9,
+   "real/pour",
+   0.8
+  ],
+  [
+   8.22,
+   "real/swoosh",
+   0.3
+  ],
+  [
+   9.0,
+   "real/popcorn",
+   0.6
+  ],
+  [
+   9.55,
+   "real/crunch",
+   0.6
+  ],
+  [
+   11.25,
+   "real/steps",
+   0.6
+  ],
+  [
+   14.45,
+   "whoosh",
+   0.6
+  ],
+  [
+   15.2,
+   "impact",
+   0.9
+  ],
+  [
+   15.25,
+   "real/boing",
+   0.45
+  ],
+  [
+   15.65,
+   "real/steps_short",
+   0.4
+  ],
+  [
+   18.55,
+   "real/blow",
+   0.7
+  ],
+  [
+   19.25,
+   "real/blow",
+   0.75
+  ],
+  [
+   19.95,
+   "real/blow",
+   0.85
+  ],
+  [
+   20.55,
+   "real/boing2",
+   0.7
+  ],
+  [
+   21.3,
+   "sparkle",
+   0.5
+  ]
+ ],
+ "songs": [
+  [
+   0,
+   "bee",
+   "big"
+  ],
+  [
+   2.6,
+   "ukulele",
+   "cute"
+  ],
+  [
+   5.0,
+   "bee",
+   "big"
+  ],
+  [
+   8.2,
+   "ukulele",
+   "cute"
+  ],
+  [
+   11.2,
+   "gallop",
+   "big"
+  ],
+  [
+   14.4,
+   "ukulele",
+   "cute"
+  ],
+  [
+   17.4,
+   "sneaky",
+   "calm"
+  ],
+  [
+   20.6,
+   "space",
+   "big",
+   7.0
+  ]
+ ],
+ "postAt": "2026-12-28T16:00:00Z"
+}
