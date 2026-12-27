@@ -568,19 +568,6 @@
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/04a3aeb516de6cfde66e648c98e9553c8d4b0c4d/hx20261225f_4.jpg"
   },
   {
-   "jid": "hx20261225c_8",
-   "title": "Real costume vs Imagined costume",
-   "format": "short",
-   "postAt": "2027-01-07T23:00:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225c_8/video.mp4",
-   "duration": 29.5,
-   "status": "ready",
-   "rendered": "2026-12-27T11:21+00:00",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/2974553cfb302188b20916508ab3ce3db7983697/hx20261225c_8.mp4",
-   "size": 2177118,
-   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/2974553cfb302188b20916508ab3ce3db7983697/hx20261225c_8.jpg"
-  },
-  {
    "jid": "hx20261224c_3",
    "title": "New Year's Eve: Kid vs Adult",
    "format": "short",
@@ -644,6 +631,19 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/dfe6b7e04769ef91e9f267153385ba89a6087f9a/hx20261226a_2.mp4",
    "size": 2166466,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/dfe6b7e04769ef91e9f267153385ba89a6087f9a/hx20261226a_2.jpg"
+  },
+  {
+   "jid": "hx20261225c_8",
+   "title": "Real costume vs Imagined costume",
+   "format": "short",
+   "postAt": "2027-01-07T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225c_8/video.mp4",
+   "duration": 29.5,
+   "status": "ready",
+   "rendered": "2026-12-27T12:39+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/d8b972a47c5c1082c6c49b98b27501e78695754b/hx20261225c_8.mp4",
+   "size": 2181455,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/d8b972a47c5c1082c6c49b98b27501e78695754b/hx20261225c_8.jpg"
   }
  ],
  "updated": "2026-12-27T12:39+00:00"
