@@ -12,7 +12,7 @@
  "captions": false,
  "title": "New Year's Eve: Kid vs Adult",
  "caption": "Tag the one who's asleep before midnight 🎆",
- "description": "Tag the one who's asleep before midnight 🎆",
+ "description": "Tag the one who's asleep before midnight 🎆\n\nMusic: \"Also Sprach Zarathustra\" Kevin MacLeod (incompetech.com), CC BY 3.0",
  "hashtags": [
   "#newyearseve",
   "#newyear",
@@ -268,48 +268,49 @@
  "songs": [
   [
    0,
-   "trixie",
-   "calm"
+   "sunny",
+   "big"
   ],
   [
    1.75,
-   "piano",
+   "lullaby",
    "cute"
   ],
   [
    3.5,
-   "trixie",
-   "calm"
+   "sunny",
+   "big"
   ],
   [
    5.25,
-   "piano",
+   "lullaby",
    "cute"
   ],
   [
    7.0,
-   "trixie",
-   "calm"
+   "sunny",
+   "big"
   ],
   [
    8.75,
-   "piano",
+   "lullaby",
    "cute"
   ],
   [
    10.5,
-   "trixie",
-   "calm"
+   "sunny",
+   "big"
   ],
   [
    12.25,
-   "piano",
+   "lullaby",
    "cute"
   ],
   [
    15.05,
-   "epic",
-   "big"
+   "space",
+   "big",
+   6.8
   ]
  ]
 }

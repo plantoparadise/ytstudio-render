@@ -12,7 +12,7 @@
  "captions": false,
  "title": "With Mom vs With Dad",
  "caption": "Send this to the dad who is brave until it's HIS turn.",
- "description": "Send this to the dad who is brave until it's HIS turn.",
+ "description": "Send this to the dad who is brave until it's HIS turn.\n\nMusic: \"Also Sprach Zarathustra\" Kevin MacLeod (incompetech.com), CC BY 3.0",
  "hashtags": [
   "#momvsdad",
   "#dad",
@@ -224,32 +224,33 @@
  "songs": [
   [
    0,
-   "piano",
+   "lullaby",
    "cute"
   ],
   [
    3.2,
-   "metal",
-   "big"
+   "space",
+   "big",
+   6.3
   ],
   [
    6.2,
-   "piano",
+   "lullaby",
    "cute"
   ],
   [
    8.7,
-   "metal",
+   "pirate",
    "big"
   ],
   [
    11.2,
-   "epic",
+   "king",
    "big"
   ],
   [
    12.2,
-   "piano",
+   "lullaby",
    "cute"
   ]
  ]
