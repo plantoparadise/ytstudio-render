@@ -527,19 +527,6 @@
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/8a4415355afda28dd805aab3e6b81abb5e713aa8/hx20261226c_2.jpg"
   },
   {
-   "jid": "hx20261226c_3",
-   "title": "When Dad steps in: jar, lamp, grill 💪",
-   "format": "short",
-   "postAt": "2027-01-16T23:00:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261226c_3/video.mp4",
-   "duration": 36.0,
-   "status": "ready",
-   "rendered": "2026-12-27T00:32+00:00",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/944952aa8c25d55e39eec1a94861c5ef1c759192/hx20261226c_3.mp4",
-   "size": 2236513,
-   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/944952aa8c25d55e39eec1a94861c5ef1c759192/hx20261226c_3.jpg"
-  },
-  {
    "jid": "tn20261227",
    "title": "What If You Lived 100 YEARS in 1 Night?",
    "format": "long",
@@ -644,7 +631,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/410e9bf85e3293b5fc31e448175a066c5b1eeffa/hx20261225e_4.mp4",
    "size": 1540839,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/410e9bf85e3293b5fc31e448175a066c5b1eeffa/hx20261225e_4.jpg"
+  },
+  {
+   "jid": "hx20261226c_3",
+   "title": "When Dad steps in: jar, lamp, grill 💪",
+   "format": "short",
+   "postAt": "2027-01-16T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261226c_3/video.mp4",
+   "duration": 36.0,
+   "status": "ready",
+   "rendered": "2026-12-27T12:39+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/7ca1ebfdaa70bfedc1bbec48a895847c8a26a890/hx20261226c_3.mp4",
+   "size": 2241706,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/7ca1ebfdaa70bfedc1bbec48a895847c8a26a890/hx20261226c_3.jpg"
   }
  ],
- "updated": "2026-12-27T12:38+00:00"
+ "updated": "2026-12-27T12:39+00:00"
 }
