@@ -1,0 +1,255 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261226c_3",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 23,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "When Dad steps in: jar, lamp, grill 💪",
+ "caption": "Send this to your dad, the jar champion.",
+ "description": "Send this to your dad, the jar champion.",
+ "hashtags": [
+  "#dad",
+  "#relatable",
+  "#animation",
+  "#funny",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "when dad steps in",
+  "dad be like",
+  "relatable",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 35.6
+  }
+ ],
+ "story": [
+  "The farmer pulls with all his strength at the lid of a big pickle jar. A lamp and a grill wait on the table. Hussly sits calmly behind.",
+  "Dad steps in and taps the lid with one finger: it flies off in a high arc and Hussly catches it. Pickle juice splashes the farmer.",
+  "The lamp: the farmer screws in a bulb and gets zapped, soot on his face. Dad turns it once and it shines like the sun.",
+  "The grill: the farmer's match dies, he blows and gets a cloud of ash. Dad snaps and a huge flame cooks a perfect sausage.",
+  "Dad is very proud with the jar. Hussly calmly walks up, screws the lid back on with one twist. Now Dad cannot open it, he strains like the farmer did.",
+  "The farmer, very smug, asks Dad if he needs his dad."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 34.05,
+   "text": "When Dad steps in"
+  }
+ ],
+ "song": "sunny",
+ "turn": [
+  26.3,
+  "sneaky"
+ ],
+ "calls": [
+  [
+   0.05,
+   "Nnngh!",
+   "react"
+  ],
+  [
+   1.7,
+   "Stupid jar!",
+   "say"
+  ],
+  [
+   5.95,
+   "Easy.",
+   "captain"
+  ],
+  [
+   7.1,
+   "Whoa!",
+   "react"
+  ],
+  [
+   8.65,
+   "The lamp!",
+   "say"
+  ],
+  [
+   11.95,
+   "Ouch!",
+   "react"
+  ],
+  [
+   14.45,
+   "Easy.",
+   "captain"
+  ],
+  [
+   15.6,
+   "My eyes!",
+   "react"
+  ],
+  [
+   17.15,
+   "The grill!",
+   "say"
+  ],
+  [
+   20.5,
+   "Oh, come on!",
+   "react"
+  ],
+  [
+   22.9,
+   "Easy.",
+   "captain"
+  ],
+  [
+   24.4,
+   "Mmm, so good.",
+   "react"
+  ],
+  [
+   26.3,
+   "Too easy!",
+   "captain"
+  ],
+  [
+   31.2,
+   "Nnngh!",
+   "captain"
+  ],
+  [
+   32.55,
+   "Need your dad?",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "real/boing2",
+   0.35
+  ],
+  [
+   4.0,
+   "real/steps_short",
+   0.5
+  ],
+  [
+   5.45,
+   "real/cork",
+   0.9
+  ],
+  [
+   5.55,
+   "real/whoosh",
+   0.45
+  ],
+  [
+   6.55,
+   "real/slap",
+   0.45
+  ],
+  [
+   9.9,
+   "real/swoosh",
+   0.3
+  ],
+  [
+   10.5,
+   "tick",
+   0.6
+  ],
+  [
+   11.65,
+   "crack",
+   0.8
+  ],
+  [
+   12.85,
+   "real/steps_short",
+   0.45
+  ],
+  [
+   14.0,
+   "real/idea",
+   0.7
+  ],
+  [
+   14.05,
+   "sparkle",
+   0.6
+  ],
+  [
+   18.45,
+   "real/ignite",
+   0.6
+  ],
+  [
+   19.0,
+   "sadhorn",
+   0.35
+  ],
+  [
+   19.55,
+   "real/blow",
+   0.8
+  ],
+  [
+   19.85,
+   "poof",
+   0.7
+  ],
+  [
+   22.15,
+   "real/whoomp",
+   0.95
+  ],
+  [
+   22.45,
+   "real/sizzle_mid",
+   0.5
+  ],
+  [
+   23.85,
+   "real/bite",
+   0.9
+  ],
+  [
+   27.3,
+   "real/steps_short",
+   0.45
+  ],
+  [
+   27.7,
+   "real/crunch",
+   0.6
+  ],
+  [
+   29.0,
+   "real/clang",
+   0.6
+  ],
+  [
+   29.55,
+   "impact",
+   0.55
+  ],
+  [
+   31.0,
+   "real/boing",
+   0.4
+  ],
+  [
+   32.0,
+   "cut",
+   2.6
+  ]
+ ],
+ "postAt": "2027-01-16T23:00:00Z"
+}
