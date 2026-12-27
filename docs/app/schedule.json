@@ -405,19 +405,6 @@
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/6ad9730e5d6de712032fd503f26c3df1d3c859d9/hx20261225c_40.jpg"
   },
   {
-   "jid": "hx20261225e_4",
-   "title": "With Mom vs With Dad",
-   "format": "short",
-   "postAt": "2027-01-05T23:00:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225e_4/video.mp4",
-   "duration": 17.599999999999998,
-   "status": "ready",
-   "rendered": "2026-12-25T11:14+00:00",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/363a6cef5c3da8560de33fafd4c9e4c20bc2a3be/hx20261225e_4.mp4",
-   "size": 1539340,
-   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/363a6cef5c3da8560de33fafd4c9e4c20bc2a3be/hx20261225e_4.jpg"
-  },
-  {
    "jid": "hx20261225c_4",
    "title": "Chili 1 vs 10 vs 100 vs 1000",
    "format": "short",
@@ -644,7 +631,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/70a5d52553069bf1a6a455ef5a5d6fdc9eca5132/hx20261224c_3.mp4",
    "size": 1773600,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/70a5d52553069bf1a6a455ef5a5d6fdc9eca5132/hx20261224c_3.jpg"
+  },
+  {
+   "jid": "hx20261225e_4",
+   "title": "With Mom vs With Dad",
+   "format": "short",
+   "postAt": "2027-01-05T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225e_4/video.mp4",
+   "duration": 17.599999999999998,
+   "status": "ready",
+   "rendered": "2026-12-27T11:14+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f2d757137fc64143a05cfdd172bc1ff2fb4020cc/hx20261225e_4.mp4",
+   "size": 1539979,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f2d757137fc64143a05cfdd172bc1ff2fb4020cc/hx20261225e_4.jpg"
   }
  ],
- "updated": "2026-12-27T11:13+00:00"
+ "updated": "2026-12-27T11:14+00:00"
 }
