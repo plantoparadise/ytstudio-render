@@ -1,0 +1,237 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261227c",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 27,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Mom's love: then vs 20 years later ☔",
+ "caption": "Send this to your mom.",
+ "description": "Send this to your mom.",
+ "hashtags": [
+  "#mom",
+  "#momslove",
+  "#family",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "mom's love",
+  "mom",
+  "umbrella",
+  "family",
+  "animation"
+ ],
+ "segments": [
+  {
+   "pause": 7
+  },
+  {
+   "pause": 7.5
+  },
+  {
+   "pause": 8
+  },
+  {
+   "pause": 7
+  },
+  {
+   "pause": 10.8
+  }
+ ],
+ "story": [
+  "It rains. Mom holds a yellow umbrella over her little farmer boy and gets wet herself. A red car splashes a big wave and Mom steps in front of him, so she is drenched and he stays dry.",
+  "In the kitchen there is one last cookie. Mom gives it to the boy and says she is not hungry. He eats it, and her tummy rumbles.",
+  "The boy stands on a little red stool to hold the umbrella over Mom, but he is too small and the umbrella falls over his head. He says: One day, Mom.",
+  "20 years later the grown farmer holds the umbrella over his small grey Mom and gets wet himself.",
+  "Mom sees his wet shoulder. Hussly, who sat on the little red stool, calmly brings it to her. She climbs up, takes the umbrella and holds it over her big boy again, getting wet. He cries: Moooom!"
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 22.5,
+   "text": "Mom's love"
+  },
+  {
+   "from": 22.5,
+   "to": 25.4,
+   "text": "20 years later"
+  },
+  {
+   "from": 25.4,
+   "to": 38.7,
+   "text": "Mom's love"
+  }
+ ],
+ "song": "piano",
+ "turn": [
+  22.5,
+  "tender"
+ ],
+ "calls": [
+  [
+   0.2,
+   "Mom, you're wet!",
+   "say"
+  ],
+  [
+   3.8,
+   "Whoa!",
+   "react"
+  ],
+  [
+   7.6,
+   "Last cookie!",
+   "say"
+  ],
+  [
+   11.2,
+   "Mmm, so good.",
+   "react"
+  ],
+  [
+   14.75,
+   "My turn, Mom!",
+   "say"
+  ],
+  [
+   18.0,
+   "Oh no.",
+   "react"
+  ],
+  [
+   20.3,
+   "One day, Mom.",
+   "say"
+  ],
+  [
+   23.5,
+   "Your turn, Mom.",
+   "say"
+  ],
+  [
+   31.7,
+   "Hussly?",
+   "react"
+  ],
+  [
+   36.3,
+   "Moooom!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "real/sizzle",
+   0.3
+  ],
+  [
+   2.45,
+   "real/swoosh",
+   0.6
+  ],
+  [
+   3.05,
+   "splat",
+   0.8
+  ],
+  [
+   5.6,
+   "sparkle",
+   0.35
+  ],
+  [
+   8.6,
+   "whoosh",
+   0.3
+  ],
+  [
+   10.55,
+   "real/bite",
+   0.8
+  ],
+  [
+   12.7,
+   "rumble",
+   0.7
+  ],
+  [
+   14.5,
+   "real/sizzle",
+   0.3
+  ],
+  [
+   17.05,
+   "real/whoosh",
+   0.5
+  ],
+  [
+   17.4,
+   "real/boing2",
+   0.6
+  ],
+  [
+   19.3,
+   "pop",
+   0.5
+  ],
+  [
+   22.5,
+   "real/chimes",
+   0.4
+  ],
+  [
+   22.6,
+   "real/sizzle",
+   0.25
+  ],
+  [
+   25.6,
+   "real/sizzle",
+   0.25
+  ],
+  [
+   27.0,
+   "heartbeat",
+   0.35
+  ],
+  [
+   30.2,
+   "real/steps_short",
+   0.4
+  ],
+  [
+   32.55,
+   "tick",
+   0.8
+  ],
+  [
+   33.6,
+   "step",
+   0.6
+  ],
+  [
+   34.9,
+   "real/swoosh",
+   0.4
+  ],
+  [
+   35.6,
+   "pop",
+   0.5
+  ],
+  [
+   36.0,
+   "real/sizzle",
+   0.3
+  ]
+ ],
+ "postAt": "2027-01-17T23:00:00Z"
+}
