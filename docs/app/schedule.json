@@ -603,7 +603,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f54967ddce119569fbd539de7f7c574b496fc1be/hx20261226a_2.mp4",
    "size": 2162711,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f54967ddce119569fbd539de7f7c574b496fc1be/hx20261226a_2.jpg"
+  },
+  {
+   "jid": "hx20261226c_3",
+   "title": "When Dad steps in: jar, lamp, grill 💪",
+   "format": "short",
+   "postAt": "2027-01-16T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261226c_3/video.mp4",
+   "duration": 36.0,
+   "status": "ready",
+   "rendered": "2026-12-27T00:32+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/944952aa8c25d55e39eec1a94861c5ef1c759192/hx20261226c_3.mp4",
+   "size": 2236513,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/944952aa8c25d55e39eec1a94861c5ef1c759192/hx20261226c_3.jpg"
   }
  ],
- "updated": "2026-12-27T00:31+00:00"
+ "updated": "2026-12-27T00:32+00:00"
 }
