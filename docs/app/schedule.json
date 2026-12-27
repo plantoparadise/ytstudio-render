@@ -630,7 +630,21 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/23dd44714a99b40f3e3a6b7ae42fcc3843248c6a/tn20261227.mp4",
    "size": 21073927,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/23dd44714a99b40f3e3a6b7ae42fcc3843248c6a/tn20261227.jpg"
+  },
+  {
+   "jid": "lab20270101",
+   "title": "What If You Secretly Lived at the Bottom of the Ocean for 10 Years?",
+   "format": "long",
+   "postAt": "2027-01-02T19:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20270101/video.mp4",
+   "duration": 603.6333333333333,
+   "status": "ready",
+   "rendered": "2026-12-27T10:01+00:00",
+   "thumb": "https://github.com/plantoparadise/ytstudio-render/releases/download/lab20270101/thumb.jpg",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/7e3be99ef21a73db8dd099d3427adf85faf595a5/lab20270101.mp4",
+   "size": 29042420,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/7e3be99ef21a73db8dd099d3427adf85faf595a5/lab20270101.jpg"
   }
  ],
- "updated": "2026-12-27T09:29+00:00"
+ "updated": "2026-12-27T10:01+00:00"
 }
