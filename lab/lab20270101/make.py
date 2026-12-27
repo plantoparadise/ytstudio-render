@@ -19,7 +19,7 @@ doc = dict(
     title="What If You Secretly Lived at the Bottom of the Ocean for 10 Years?",
     description="", tags=[], hashtags=[], voice="am_michael", speed=1.04,
     cast={"you": ["af_heart", 1.04], "junie": ["af_sarah", 1.06], "tot": ["af_sky", 1.14], "mum": ["af_nicole", 1.05], "pell": ["bm_george", 1.02]},
-    song="piano", thumb={"v": 0, "words": "BEHIND|YOU!"}, beats=B)
+    song="piano", thumb={"v": 0, "words": "DON'T|TURN AROUND"}, beats=B)
 if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'meta.json')):
     doc.update(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'meta.json'), encoding='utf-8')))
 B[-1]['subscribe'] = True

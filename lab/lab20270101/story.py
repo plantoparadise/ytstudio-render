@@ -9,13 +9,13 @@ def me(x=1180, y=1420, s=1.85, **k):
 
 S("Ten years after the sea took you, you walk back out of it.", 'beach',
   [me(x=1010, y=1250, s=[[0, 1.02], [1, 1.34]], to=[960, 1360], mood='calm', mood2='shock', when=0.65), sis(x=330, y=1440, lh=[-44, -322], rh=[182, -385]), bub(1000, 900, n=14, w=360, h=90, sp=2)], cam=[960, 540, 1.0, 960, 545, 1.07], o=NB,
-  back=behind(y=500, s=1.5, look=[-0.7, 0.55], mood='angry', reach=[[[0, 900, 1000], [1, 760, 300]]]), chapter="Tonight: 0 ft", noplate=True, sfx=sfx(('splash', 0, .3), ('rumble', .4, .35)))
+  back=behind(y=500, s=1.5, look=[-0.7, 0.55], mood='angry', reach=[[[0, 900, 1000], [1, 760, 300]], [[0, 2000, 900], [1, 1560, 330]]]), chapter="Tonight: 0 ft", noplate=True, sfx=sfx(('splash', 0, .3), ('rumble', .4, .35)))
 S("Your little sister is on the beach, and she is not looking at you.", 'beach',
   [sis(x=900, y=1700, s=2.6, mood='scared', look=[0.5, -0.9], lh=[-35, -330], rh=[50, -310])], cam=[960, 560, 1.05, 940, 520, 1.16], o=NB, back=behind(y=420, s=0.9, look=[-0.3, 0.7]), noplate=True)
 S("Don't turn around.", 'beach',
   [sis(x=960, y=2100, s=3.7, look=[0.3, -0.8], talk=True, shake=2)], cam=[960, 560, 1.0, 960, 540, 1.1], o=NB, by='junie', noplate=True, hold=0.3)
 S("Behind you, something bigger than your house is rising out of the water.", 'beach',
-  [me(x=960, y=1180, s=0.85, back=True, glow=0.3)], cam=[960, 420, 0.92, 960, 380, 0.82], o=NB,
+  [me(x=960, y=1010, s=0.85, back=True, glow=0.6)], cam=[960, 500, 0.95, 960, 470, 0.86], o=NB,
   back=[fx('glow', 960, 330, r=1100, c='#c05aff', o=0.9), lamp(960, 760, 1.35, to=[960, 430], look=[0, 0.8], open=[[0, 0.1], [0.6, 0.1], [0.85, 1]])], noplate=True, sfx=sfx(('rumble', 0, .4), ('riser', .3, .2)))
 S("For ten years it fed you, warmed you, and refused to let you die.", 'sea',
   [lamp(960, 360, 0.95, look=[0, 0.8], mood='soft', reach=[[960, 640], [1070, 700]]), who('you', 960, 1000, 0.75, flow=1, pale=0.6, shut=True, mood='soft', lh=[-60, -150], rh=[60, -150], to=[960, 970]), fx('snow', o=0.5)],
@@ -62,12 +62,12 @@ S("One. Two. Three.", 'pier',
   [tot(900, 880, 1.2, mood='happy', look=[0.2, -0.6], lh=[-90, -250], rh=[[0, 60, -150], [0.3, 90, -260], [0.5, 60, -150], [0.8, 90, -260]]), p('bucket', 1120, 882, 1.0, baby=True),
    p('count', 1160, 390, 1.0, **{'from': 1, 'to_n': 3})], cam=[980, 640, 1.4, 980, 620, 1.5], o=DUSK, by='tot', sfx=sfx(('tick', 0, .25), ('tick', .33, .25), ('tick', .66, .25)))
 S("And you dive.", 'pier',
-  [who('you', 1220, 850, 0.95, to=[1540, 960], fall=True, t0=0.12, t1=0.62, until=0.62, rot=[[0.12, 0], [0.62, 125]], look=[1, 0.4], mood='happy', lh=[-30, -520], rh=[60, -530]), tot(520, 880, 0.9, look=[0.9, 0.3]), p('bucket', 400, 882, 0.8, baby=True), p('splashline', 1500, 930, 0.6, at=0.58), bub(1500, 960, n=26, w=200, h=120, r=16, at=0.6)],
+  [who('you', 1220, 850, 0.95, to=[1540, 960], fall=True, t0=0.12, t1=0.62, until=0.62, rot=[[0.12, 0], [0.62, 125]], look=[1, 0.4], mood='happy', lh=[-30, -520], rh=[60, -530]), tot(800, 880, 0.9, mood='shock', look=[0.9, 0.3]), p('bucket', 670, 882, 0.8, baby=True), p('splashline', 1500, 930, 0.6, at=0.58), bub(1500, 960, n=26, w=200, h=120, r=16, at=0.6)],
   cam=[1100, 660, 1.2, 1260, 700, 1.35], o=DUSK, sfx=sfx(('whoosh', .15, .3), ('splash', .6, .5)))
 S("The water is cold and green, and you find a pink one right away.", 'sea',
   [you(780, 900, 1.0, rot=38, look=[0.8, 0.8], mood='happy', lh=[-200, -260], rh=[[0, 150, -200], [0.6, 260, -130]], holdR='shell', hR=[10, 40, 0.55], at=0), p('fish', 1350, 380, 0.7, n=6, to=[1150, 360]), bub(720, 400, n=12, h=420)],
   cam=[960, 640, 1.15, 1000, 700, 1.35], o=dict(depth=30, fy=940), sfx=sfx(('pop', .55, .2)))
-S("At thirty feet, the sea is already pressing on you twice as hard as the air did.", 'sea',
+S("At thirty feet, the sea is pressing on you almost twice as hard as the air did.", 'sea',
   [you(960, 960, 1.15, shut=True, mood='strain', lh=[-190, -300], rh=[190, -300]), fx('rings', 960, 500, r=520, c='#e8fbff'), bub(1010, 420, n=8, h=330, r=6)],
   cam=[960, 560, 1.05, 960, 540, 1.3], o=D(33), sfx=sfx(('rumble', 0, .2)))
 S("You kick for the top. The top gets further away.", 'sea',
@@ -101,7 +101,7 @@ S("Very slowly. Divers who rush these changes get badly hurt.", 'sea',
 S("Past about a hundred feet, ordinary air makes them feel drunk. It is called raptures of the deep.", 'sea',
   [you(960, 940, 1.1, mood='happy', shut=True, rot=[[0, -16], [0.33, 14], [0.66, -14], [1, 16]], lh=[[0, -200, -380], [0.5, -180, -200], [1, -210, -420]], rh=[[0, 200, -220], [0.5, 210, -440], [1, 180, -240]]),
    p('jelly', 960, 470, 1.0, n=9, w=1500, h=500), bub(980, 450, n=16)], cam=[960, 560, 1.0, 960, 560, 1.15], o=D(200), sfx=sfx(('ding', .2, .15), ('ding', .6, .12)))
-S("She feeds you, like a mother who has never once seen a kitchen.", 'sea',
+S("You call her the Lamp. She feeds you like a mother who has never seen a kitchen.", 'sea',
   [lamp(1400, 420, 0.8, reach=[[[0, 1100, 600], [0.5, 800, 640]]], look=[-1, 0.3], mood='soft'), you(640, 900, 1.0, mood='shock', look=[0.9, -0.1], lh=[-80, -200], rh=[90, -260]),
    p('fish', 800, 640, 1.6, n=1, w=1, h=1, c='#c8d0e8', to=[760, 640])], cam=[900, 600, 1.15, 850, 630, 1.3], o=D(300), sfx=sfx(('pop', .5, .2)))
 S("Monday is a raw fish. Tuesday is a raw fish. Wednesday is a hubcap.", 'sea',
@@ -122,12 +122,12 @@ S("I have a sister! She is counting!", 'sea',
 S("The great eye looks at you, and blinks three times, very slowly.", 'sea',
   [lamp(960, 640, 1.9, look=[0, -0.1], mood='soft', blink3=0.22)], cam=[960, 560, 1.15, 960, 560, 1.3], o=D(500), hold=0.6, sfx=sfx(('tick', .25, .15), ('tick', .48, .15), ('tick', .72, .15)), song='piano')
 S("Down here, water eats red light first. Your bright orange hoodie now looks brown.", 'sea',
-  [you(960, 1060, 1.6, mood='bored', look=[0.1, 0.9], head=8, lh=[-30, -240], rh=[40, -220]), fx('dark', c='#07203a', o=[[0, 0], [0.8, 0.45]])], cam=[960, 640, 1.3, 960, 720, 1.5], o=D(580), grade="saturate(0.35) brightness(0.8)")
+  [you(960, 1060, 1.6, mood='bored', look=[0.1, 0.9], head=8, lh=[-30, -240], rh=[40, -220]), fx('dark', c='#07203a', o=[[0, 0], [0.8, 0.45]])], cam=[960, 570, 1.25, 960, 600, 1.4], o=D(580), grade="saturate(0.35) brightness(0.8)")
 S("In the twilight zone, you meet a new neighbour.", 'sea',
   [you(560, 900, 0.95, mood='shock', look=[1, -0.2], lh=[-90, -220], rh=[130, -300]), p('barreleye', 1900, 520, 1.3, to=[1300, 540])], cam=[960, 600, 1.05, 1030, 580, 1.2], o=D(660), sfx=sfx(('whoosh', .2, .2)))
 S("It has a see through head, with its eyes inside, looking up through the roof.", 'sea',
   [p('barreleye', 1180, 560, 3.0, bob=8), murk(700, 480, 900, 0.7)], cam=[760, 500, 1.15, 700, 480, 1.4], o=D(670), hold=0.2)
-S("Every evening, billions of animals swim up to feed, and sink back before morning.", 'sea',
+S("Every evening, huge crowds of animals swim up to feed, and sink back before morning.", 'sea',
   [p('jelly', 600, 1000, 1.2, n=18, w=1200, h=900, rise=5), p('fish', 1300, 1000, 1.0, to=[1300, 100], n=20, w=800, h=600), fx('lines', 960, 0, w=1800, up=True, n=20, c='#9ae8ff')],
   cam=[960, 560, 1.15, 960, 500, 1.0], o=D(720))
 S("Take me with you.", 'sea',
@@ -138,7 +138,7 @@ S("Then she wraps you up, turns over, and dives straight down.", 'sea',
 
 # ---------- YEAR 1 ----------
 S("Below three thousand three hundred feet, there is no sunlight at all. Not a little. None.", 'sea',
-  [who('you', 960, 960, 1.2, flow=1, pale=0.25, mood='scared', look=[0, 0], glow=0, rim='#24406a'), fx('dark', o=[[0, 0.3], [0.5, 0.74]])], cam=face(960, 960, 1.2, 1.5, 455, 0, 60), o=D(3300), chapter="Year 1: 3,300 ft", song='sneaky', sfx=sfx(('boom', .5, .25)), hold=0.3)
+  [who('you', 960, 960, 1.2, flow=1, pale=0.25, mood='scared', look=[0, 0], glow=0, rim='#24406a'), fx('dark', o=[[0, 0.15], [0.5, 0.55]])], cam=face(960, 960, 1.2, 1.5, 455, 0, 60), o=D(3300), chapter="Year 1: 3,300 ft", song='sneaky', sfx=sfx(('boom', .5, .25)), hold=0.3)
 S("The only light left is the light that animals make.", 'sea',
   [p('jelly', 960, 560, 1.3, n=16, w=1700, h=750), lamp(1500, 800, 0.35, glow=[[0, 0.2], [1, 1]], look=[-1, -0.3])], cam=[860, 560, 1.1, 1000, 560, 1.0], o=D(3400), sfx=sfx(('ding', .2, .12), ('ding', .5, .12)))
 S("The Lamp is very good at it, and she decides to teach you.", 'sea',
@@ -180,7 +180,7 @@ S("Then she waits. Nothing answers.", 'sea',
 S("The abyss starts around thirteen thousand feet. It is just above freezing, forever.", 'sea',
   [p('chart', 0, 0)], cam=[960, 540, 1, 960, 620, 1.15], o=D(13000), chapter="Year 4: 13,000 ft", song='piano', sfx=sfx(('whoosh', 0, .2)))
 B[-1]['a'] = [dict(t='p', p='chart', x=0, y=0, **{'from': 4500, 'to_ft': 13000})]
-S("Water near freezing can kill a person in fifteen minutes.", 'sea',
+S("Water near freezing can kill a person in as little as fifteen minutes.", 'sea',
   [who('you', 960, 1040, 1.5, flow=0.8, pale=0.6, rim='#9ad8ff', mood='strain', shake=5, lh=[60, -290], rh=[-60, -280], glow=0.2), fx('snow', o=0.9, fall=0.5), murk(960, 450, 900, 0.8)], cam=face(960, 1040, 1.5, 1.5, 455, 0, 30), o=D(13100), grade="brightness(0.8) saturate(0.5) hue-rotate(10deg)")
 S("So you sleep against her side, which is as warm as a bath.", 'sea',
   [lamp(960, 700, 1.5, look=[-0.6, 0.6], mood='soft', open=0.55, glow=0.8), who('you', 420, 900, 0.62, flow=0.6, pale=0.6, rim='#ffb8d8', glow=0.8, shut=True, mood='soft', rot=62, lh=[-50, -250], rh=[60, -250]), bub(400, 500, n=5, h=260, sp=2)],
@@ -221,7 +221,7 @@ S("The trip took them almost five hours, and on the way, one of their windows cr
   [p('trieste', 960, 300, 1.9, crack=False, at=0, until=0.62), p('trieste', 960, 300, 1.9, crack=True, at=0.62, shake=5)], cam=[970, 520, 1.3, 1000, 566, 2.3], o=dict(depth=36000, floor=False), quake=0.62, sfx=sfx(('snap', .62, .5), ('creak', .65, .3)))
 S("You came down in a hoodie.", 'sea',
   [who('you', 960, 1080, 1.75, flow=0.7, pale=1, rim='#d8b0ff', glow=0.5, mood='smug', look=[0.2, 0], lh=[-100, -250], rh=[40, -200])], cam=face(960, 1080, 1.75, 1.3, 430, 0, 40), o=D(36000), hold=0.4)
-S("No fish can live this far down. The last ones stop over a mile higher, soft and see through.", 'sea',
+S("No fish has ever been filmed this deep. The record holder was over a mile higher.", 'sea',
   [p('snail', 900, 560, 1.5, to=[1100, 520]), p('snail', 1550, 800, 0.6, to=[1380, 820], flip=True), p('snail', 300, 300, 0.45, to=[480, 320])], cam=[960, 560, 1.0, 1000, 540, 1.15], o=D(27000), sfx=sfx(('pop', .3, .15)))
 S("You have not come all this way to stay. You have a plan. It took two years.", 'sea',
   [who('you', 960, 1150, 2.0, flow=0.6, pale=1, rim='#d8b0ff', glow=0.5, mood='angry', look=[0.6, 0], lh=[-90, -240], rh=[70, -320]), p('shell', 1125, 510, 0.6, bubble=True)], cam=face(960, 1150, 2.0, 1.25, 440, 60, 30), o=D(36000), song='sneaky')
@@ -252,7 +252,7 @@ S("And why does she keep looking past you, at the shore?", 'sea',
 # ---------- HOME DAY 1 ----------
 NT = dict(time='night', hor=520, shore=820, glowX=330)
 S("You walk out of the sea at night, ten years late, holding a pink shell.", 'beach',
-  [dry(960, 870, 0.55, to=[960, 1020], wet=True, mood='calm', holdR='shell', hR=[6, 34, 0.7], glow=0.5), fx('bubbles', 960, 840, n=8, w=200, h=60, sp=1)], cam=[960, 720, 1.3, 960, 760, 1.6], o=dict(NT, jetty=True, jx=520, jy=730), chapter="Home: Day 1", sfx=sfx(('splash', .05, .35)), song='piano', fade='in')
+  [dry(1000, 900, [[0, 0.6], [1, 1.1]], to=[960, 1100], lin=True, wet=True, mood='calm', holdR='shell', hR=[6, 34, 0.7], glow=0.7), fx('bubbles', 1000, 900, n=16, w=300, h=90, sp=2)], cam=[960, 720, 1.3, 960, 740, 1.45], o=dict(NT, jetty=True, jx=520, jy=730), chapter="Home: Day 1", sfx=sfx(('splash', .05, .35)), song='piano', fade='in')
 S("Junie is sixteen now. Exactly the age you were.", 'beach',
   [jn(960, 1420, 1.8, mood='shock', mood2='sad', when=0.55, look=[0, 0], holdR='phone', oR=dict(label='TIDE'), hR=[0, 30, 0.35], rh=[90, -250], rim='#bcd4ff')], cam=[960, 660, 1.05, 960, 640, 1.2], o=NT, sfx=sfx(('pop', .1, .2)))
 S("You said sixty.", 'beach',
@@ -325,7 +325,7 @@ S("Every night since you got home, the tide has come up higher.", 'beach',
   [dry(1500, 1080, 0.9, mood='scared', look=[-1, 0.3])], cam=[960, 640, 1.0, 960, 660, 1.12], o=dict(time='night', hor=470, shore=880, jetty=True, jx=700, jy=700, glowX=500), chapter="Home: Day 3", sfx=sfx(('splash', .2, .25)))
 B[-1]['o']['tide'] = 0.35
 S("On the first night, it covered the jetty.", 'beach',
-  [p('splashline', 500, 720, 1.0)], cam=[520, 660, 1.3, 460, 700, 1.55], o=dict(time='night', hor=470, shore=700, jetty=True, jx=700, jy=740, glowX=500), sfx=sfx(('splash', .3, .4)))
+  [p('flood', 500, 800, 1.0), p('splashline', 700, 740, 0.45)], cam=[520, 660, 1.25, 480, 690, 1.45], o=dict(time='night', hor=470, shore=700, jetty=True, jx=700, jy=740, glowX=500), sfx=sfx(('splash', .3, .4)))
 S("On the second, it reached the road.", 'street',
   [who('man', 1500, 930, 0.7, mood='shock', look=[-1, 0.6], lh=[-80, -360], to=[1650, 930])], cam=[960, 660, 1.05, 920, 700, 1.2], o=dict(time='night', flood=0.22), sfx=sfx(('splash', .2, .25)))
 S("Tonight it is at your front door, and it is glowing.", 'street',
@@ -349,7 +349,7 @@ S("She looks at you. Then she looks over your head, at a window upstairs.", 'bea
 S("She was never following you.", 'beach',
   [dry(960, 2100, 3.4, mood='shock', look=[0, -0.2], wet=True, rim='#e0a8ff')], cam=face(960, 2100, 3.4, 1.0, 455, 0, 0), o=dict(time='storm', hor=640, shore=850, town=False), flash=0.05, sfx=sfx(('boom', .05, .5)), hold=0.6, song='sneaky')
 S("You run upstairs. Junie is sitting on the floor in the dark, with her back to you.", 'room',
-  [jn(960, 1000, 1.1, sit=True, back=True, lh=[-50, -200], rh=[50, -200]), glow(960, 800, 420, '#e79cff', [[0, 0.5], [1, 0.8]])], cam=[960, 640, 1.0, 960, 720, 1.35], o=dict(sea=0.35), sfx=sfx(('creak', .1, .35)), hold=0.3)
+  [glow(960, 820, 520, '#e79cff', [[0, 0.6], [1, 0.95]]), jn(960, 1000, 1.25, sit=True, back=True, lh=[-50, -200], rh=[50, -200], rim='#f0b8ff')], cam=[960, 640, 1.0, 960, 720, 1.35], o=dict(sea=0.35), sfx=sfx(('creak', .1, .35)), hold=0.3)
 S("In her lap is a jam jar, and in the jar is something the size of a plum.", 'room',
   [jn(960, 1240, 1.9, mood='sad', look=[0, 0.8], head=8, sit=True, lh=[-60, -150], rh=[60, -150], rim='#e79cff'), p('jar', 960, 1130, 1.3)], cam=[960, 800, 1.1, 960, 850, 1.3], o=dict(sea=0.4), sfx=sfx(('ding', .4, .2)))
 S("It glows. It has one eye.", 'dark',
@@ -446,3 +446,6 @@ S("It turns out your sister is the only babysitter the bottom of the sea has eve
 S("Subscribe, before the tide comes in.", 'beach',
   [dry(830, 700, 0.55, flow=0, mood='happy', look=[1, 0.1], lh=[-110, -230], rh=[[0, 150, -500], [0.33, 210, -470], [0.66, 140, -510], [1, 200, -480]]), jn(1090, 700, 0.55, mood='happy', look=[-1, 0.1])],
   back=[lamp(330, 440, 0.4, look=[0.9, 0.3], mood='soft', bob=8, blink3=0.4)], cam=[960, 540, 1.0, 960, 540, 1.08], o=dict(time='dusk', hor=420, shore=570, glowX=1420), sfx=sfx(('pop', .1, .25)), hold=0.5)
+
+for b in B[next(i for i, b in enumerate(B) if b['say'].startswith('The sea goes back')):]:
+    b['noplate'] = True

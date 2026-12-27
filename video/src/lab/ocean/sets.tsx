@@ -174,7 +174,7 @@ export const Room: React.FC<SP> = ({ t, uid, o, px, f, dur }) => { const bl = o.
   <g transform="translate(180,160)"><rect x={-20} y={-20} width={380} height={420} rx={14} fill="#3a2c48" stroke={INK} strokeWidth={6} />
     <svg width={340} height={380} viewBox="0 0 340 380"><rect width={340} height={380} fill="#101a48" /><circle cx={260} cy={70} r={30} fill="#eef2ff" />{Array.from({ length: 20 }, (_, i) => <circle key={i} cx={rnd(i) * 340} cy={rnd(i + 2) * 200} r={2} fill="#fff" />)}<rect y={260} width={340} height={120} fill="#0a2448" />
       {o.sea && <path d={`M0,${330 - o.sea * 260} q85,${-26 + Math.sin(t / 9) * 10} 170,0 t170,0 V380 H0Z`} fill="#6a48b8" />}
-      {o.eye && <g transform="translate(180,230) scale(0.55)"><circle r={130} fill="#3a2270" /><ellipse rx={90} ry={62 * (1 - bl * 0.96) + 2} fill="#f0b05a" /><ellipse rx={40} ry={52 * (1 - bl * 0.96)} fill="#08040f" /></g>}</svg>
+      {o.eye && <g transform={`translate(${178 + Math.sin(t / 29) * 6},220)`}><circle r={250} fill="#3a2270" /><circle r={250} fill="none" stroke="#d58cff" strokeWidth={8} /><ellipse rx={150} ry={100 * (1 - bl * 0.96) + 3} fill="#f0b05a" stroke="#1a0b30" strokeWidth={14} /><ellipse cx={Math.sin(t / 41) * 14} rx={52} ry={88 * (1 - bl * 0.96)} fill="#08040f" />{bl < 0.5 && <circle cx={-34} cy={-34} r={18} fill="#fff" />}<path d="M-165,-90 Q0,-180 165,-90" fill="none" stroke="#c890f0" strokeWidth={16} strokeLinecap="round" /></g>}</svg>
     <path d="M170,0 V380 M0,190 H340" stroke="#3a2c48" strokeWidth={12} /></g>
   {/* door frame with height marks */}
   <Far px={px} d={0.08}><g transform="translate(1600,120)">

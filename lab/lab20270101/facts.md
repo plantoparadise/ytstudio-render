@@ -17,7 +17,7 @@ The story itself (the girl, the creature, the town) is fiction. A real body coul
 - Astronauts lose more than 1% of bone mass per month in space. — Spaceflight osteopenia
 
 ## Sound
-- Sound in water was measured at 1,437.8 m/s at 8 °C (air: about 343 m/s), so more than four times faster. — Speed of sound
+- (not used in the script) Sound in water was measured at 1,437.8 m/s at 8 °C (air: about 343 m/s), so more than four times faster. — Speed of sound
 - Sperm whale clicks reach 236 decibels underwater, the loudest of any animal; it dives to 2,250 m (7,382 ft). — Sperm whale
 
 ## Animals
@@ -49,3 +49,5 @@ The story itself (the girl, the creature, the town) is fiction. A real body coul
 - "No fish can live this far down. The last ones stop over a mile higher": deepest fish on film 27,349 ft, bottom about 36,000 ft, difference about 1.6 miles. — Snailfish, Challenger Deep
 - "Eleven hundred times what you grew up in" and "eight tons on every square inch". — Mariana Trench
 - The vents shot names no depth for the tube worms. The creature "swims you up" to them; their being there is part of the story. — fiction
+
+- Reviewer, 2026-12-27: the deepest fish on film was at 8,336 m (27,349 ft); the script says only that no fish has been filmed as deep as the bottom. — Snailfish
