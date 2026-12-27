@@ -231,19 +231,6 @@
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/6896c2485de3f30d0a9c9c6490789d081866f890/hx20261224b_2.jpg"
   },
   {
-   "jid": "hx20261224c_3",
-   "title": "New Year's Eve: Kid vs Adult",
-   "format": "short",
-   "postAt": "2026-12-28T23:00:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261224c_3/video.mp4",
-   "duration": 19.4,
-   "status": "ready",
-   "rendered": "2026-12-25T00:27+00:00",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/5010c7475b6de5d7d01aa8ce06a1c1ebb50ba86e/hx20261224c_3.mp4",
-   "size": 1773545,
-   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/5010c7475b6de5d7d01aa8ce06a1c1ebb50ba86e/hx20261224c_3.jpg"
-  },
-  {
    "jid": "lab20261225",
    "title": "We Let 3,018 Creatures Evolve. Only One Was Left.",
    "format": "long",
@@ -644,6 +631,19 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f505091e428c871fd3bcb6d9ce5c1eaa7adeab07/hx20261226a_2.mp4",
    "size": 2165320,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f505091e428c871fd3bcb6d9ce5c1eaa7adeab07/hx20261226a_2.jpg"
+  },
+  {
+   "jid": "hx20261224c_3",
+   "title": "New Year's Eve: Kid vs Adult",
+   "format": "short",
+   "postAt": "2026-12-28T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261224c_3/video.mp4",
+   "duration": 19.4,
+   "status": "ready",
+   "rendered": "2026-12-27T11:13+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/70a5d52553069bf1a6a455ef5a5d6fdc9eca5132/hx20261224c_3.mp4",
+   "size": 1773600,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/70a5d52553069bf1a6a455ef5a5d6fdc9eca5132/hx20261224c_3.jpg"
   }
  ],
  "updated": "2026-12-27T11:13+00:00"
