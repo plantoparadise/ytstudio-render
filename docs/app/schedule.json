@@ -660,7 +660,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/6d68fb1c6373a827363f253ffa9f7bae3a1e5af5/hx20261227c.mp4",
    "size": 3566803,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/6d68fb1c6373a827363f253ffa9f7bae3a1e5af5/hx20261227c.jpg"
+  },
+  {
+   "jid": "hx20261227a",
+   "title": "When I faint: Mom vs Dad 😵",
+   "format": "short",
+   "postAt": "2026-12-28T16:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261227a/video.mp4",
+   "duration": 25.599999999999998,
+   "status": "ready",
+   "rendered": "2026-12-27T23:12+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/723fb85edfb154aa6dde2cc9b38e031d2ee102f8/hx20261227a.mp4",
+   "size": 1867853,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/723fb85edfb154aa6dde2cc9b38e031d2ee102f8/hx20261227a.jpg"
   }
  ],
- "updated": "2026-12-27T23:07+00:00"
+ "updated": "2026-12-27T23:12+00:00"
 }
