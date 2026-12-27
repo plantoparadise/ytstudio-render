@@ -1,0 +1,191 @@
+{"title": "What If You Lived 100 YEARS in 1 Night?", "speed": 1.04, "tags": ["what if", "100 years", "animation", "story", "school story"], "categoryId": "27", "hashtags": ["#whatif", "#animation", "#100years"], "thumb": {"layout": "split", "a": "last night", "b": "+100 years", "place": "bedroom", "night": true, "place2": "bedroom", "color": "#ffa51f", "cast": "hero@480,1350*2.2:happy:idle #blanket@420,1330*2.1", "cast2": "hero@1440,1350*2.2:chill:idle #oldeyes@1440,507*2.2 #blanket@1400,1330*2.1"}, "description": "What if you lived 100 years in 1 night? You go to bed on a Monday, nine years old. You wake up on Tuesday in the same small body, with the eyes of a very old man, and school starts at eight.\n\nYou can play the piano, build a bridge and speak nine languages. You cannot stop saying oof when you sit down. Your only coach for acting nine again is your best friend Otis, and somebody else in your family looks at you as if they know exactly where you've been.\n\nWould you want to live 100 years in 1 night? Tell us in the comments.\n\nIs any of this real? The facts in this episode:\n- A Chinese story more than a thousand years old tells of a man who dreams a whole life while his meal is still cooking. Wikipedia, \"Yellow Millet Dream.\"\n- Most dreams are forgotten soon after waking. Wikipedia, \"Dream.\"\n- Skills like riding a bike are stored by practice, in what scientists call procedural memory. Wikipedia, \"Procedural memory.\""}
+---
+=bedroom day=TUESDAY_7:00
+You wake up on Tuesday, and you are one hundred and nine years old. | i690,800,2.4 | #bed@900,960 hero@660,1120:chill:lie #oldeyes@660,806*.82 #blanket@900,960^ | Stick.2 H.4
+Your body is nine. Your feet don't even reach the middle of the bed. | w2 | 
+Last night, you went to sleep at nine o'clock. | i960,420,2 | #clock=9:00@960,420 | Swhoosh.1
+Then you lived one hundred whole years. In one night. | w | #boat@1000,900*.8 hero@950,780:chill:hips #oldeyes@950,466*.82 | Sriser.2
+=ocean night day=YEAR_12
+You sailed around a whole world that only existed while you slept. | w | #boat@900,850 hero@1350,700:happy:wave | Ssplash.15
+=bridge day=YEAR_40
+You built a bridge there, stone by stone. It took six years. | w | hero@700:angry:carry:.3 #pigeon@1300,250 | Swhoosh.08
+=artshop day=YEAR_77
+You learned the piano, nine languages and four hundred kinds of knots. | w2 | #piano@760,930 hero@1200:smug:cross:-.3 | Sding.12
+=beach day=YEAR_99
+And in year ninety nine, you finally found the way home. | w | hero@900:shock:idle #door@1300,880 #oldeyes@900,616*.82 | Sriser.2
+You did not do all that work for the math. You came back for one thing. | c900 | hero@900:sad:idle #oldeyes@900,616*.82 | H.3
+You'll find out what it is at three o'clock today. | i960,420,2 | #clock=3:00@960,420 | Stick.3
+=bedroom day=TUESDAY_7:01
+MOM: Up! School starts at eight! | w2 | #bed@1340,960 hero@1100,1120:shock:lie #blanket@1340,960^ mom@500:angry:point:.4 | shake Spop.3
+School. You have a school. | c1200 | hero@1100,1120:shock:lie #blanket@1340,960^ | H.3
+You sit on the edge of the bed, and your mouth says, oof. | m900 | #bed@1340,960 hero@900:sad:sit:.1 #oldeyes@900,678*.82 | Screak.3
+Nothing hurts. Your knees are brand new. You just got used to saying it. | m900 | hero@900:neutral:sit:.1 #oldeyes@900,678*.82
+There's something on the back of your hand. A little goat, drawn in blue marker. | i960,600,1.6 | #goat=faded@960,650*1.7 | Spop.2
+You have no idea who drew it. Remember that goat. | i960,600,1.9 | #goat=faded@960,650*1.7 | H.3
+=kitchen
+MOM: Cereal or toast, baby? | m700 | mom@700:happy:holdout:.4+soup hero@1250:neutral:idle:-.4 #table@960,980
+HERO: Whatever is easiest for you, my dear. | m1250 | mom@700:neutral:idle:.4 hero@1250:chill:hips:-.4 #oldeyes@1240,616*.82 #table@960,980
+Your mom stops moving. | c700 | mom@700:shock:idle:.4 | H.5
+MOM: My dear? | c700 | 
+HERO: I mean. Yum. Cereal. Cool. | m1250 | hero@1250:scared:wave:-.3 mom@700:scared:idle:.4 #table@960,980
+That was close. Then Grandma June calls, to say good morning. | w | mom@700:happy:holdout:.4+phone hero@1250:neutral:idle:-.4 #table@960,980 | Sding.12
+GRANDMA: Morning, duckling. Sleep well? | i700,640,1.8 | #phone@700,640*1.6
+Before she hangs up, she whistles three little notes, like always. | i960,600,1.8 | #phone@960,600*1.8 #sign=♪_♪_♪@960,320 | Sding.2
+You've heard them a thousand times. Today, the hair on your neck stands up. Remember those notes. | c1250 | mom@700:happy:idle:.4 hero@1250:shock:idle:-.4 | H.3
+But first, you need a plan. | c1250 | hero@1250:scared:idle | Sbuzz.1
+=bedroom
+So you write one, in handwriting so beautiful it could hang in a museum. | w2 | hero@800:smug:holdout:.3+paper #desk@1100,940 | Spaper.3
+The mission: act nine until three o'clock. | i960,540,1.4 | #note=THE_MISSION/Act_nine/until_3:00@960,540 | Sding.2
+Rule one. Do not correct the teacher. | i960,540,1.5 | #note=RULE_1/Don't_correct/the_teacher@960,540 | Stick.2
+Rule two. Never say, in my day. | i960,540,1.5 | #note=RULE_2/Never_say/"in_my_day"@960,540 | Stick.2
+Rule three. No oof. | i960,540,1.5 | #note=RULE_3/NO_OOF.@960,540 | Stick.2
+How hard can it be? You've been a doctor. You've steered a ship through ice. | m700 | hero@700:smug:hips:.4 | 
+=street
+On the way out, you try to tie your shoe with a sailor's knot. | w2 | hero@900:angry:reach:.2 | Swhoosh.1
+Your brain knows the knot perfectly. Your fingers are nine. | c900 | hero@900:sad:idle:.1
+You end up with something that looks like a small bird's nest. | i900,880,2 | #scribble@900,880*.45 | Spop.25
+That's how memory works. A skill lives in practice, and these hands never practiced. | w2 | hero@700:sad:sad:.3 #scribble@740,900*.3 crowd:3@1300-1700:neutral
+Then you see him, waiting at the corner, like every morning. | w | friend@1400:happy:wave:-.4 hero@500:shock:idle:.4 | Sding.2
+Otis. Curly hair, round glasses, one sock always falling down. | m1400 | friend@1400:happy:idle:-.4
+You haven't seen that face in one hundred years. | c500 | hero@500:shock:idle:.3 #oldeyes@510,536*.82 | H.6
+For him, it's only been since yesterday. | c1400 | friend@1400:neutral:idle:-.3 | H.3
+FRIEND: Hey. I saved you the good half of my granola bar. | m1400 | friend@1350:happy:holdout:-.4+drop hero@700:neutral:idle:.4
+You hug him so hard that his glasses fall off. | w2 | friend@1000:shock:panic:-.3 hero@860:happy:reach:.6 | Spop.3 shake
+FRIEND: Dude. It's Tuesday. | m1000 | friend@1100:scared:idle:-.4 hero@700:happy:idle:.4
+HERO: It is. It really is Tuesday. Look at it. | m700 | friend@1100:scared:idle:-.4 hero@700:happy:cheer:.3
+=class day=8:00
+Ms. Bell writes on the board. Seven times eight. | w | teacher@420:happy:point:.3 #desk@900,1000 crowd:4@1150-1750,930:neutral hero@800:neutral:idle:-.3 | Stick.2
+At three o'clock, somebody will ask you that again. You will not like your answer. | c800 | hero@800:neutral:idle:-.3
+Today it's easy. Fifty six. You keep your mouth shut. | m800 | hero@800:smug:cross:-.2 #desk@900,1000 teacher@420:happy:idle:.3
+Then Ms. Bell says the world's longest river is in her own backyard, as a joke. | w2 | teacher@500:happy:wave:.3 hero@1000:neutral:idle:-.4 crowd:4@1250-1750,930:happy
+And then she says people once thought you could sail off the edge of the Earth. | m500 | teacher@500:neutral:holdout:.3+paper hero@1000:angry:idle:-.4
+Sailors and scholars had known it was round for a very long time. You can't help it. | c1000 | hero@1000:angry:idle:-.3 #oldeyes@990,616*.82
+HERO: Actually, the Greeks worked that out more than two thousand years ago. | m1000 | teacher@500:shock:idle:.3 hero@1000:smug:point:-.5 crowd:4@1250-1750,930:shock
+Rule one is gone. It is eight oh seven. | i960,420,2 | #clock=8:07@960,420 | Sbuzz.15
+TEACHER: And how would you know that? | m500 | teacher@500:angry:hips:.4 hero@1000:scared:idle:-.4
+HERO: In my day, we read books. | m1000 | teacher@500:shock:idle:.4 hero@1000:smug:cross:-.4 #oldeyes@990,616*.82 | Spop.3
+Rule two. | c1000 | hero@1000:shock:idle | H.3
+You sit down quickly, before anything else can happen. | w2 | #chair=wood@1000,960 hero@1000:scared:sit:-.2 teacher@500:neutral:idle:.4 crowd:3@1350-1750,930:shock
+HERO: Oof. | c1000 | #chair=wood@1000,960 hero@1000:chill:sit:-.1 #oldeyes@996,678*.82 | Screak.3 H.5
+Three rules. All gone before eight fifteen. | i960,540,1.5 | #note=RULE_1/RULE_2/RULE_3@960,540 | Sboom.2
+=hall day=10:00
+At recess, Otis pulls you behind the lockers. | w2 | friend@800:angry:reach:.5 hero@1200:shock:idle:-.4 | Swhoosh.15
+FRIEND: Who are you, and what did you do with my friend? | m800 | friend@800:angry:hips:.4 hero@1200:scared:idle:-.4
+So you tell him. All of it. The ship, the bridge, the hundred years. | m1200 | friend@800:neutral:idle:.4 hero@1200:sad:wave:-.4
+He listens very carefully. He cleans his glasses. | c800 | friend@800:chill:holdout:.2+drop=water
+FRIEND: So you're older than my grandpa. | m800 | friend@800:shock:idle:.4 hero@1200:neutral:idle:-.4
+HERO: Much. | c1200 | hero@1200:chill:cross:-.3 #oldeyes@1190,616*.82
+FRIEND: Cool. Then you're really bad at being nine. You need a coach. | m800 | friend@800:smug:hips:.4 hero@1200:sad:idle:-.4 | Sding.2
+And that's how a man of one hundred and nine gets a teacher with a falling sock. | w2 | friend@800:happy:point:.5 hero@1200:neutral:idle:-.4
+=gym day=LESSON_1
+FRIEND: Lesson one. When you're happy, you don't nod. You run in a circle. | m600 | friend@600:happy:cheer:.3 hero@1250:neutral:cross:-.4
+HERO: To what end? | c1250 | hero@1250:chill:cross:-.3 #oldeyes@1240,616*.82
+FRIEND: There is no end. It's a circle. | c600 | friend@600:smug:hips:.3 | Spop.2
+So you run in a circle. It's strangely wonderful. | w | hero@500:happy:walk:.5>1400 friend@900:happy:cheer:.2 | Swhoosh.2
+=cafe day=LESSON_2
+FRIEND: Lesson two. Food. What do you think of this pudding? | m600 | friend@600:happy:holdout:.4+soup hero@1250:neutral:idle:-.4 #table@960,980
+HERO: A humble dessert, but the vanilla is rather shy. | m1250 | hero@1250:chill:holdout:-.4+soup friend@600:shock:idle:.4 #oldeyes@1240,616*.82 #table@960,980
+FRIEND: No. You say, pudding! | m600 | friend@600:angry:panic:.4 hero@1250:shock:idle:-.4 #table@960,980 | shake
+HERO: Pudding? | c1250 | hero@1250:neutral:idle:-.3
+FRIEND: Louder. Like you've never met one. | c600 | friend@600:smug:point:.5
+HERO: PUDDING! | m1250 | hero@1250:happy:cheer:-.2 friend@600:happy:cheer:.2 #table@960,980 crowd:3@1600-1850,930:shock | Spop.3 shake
+You wait for him to laugh. He just nods, like a coach. | m600 | friend@600:chill:cross:.4 hero@1250:sad:idle:-.4 #table@960,980 | H.4
+That bothers you, and you don't know why yet. | c1250 | hero@1250:sad:idle:-.2
+=corridor day=10:30
+There's one more problem. The music room is on the way to class. | w2 | #piano@1350,930 hero@500:neutral:walk:.4>700 friend@280:neutral:walk:.4>450 | Swhoosh.1
+And the door is open. | c700 | hero@700:shock:idle:.4 friend@450:scared:idle:.4 | Screak.25
+You spent eleven years with a piano, on a quiet hill, with nobody listening. | i1350,780,1.7 | #piano@1350,930 | H.3
+FRIEND: No. Nine-year-olds don't do that. | m450 | friend@450:scared:point:.5 hero@700:sad:idle:.3 #piano@1350,930
+HERO: Just one note. | c700 | hero@700:smug:idle:.4 #oldeyes@712,616*.82
+You play for seven minutes. | w | #piano@900,930 hero@900,960:chill:reach friend@300:shock:panic:.4 | Sding.2
+You have to stand on your toes. Your hands don't care. | i900,720,1.5 | #piano@900,930 hero@900,960:happy:reach | Sding.15
+When you stop, the hallway is full. | w | #piano@900,930 hero@900,960:shock:idle crowd:6@130-600:shock crowd:5@1250-1780:shock | H.6
+And in front of everyone stands the principal, Mr. Moss, crying into his tie. | w2 | mayor@1350:sad:holdout:-.4+paper hero@800:scared:idle:.4 crowd:3@1600-1800:shock | Spop.2
+MAYOR: In thirty years of teaching, I have never heard anything like that. | m1350 | mayor@1350:happy:cheer:-.3 hero@800:scared:idle:.4
+MAYOR: There's a special school for children like you. Four hundred miles from here. | m1350 | mayor@1350:happy:point:-.5 hero@800:shock:idle:.4 friend@400:shock:idle:.4 | Srumble.12
+MAYOR: Your test is at two o'clock. If you pass, you start on Monday! | m1350 | mayor@1350:happy:wave:-.4 hero@800:sad:idle:.4 friend@400:sad:idle:.4 | Stick.2
+Four hundred miles. Otis stares at his falling sock. | c400 | friend@400:sad:sad:.2 | H.5
+=cafe day=12:00
+At lunch, somebody taps your shoulder. It's Grandma June, holding your lunch box. | w2 | grandma@1250:happy:holdout:-.4+jar hero@700:shock:idle:.4 friend@400:happy:wave:.3 #table@960,1000 | Sding.2
+She is seventy nine. You are older than your own grandmother. | m1250 | grandma@1250:happy:idle:-.4 hero@850:neutral:idle:.4 #oldeyes@860,616*.82
+She sits down next to you. | w2 | #chair=wood@1150,960 grandma@1150:chill:sit:-.3 #chair=wood@700,960 hero@700:neutral:sit:.3 #table@960,1000
+GRANDMA: Oof. | c1150 | #chair=wood@1150,960 grandma@1150:chill:sit:-.3 | Screak.2
+HERO: Oof. | c700 | #chair=wood@700,960 hero@700:chill:sit:.3 #oldeyes@710,678*.82 | Screak.25
+You both stop. You look at her. She looks at your eyes for a very long time. | w2 | #chair=wood@1150,960 grandma@1150:neutral:sit:-.4 #chair=wood@700,960 hero@700:shock:sit:.4 #table@960,1000 | H.6
+GRANDMA: So. How many years? | m1150 | grandma@1150:smug:idle:-.5 | Sriser.2 H.4
+You drop your spoon. | i900,880,2 | #soup@900,880 | Spop.3 shake
+HERO: A hundred. | c700 | hero@700:scared:idle:.4 #oldeyes@712,616*.82
+GRANDMA: Sixty, for me. I was nine. I came back on a Wednesday. | m1150 | grandma@1150:chill:wave:-.4 hero@700:shock:idle:.4 | H.4
+Your grandma. Who knits hats for the neighbor's cat. | w2 | grandma@1150:happy:hips:-.4 hero@700:shock:idle:.4 friend@400:shock:idle:.3
+And that's not the part that should worry you. | c1150 | grandma@1150:sad:idle:-.3 | H.3
+GRANDMA: It fades, duckling. Like any dream. By three o'clock, it's gone. | m1150 | grandma@1150:sad:idle:-.4 hero@700:scared:idle:.4 | Srumble.12
+That's true of ordinary dreams too. Most of them are forgotten soon after you wake up. | w2 | #bed@1000,930 hero@760,1090:chill:lie #blanket@1000,930^ #cloud@850,420*.9 #dust@850,430*1.4 | Spaper.2
+HERO: All of it? | c700 | hero@700:sad:idle:.4
+GRANDMA: All but one thing. Whatever you hold on to hardest when three o'clock comes. | m1150 | grandma@1150:neutral:point:-.4 hero@700:neutral:idle:.4 | Sding.15
+GRANDMA: So choose well. Don't choose long division. | c1150 | grandma@1150:smug:idle:-.4 | Spop.2
+=hall day=12:40
+You feel it start. At twelve forty, one of your nine languages just leaves. | w2 | hero@900:scared:panic #dust@900,420*1.5 friend@1350:scared:idle:-.4 | Swhoosh.2
+You try to say good morning in Japanese. You say, banana. | m900 | hero@900:shock:wave:.3 friend@1350:neutral:idle:-.4
+By one o'clock, the bridge is gone. By one twenty, three hundred knots. | i960,420,2 | #clock=1:20@960,420 #dust@960,440*1.6 | Stick.3
+You grab a notebook and start writing as fast as your small hand can go. | w2 | #desk@900,1000 hero@900:angry:holdout:.3+paper #clock=1:25@1400,320 | Spaper.3
+Chess openings. A soup from year fifty. How to steer through ice. | i960,540,1.4 | #note=HOW_TO/STEER/THROUGH_ICE@960,540 | Spaper.3
+FRIEND: Want to play tag? Before your test? | m1350 | friend@1350:happy:wave:-.4 #desk@900,1000 hero@900:angry:holdout:.3+paper
+HERO: Young man, I don't have time for games. | m900 | hero@900:angry:point:.4 #oldeyes@900,616*.82 friend@1350:shock:idle:-.4 #desk@900,1000 | H.3
+Otis stops waving. | c1350 | friend@1350:shock/sad:idle:-.3 | H.6
+FRIEND: You talk like my dad now. | m1350 | friend@1350:sad:idle:-.4 hero@900:shock:idle:.4
+FRIEND: Maybe you should go to that school. I liked the one from yesterday. | m1350 | friend@1350:sad:sad:-.2 hero@900:sad:idle:.4 | H.5
+He walks away down the hall, and his sock slides all the way down. | w | friend@1350:sad:walk:.4>1800 hero@500:sad:idle:.4 | Swhoosh.08
+=corridor day=1:35
+You sit on the bench, alone, with a notebook full of things that don't laugh back. | w2 | hero@800,715:sad:sit:.1 #paper@1010,640~15 | H.4
+And now you remember why you came home. | c800 | hero@800,715:sad:idle:.1 #oldeyes@803,463*.82 | Sding.12
+=ocean night day=YEAR_31
+In year thirty one, on a dark sea, you tried to remember how Otis laughs. | w | #boat@900,900 hero@1350,760:sad:idle:-.3 | Ssplash.15
+And you couldn't. | c1350 | hero@1350,760:shock:idle:-.2 #oldeyes@1345,446*.82 | H.8
+You remembered his glasses. His sock. Not the sound. | w2 | #boat@600,930 hero@1200,760:sad:sad:-.2 #cloud=dark@1200,200*.8
+So you spent sixty eight more years looking for the way home. | w | #boat@700,880*.9>1300 hero@1500,760:angry:point:.4 #pigeon@500,300 | Sriser.15
+=corridor day=1:40
+And today you finally got here, and you told him you were too busy. | c800 | hero@800,715:sad:idle:.1 | H.6
+Grandma sits down beside you. Oof. | w2 | hero@800,715:sad:sit:.3 grandma@1150,735:neutral:sit:-.4 | Screak.2
+HERO: What did you keep, Grandma? | m800 | hero@800,715:sad:sit:.4 grandma@1150,735:neutral:sit:-.4
+She whistles three little notes. | i1150,650,1.8 | grandma@1150,735:happy:sit:-.3 #sign=♪_♪_♪@1150,360 | Sding.25 H.5
+GRANDMA: My friend Dot used to whistle that, outside my window. | m1150 | grandma@1150,735:happy:sit:-.4 hero@800,715:neutral:sit:.4
+GRANDMA: I could have kept the piano. I played beautifully. | m1150 | grandma@1150,735:smug:sit:-.4 hero@800,715:shock:sit:.4
+GRANDMA: I have never missed it. | c1150 | grandma@1150,735:happy:sit:-.3 | H.6
+=hall day=2:00
+At two o'clock, Mr. Moss rolls the piano into the hall. There's a sign, and a crowd. | w | #piano@960,930 mayor@1400:happy:holdout:-.4+paper crowd:5@130-550:happy hero@650:scared:idle:.4 #sign=THE_TEST@960,200 | Swhoosh.15
+MAYOR: Whenever you're ready, genius. | m1400 | mayor@1400:happy:wave:-.4 hero@800:scared:idle:.4 #piano@960,930
+You can still play. You have one hour left. Pass, and you're famous by Friday. | c800 | hero@800:neutral:idle:.3 #oldeyes@810,616*.82 | Stick.2
+Then you see one falling sock, at the very back. | i960,900,2.3 | friend@960:sad:idle:-.2 | H.4
+You put your fingers on the keys. | w2 | #piano@900,930 hero@900,960:neutral:reach crowd:4@1350-1750:neutral
+And you play the only thing a nine-year-old plays. Chopsticks. With two fingers. | w2 | #piano@900,930 hero@900,960:happy:reach crowd:4@1350-1750:shock | Sding.3
+You miss a note. Then you miss it again. On purpose? Only the first time. | m900 | #piano@900,930 hero@900,960:smug:reach crowd:4@1350-1750:sad | Sbuzz.15
+MAYOR: That's not what you played this morning. | m1400 | mayor@1400:shock:idle:-.4 hero@800:neutral:idle:.4 #piano@960,930
+HERO: This morning, I was showing off. | m800 | mayor@1400:shock:idle:-.4 hero@800:chill:cross:.4 #piano@960,930
+MAYOR: One last chance. Something easy. What is seven times eight? | m1400 | mayor@1400:sad:point:-.5 hero@800:shock:idle:.4 | Sriser.2
+=yard day=2:59
+But the bell is about to ring, so you're already outside, running after Otis. | w | friend@1400:sad:walk:.4 hero@300:scared:walk:.5>850 mayor@150:shock:panic:.4 | Swhoosh.2
+More than a thousand years ago, a writer in China told of a man who lived a whole life while his dinner cooked. | w2 | #table@960,1000 #soup@960,800*1.4 #cloud@960,330 #sign=CHINA@960,330 | Spaper.2
+He woke up, and the dinner still wasn't ready. Some nights are very big. | i960,780,1.7 | #table@960,1000 #soup@960,800*1.4
+The clock over the door says one minute to three. Everything you have left is in your head. | i960,420,2 | #clock=2:59@960,420 | Stick.3 H.3
+The piano. The bridge. The soup. Seven times eight. | w2 | hero@900:scared:idle #promise=PIANO@480,420*1.4 #promise=BRIDGE@1350,380*1.4 #promise=SOUP@520,660*1.4 #promise=7×8@1350,640*1.4 #oldeyes@900,616*.82 | Spaper.3
+And one sound, from before all of it, that you can almost hear. | c900 | hero@900:neutral:idle | H.4
+You let go of the piano. | i960,540,1.3 | #promise=BRIDGE@700,480*1.6 #promise=SOUP@960,660*1.6 #promise=7×8@1250,460*1.6 #dust@480,430*1.6 | Spoof.3
+You let go of everything. | i960,540,1.3 | #dust@480,430*1.6 #dust@760,600*1.6 #dust@1100,480*1.6 #dust@1400,620*1.6 | Swhoosh.25 H.5
+The bell rings. | w | hero@900:shock:idle friend@1400:neutral:idle:-.4 | Sding.45 shake H.3
+MAYOR: Well? Seven times eight? | m300 | mayor@300:neutral:hips:.4 hero@900:neutral:idle:-.3 friend@1400:neutral:idle:-.4
+HERO: Fifty. Four? | c900 | hero@900:scared:idle:.2 | H.5
+Mr. Moss closes his folder. He has made a terrible mistake. He goes back inside. | w | mayor@300:sad:walk:-.4>-100 hero@900:happy:idle:.3 friend@1400:shock:idle:-.4 | Spaper.3
+And then it happens. | c1400 | friend@1400:shock/happy:idle:-.3 | H.4
+Otis laughs. | c1400 | friend@1400:happy:cheer:-.2 | Sding.2 H.3
+He laughs like a goat. High and shaky, with a hiccup at the end. | m1400 | friend@1400:happy:panic:-.2 hero@900:shock:idle:.4 | shake
+That's it. That's the sound. | c900 | hero@900:shock/happy:idle:.3 | H.6
+FRIEND: Fifty four! You were a genius for like six hours! | m1400 | friend@1400:happy:point:-.5 hero@900:happy:idle:.4
+HERO: I'm sorry I called you young man. | m900 | hero@900:sad:idle:.4 friend@1300:neutral:cross:-.4
+FRIEND: Run in a circle and I'll think about it. | m1300 | friend@1300:smug:hips:-.4 hero@900:happy:idle:.4
+You run in seven circles. | w | hero@400:happy:walk:.5>1500 friend@960:happy:cheer | Swhoosh.2
+Then you hold up your hand. You can't remember where the goat came from. | i960,600,1.7 | #goat@960,650*1.7 | Spop.2
+FRIEND: I drew that. Yesterday. You made me laugh so hard I sounded like a goat. | m1200 | friend@1200:happy:point:-.4 hero@700:shock:holdout:.4 | H.5
+=street
+At home, Grandma is waiting on the porch. You whistle at her. It comes out as mostly air. | w2 | grandma@1300:happy:wave:-.4 hero@700:happy:idle:.4 friend@400:happy:wave:.3 | Spoof.2
+She doesn't ask what you kept. Otis is still laughing, so she knows. | m1300 | grandma@1300:happy:idle:-.4 friend@900:happy:cheer:.2 hero@600:happy:idle:.4 | H.6
+So, would you want to live a hundred years in one night? | w | friend@1100:happy:wave:-.3 hero@800:happy:wave:.3 grandma@1450:happy:wave:-.3 | Sding.15
