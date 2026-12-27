@@ -81,7 +81,7 @@ def fx_mix(props, n):
     if props.get("calls"):
         vo = load(os.path.join(PUB, props["callsFile"]))
         for t0, a, b, kind in props["calls"]:
-            x = vo[int(a * SR):int(b * SR)].copy(); lay(x, t0, -13.0 if kind == "narrator" else -15.0); dip(t0, t0 + b - a, 0.3 if props.get("cuts") else 0.6)  # loud metal: the voice must stay clear
+            x = vo[int(a * SR):int(b * SR)].copy(); lay(x, t0, (-13.0 if kind == "narrator" else -15.0) + (2.0 if props.get("cuts") else 0)); dip(t0, t0 + b - a, 0.3 if props.get("cuts") else 0.6)  # loud metal: the voice must stay clear
     says = [g for g in props["timings"].get("segments", []) if g["kind"] == "say"]
     if says:  # story lines (slot a) in the same clear mix
         vo = load(os.path.join(PUB, props["audio"]))

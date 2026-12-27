@@ -12,7 +12,7 @@
  "captions": false,
  "title": "How Mom sees it vs How I see it",
  "caption": "Tag someone whose Mom never saw the rocket.",
- "description": "Tag someone whose Mom never saw the rocket.",
+ "description": "Tag someone whose Mom never saw the rocket.\n\nMusic: \"Also Sprach Zarathustra\" Kevin MacLeod (incompetech.com), CC BY 3.0",
  "hashtags": [
   "#mom",
   "#imagination",
@@ -106,7 +106,7 @@
   [
    6.6,
    "Yee-haw!",
-   "say"
+   "react"
   ],
   [
    11.0,
@@ -208,7 +208,7 @@
   [
    16.6,
    "cut",
-   0.7
+   0.55
   ],
   [
    17.2,
@@ -255,7 +255,7 @@
   ],
   [
    5.9,
-   "metal",
+   "gallop",
    "big"
   ],
   [
@@ -265,17 +265,17 @@
   ],
   [
    10.2,
-   "metal",
+   "pirate",
    "big"
   ],
   [
    13.0,
-   "whistle",
-   "cute"
+   "space",
+   "calm"
   ],
   [
    17.2,
-   "metal",
+   "space",
    "big"
   ]
  ]
