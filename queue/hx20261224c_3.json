@@ -167,10 +167,6 @@
   ]
  ],
  "song": "trixie",
- "turn": [
-  14.0,
-  "sunny"
- ],
  "sfx": [
   [
    0.02,
@@ -268,5 +264,52 @@
    0.4
   ]
  ],
- "postAt": "2026-12-28T23:00:00Z"
+ "postAt": "2026-12-28T23:00:00Z",
+ "songs": [
+  [
+   0,
+   "trixie",
+   "calm"
+  ],
+  [
+   1.75,
+   "piano",
+   "cute"
+  ],
+  [
+   3.5,
+   "trixie",
+   "calm"
+  ],
+  [
+   5.25,
+   "piano",
+   "cute"
+  ],
+  [
+   7.0,
+   "trixie",
+   "calm"
+  ],
+  [
+   8.75,
+   "piano",
+   "cute"
+  ],
+  [
+   10.5,
+   "trixie",
+   "calm"
+  ],
+  [
+   12.25,
+   "piano",
+   "cute"
+  ],
+  [
+   15.05,
+   "epic",
+   "big"
+  ]
+ ]
 }

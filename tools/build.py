@@ -174,6 +174,9 @@ def scene_prepare(job, plan):
         turn = plan.get("turn")
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "fun_beat.py"), mus, str(tm["duration"] + 4), str(seed), plan.get("mood", "fun")] + ([str(_anchor(turn[0], tm)), turn[1]] if turn else []), check=True)
         lo, hi = 0.2, 0.5
+    elif plan.get("music") == "song" and plan.get("songs"):  # two songs that fight: cute and small / huge and loud, cut on every label change (half of the joke in "How parents see it / How I see it")
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "song_cuts.py"), mus, str(tm["duration"] + 4), json.dumps([[_anchor(c[0], tm), *c[1:]] for c in plan["songs"]])], check=True)
+        lo, hi = 0.1, 0.1; props["mix"] = "fx"; props["musicDb"] = plan.get("musicDb", -15.0); props["cuts"] = True
     elif plan.get("music") == "song":  # wordless Shorts: a real public-domain song (video/public/songs), optional "turn": [anchor, other song]
         song = lambda s: os.path.join(ROOT, "video", "public", "songs", s + ".mp3")
         end, turn = tm["duration"] + 4, plan.get("turn"); at = _anchor(turn[0], tm) if turn else end
