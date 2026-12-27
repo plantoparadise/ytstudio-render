@@ -581,19 +581,6 @@
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/f505091e428c871fd3bcb6d9ce5c1eaa7adeab07/hx20261226a_2.jpg"
   },
   {
-   "jid": "hx20261224c_3",
-   "title": "New Year's Eve: Kid vs Adult",
-   "format": "short",
-   "postAt": "2026-12-28T23:00:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261224c_3/video.mp4",
-   "duration": 19.4,
-   "status": "ready",
-   "rendered": "2026-12-27T11:13+00:00",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/70a5d52553069bf1a6a455ef5a5d6fdc9eca5132/hx20261224c_3.mp4",
-   "size": 1773600,
-   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/70a5d52553069bf1a6a455ef5a5d6fdc9eca5132/hx20261224c_3.jpg"
-  },
-  {
    "jid": "hx20261225e_4",
    "title": "With Mom vs With Dad",
    "format": "short",
@@ -641,7 +628,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/2974553cfb302188b20916508ab3ce3db7983697/hx20261225c_8.mp4",
    "size": 2177118,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/2974553cfb302188b20916508ab3ce3db7983697/hx20261225c_8.jpg"
+  },
+  {
+   "jid": "hx20261224c_3",
+   "title": "New Year's Eve: Kid vs Adult",
+   "format": "short",
+   "postAt": "2026-12-28T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261224c_3/video.mp4",
+   "duration": 19.4,
+   "status": "ready",
+   "rendered": "2026-12-27T12:38+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/69b83e8789c00ea3a300bc3c7b3b7607044f175d/hx20261224c_3.mp4",
+   "size": 1773146,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/69b83e8789c00ea3a300bc3c7b3b7607044f175d/hx20261224c_3.jpg"
   }
  ],
- "updated": "2026-12-27T12:11+00:00"
+ "updated": "2026-12-27T12:38+00:00"
 }
