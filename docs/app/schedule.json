@@ -542,19 +542,6 @@
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/7e3be99ef21a73db8dd099d3427adf85faf595a5/lab20270101.jpg"
   },
   {
-   "jid": "hx20261225f_4",
-   "title": "What Dad sees vs What I see",
-   "format": "short",
-   "postAt": "2027-01-06T23:00:00Z",
-   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225f_4/video.mp4",
-   "duration": 17.799999999999997,
-   "status": "ready",
-   "rendered": "2026-12-27T11:17+00:00",
-   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/04a3aeb516de6cfde66e648c98e9553c8d4b0c4d/hx20261225f_4.mp4",
-   "size": 1500383,
-   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/04a3aeb516de6cfde66e648c98e9553c8d4b0c4d/hx20261225f_4.jpg"
-  },
-  {
    "jid": "hx20261224c_3",
    "title": "New Year's Eve: Kid vs Adult",
    "format": "short",
@@ -644,6 +631,19 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/b57978c330aa073e32b998cab50b2aafc4b6ae1e/hx20261226c_2.mp4",
    "size": 2836674,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/b57978c330aa073e32b998cab50b2aafc4b6ae1e/hx20261226c_2.jpg"
+  },
+  {
+   "jid": "hx20261225f_4",
+   "title": "What Dad sees vs What I see",
+   "format": "short",
+   "postAt": "2027-01-06T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261225f_4/video.mp4",
+   "duration": 17.799999999999997,
+   "status": "ready",
+   "rendered": "2026-12-27T12:40+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/821e219cecd3afd8348a01d320147cc642490f43/hx20261225f_4.mp4",
+   "size": 1497340,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/821e219cecd3afd8348a01d320147cc642490f43/hx20261225f_4.jpg"
   }
  ],
  "updated": "2026-12-27T12:40+00:00"
