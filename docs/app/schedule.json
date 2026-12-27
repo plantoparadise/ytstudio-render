@@ -644,7 +644,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/9710c8d9ac5abcab00e90a1969ee18c89a3bc557/hx20261225e.mp4",
    "size": 2022723,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/9710c8d9ac5abcab00e90a1969ee18c89a3bc557/hx20261225e.jpg"
+  },
+  {
+   "jid": "hx20261227c",
+   "title": "Mom's love: then vs 20 years later ☔",
+   "format": "short",
+   "postAt": "2027-01-17T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261227c/video.mp4",
+   "duration": 40.699999999999996,
+   "status": "ready",
+   "rendered": "2026-12-27T15:16+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/6d68fb1c6373a827363f253ffa9f7bae3a1e5af5/hx20261227c.mp4",
+   "size": 3566803,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/6d68fb1c6373a827363f253ffa9f7bae3a1e5af5/hx20261227c.jpg"
   }
  ],
- "updated": "2026-12-27T14:26+00:00"
+ "updated": "2026-12-27T15:16+00:00"
 }
