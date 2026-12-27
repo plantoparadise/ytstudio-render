@@ -1,7 +1,6 @@
 # Proven formats for slot b (one line per Short; the robot takes the first one each night and removes it)
 Studied 2026-12-22 from a channel with 5.7 billion Shorts views. Number = views of the original. We remake the IDEA with our cast, our places, our own last joke. No brands, no copied shots.
 Checked again 2026-12-25 (last 90 Shorts of that channel): the biggest ones are 16 s comparisons (one idea, one hard cut, two halves, one last laugh), repeated as a series with new situations. Short and perfectly clear beats long. Every line gets its own new situation, jokes and ending.
-- 58M | "Mom's love" (umbrella): mom holds the umbrella over the child and gets wet; years later he holds it over her; the ending is quiet. Slow, tender, 40-55 s is fine here.
 - 54M | "When I faint: dog / cat": he pretends to faint. One pet panics and saves him, the other sits down on him.
 - 49M | "When I'm rich": he licks no lid, leaves crusts, uses too much paper, throws half away: tiny luxuries done with a billionaire face. Last: he is still poor, it was the last coin.
 - 49M | "How children play 2000 / 2026 / 2050": slide and mud, then a phone side by side, then capsules in a neon world.
