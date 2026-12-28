@@ -1,0 +1,252 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261228c",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 28,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Playing in 2000 vs 2026 vs 2050",
+ "caption": "Send this to your mom who hated mud.",
+ "description": "Send this to your mom who hated mud.\n\nMusic: \"Also Sprach Zarathustra\" Kevin MacLeod (incompetech.com), CC BY 3.0",
+ "hashtags": [
+  "#2000vs2026",
+  "#childhood",
+  "#animation",
+  "#funny",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "2000 vs 2026 vs 2050",
+  "childhood",
+  "funny animation",
+  "relatable"
+ ],
+ "segments": [
+  {
+   "pause": 9.6
+  },
+  {
+   "pause": 6.0
+  },
+  {
+   "pause": 7.8
+  },
+  {
+   "pause": 5.2
+  }
+ ],
+ "story": [
+  "2000: the little farmer flies down a slide into a mud puddle and is covered in mud and very happy. Hussly calmly fills a glass jar with mud, closes it and keeps it.",
+  "Mom sees the muddy clothes and is very angry.",
+  "2026: the farmer and a girl sit side by side on a bench, both only look at their phones. A butterfly lands on his nose and he does not notice. The slide behind them is empty.",
+  "2050: a neon world, the farmer floats in a glass capsule with a visor playing virtual mud and feels nothing. Hussly walks up with the old jar from 2000 and splashes the real mud on him. The farmer is overjoyed.",
+  "Mom arrives and looks angry again, but then she cries with happiness, takes a photo of her muddy child and puts mud on her own cheek."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 9.6,
+   "text": "Playing in 2000"
+  },
+  {
+   "from": 9.6,
+   "to": 15.6,
+   "text": "Playing in 2026"
+  },
+  {
+   "from": 15.6,
+   "to": 27.05,
+   "text": "Playing in 2050",
+   "color": "red"
+  }
+ ],
+ "song": "banjo",
+ "songs": [
+  [
+   0,
+   "banjo",
+   "big"
+  ],
+  [
+   9.6,
+   "piano",
+   "cute"
+  ],
+  [
+   15.6,
+   "space",
+   "calm"
+  ],
+  [
+   21.9,
+   "banjo",
+   "big"
+  ],
+  [
+   23.4,
+   "sneaky",
+   "calm"
+  ],
+  [
+   25.0,
+   "tender",
+   "big"
+  ]
+ ],
+ "calls": [
+  [
+   0.05,
+   "Back then!",
+   "say"
+  ],
+  [
+   1.85,
+   "Best day ever!",
+   "react"
+  ],
+  [
+   6.5,
+   "Uh oh.",
+   "react"
+  ],
+  [
+   9.75,
+   "And today.",
+   "say"
+  ],
+  [
+   13.3,
+   "So much fun.",
+   "react"
+  ],
+  [
+   15.7,
+   "The future!",
+   "say"
+  ],
+  [
+   17.5,
+   "Virtual mud. Wow.",
+   "react"
+  ],
+  [
+   20.2,
+   "Real mud?!",
+   "react"
+  ],
+  [
+   22.45,
+   "Yes! Mud!",
+   "react"
+  ],
+  [
+   25.6,
+   "Mom? You're happy?!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "real/swoosh",
+   0.7
+  ],
+  [
+   0.95,
+   "splat",
+   0.9
+  ],
+  [
+   1.05,
+   "real/boing2",
+   0.3
+  ],
+  [
+   3.75,
+   "splat",
+   0.4
+  ],
+  [
+   4.85,
+   "real/cork",
+   0.8
+  ],
+  [
+   5.45,
+   "real/steps",
+   0.45
+  ],
+  [
+   6.1,
+   "real/whoomp",
+   0.4
+  ],
+  [
+   10.9,
+   "pop",
+   0.4
+  ],
+  [
+   11.9,
+   "real/chimes",
+   0.25
+  ],
+  [
+   12.8,
+   "ding",
+   0.4
+  ],
+  [
+   15.6,
+   "real/swoosh",
+   0.4
+  ],
+  [
+   18.95,
+   "real/clang",
+   0.3
+  ],
+  [
+   19.3,
+   "real/steps",
+   0.45
+  ],
+  [
+   21.3,
+   "real/cork",
+   0.8
+  ],
+  [
+   21.85,
+   "splat",
+   1.0
+  ],
+  [
+   23.4,
+   "real/whoosh",
+   0.45
+  ],
+  [
+   24.95,
+   "real/chimes",
+   0.4
+  ],
+  [
+   26.0,
+   "real/idea",
+   0.3
+  ],
+  [
+   26.75,
+   "splat",
+   0.5
+  ]
+ ],
+ "postAt": "2027-01-19T23:00:00Z"
+}
