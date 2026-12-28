@@ -1,0 +1,275 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261227c_2",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 27,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "When I'm rich: no more licking the lid",
+ "caption": "Send this to the friend who still licks the lid.",
+ "description": "Send this to the friend who still licks the lid.",
+ "hashtags": [
+  "#whenimrich",
+  "#relatable",
+  "#animation",
+  "#funny",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "when i'm rich",
+  "yogurt lid",
+  "funny animation",
+  "relatable"
+ ],
+ "segments": [
+  {
+   "pause": 7.2
+  },
+  {
+   "pause": 7.2
+  },
+  {
+   "pause": 7.6
+  },
+  {
+   "pause": 6.4
+  },
+  {
+   "pause": 5.2
+  },
+  {
+   "pause": 5.3
+  }
+ ],
+ "story": [
+  "Gold coins and a money bag: the farmer is rich. He peels a yogurt lid and, with a billionaire face, throws it away without licking it. Hussly, calm behind him, catches it on a silver tray.",
+  "He cuts all the crusts off his bread, throws them away and eats only the tiny middle.",
+  "For one tiny drop of juice he uses the whole roll of paper, a mountain of it.",
+  "He takes one single bite of a donut and throws the rest away. Hussly catches everything.",
+  "Hussly walks up and puts the farmer's own yogurt lid on a red cushion, with a price tag: one money bag. The farmer says no, then cannot resist, gives all his money and licks the lid, very happy.",
+  "Hussly, now the rich one, takes a gold coin and throws it away without looking, and a whole spray of coins flies after it. The farmer: Hey! My money!"
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 37.3,
+   "text": "When I'm rich"
+  }
+ ],
+ "song": "silly",
+ "turn": [
+  33.7,
+  "tender"
+ ],
+ "calls": [
+  [
+   0.4,
+   "No licking!",
+   "say"
+  ],
+  [
+   4.75,
+   "Ha, ha, ha!",
+   "react"
+  ],
+  [
+   7.6,
+   "No crusts!",
+   "say"
+  ],
+  [
+   12.55,
+   "Mmm, tiny.",
+   "react"
+  ],
+  [
+   15.0,
+   "All the paper!",
+   "say"
+  ],
+  [
+   20.45,
+   "Ahh, so clean.",
+   "react"
+  ],
+  [
+   22.45,
+   "One bite!",
+   "say"
+  ],
+  [
+   25.1,
+   "Enough.",
+   "react"
+  ],
+  [
+   30.55,
+   "My lid?!",
+   "react"
+  ],
+  [
+   31.95,
+   "No, no, no!",
+   "react"
+  ],
+  [
+   34.35,
+   "Mmm, so good!",
+   "react"
+  ],
+  [
+   36.35,
+   "Hey! My money!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.02,
+   "real/cork",
+   0.6
+  ],
+  [
+   0.2,
+   "real/chimes",
+   0.35
+  ],
+  [
+   2.05,
+   "splat",
+   0.35
+  ],
+  [
+   3.8,
+   "real/swoosh",
+   0.5
+  ],
+  [
+   4.6,
+   "splat",
+   0.6
+  ],
+  [
+   9.4,
+   "real/crunch",
+   0.55
+  ],
+  [
+   10.2,
+   "real/crunch",
+   0.55
+  ],
+  [
+   11.15,
+   "real/swoosh",
+   0.45
+  ],
+  [
+   11.85,
+   "pop",
+   0.4
+  ],
+  [
+   12.15,
+   "real/bite",
+   0.8
+  ],
+  [
+   16.75,
+   "pop",
+   0.45
+  ],
+  [
+   17.3,
+   "real/swoosh",
+   0.55
+  ],
+  [
+   18.55,
+   "real/swoosh",
+   0.55
+  ],
+  [
+   19.2,
+   "poof",
+   0.6
+  ],
+  [
+   19.85,
+   "real/whoosh",
+   0.55
+  ],
+  [
+   20.6,
+   "poof",
+   0.7
+  ],
+  [
+   24.35,
+   "real/bite",
+   0.9
+  ],
+  [
+   25.9,
+   "real/swoosh",
+   0.5
+  ],
+  [
+   26.65,
+   "boing",
+   0.5
+  ],
+  [
+   28.5,
+   "real/steps",
+   0.5
+  ],
+  [
+   29.0,
+   "cut",
+   1.5
+  ],
+  [
+   29.0,
+   "real/drumroll",
+   0.4
+  ],
+  [
+   30.35,
+   "real/chimes",
+   0.55
+  ],
+  [
+   33.2,
+   "real/clang",
+   0.6
+  ],
+  [
+   33.95,
+   "pop",
+   0.45
+  ],
+  [
+   35.95,
+   "ding",
+   0.7
+  ],
+  [
+   36.15,
+   "real/swoosh",
+   0.45
+  ],
+  [
+   36.4,
+   "ding",
+   0.45
+  ]
+ ],
+ "postAt": "2027-01-18T23:00:00Z"
+}
