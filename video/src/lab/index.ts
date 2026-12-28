@@ -9,6 +9,7 @@ import * as monster from './monster/Film';
 import * as training from './training/Film';
 import * as dragon from './dragon/Film';
 import * as ocean from './ocean/Film';
+import * as hundred from './hundred/Film';
 export const FORMATS: Record<string, LabFormat> = {
   companies: { Shot: companies.Shot, Thumb: companies.Thumb },
   evolution: { Shot: evolution.Shot, Thumb: evolution.Thumb },
@@ -19,4 +20,5 @@ export const FORMATS: Record<string, LabFormat> = {
   training: { Shot: training.Shot, Thumb: training.Thumb },
   dragon: { Shot: dragon.Shot, Thumb: dragon.Thumb },
   ocean: { Shot: ocean.Shot, Thumb: ocean.Thumb },
+  hundred: { Shot: hundred.Shot, Thumb: hundred.Thumb },
 };

@@ -99,8 +99,10 @@ const Baby: React.FC<PP> = ({ t, uid, o, talk }) => {
     <path d="M-30,-70 Q40,-20 30,32 M30,-78 Q96,-40 92,26" fill="none" stroke={mix(o.c ?? '#ffd0c0', INK, 0.25)} strokeWidth={6} />
     <g transform="translate(-92,-52) rotate(-20) scale(0.62)"><circle r={74} fill="#d89c74" {...S(8)} />
       <g fill="#5a2c1c"><path d="M-14,-72 q10,-34 34,-18 q-18,2 -14,22Z" /></g>
-      {o.awake ? <g>{[-28, 28].map((x) => <g key={x}><circle cx={x} cy={2} r={16} fill="#fff" {...S(5)} /><circle cx={x + 2} cy={4} r={10} fill="#2a1410" /><circle cx={x - 2} cy={0} r={4} fill="#fff" /></g>)}</g> : <path d="M-44,4 q16,14 32,0 M12,4 q16,14 32,0" fill="none" stroke={INK} strokeWidth={7} strokeLinecap="round" />}
-      <ellipse cy={36} rx={9 + talk * 10} ry={6 + talk * 14} fill="#7a2434" {...S(4)} /><g fill="#e0605c" opacity={0.35}><ellipse cx={-46} cy={28} rx={14} ry={9} /><ellipse cx={46} cy={28} rx={14} ry={9} /></g></g>
+      {o.cry ? <path d="M-44,-4 q16,12 32,2 M12,-2 q16,10 32,-2" fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" /> : o.awake ? <g>{[-28, 28].map((x) => <g key={x}><circle cx={x} cy={2} r={16} fill="#fff" {...S(5)} /><circle cx={x + 2} cy={4} r={10} fill="#2a1410" /><circle cx={x - 2} cy={0} r={4} fill="#fff" /></g>)}</g> : <path d="M-44,4 q16,14 32,0 M12,4 q16,14 32,0" fill="none" stroke={INK} strokeWidth={7} strokeLinecap="round" />}
+      <ellipse cy={36} rx={o.cry ? 24 : 9 + talk * 10} ry={o.cry ? 22 + Math.sin(t / 2.5) * 6 : 6 + talk * 14} fill="#7a2434" {...S(4)} />
+      {o.cry && [-1, 1].map((q) => <path key={q} transform={`translate(${q * 40},${14 + ((t + (q > 0 ? 9 : 0)) % 18) * 2})`} d="M0,-12 C6,-2 8,3 8,7 A8,8 0 1 1 -8,7 C-8,3 -6,-2 0,-12Z" fill="#cdeeff" stroke="#4a86b0" strokeWidth={3} />)}<g fill="#e0605c" opacity={0.35}><ellipse cx={-46} cy={28} rx={14} ry={9} /><ellipse cx={46} cy={28} rx={14} ry={9} /></g></g>
+    {o.cry && [0, 1, 2].map((i) => { const p = ((t + i * 8) % 24) / 24; return <path key={i} d={`M${-190 - p * 60},${-120 - i * 12} q-26,40 0,80`} fill="none" stroke="#fff2c0" strokeWidth={9} strokeLinecap="round" opacity={1 - p} />; })}
     {o.fist && <Hand p={[-10, -84 - b + Math.sin(t / 7) * 6]} r={17} skin="#d89c74" s={1} />}
   </g>;
 };
@@ -255,4 +257,35 @@ const Crib: React.FC<PP> = ({ t, o }) => o.front ? <g>
   <path d="M-60,-420 Q60,-450 180,-420" fill="none" stroke="#c8b0ff" strokeWidth={6} />
 </g>;
 
-export const PROPS: Record<string, React.FC<PP>> = { crib: Crib, horse: Horse, scroll: Scroll, bluehouse: BlueHouse, bed: Bed, table: Table, bowl: Bowl, mug: Mug, paper: Paper, crayons: Crayons, calendar: Calendar, pot: Pot, desk: Desk, baby: Baby, grip: Grip, easel: Easel, night: Night, voice: Voice, hole: Hole, brain: Brain, drop: Drop, cake: Candles, chair: Chair, sign: Sign, toast: Toast, clock: ClockP, scan: ScanP, bread: Bread, kite: Kite, zzz: Zzz, heart: Heart, pillow: Pillow, water: Water, shoulder: Foreground };
+/** a paint brush held in a small fist */
+const Brush: React.FC<PP> = ({ t }) => <g transform={`rotate(${32 + Math.sin(t / 7) * 16})`}>
+  <rect x={-9} y={-130} width={18} height={150} rx={8} fill="#e8b830" {...S(4)} /><rect x={-13} y={-150} width={26} height={24} fill="#c8c4bc" {...S(4)} /><path d="M-13,-150 Q-24,-190 0,-214 Q24,-190 13,-150Z" fill="#d0493c" {...S(4)} />
+  <Hand p={[0, 0]} r={19} skin={skinOf('you')} s={1} />
+</g>;
+
+/** the first painting: meant as a loaf of bread, looks exactly like a shoe */
+const LoafPic: React.FC<PP> = ({ t, f }) => <g>
+  <path d="M-260,0 L-200,-120 M260,0 L200,-120" stroke="#5a3424" strokeWidth={26} strokeLinecap="round" />
+  <rect x={-330} y={-520} width={660} height={420} rx={12} fill="#fbf6ea" {...S(8)} />
+  <path d="M-210,-200 V-390 Q-205,-420 -150,-420 L-60,-415 Q-40,-330 40,-310 Q210,-300 230,-240 Q240,-195 190,-190 H-190 Q-210,-190 -210,-200Z" fill="#d89048" {...S(9)} />
+  <path d="M-210,-205 H232" stroke="#8a5434" strokeWidth={22} strokeLinecap="round" />
+  <path d="M-56,-380 l60,34 M-30,-412 l62,36 M-70,-345 l56,30" stroke="#f4c880" strokeWidth={14} strokeLinecap="round" />
+  <text x={0} y={-132} textAnchor="middle" fontFamily={HAND} fontSize={52} fill="#8a2c28">bread</text>
+  {[[-400, -470, 10], [400, -500, 24]].map(([x, y, d]) => <text key={x} transform={`translate(${x},${y + Math.sin(t / 8 + d) * 10}) scale(${pop(f, d, 12)})`} textAnchor="middle" fontFamily={HAND} fontSize={170} fill="#fff2c0" stroke={INK} strokeWidth={12} paintOrder="stroke">?</text>)}
+</g>;
+
+/** the steps Nell has counted so far */
+const Tally: React.FC<PP> = ({ u }) => { const n = Math.min(31, 1 + Math.floor(u * 36)); return <g transform={`scale(${n === 31 ? 1.18 : 1})`}>
+  <circle r={96} fill="#fbf6ea" {...S(8)} /><text y={38} textAnchor="middle" fontFamily={HAND} fontSize={112} fill={n === 31 ? '#c43c34' : INK}>{n}</text>
+</g>; };
+
+/** a huge blue pyjama-soft sleeve and a hand, half hidden in a cloud */
+const Sleeve: React.FC<PP> = ({ t, u }) => { const k = interpolate(u, [0.15, 0.5, 0.75, 0.95], [0, 1, 1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }); return <g>
+  <g transform={`translate(${60 - k * 60},${-70 + k * 90 + Math.sin(t / 11) * 4})`}>
+    <path d="M150,-190 L-20,-30 Q-40,10 0,34 Q40,52 70,26 L260,-150Z" fill="#3d7ea8" {...S(7)} /><path d="M-22,-18 Q14,-2 48,40" fill="none" stroke="#2a5a80" strokeWidth={18} strokeLinecap="round" />
+    <Hand p={[-4, 58]} r={38} skin={skinOf('mum')} s={-1} />
+  </g>
+  <g fill="#e8d0e0"><ellipse cx={110} cy={-130} rx={230} ry={64} /><circle cx={40} cy={-170} r={76} /><circle cx={160} cy={-168} r={92} /><ellipse cx={-70} cy={-118} rx={100} ry={42} /></g>
+</g>; };
+
+export const PROPS: Record<string, React.FC<PP>> = { brush: Brush, loafpic: LoafPic, tally: Tally, sleeve: Sleeve, crib: Crib, horse: Horse, scroll: Scroll, bluehouse: BlueHouse, bed: Bed, table: Table, bowl: Bowl, mug: Mug, paper: Paper, crayons: Crayons, calendar: Calendar, pot: Pot, desk: Desk, baby: Baby, grip: Grip, easel: Easel, night: Night, voice: Voice, hole: Hole, brain: Brain, drop: Drop, cake: Candles, chair: Chair, sign: Sign, toast: Toast, clock: ClockP, scan: ScanP, bread: Bread, kite: Kite, zzz: Zzz, heart: Heart, pillow: Pillow, water: Water, shoulder: Foreground };
