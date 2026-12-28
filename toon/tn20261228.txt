@@ -1,0 +1,218 @@
+{"title": "What If You Swapped Bodies With Your Strict Dad?", "speed": 1.04, "tags": ["what if", "body swap", "dad", "animation", "story"], "categoryId": "27", "hashtags": ["#whatif", "#animation", "#bodyswap"], "thumb": {"layout": "duo", "a": "sit up", "b": "straight.", "place": "class", "cast": "girl@1760,1050*1.3:shock:idle:-.6 hero@1330,1180*1.95:chill:cross:-.3 #tie=#ffd23f@1330,628*1.8^ mayor@640,1110*2.0:scared:sit:.3 #desk@660,1110*1.7^"}, "description": "What if you swapped bodies with your strict dad? It's Monday, a grown man is squeezed into your school desk, and the man is you.\n\nFor one week, you wear his body to his job, and he wears yours to your class. He has three rules. You have one thing you never talk about. Somewhere between a locked drawer, a fork in a coat pocket and a girl who stopped asking, you both find out what the other one does at twelve o'clock.\n\nWould you want to swap bodies with your dad? Tell us in the comments.\n\nIs any of this real? The facts in this episode:\n- An adult human skeleton usually has 206 bones. Wikipedia, \"List of bones of the human skeleton.\"\n- People are a little taller in the morning than in the evening, because the discs in the spine get squashed during the day. Wikipedia, \"Intervertebral disc\" and \"Human height.\""}
+---
+=class day=MONDAY
+Your dad is squeezed into your school desk, and his knees are up by his ears. | w2 | hero@1300:chill:cross:-.3 #tie=#ffd23f@1300,698*.82^ mayor@800:scared:sit:.3 #desk@830,945*.85^ crowd:3@100-420:shock
+Except that isn't your dad. | c800 | 
+That's you. | c800 | | H.4 Sboom.12
+And the kid in the tie, standing behind you? | c1300 | 
+HERO: Sit up straight. | c1300 | | H.3
+That's him. | m800 | 
+For one week, you get his body and his job. He gets your body and your math test. | w | | 
+And by Sunday, one of you will not want to swap back. | m1050 | | H.4 Sriser.1
+=kitchen day=7:02_AM
+It starts one hour and thirty-eight minutes earlier. | i960,300,1.8 | #clock=7:02@960,300 | Swhoosh.1 Stick.2
+Your dad has three rules. | w2 | mayor@700:neutral:hips:.3 hero@1250:sad:idle:-.3 #table@1000,980^
+MAYOR: Rule one. Sit up straight. | c700 | mayor@700:angry:point:.4 hero@1250:sad:idle:-.3
+MAYOR: Rule two. Shoes by the door. | m700 | mayor@700:angry:point:-.3 hero@1250:sad:idle:-.4
+MAYOR: Rule three. | c700 | mayor@700:smug:cross:.4 hero@1250:sad:idle:-.4
+He holds up your science project. You worked on it for nine days. | m820 | mayor@700:neutral:holdout:.4+paper=B+ hero@1250:happy:idle:-.4
+MAYOR: Is that your best? | c700 | | H.4
+Something in you goes pop. | c1250 | hero@1250:angry:idle:-.4 mayor@700:neutral:holdout:.4+paper=B+ | Spop.2
+HERO: You have no idea what my day is like! | m1250 | hero@1250:angry:point:-.5 mayor@700:angry:cross:.5
+At the very same second, he says the very same thing. | w2 | hero@1250:angry:point:-.5 mayor@700:angry:point:.5
+MAYOR: You have no idea what MY day is like! | c700 | | shake Srumble.2
+The toaster pops. The lights blink. And you're looking at yourself. | w | hero@1250:shock:idle:-.5 mayor@700:shock:idle:.5 | Sboom.2 shake
+You're very short. You look furious. | c1250 | hero@1250:angry:idle:-.5 | 
+HERO: Why am I down here? | m1250 | hero@1250:shock:panic:-.3 mayor@700:shock:idle:.5
+MAYOR: Why do I have a beard shadow? | c700 | mayor@700:scared:reach:.3 hero@1250:shock:idle:-.3
+Then the clock says eight fifteen, and your brain does what it always does. | i960,300,1.8 | #clock=8:15@960,300 | Stick.2
+=street
+It runs to school. | w | mayor@300:scared:walk:.5>1100 | Swhoosh.15
+Forty-four years old, in slippers, with a tiny backpack. | m1100 | mayor@1100:scared:walk:.4
+=class day=8:40_AM
+So here you are. Knees by your ears. | m800 | mayor@800:scared:sit:.3 #desk@830,945*.85^ crowd:4@1150-1750:shock | 
+Your dad marches in. He has stopped to put on a tie. | w2 | mayor@700:scared:sit:.3 #desk@730,945*.85^ hero@1250:chill:hips:-.5 #tie=#ffd23f@1250,698*.82^ | Swhoosh.1
+HERO: Get up. You're late for my work. | c1250 | 
+You stand up. The desk comes with you. | w | mayor@700:shock:panic:.3 #desk@700,800*.85^ hero@1250:shock:idle:-.5 #tie=#ffd23f@1250,698*.82^ crowd:3@120-420:happy | Sboom.12
+=hall day=8:47_AM
+In the hallway, you make a plan. You try the sentence again. | w2 | mayor@750:neutral:idle:.4 hero@1170:neutral:idle:-.4 #tie=#ffd23f@1170,698*.82^
+You say it together. Nothing. | m960 | mayor@750:angry:point:.4 hero@1170:angry:point:-.4 #tie=#ffd23f@1170,698*.82^ | H.6
+Maybe it only works when you really mean it. | c750 | mayor@750:sad:idle:.3 hero@1170:neutral:idle:-.4 | 
+HERO: Then we act normal. You be me. I'll be you. | c1170 | hero@1170:smug:point:-.4 #tie=#ffd23f@1170,698*.82^ mayor@750:scared:idle:.4
+MAYOR: What do I do at your work? | c750 | mayor@750:scared:idle:.4 hero@1170:neutral:idle:-.4 #tie=#ffd23f@1170,698*.82^
+HERO: Three things. Sit up straight. Say "of course." And never open my bottom drawer. | m1170 | mayor@750:neutral:idle:.4 hero@1170:angry:point:-.4 #tie=#ffd23f@1170,698*.82^
+Remember that drawer. | i960,720,2 | #table@960,980 #jar@960,720*.9 | Stick.2
+MAYOR: What's in it? | c750 | mayor@750:smug:idle:.4 hero@1170:neutral:idle:-.4 #tie=#ffd23f@1170,698*.82^
+HERO: Nothing. | c1170 | mayor@750:smug:idle:.4 hero@1170:scared:cross:.2 #tie=#ffd23f@1170,698*.82^ | H.3
+Then he asks what he should do at lunch, and you look at the floor. | m750 | mayor@750:sad:idle:.1 hero@1170:neutral:idle:-.4 #tie=#ffd23f@1170,698*.82^
+MAYOR: Lunch is easy. Don't worry about lunch. | c750 | | H.4
+=office day=9:30_AM
+An adult has two hundred and six bones. You'd swear every one of yours is tired. | w | mayor@600:sad:walk:.3>900 | Swhoosh.1
+Your dad told you his office has a big window. | m400 | mayor@700:neutral:idle:-.5 | 
+So you find the room with the biggest window, and you sit down. | w2 | #chair@640,960 mayor@640:happy:sit:.3 #desk@900,960^ | Sding.1
+The chair spins. This job is amazing. | c640 | mayor@640:happy:cheer:.3 #desk@900,960^
+The boss, Mrs. Vance, is away until Wednesday. So nobody stops you. | w | #chair@640,960 mayor@640:chill:sit:.2 crowd:2@1450-1750:shock #desk@900,960^
+At ten, a man runs up. He looks desperate. | w2 | 4@1350:scared:panic:-.4 mayor@800:neutral:idle:.4 | Ssiren.06
+He needs your help, right now. The printer is jammed. | i1350,830,1.8 | #printer@1350,930*1.2 #paper=blank@1330,750*.6~15 | Sbuzz.15
+You think: wow. The boss fixes everything. | c800 | mayor@800:smug:hips:.3 4@1350:sad:idle:-.4
+By Tuesday, four people have asked you about that printer. Nobody asks about anything else. | w | mayor@960:scared:holdout:.2+paper=blank #printer@1300,930*1.2 crowd:4@120-560:neutral | 
+=class day=MONDAY
+Meanwhile, your dad is in your chair, taking your math test. | w2 | hero@900:smug:sit:.3 #tie=#ffd23f@900,749*.82^ #desk@930,945^ crowd:3@1300-1750:neutral | Swhoosh.15
+He finishes in four minutes. | i900,850,2 | #paper=100@900,850*1.1 | Sding.12
+Then he raises his hand and asks for a harder one. | m900 | hero@900:happy:wave:.3 #tie=#ffd23f@900,698*.82^ crowd:3@1300-1750:angry
+The whole class turns around to look at him. | w | hero@500:smug:cross:.4 #tie=#ffd23f@500,698*.82^ crowd:6@900-1750:angry | H.3
+=cafe day=12:00
+Then the bell rings for lunch. | w | hero@500:happy:walk:.4>700 crowd:6@1100-1800:happy | Sding.15
+He walks in with your tray, and looks for your friends. | m700 | hero@700:neutral:holdout:.4+pizza crowd:6@1100-1800:happy
+Nobody waves. Nobody moves a bag to make room. | w2 | hero@700:sad:holdout:.4+pizza crowd:5@1100-1800:neutral
+One girl looks up. It's Juno. She almost says something. | m1200 | girl@1200:neutral:sit:-.4 #table@1350,980^ hero@700:neutral:holdout:.4+pizza
+Then she looks down again. | c1200 | girl@1200:sad:sit:0 #table@1350,980^ | H.4
+HERO: Kids these days have no manners. | c700 | hero@700:smug:holdout:.4+pizza
+He eats at an empty table, and thinks nothing of it. | w | #table@960,980^ hero@960:chill:idle:0 #tie=#ffd23f@960,698*.82^
+=office day=TUESDAY
+In your dad's coat pocket, you find a fork. | m960 | mayor@960:neutral:holdout:.3+phone | 
+A real metal fork. In a coat. Remember that too. | i960,540,1.8 | #sign=FORK?@960,400 | Stick.2
+=living night day=TUESDAY
+At dinner, you compare notes. | w2 | #chair@600,960 mayor@600:happy:sit:.3 hero@1300:smug:sit:-.3 #chair@1300,960 | Swhoosh.08
+MAYOR: Your job is easy. I fixed the printer twice. | c600 | mayor@600:happy:sit:.3 hero@1300:smug:sit:-.3
+His face does something strange. Your face. | c1300 | mayor@600:happy:sit:.3 hero@1300:scared:sit:-.3 | H.5
+HERO: Good. That's... good. | m1300 | mayor@600:neutral:sit:.3 hero@1300:sad:sit:-.3
+He slides down in his chair. You hear a voice. | w2 | mayor@600:angry:point:.5 hero@1300:sad:sit:-.3
+MAYOR: Sit up straight. | c600 | | H.3
+You both freeze. That was you. You said it. | w | mayor@600:shock:idle:.4 hero@1300:shock:idle:-.4 | shake Sboom.12
+It took you one day and a half to turn into him. | m600 | mayor@600:scared:idle:.2 hero@1300:smug:sit:-.3 | H.4
+But that's not the weird part. Wednesday is. | c1300 | mayor@600:scared:idle:.2 hero@1300:neutral:sit:0 | Sriser.12
+=office day=WEDNESDAY
+On Wednesday, Mrs. Vance comes back. | w | teacher@300:neutral:walk:.5>700 #chair@1200,960 mayor@1200:happy:sit:-.3 #desk@1450,960^ | Sboom.1
+You spin around in the big chair to say good morning. | m1200 | teacher@700:shock:idle:.5 #chair@1200,960 mayor@1200:happy:wave:-.3
+Mrs. Vance is not smiling. | c700 | teacher@700:angry:cross:.5 mayor@1200:happy:sit:-.3
+TEACHER: Tom. Why are you in my office? | c700 | | H.4
+MAYOR: Your office? | c1200 | mayor@1200:shock:sit:-.4 teacher@700:angry:cross:.5
+TEACHER: Yours is over there. Same as since March. | m700 | teacher@700:neutral:point:.6 mayor@1200:shock:idle:-.4
+She points past the desks. Past the coat hooks. | i1290,640,1.7 | #printer@1290,880*1.3 | Swhoosh.1
+It's a tiny desk, right next to the printer. | w2 | #desk@900,940*.85 #printer@1300,930*1.3 | H.6
+Your dad told everyone he's the manager. He told you. He told Grandma. | m960 | mayor@960:sad:sad:.1 #printer@1350,930*1.2 | 
+He was. Until March. | c960 | mayor@960:sad:sad | H.6 Sboom.12
+You sit down. Your knees are up by your ears again. | w2 | mayor@900:sad:sit:.3 #desk@930,945*.85^ #printer@1350,930*1.2
+=class day=WEDNESDAY
+At that exact minute, across town, your dad is getting news too. | w | hero@800:smug:sit:.3 #tie=#ffd23f@800,749*.82^ #desk@830,945^ girl@1300:neutral:idle:-.4 | Swhoosh.15
+Juno puts her tray down next to him. | m1100 | hero@800:neutral:sit:.3 girl@1150:neutral:holdout:-.4+pizza #desk@830,945^
+GIRL: You're eating inside. | c1150 | hero@800:neutral:sit:.4 girl@1150:shock:idle:-.4
+HERO: Where else would I eat? | c800 | hero@800:smug:sit:.4 girl@1150:neutral:idle:-.4
+GIRL: The back stairs. Like every day since October. | m1150 | girl@1150:sad:idle:-.4 hero@800:shock:idle:.4 | H.4
+=hall day=OCTOBER
+There are fourteen cold steps behind the gym. You know all of them. | w2 | hero@960:sad:sit:0 #paper=blank@1250,900*.5 | mute
+You eat there with your back to the door. | c960 | hero@960:sad:sad:0 | mute H.3
+=class day=WEDNESDAY
+HERO: Why would I sit on the stairs? | c800 | hero@800:scared:sit:.4 girl@1150:sad:idle:-.4
+GIRL: Because of the eleven times. | c1150 | hero@800:scared:sit:.4 girl@1150:sad:idle:-.4
+HERO: Eleven times what? | c800 | hero@800:neutral:sit:.4 girl@1150:neutral:idle:-.4
+She counts on her fingers. Movies. Sleepover. Bike ride. Pool. | m1150 | girl@1150:neutral:point:-.4 hero@800:neutral:sit:.4
+GIRL: Eleven times we asked you. Eleven times your dad said no. | c1150 | girl@1150:sad:idle:-.4 hero@800:shock:sit:.4
+GIRL: So we stopped asking. | c1150 | | H.6
+Your dad sits very still. He remembers every single no. | c800 | hero@800:sad:sit:0 #tie=#ffd23f@800,749*.82^ | H.4
+He thought each one took one afternoon. | m800 | hero@800:sad:sit:.2 #tie=#ffd23f@800,749*.82^ girl@1150:sad:idle:-.4
+HERO: Your dad sounds terrible. | c800 | hero@800:sad:sit:.4 girl@1150:neutral:idle:-.4
+GIRL: That's your dad. And you always stick up for him. | m1150 | girl@1150:shock:idle:-.4 hero@800:sad:sit:.4
+GIRL: You say he isn't mean. You say he's just really worried. | c1150 | girl@1150:neutral:idle:-.4 hero@800:sad:sit:.4
+He can't answer. He takes off the tie. | c800 | hero@800:sad:sit:0 | H.7
+=office day=12:00
+Back at the printer, it's lunch time. Where does your dad eat? | w2 | mayor@900:neutral:idle:-.3 #printer@1350,930*1.2 #clock=12:00@400,250*.8 | 
+Everybody else goes out together. Nobody asks Tom. | w | mayor@1500:sad:idle:-.4 crowd:5@150-800:happy
+You reach into your pocket. And there's the fork. | i960,540,1.8 | #sign=THE_FORK@960,400 | Stick.2
+=street day=12:05
+You follow it down to the parking lot. | w | mayor@500:neutral:walk:.4>900 #car@1350,1000*1.1 | Swhoosh.1
+There's his car. There's his napkin, and his little salt shaker. | w2 | mayor@810,945:sad:sit:.1 #car@960,1000*1.3^ | 
+Your dad eats lunch alone, in the car, with the radio off. | m810 | | mute H.5
+Every day. Since March. | c810 | mayor@810,945:sad:sit:.1 #car@960,1000*1.3^ | H.6
+So that's what he does at twelve o'clock. It's what you do, too. | w | mayor@810,945:sad:sit:0 #car@960,1000*1.3^ | H.5
+=office day=1:00
+Now you have to open the drawer. | m900 | mayor@900:scared:reach:.3 #desk@1100,945 | Screak.2
+Rule three lasts two more seconds. | c900 | mayor@900:scared:reach:.3 | 
+Inside, there is one thing. A drawing. | i960,620,1.9 | #drawing=DAD_THE_BOSS@960,620 | Spaper.2 H.5
+You made it when you were five. He's wearing a crown, and you're holding his hand. | i960,620,1.5 | | 
+The corners are soft, from being picked up again and again. | c900 | mayor@900:sad:holdout:.2+paper | 
+He still wants to be the man in that picture. | m900 | mayor@900:sad:sad | H.4
+"Is that your best" isn't about your science project. | c900 | mayor@900:sad:idle:.2 | 
+He's scared that one day, somebody will move you next to a printer. | w2 | mayor@900:sad:idle:.3 #printer@1300,930*1.2 | H.5
+=kitchen night day=THURSDAY
+That night, neither of you says what you found. | w2 | mayor@600:sad:idle:.3 hero@1300:sad:idle:-.3 #table@960,980^ | Swhoosh.08
+MAYOR: How was lunch? | c600 | 
+HERO: Fine. How was yours? | c1300 | 
+MAYOR: Fine. | c600 | | H.5
+You're both terrible at this. | w | mayor@600:sad:idle:.1 hero@1300:sad:idle:-.1 #table@960,980^
+He makes you a sandwich. He cuts it into two triangles, like you like it. | m1300 | hero@1300:neutral:holdout:-.4+pizza mayor@600:shock:idle:.3 #table@960,980^
+Then he pushes the extra chair up next to yours. | m900 | #chair@800,960 hero@1000:sad:idle:-.4 mayor@600:sad:idle:.4 | Screak.15
+=office day=FRIDAY
+On Friday, there's a big meeting. Twelve people and one very long table. | w | teacher@500:neutral:point:.4 mayor@1400:scared:sit:-.3 crowd:4@750-1200:neutral #table@960,980^ | Sding.1
+Mrs. Vance holds up your report. You worked on it for two days. | m600 | teacher@500:neutral:holdout:.4+paper mayor@1400:happy:sit:-.3
+TEACHER: The second page is upside down. | c500 | teacher@500:smug:holdout:.4+paper mayor@1400:shock:sit:-.3
+Somebody laughs. Then she tilts her head. | w2 | teacher@500:smug:holdout:.4+paper mayor@1300:sad:sit:-.3 crowd:3@750-1000:happy
+TEACHER: Is that your best, Tom? | c500 | | H.7 mute
+You've heard that sentence a thousand times. Never aimed at him. | c1300 | mayor@1300:angry:idle:-.4 | Sriser.15
+You stand up. All six feet of you. | w2 | teacher@500:shock:idle:.4 mayor@1300:angry:hips:-.4 | Screak.2
+MAYOR: His best was before you moved him next to a printer! | c1300 | mayor@1300:angry:point:-.5 teacher@500:shock:idle:.4 | shake Sboom.2
+MAYOR: And he still comes in every day! He brings his own fork! | m1300 | mayor@1300:angry:panic:-.4 teacher@500:shock:idle:.4 crowd:3@750-1000:shock | shake
+Total silence. The printer beeps. | i1290,780,1.8 | #printer@1290,930*1.3 | Sbuzz.2 H.6
+TEACHER: We will talk about your job. Monday. Nine o'clock. | c500 | teacher@500:angry:cross:.4 mayor@1300:scared:idle:-.4 | H.4
+=living day=FRIDAY
+You tell your dad. It takes him three seconds to explode. | w2 | mayor@600:sad:idle:.3 hero@1300:shock:idle:-.4 | Sboom.12
+HERO: That job pays for this house! | c1300 | hero@1300:angry:panic:-.5 mayor@600:scared:idle:.4 | shake
+HERO: You had one rule! Say "of course"! | m1300 | hero@1300:angry:point:-.5 mayor@600:sad:idle:.4
+HERO: Is that your best? | c1300 | hero@1300:angry:cross:-.5 | H.8 mute
+He hears it. In your voice, out of your mouth. | c1300 | hero@1300:shock:idle:-.4 | H.5
+And in front of him stands his own face, starting to cry. | c600 | mayor@600:sad:sad:.2 | H.6
+He has never seen himself cry before. | m1300 | hero@1300:sad:idle:-.4 mayor@600:sad:sad:.3 | H.4
+MAYOR: I didn't want her talking to you like that. | c600 | mayor@600:sad:idle:.4 hero@1300:sad:idle:-.4
+HERO: To me. | c1300 | mayor@600:sad:idle:.4 hero@1300:sad:idle:-.4 | H.4
+MAYOR: You're my dad. | c600 | mayor@600:sad:idle:.4 hero@1300:shock:idle:-.4 | H.7
+He sits down on the floor, and you sit next to him. A very large kid, and a very small father. | w2 | mayor@750:sad:sit:.2 hero@1150:sad:sit:-.2 | 
+=street day=SATURDAY
+On Saturday, somebody knocks. It's Juno, with a yellow envelope. | w | girl@700:neutral:holdout:.4+note hero@1250:shock:idle:-.4 | Spop.2
+GIRL: It's my birthday. I know what you'll say. But that's twelve. | m700 | girl@700:sad:holdout:.4+paper hero@1250:neutral:idle:-.4
+He looks back at you. You're standing there in his slippers. | w2 | girl@500:sad:idle:.4 hero@900:neutral:idle:.4 mayor@1550:neutral:wave:-.4
+HERO: Yes. | c900 | girl@500:sad:idle:.4 hero@900:happy:idle:-.4 | H.5
+GIRL: Yes? | c500 | girl@500:shock:idle:.4 hero@900:happy:idle:-.4 | Sding.12
+=living day=SATURDAY
+Your dad goes to the party. He loses at musical chairs, and demands a rematch. | w | hero@900:angry:point:.3 #chair=wood@700,960 #chair=wood@1150,960 crowd:4@1350-1780:happy girl@450:happy:cheer:.4
+He eats cake with blue frosting. He laughs so hard that juice comes out of his nose. | m900 | hero@900:happy:holdout:.3+cake=12 girl@450:happy:cheer:.4 crowd:4@1350-1780:happy | Ssplash.15
+=bedroom night day=SUNDAY
+On Sunday night, you figure it out. | w2 | mayor@650:happy:idle:.4 hero@1250:neutral:sit:-.3 | Swhoosh.1
+That sentence can't work again, because it isn't true anymore. You know what his day is like. | m650 | mayor@650:happy:point:.4 hero@1250:neutral:sit:-.3
+So you need the new one. "I know what your day is like." | c650 | mayor@650:happy:hips:.3 | Sding.12
+You count. Three, two, one. You say it. | w2 | mayor@650:happy:point:.4 hero@1250:neutral:sit:-.3
+He doesn't. | c1250 | hero@1250:sad:sit:0 | H.8 mute
+HERO: One more week. | c1250 | hero@1250:sad:sit:-.4 mayor@650:shock:idle:.4 | H.4
+You had it wrong. It isn't you who wants to stay. | m650 | mayor@650:shock:idle:.3 hero@1250:sad:sit:-.3
+HERO: I had lunch with people, three days in a row. | c1250 | mayor@650:sad:idle:.4 hero@1250:sad:sit:-.4
+HERO: If I go back, I go back to the car. | c1250 | | H.5
+You want to say yes. He's good at being you. He's better at it than you are. | m650 | mayor@650:sad:idle:.3 hero@1250:sad:sit:-.3
+MAYOR: You can't have lunch in my life. You have to get one in yours. | c650 | mayor@650:neutral:reach:.4 hero@1250:sad:sit:-.4
+HERO: And you? When I say no again? | m1250 | hero@1250:scared:sit:-.4 mayor@650:neutral:idle:.4 | H.4
+MAYOR: I'll be on the stairs. | c650 | mayor@650:sad:idle:.4 hero@1250:shock:sit:-.4 | H.6
+He takes a sheet of paper, and writes three letters, very big. | i960,700,1.8 | #paper=YES@960,700*1.4 | Spaper.2
+HERO: Keep this. Show me when I forget. | c1250 | hero@1250:happy:holdout:-.4+paper=YES mayor@650:sad:idle:.4
+Then he looks at your face. His old face. | w2 | mayor@750:neutral:idle:.4 hero@1150:neutral:idle:-.4 | H.3
+You say it together. "I know what your day is like." | m960 | mayor@750:happy:idle:.4 hero@1150:happy:idle:-.4 | Sriser.15
+The lights blink. You're short again. You've never been so happy about it. | w | mayor@750:shock:idle:.4 hero@1150:happy:cheer:-.3 | Sboom.2 shake
+=office day=MONDAY
+Monday, nine o'clock. Your dad walks into the big office, in his own body. | w | teacher@1300:angry:cross:-.4 mayor@500:neutral:walk:.4>750 #desk@1500,960^ | Swhoosh.1
+MAYOR: On Friday I wasn't myself. | c750 | teacher@1300:angry:cross:-.4 mayor@750:neutral:idle:.4
+MAYOR: But I agree with every word. | c750 | teacher@1300:shock:idle:-.4 mayor@750:neutral:hips:.4 | H.6
+She looks at him for a long time. | c1300 | teacher@1300:neutral:idle:-.4 | H.5
+TEACHER: Nobody's told me the truth since I got here. | c1300 | teacher@1300:sad:idle:-.4 | H.3
+She doesn't give the big office back. He still has the printer. But he still has the job. | w2 | mayor@900:neutral:sit:.3 #desk@930,945*.85^ #printer@1350,930*1.2
+At twelve, he takes his fork, and walks past the parking lot door. | w | mayor@500:neutral:walk:.4>900 crowd:3@1300-1750:happy | 
+MAYOR: Is this seat taken? | c900 | mayor@900:scared:holdout:.4+pizza crowd:3@1300-1750:happy | H.5
+=cafe day=MONDAY
+At your school, the clock says twelve, too. | i960,300,1.8 | #clock=12:00@960,300 | Stick.2
+You walk past the back stairs. The yellow YES is in your pocket. | w2 | hero@500:neutral:walk:.4>750 girl@1350:neutral:sit:-.4 #table@1450,980^
+GIRL: Bike ride on Saturday? You can say no. | c1350 | hero@850:neutral:idle:.4 girl@1350:neutral:sit:-.4 #table@1450,980^
+You don't even need the paper. | c850 | hero@850:happy:idle:.4 girl@1350:neutral:sit:-.4 | H.4
+HERO: Yes. | c850 | hero@850:happy:cheer:.4 girl@1350:happy:sit:-.4 | Sding.15
+=kitchen night day=MONDAY
+At dinner, somebody is slouching. Elbows on the table. Shoes nowhere near the door. | w2 | #chair@650,960 mayor@650:chill:sit:.3 hero@1300:neutral:idle:-.3 #table@960,980^
+You look at your dad. You can't help it. | c1300 | hero@1300:smug:cross:-.4 mayor@650:chill:sit:.3
+HERO: Sit up straight. | c1300 | | H.5
+He stares at you. Then he laughs until the table shakes. | w | #chair@650,960 mayor@650:happy:sit:.4 hero@1300:happy:cheer:-.3 #table@960,980^ #drawing=DAD_THE_BOSS@1500,420*.7 | shake Sding.12
+So, would you want to swap bodies with your dad for a week? | m960 | | H.6
