@@ -1,0 +1,7472 @@
+{
+"title": "What If You Lived 100 Years in One Night?",
+"description": "You go to bed on a normal Monday, nine years old. You live a whole life, grow very old, and wake up late for school with a daughter nobody has ever heard of. A story about dreams, memory and five more minutes, with real science about what your brain does at night.\n\nWhat is the longest life you have ever lived in one dream?\n\nSources (Wikipedia): Dream; Rapid eye movement sleep; Lucid dream; Sleep and learning; The World Inside a Pillow.",
+"tags": [
+"what if",
+"dream story",
+"lived a whole life in a dream",
+"100 years in one night",
+"dreams explained",
+"animated story",
+"sleep science",
+"REM sleep",
+"lucid dreaming",
+"bedtime story"
+],
+"hashtags": [
+"whatif",
+"dreams",
+"animation"
+],
+"voice": "am_michael",
+"speed": 1.04,
+"cast": {
+"kid": [
+"am_puck",
+1.12
+],
+"mum": [
+"af_bella",
+1.05
+],
+"nell": [
+"af_sky",
+1.06
+],
+"nellg": [
+"af_sarah",
+0.98
+],
+"wren": [
+"bf_emma",
+1.04
+],
+"teacher": [
+"bm_george",
+1.0
+],
+"girl": [
+"af_nicole",
+1.1
+],
+"dad": [
+"am_onyx",
+1.0
+]
+},
+"song": "piano",
+"thumb": {
+"words": "MY DAUGHTER."
+},
+"beats": [
+{
+"say": "It is Tuesday morning. You are nine years old, and you want to know where your daughter is.",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1300,
+"y": 905,
+"s": 1,
+"mood": "shock",
+"look": [
+-0.9,
+0.35
+],
+"belly": true,
+"v": "mum",
+"pose": "rest"
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 760,
+"y": 900,
+"s": 1,
+"mood": "weary",
+"look": [
+0.2,
+0.05
+],
+"pose": "behind",
+"v": "kid"
+},
+{
+"t": "prop",
+"p": "table",
+"x": 760,
+"y": 1000,
+"s": 1,
+"w": 860
+},
+{
+"t": "prop",
+"p": "bowl",
+"x": 450,
+"y": 812,
+"s": 1
+},
+{
+"t": "prop",
+"p": "crayons",
+"x": 1070,
+"y": 815,
+"s": 1
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 765,
+"y": 772,
+"s": 0.62,
+"holders": true,
+"hand": "you"
+}
+],
+"cam": [
+1105,
+590,
+1.28,
+1040,
+610,
+1.4
+],
+"chapter": "TUESDAY: 7:45 AM",
+"hold": 0.3,
+"sfx": [
+{
+"n": "boom",
+"at": 0.02,
+"v": 0.15
+}
+]
+},
+{
+"say": "This is her. You drew her ten minutes ago. She is seventy.",
+"set": "kitchen",
+"a": [
+{
+"t": "prop",
+"p": "table",
+"x": 960,
+"y": 1110,
+"s": 1.5,
+"w": 1100
+},
+{
+"t": "prop",
+"p": "crayons",
+"x": 1420,
+"y": 835,
+"s": 1.4
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 960,
+"y": 560,
+"s": 1.9,
+"k": [
+0.82,
+1.0
+],
+"pencil": true,
+"name": "Nell"
+}
+],
+"cam": [
+960,
+540,
+1.0,
+960,
+530,
+1.14
+],
+"o": {
+"fridge": 0
+},
+"sfx": [
+{
+"n": "paper",
+"at": 0.05,
+"v": 0.2
+}
+]
+},
+{
+"say": "Your what?",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1300,
+"y": 905,
+"s": 1,
+"mood": "shock",
+"belly": true,
+"v": "mum",
+"look": [
+-0.9,
+0.3
+],
+"pose": "rest"
+},
+{
+"t": "prop",
+"p": "mug",
+"x": 1180,
+"y": 690,
+"s": 1,
+"fall": 0.35
+}
+],
+"cam": [
+1270,
+520,
+1.9,
+1270,
+505,
+2.15
+],
+"hold": 0.5,
+"sfx": [
+{
+"n": "boom",
+"at": 0.5,
+"v": 0.2
+}
+],
+"by": "mum"
+},
+{
+"say": "My daughter. Her name is Nell. She hates peas.",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 760,
+"y": 900,
+"s": 1,
+"mood": "cry",
+"look": [
+0.5,
+-0.3
+],
+"pose": "behind",
+"v": "kid",
+"tear": 2
+},
+{
+"t": "prop",
+"p": "table",
+"x": 760,
+"y": 1000,
+"s": 1,
+"w": 860
+},
+{
+"t": "prop",
+"p": "bowl",
+"x": 450,
+"y": 812,
+"s": 1
+},
+{
+"t": "prop",
+"p": "crayons",
+"x": 1070,
+"y": 815,
+"s": 1
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 765,
+"y": 772,
+"s": 0.62,
+"holders": true,
+"hand": "you"
+}
+],
+"cam": [
+760,
+610,
+2.3,
+760,
+600,
+2.55
+],
+"by": "kid"
+},
+{
+"say": "You are nine. You're late. Eat your breakfast.",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1300,
+"y": 905,
+"s": 1,
+"mood": "angry",
+"look": [
+-0.9,
+0.35
+],
+"belly": true,
+"v": "mum",
+"pose": "point",
+"flip": false
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 760,
+"y": 900,
+"s": 1,
+"mood": "sad",
+"look": [
+0.9,
+-0.2
+],
+"pose": "behind",
+"v": "kid"
+},
+{
+"t": "prop",
+"p": "table",
+"x": 760,
+"y": 1000,
+"s": 1,
+"w": 860
+},
+{
+"t": "prop",
+"p": "bowl",
+"x": 450,
+"y": 812,
+"s": 1
+},
+{
+"t": "prop",
+"p": "crayons",
+"x": 1070,
+"y": 815,
+"s": 1
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 700,
+"y": 800,
+"s": 0.4,
+"rot": -12
+}
+],
+"cam": [
+1030,
+610,
+1.45,
+1060,
+600,
+1.55
+],
+"by": "mum"
+},
+{
+"say": "Last night you sat in this chair. For you, that was ninety-one years ago.",
+"set": "kitchen",
+"a": [
+{
+"t": "prop",
+"p": "chair",
+"x": 760,
+"y": 930,
+"s": 1.25
+},
+{
+"t": "prop",
+"p": "table",
+"x": 760,
+"y": 1040,
+"s": 1.1,
+"w": 860
+},
+{
+"t": "prop",
+"p": "bowl",
+"x": 700,
+"y": 815,
+"s": 1.2,
+"cold": false
+},
+{
+"t": "prop",
+"p": "clock",
+"x": 1150,
+"y": 500,
+"s": 0.6,
+"time": [
+7,
+45
+],
+"run": 600
+}
+],
+"cam": [
+840,
+660,
+1.5,
+800,
+680,
+1.75
+],
+"o": {
+"time": "night",
+"fridge": 0
+},
+"sfx": [
+{
+"n": "tick",
+"at": 0.1,
+"v": 0.2
+},
+{
+"n": "tick",
+"at": 0.5,
+"v": 0.2
+}
+]
+},
+{
+"say": "In one night you lived a whole life, in a town that is on no map.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "old",
+"x": 640,
+"y": 960,
+"s": 0.8,
+"mood": "happy",
+"look": [
+0.8,
+0
+],
+"pose": "open"
+},
+{
+"t": "prop",
+"p": "kite",
+"x": 1150,
+"y": 300,
+"s": 0.8
+},
+{
+"t": "p",
+"who": "nell",
+"age": "kid",
+"x": 1150,
+"y": 970,
+"s": 0.85,
+"mood": "happy",
+"pose": "up",
+"bob": 10
+}
+],
+"cam": [
+960,
+560,
+1.05,
+940,
+600,
+1.2
+],
+"dream": true,
+"noplate": true,
+"o": {
+"sky": "gold"
+},
+"wake": false,
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.0,
+"v": 0.2
+}
+]
+},
+{
+"say": "You had a house with a blue door, and a girl who counted everything.",
+"set": "town",
+"a": [
+{
+"t": "prop",
+"p": "toast",
+"x": -999,
+"y": 0,
+"s": 1
+},
+{
+"t": "glow",
+"x": 640,
+"y": 700,
+"r": 300,
+"c": "#ffd890"
+},
+{
+"t": "p",
+"who": "nell",
+"age": "kid",
+"x": 1000,
+"y": 1000,
+"s": 1.25,
+"mood": "happy",
+"look": [
+0.4,
+-0.2
+],
+"pose": "pointup",
+"v": "nell"
+}
+],
+"cam": [
+1000,
+660,
+1.5,
+1010,
+640,
+1.75
+],
+"dream": true,
+"noplate": true,
+"o": {
+"sky": "gold",
+"petals": 1
+}
+},
+{
+"say": "You grew very old. You died in a warm bed, holding her hand.",
+"set": "home",
+"a": [
+{
+"t": "prop",
+"p": "bed",
+"x": 800,
+"y": 950,
+"s": 1,
+"age": "ancient",
+"mood": "soft",
+"hand": true,
+"beard": true
+},
+{
+"t": "prop",
+"p": "chair",
+"x": 1040,
+"y": 955,
+"s": 1
+},
+{
+"t": "p",
+"who": "nell",
+"age": "old",
+"x": 1040,
+"y": 960,
+"s": 1,
+"mood": "cry",
+"look": [
+-0.9,
+0.5
+],
+"pose": "hold",
+"sit": true,
+"tear": 1
+}
+],
+"cam": [
+820,
+650,
+1.35,
+800,
+660,
+1.55
+],
+"dream": true,
+"noplate": true,
+"o": {
+"sky": "dusk",
+"frames": 14
+}
+},
+{
+"say": "And the last thing she said to you is why your hands are still shaking.",
+"set": "kitchen",
+"a": [
+{
+"t": "prop",
+"p": "table",
+"x": 960,
+"y": 1150,
+"s": 1.6,
+"w": 1100
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 960,
+"y": 640,
+"s": 1.35,
+"name": "Nell",
+"holders": true,
+"hand": "you",
+"shake": 4
+}
+],
+"cam": [
+960,
+640,
+1.2,
+960,
+640,
+1.45
+],
+"o": {
+"fridge": 0
+},
+"sfx": [
+{
+"n": "riser",
+"at": 0.1,
+"v": 0.15
+}
+]
+},
+{
+"say": "By tonight, you will find her. It will not go the way you want.",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1300,
+"y": 905,
+"s": 1,
+"mood": "sad",
+"look": [
+-0.9,
+0.35
+],
+"belly": true,
+"v": "mum",
+"pose": "rest"
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 760,
+"y": 900,
+"s": 1,
+"mood": "weary",
+"look": [
+-0.1,
+0.0
+],
+"pose": "behind",
+"v": "kid"
+},
+{
+"t": "prop",
+"p": "table",
+"x": 760,
+"y": 1000,
+"s": 1,
+"w": 860
+},
+{
+"t": "prop",
+"p": "bowl",
+"x": 450,
+"y": 812,
+"s": 1
+},
+{
+"t": "prop",
+"p": "crayons",
+"x": 1070,
+"y": 815,
+"s": 1
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 765,
+"y": 772,
+"s": 0.62,
+"holders": true,
+"hand": "you"
+}
+],
+"cam": [
+830,
+610,
+1.75,
+1010,
+600,
+1.35
+],
+"fade": "out"
+},
+{
+"say": "Go back eleven hours. It is Monday, and nothing at all is special about it.",
+"set": "bedroom",
+"a": [
+{
+"t": "prop",
+"p": "bed",
+"x": 800,
+"y": 950,
+"s": 1,
+"who": "you",
+"age": "kid",
+"mood": "flat",
+"look": [
+0.6,
+-0.5
+]
+},
+{
+"t": "prop",
+"p": "clock",
+"x": 1350,
+"y": 420,
+"s": 0.5,
+"time": [
+9,
+0
+]
+}
+],
+"cam": [
+960,
+620,
+1.05,
+920,
+650,
+1.2
+],
+"chapter": "MONDAY: 9 PM",
+"fade": "in",
+"song": "ukulele",
+"sfx": [
+{
+"n": "tick",
+"at": 0.2,
+"v": 0.2
+}
+]
+},
+{
+"say": "You have brushed one third of your teeth.",
+"set": "bedroom",
+"a": [
+{
+"t": "prop",
+"p": "bed",
+"x": 800,
+"y": 950,
+"s": 1,
+"who": "you",
+"age": "kid",
+"mood": "smug",
+"look": [
+0.7,
+0.2
+]
+}
+],
+"cam": [
+600,
+690,
+2.3,
+590,
+685,
+2.55
+]
+},
+{
+"say": "Your mom says goodnight. She is tired, she is on the phone, and she is holding her back.",
+"set": "bedroom",
+"a": [
+{
+"t": "prop",
+"p": "bed",
+"x": 800,
+"y": 950,
+"s": 1,
+"who": "you",
+"age": "kid",
+"mood": "calm",
+"look": [
+0.9,
+-0.2
+]
+},
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1500,
+"y": 930,
+"s": 0.95,
+"mood": "soft",
+"belly": true,
+"look": [
+-0.8,
+0.3
+],
+"lh": [
+-20,
+-450
+],
+"pose": "hips",
+"v": "mum"
+}
+],
+"cam": [
+1100,
+590,
+1.2,
+1200,
+560,
+1.4
+],
+"o": {
+"door": 1
+}
+},
+{
+"say": "Night, baby. Don't let me trip on your shoes tomorrow.",
+"set": "bedroom",
+"a": [
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1500,
+"y": 930,
+"s": 0.95,
+"mood": "smug",
+"belly": true,
+"look": [
+-0.8,
+0.2
+],
+"pose": "wave",
+"v": "mum"
+}
+],
+"cam": [
+1500,
+507.8,
+2.2,
+1500,
+499.8,
+2.3540000000000005
+],
+"o": {
+"door": 1
+},
+"by": "mum"
+},
+{
+"say": "The door closes, almost. Through the gap, she is still talking.",
+"set": "bedroom",
+"a": [
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1720,
+"y": 930,
+"s": 0.95,
+"mood": "happy",
+"belly": true,
+"look": [
+0.7,
+0.1
+],
+"v": "mum",
+"to": [
+1900,
+930
+]
+},
+{
+"t": "prop",
+"p": "voice",
+"x": 1560,
+"y": 480,
+"s": 0.7,
+"word": "mm mm"
+}
+],
+"cam": [
+1500,
+540,
+1.45,
+1580,
+520,
+1.7
+],
+"o": {
+"door": 0.35
+},
+"sfx": [
+{
+"n": "creak",
+"at": 0.05,
+"v": 0.2
+}
+]
+},
+{
+"say": "You catch one small word. You are too sleepy to care which one. Remember that.",
+"set": "bedroom",
+"a": [
+{
+"t": "prop",
+"p": "bed",
+"x": 800,
+"y": 950,
+"s": 1,
+"who": "you",
+"age": "kid",
+"shut": true
+},
+{
+"t": "prop",
+"p": "voice",
+"x": 860,
+"y": 600,
+"s": 0.75,
+"word": "...ell",
+"c": "#cfe0ff"
+}
+],
+"cam": [
+720,
+660,
+1.6,
+660,
+670,
+1.95
+],
+"o": {
+"door": 0.15
+}
+},
+{
+"say": "Now your body does something strange. When you dream, your muscles switch off, so you can't act it out.",
+"set": "bedroom",
+"a": [
+{
+"t": "prop",
+"p": "bed",
+"x": 960,
+"y": 950,
+"s": 1,
+"who": "you",
+"age": "kid",
+"shut": true,
+"hand": true
+},
+{
+"t": "prop",
+"p": "zzz",
+"x": 840,
+"y": 520,
+"s": 1
+}
+],
+"cam": [
+820,
+700,
+1.5,
+850,
+680,
+1.75
+],
+"o": {},
+"sfx": [
+{
+"n": "poof",
+"at": 0.5,
+"v": 0.15
+}
+]
+},
+{
+"say": "A normal night holds about two hours of dreaming, served in four or five pieces.",
+"set": "bedroom",
+"a": [
+{
+"t": "prop",
+"p": "night",
+"x": 960,
+"y": 480,
+"s": 1,
+"sum": true
+}
+],
+"cam": [
+960,
+520,
+1.05,
+960,
+510,
+1.14
+],
+"sfx": [
+{
+"n": "pop",
+"at": 0.2,
+"v": 0.2
+},
+{
+"n": "pop",
+"at": 0.4,
+"v": 0.2
+},
+{
+"n": "pop",
+"at": 0.55,
+"v": 0.2
+}
+]
+},
+{
+"say": "Keep that number. Two hours. You are about to get one hundred years.",
+"set": "bedroom",
+"a": [
+{
+"t": "prop",
+"p": "night",
+"x": 960,
+"y": 720,
+"s": 0.82,
+"slow": true,
+"label": "2 hours"
+},
+{
+"t": "prop",
+"p": "calendar",
+"x": 960,
+"y": 300,
+"s": 0.9,
+"n": [
+9,
+100
+],
+"label": "AGE",
+"at": 0.4,
+"pop": true
+}
+],
+"cam": [
+960,
+540,
+1.0,
+960,
+500,
+1.1
+],
+"sfx": [
+{
+"n": "riser",
+"at": 0.4,
+"v": 0.2
+}
+]
+},
+{
+"say": "While you sleep, your brain also plays pieces of the day back, faster than they happened.",
+"set": "mind",
+"a": [
+{
+"t": "prop",
+"p": "brain",
+"x": 930,
+"y": 580,
+"s": 1.25
+}
+],
+"cam": [
+960,
+520,
+1.1,
+930,
+480,
+1.3
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.0,
+"v": 0.2
+}
+]
+},
+{
+"say": "Tonight it gets to the end of Monday, and it keeps going.",
+"set": "mind",
+"a": [
+{
+"t": "prop",
+"p": "brain",
+"x": 930,
+"y": 580,
+"s": 1.25
+}
+],
+"cam": [
+940,
+450,
+1.6,
+930,
+400,
+4.6
+],
+"ct0": 0.2,
+"sfx": [
+{
+"n": "jet",
+"at": 0.45,
+"v": 0.15
+}
+]
+},
+{
+"say": "You are born in a tall house with a blue door, in a town on a hill.",
+"set": "town",
+"a": [
+{
+"t": "prop",
+"p": "bluehouse",
+"x": 620,
+"y": 900,
+"s": 1.0
+},
+{
+"t": "p",
+"who": "wren",
+"age": "mid",
+"x": 940,
+"y": 1010,
+"s": 0.62,
+"mood": "happy",
+"hold": "baby",
+"hs": 0.7,
+"hy": 10,
+"pose": "cup",
+"look": [
+-0.3,
+0.6
+]
+}
+],
+"cam": [
+900,
+620,
+1.05,
+720,
+700,
+1.45
+],
+"dream": true,
+"chapter": "DREAM: AGE 0",
+"o": {
+"sky": "dawn"
+},
+"flash": 0.0,
+"song": "sunny",
+"sfx": [
+{
+"n": "ding",
+"at": 0.05,
+"v": 0.25
+}
+]
+},
+{
+"say": "You cry. It is the last time you will think about Monday for a very long while.",
+"set": "home",
+"a": [
+{
+"t": "prop",
+"p": "crib",
+"x": 900,
+"y": 980,
+"s": 1.3
+},
+{
+"t": "prop",
+"p": "baby",
+"x": 900,
+"y": 752,
+"s": 1.6,
+"awake": true,
+"fist": true,
+"c": "#e8c060",
+"shake": 3
+},
+{
+"t": "prop",
+"p": "crib",
+"x": 900,
+"y": 980,
+"s": 1.3,
+"front": true
+}
+],
+"cam": [
+880,
+720,
+1.5,
+830,
+740,
+1.95
+],
+"dream": true,
+"o": {
+"sky": "day"
+}
+},
+{
+"say": "You learn to walk. You walk mostly into things.",
+"set": "home",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 520,
+"y": 960,
+"s": 0.72,
+"mood": "happy",
+"look": [
+0.8,
+0.2
+],
+"pose": "open",
+"to": [
+1330,
+960
+],
+"t0": 0,
+"t1": 0.75,
+"lin": true,
+"mood2": "shock",
+"when": 0.76
+},
+{
+"t": "prop",
+"p": "chair",
+"x": 1460,
+"y": 965,
+"s": 0.9
+}
+],
+"cam": [
+820,
+760,
+1.7,
+1200,
+770,
+1.9
+],
+"dream": true,
+"chapter": "DREAM: AGE 2",
+"o": {
+"sky": "day"
+},
+"quake": [
+0.76
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.76,
+"v": 0.18
+}
+]
+},
+{
+"say": "At six you skin your knee, and it hurts exactly like a real one.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 900,
+"y": 1000,
+"s": 1.25,
+"mood": "cry",
+"tear": 2,
+"look": [
+0.1,
+0.8
+],
+"sit": true,
+"pose": "table",
+"head": 8
+},
+{
+"t": "glow",
+"x": 1000,
+"y": 900,
+"r": 90,
+"c": "#ff3040",
+"o": 0.9
+}
+],
+"cam": [
+910,
+780,
+2.0,
+900,
+760,
+2.3
+],
+"dream": true,
+"chapter": "DREAM: AGE 6",
+"o": {
+"sky": "day"
+},
+"sfx": [
+{
+"n": "pop",
+"at": 0.1,
+"v": 0.2
+}
+]
+},
+{
+"say": "At twelve, the sign painter on your street lets you hold a brush.",
+"set": "workshop",
+"a": [
+{
+"t": "p",
+"who": "teacher",
+"age": "old",
+"x": 1180,
+"y": 960,
+"s": 0.95,
+"mood": "calm",
+"look": [
+-0.8,
+0.5
+],
+"pose": "reachL",
+"beard": true
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 760,
+"y": 960,
+"s": 1.0,
+"mood": "happy",
+"look": [
+0.8,
+-0.3
+],
+"pose": "paint"
+},
+{
+"t": "prop",
+"p": "easel",
+"x": 470,
+"y": 960,
+"s": 0.9,
+"k": 0.0
+}
+],
+"cam": [
+880,
+680,
+1.3,
+840,
+700,
+1.5
+],
+"dream": true,
+"chapter": "DREAM: AGE 12",
+"o": {}
+},
+{
+"say": "You paint a loaf of bread. People ask why you painted a shoe.",
+"set": "workshop",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 1220,
+"y": 960,
+"s": 1.05,
+"mood": "sad",
+"look": [
+-0.8,
+-0.2
+],
+"pose": "rest"
+},
+{
+"t": "prop",
+"p": "sign",
+"x": 760,
+"y": 560,
+"s": 1.15,
+"text": "BREAD",
+"nohand": true
+},
+{
+"t": "prop",
+"p": "table",
+"x": 520,
+"y": 1050,
+"s": 1.0,
+"w": 420
+},
+{
+"t": "prop",
+"p": "bread",
+"x": 520,
+"y": 815,
+"s": 1.6
+}
+],
+"cam": [
+940,
+620,
+1.3,
+900,
+600,
+1.45
+],
+"dream": true,
+"sfx": [
+{
+"n": "buzz",
+"at": 0.55,
+"v": 0.12
+}
+]
+},
+{
+"say": "At twenty you are still bad at it, but much faster.",
+"set": "workshop",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "young",
+"x": 1150,
+"y": 990,
+"s": 1.0,
+"mood": "happy",
+"look": [
+-0.8,
+0.0
+],
+"pose": "paint",
+"head": -4
+},
+{
+"t": "prop",
+"p": "sign",
+"x": 640,
+"y": 420,
+"s": 0.8,
+"text": "BOOTS",
+"done": true
+},
+{
+"t": "prop",
+"p": "sign",
+"x": 660,
+"y": 700,
+"s": 0.6,
+"text": "EGGS",
+"done": true,
+"c": "#c85a3c"
+},
+{
+"t": "prop",
+"p": "sign",
+"x": 1530,
+"y": 400,
+"s": 0.6,
+"text": "SOAP",
+"done": true,
+"c": "#8a5cb8"
+}
+],
+"cam": [
+960,
+580,
+1.15,
+1020,
+560,
+1.3
+],
+"dream": true,
+"chapter": "DREAM: AGE 20",
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.1,
+"v": 0.2
+},
+{
+"n": "whoosh",
+"at": 0.5,
+"v": 0.2
+}
+]
+},
+{
+"say": "At twenty-five, a woman called Wren stops under your newest sign.",
+"set": "town",
+"a": [
+{
+"t": "prop",
+"p": "sign",
+"x": 960,
+"y": 330,
+"s": 0.85,
+"text": "BRED",
+"done": true
+},
+{
+"t": "p",
+"who": "wren",
+"age": "young",
+"x": 620,
+"y": 1010,
+"s": 1,
+"mood": "smug",
+"look": [
+0.7,
+-0.8
+],
+"pose": "think",
+"v": "wren",
+"to": [
+780,
+1010
+],
+"t1": 0.5
+},
+{
+"t": "p",
+"who": "you",
+"age": "young",
+"x": 1240,
+"y": 1010,
+"s": 1,
+"mood": "happy",
+"look": [
+-0.9,
+0
+],
+"pose": "hips",
+"v": "dad"
+}
+],
+"cam": [
+960,
+620,
+1.05,
+940,
+560,
+1.2
+],
+"dream": true,
+"chapter": "DREAM: AGE 25",
+"o": {
+"sky": "gold",
+"petals": 1
+}
+},
+{
+"say": "Excuse me. Are you selling bred?",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "wren",
+"age": "young",
+"x": 800,
+"y": 1010,
+"s": 1,
+"mood": "smug",
+"look": [
+0.9,
+0
+],
+"pose": "pointup",
+"v": "wren"
+}
+],
+"cam": [
+800,
+564,
+2.2,
+800,
+556,
+2.3540000000000005
+],
+"dream": true,
+"o": {
+"sky": "gold",
+"petals": 1
+},
+"by": "wren"
+},
+{
+"say": "It's a very rare kind.",
+"set": "town",
+"a": [
+{
+"t": "prop",
+"p": "shoulder",
+"x": 560,
+"y": 1500,
+"s": 1.3,
+"c": "#3a1830"
+},
+{
+"t": "p",
+"who": "you",
+"age": "young",
+"x": 1150,
+"y": 1010,
+"s": 1,
+"mood": "smug",
+"look": [
+-0.7,
+0.1
+],
+"pose": "think",
+"v": "dad"
+}
+],
+"cam": [
+1040,
+560,
+1.8,
+1060,
+550,
+2.0
+],
+"dream": true,
+"o": {
+"sky": "gold"
+},
+"by": "dad"
+},
+{
+"say": "She laughs for so long that you marry her.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "wren",
+"age": "young",
+"x": 830,
+"y": 1000,
+"s": 1,
+"mood": "happy",
+"shut": true,
+"look": [
+0.5,
+0
+],
+"pose": "reach",
+"bob": 8
+},
+{
+"t": "p",
+"who": "you",
+"age": "young",
+"x": 1090,
+"y": 1000,
+"s": 1,
+"mood": "happy",
+"look": [
+-0.7,
+0
+],
+"pose": "reachL"
+},
+{
+"t": "prop",
+"p": "heart",
+"x": 960,
+"y": 330,
+"s": 0.9,
+"at": 0.4
+}
+],
+"cam": [
+960,
+640,
+1.35,
+960,
+560,
+1.6
+],
+"dream": true,
+"o": {
+"sky": "dusk",
+"petals": 1
+},
+"sfx": [
+{
+"n": "ding",
+"at": 0.4,
+"v": 0.2
+}
+]
+},
+{
+"say": "Nobody in this town is ever surprised. You should notice that. You do not.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "teacher",
+"age": "old",
+"x": 700,
+"y": 1000,
+"s": 1,
+"mood": "flat",
+"look": [
+0,
+0
+],
+"pose": "rest",
+"beard": true
+},
+{
+"t": "p",
+"who": "girl",
+"age": "kid",
+"x": 960,
+"y": 1000,
+"s": 1.0,
+"mood": "flat",
+"look": [
+0,
+0
+]
+},
+{
+"t": "p",
+"who": "dad",
+"age": "young",
+"x": 1220,
+"y": 1000,
+"s": 1,
+"mood": "flat",
+"look": [
+0,
+0
+]
+},
+{
+"t": "p",
+"who": "you",
+"age": "young",
+"x": 1500,
+"y": 1040,
+"s": 1.0,
+"mood": "happy",
+"look": [
+0.8,
+0
+],
+"pose": "wave",
+"to": [
+380,
+1040
+],
+"lin": true
+}
+],
+"cam": [
+960,
+640,
+1.1,
+930,
+640,
+1.2
+],
+"dream": true,
+"o": {
+"sky": "day"
+}
+},
+{
+"say": "Then, one evening, Wren puts your hand on her stomach.",
+"set": "home",
+"a": [
+{
+"t": "p",
+"who": "wren",
+"age": "young",
+"x": 830,
+"y": 960,
+"s": 1,
+"mood": "soft",
+"belly": true,
+"look": [
+0.8,
+-0.3
+],
+"pose": "rest",
+"rh": [
+150,
+-290
+]
+},
+{
+"t": "p",
+"who": "you",
+"age": "young",
+"x": 1090,
+"y": 960,
+"s": 1,
+"mood": "shock",
+"look": [
+-0.7,
+0.5
+],
+"pose": "rest",
+"lh": [
+-190,
+-285
+]
+}
+],
+"cam": [
+940,
+620,
+1.55,
+900,
+660,
+1.9
+],
+"dream": true,
+"o": {
+"sky": "dusk"
+},
+"song": "tender"
+},
+{
+"say": "And somewhere far above the roof, a voice you almost know says one small word.",
+"set": "town",
+"a": [
+{
+"t": "prop",
+"p": "bluehouse",
+"x": 900,
+"y": 940,
+"s": 0.9
+},
+{
+"t": "prop",
+"p": "voice",
+"x": 1420,
+"y": 170,
+"s": 0.8,
+"word": "...ell"
+}
+],
+"cam": [
+960,
+620,
+1.3,
+1040,
+430,
+1.1
+],
+"dream": true,
+"o": {
+"sky": "night"
+},
+"sfx": [
+{
+"n": "ding",
+"at": 0.4,
+"v": 0.12
+}
+]
+},
+{
+"say": "Nell arrives on a winter night, and she is furious about it.",
+"set": "home",
+"a": [
+{
+"t": "p",
+"who": "wren",
+"age": "young",
+"x": 800,
+"y": 960,
+"s": 1,
+"mood": "weary",
+"look": [
+0.6,
+0.6
+],
+"pose": "cup",
+"hold": "baby",
+"hs": 0.85,
+"hy": -6,
+"ho": {
+"c": "#e2604f",
+"awake": false
+}
+},
+{
+"t": "p",
+"who": "you",
+"age": "young",
+"x": 1130,
+"y": 960,
+"s": 1,
+"mood": "cry",
+"tear": 1,
+"look": [
+-0.8,
+0.5
+],
+"pose": "face"
+}
+],
+"cam": [
+960,
+600,
+1.35,
+900,
+590,
+1.6
+],
+"dream": true,
+"chapter": "DREAM: AGE 30",
+"o": {
+"sky": "winter"
+},
+"sfx": [
+{
+"n": "pop",
+"at": 0.1,
+"v": 0.2
+}
+]
+},
+{
+"say": "You give her one finger. She takes it, and squeezes. Twice.",
+"set": "home",
+"a": [
+{
+"t": "dark",
+"o": 0.45
+},
+{
+"t": "glow",
+"x": 1000,
+"y": 540,
+"r": 600,
+"c": "#ffc070",
+"o": 0.7
+},
+{
+"t": "prop",
+"p": "grip",
+"x": 930,
+"y": 540,
+"s": 1,
+"tap": true
+}
+],
+"cam": [
+960,
+540,
+1.0,
+1000,
+540,
+1.2
+],
+"dream": true,
+"noplate": true,
+"o": {
+"sky": "winter"
+},
+"sfx": [
+{
+"n": "tick",
+"at": 0.55,
+"v": 0.3
+},
+{
+"n": "tick",
+"at": 0.68,
+"v": 0.3
+}
+]
+},
+{
+"say": "She never stops doing it. Two squeezes. It means, I am here.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "young",
+"x": 850,
+"y": 1010,
+"s": 1,
+"mood": "soft",
+"look": [
+0.8,
+0.8
+],
+"rh": [
+190,
+-250
+],
+"to": [
+1000,
+1010
+],
+"lin": true
+},
+{
+"t": "p",
+"who": "nell",
+"age": "kid",
+"x": 1090,
+"y": 1010,
+"s": 1.0,
+"mood": "happy",
+"look": [
+-0.7,
+-0.8
+],
+"lh": [
+-50,
+-255
+],
+"to": [
+1240,
+1010
+],
+"lin": true
+}
+],
+"cam": [
+940,
+700,
+1.4,
+1110,
+700,
+1.55
+],
+"dream": true,
+"o": {
+"sky": "winter"
+}
+},
+{
+"say": "Nell counts things. Stairs, peas, and how often you say, in a minute.",
+"set": "home",
+"a": [
+{
+"t": "prop",
+"p": "table",
+"x": 960,
+"y": 1120,
+"s": 1.2,
+"w": 900
+},
+{
+"t": "p",
+"who": "nell",
+"age": "kid",
+"x": 960,
+"y": 1000,
+"s": 1.2,
+"mood": "calm",
+"look": [
+0.1,
+0.8
+],
+"pose": "table"
+},
+{
+"t": "prop",
+"p": "bowl",
+"x": 960,
+"y": 845,
+"s": 1.2
+}
+],
+"cam": [
+960,
+730,
+1.7,
+960,
+720,
+2.0
+],
+"dream": true,
+"o": {
+"sky": "day"
+}
+},
+{
+"say": "Dad, you've said in a minute sixty-two times. None of them took one.",
+"set": "home",
+"a": [
+{
+"t": "p",
+"who": "nell",
+"age": "kid",
+"x": 760,
+"y": 960,
+"s": 1.15,
+"mood": "angry",
+"look": [
+0.8,
+-0.5
+],
+"pose": "hips",
+"v": "nell"
+},
+{
+"t": "p",
+"who": "you",
+"age": "young",
+"x": 1200,
+"y": 960,
+"s": 1,
+"mood": "shock",
+"look": [
+-0.8,
+0.5
+],
+"pose": "hold",
+"hold": "bread",
+"hs": 0.8
+}
+],
+"cam": [
+960,
+620,
+1.4,
+900,
+640,
+1.6
+],
+"dream": true,
+"o": {
+"sky": "day"
+},
+"by": "nell"
+},
+{
+"say": "I will answer that in a minute.",
+"set": "home",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "young",
+"x": 1100,
+"y": 960,
+"s": 1,
+"mood": "smug",
+"look": [
+-0.7,
+0.3
+],
+"pose": "think",
+"v": "dad"
+}
+],
+"cam": [
+1100,
+514,
+2.3,
+1100,
+506,
+2.461
+],
+"dream": true,
+"o": {
+"sky": "day"
+},
+"by": "dad"
+},
+{
+"say": "You teach her to paint. By Friday she is better than you.",
+"set": "workshop",
+"a": [
+{
+"t": "prop",
+"p": "easel",
+"x": 560,
+"y": 970,
+"s": 0.95,
+"k": [
+0.1,
+1.0
+],
+"kid": true
+},
+{
+"t": "p",
+"who": "nell",
+"age": "kid",
+"x": 900,
+"y": 970,
+"s": 1.1,
+"mood": "happy",
+"look": [
+-0.9,
+-0.3
+],
+"lh": [
+-190,
+-330
+]
+},
+{
+"t": "p",
+"who": "you",
+"age": "young",
+"x": 1260,
+"y": 970,
+"s": 1,
+"mood": "sad",
+"look": [
+-0.8,
+0.1
+],
+"pose": "think"
+}
+],
+"cam": [
+900,
+660,
+1.3,
+800,
+650,
+1.55
+],
+"dream": true
+},
+{
+"say": "Dad. Who's the lady in the sky?",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "nell",
+"age": "kid",
+"x": 960,
+"y": 1000,
+"s": 1.35,
+"mood": "calm",
+"look": [
+0.2,
+-1
+],
+"pose": "pointup",
+"v": "nell",
+"head": -8
+}
+],
+"cam": [
+1020,
+560,
+1.6,
+1040,
+490,
+1.85
+],
+"dream": true,
+"o": {
+"sky": "dusk"
+},
+"song": "piano",
+"sfx": [
+{
+"n": "riser",
+"at": 0.3,
+"v": 0.12
+}
+],
+"by": "nell"
+},
+{
+"say": "You look up. There is nothing but cloud, and maybe the edge of a blue sleeve.",
+"set": "town",
+"a": [
+{
+"t": "prop",
+"p": "hole",
+"x": 1260,
+"y": 170,
+"s": 0.32,
+"fast": true,
+"mood": "calm",
+"op": [
+[
+0,
+0.9
+],
+[
+0.5,
+0.9
+],
+[
+0.8,
+0
+]
+]
+}
+],
+"cam": [
+960,
+520,
+1.0,
+1200,
+300,
+1.7
+],
+"dream": true,
+"o": {
+"sky": "dusk"
+}
+},
+{
+"say": "There is no lady in the sky, you tell her. You are the grown-up, after all.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "young",
+"x": 1080,
+"y": 1010,
+"s": 1.0,
+"mood": "soft",
+"look": [
+-0.7,
+0.6
+],
+"pose": "rest",
+"lh": [
+-160,
+-330
+],
+"v": "dad"
+},
+{
+"t": "p",
+"who": "nell",
+"age": "kid",
+"x": 830,
+"y": 1010,
+"s": 1.05,
+"mood": "flat",
+"look": [
+0.8,
+-0.8
+]
+}
+],
+"cam": [
+950,
+640,
+1.5,
+920,
+660,
+1.75
+],
+"dream": true,
+"o": {
+"sky": "dusk"
+}
+},
+{
+"say": "She looks at you for a long time. Then she writes something down.",
+"set": "home",
+"a": [
+{
+"t": "prop",
+"p": "table",
+"x": 960,
+"y": 1130,
+"s": 1.3,
+"w": 900
+},
+{
+"t": "p",
+"who": "nell",
+"age": "kid",
+"x": 960,
+"y": 1010,
+"s": 1.3,
+"mood": "flat",
+"look": [
+0,
+0
+],
+"mood2": "calm",
+"look2": [
+0.3,
+0.9
+],
+"when": 0.55,
+"pose": "write",
+"head": 4
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 1100,
+"y": 835,
+"s": 0.45,
+"k": 0.05,
+"rot": 8
+}
+],
+"cam": [
+960,
+700,
+1.9,
+990,
+760,
+2.15
+],
+"dream": true,
+"o": {
+"sky": "night"
+},
+"sfx": [
+{
+"n": "paper",
+"at": 0.55,
+"v": 0.2
+}
+],
+"fade": "out"
+},
+{
+"say": "Years go by the way real years do. Slowly, and then all at once.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "mid",
+"x": 760,
+"y": 1010,
+"s": 1,
+"mood": "happy",
+"look": [
+0.8,
+0
+],
+"pose": "open",
+"to": [
+1000,
+1010
+],
+"lin": true
+},
+{
+"t": "p",
+"who": "nell",
+"age": "young",
+"x": 1240,
+"y": 1010,
+"s": 0.98,
+"mood": "happy",
+"look": [
+-0.8,
+0
+],
+"to": [
+1420,
+1010
+],
+"lin": true
+}
+],
+"cam": [
+960,
+620,
+1.1,
+1180,
+610,
+1.2
+],
+"dream": true,
+"chapter": "DREAM: AGE 50",
+"o": {
+"sky": "gold",
+"petals": 1
+},
+"song": "sunny"
+},
+{
+"say": "Your knee is bad. Your signs are the best in the valley.",
+"set": "workshop",
+"a": [
+{
+"t": "prop",
+"p": "sign",
+"x": 520,
+"y": 420,
+"s": 0.85,
+"text": "HONEY",
+"done": true,
+"c": "#e2604f"
+},
+{
+"t": "prop",
+"p": "sign",
+"x": 560,
+"y": 730,
+"s": 0.7,
+"text": "LANTERNS",
+"done": true,
+"c": "#8a5cb8"
+},
+{
+"t": "p",
+"who": "you",
+"age": "mid",
+"x": 1220,
+"y": 980,
+"s": 1,
+"mood": "smug",
+"look": [
+-0.8,
+-0.1
+],
+"pose": "point",
+"mood2": "sad",
+"when": 0.6,
+"pose2": "hips",
+"lean": 2
+}
+],
+"cam": [
+960,
+590,
+1.15,
+1040,
+610,
+1.3
+],
+"dream": true,
+"sfx": [
+{
+"n": "creak",
+"at": 0.6,
+"v": 0.3
+}
+]
+},
+{
+"say": "On the night Nell turns twenty, you all sit down to cake.",
+"set": "home",
+"a": [
+{
+"t": "p",
+"who": "wren",
+"age": "mid",
+"x": 560,
+"y": 1000,
+"s": 1,
+"mood": "happy",
+"look": [
+0.8,
+0.2
+],
+"pose": "chest"
+},
+{
+"t": "p",
+"who": "you",
+"age": "mid",
+"x": 1360,
+"y": 1000,
+"s": 1,
+"mood": "happy",
+"look": [
+-0.8,
+0.2
+],
+"pose": "chest"
+},
+{
+"t": "p",
+"who": "nell",
+"age": "young",
+"x": 960,
+"y": 970,
+"s": 1,
+"mood": "happy",
+"look": [
+0,
+0.8
+],
+"pose": "table"
+},
+{
+"t": "prop",
+"p": "table",
+"x": 960,
+"y": 1090,
+"s": 1.2,
+"w": 1000
+},
+{
+"t": "prop",
+"p": "cake",
+"x": 960,
+"y": 800,
+"s": 1.1,
+"n": 5
+}
+],
+"cam": [
+960,
+640,
+1.2,
+960,
+680,
+1.4
+],
+"dream": true,
+"o": {
+"sky": "night"
+},
+"sfx": [
+{
+"n": "ding",
+"at": 0.2,
+"v": 0.2
+}
+]
+},
+{
+"say": "And the ceiling of the world tears open.",
+"set": "town",
+"a": [
+{
+"t": "prop",
+"p": "bluehouse",
+"x": 960,
+"y": 1010,
+"s": 0.8
+},
+{
+"t": "prop",
+"p": "hole",
+"x": 960,
+"y": 290,
+"s": 1.0,
+"mood": "calm"
+}
+],
+"cam": [
+960,
+640,
+1.25,
+960,
+440,
+1.0
+],
+"dream": true,
+"o": {
+"sky": "night",
+"tower": 0
+},
+"quake": [
+0.05,
+0.3
+],
+"song": "sneaky",
+"sfx": [
+{
+"n": "timestop",
+"at": 0.0,
+"v": 0.3
+},
+{
+"n": "rumble",
+"at": 0.2,
+"v": 0.25
+}
+]
+},
+{
+"say": "Wake up. Wake up, you. You're going to be late.",
+"set": "town",
+"a": [
+{
+"t": "prop",
+"p": "hole",
+"x": 960,
+"y": 470,
+"s": 1.55,
+"fast": true,
+"mood": "flat",
+"v": "mum"
+}
+],
+"cam": [
+960,
+540,
+1.0,
+960,
+500,
+1.25
+],
+"dream": true,
+"o": {
+"sky": "night",
+"tower": 0
+},
+"quake": [
+0.02
+],
+"by": "mum"
+},
+{
+"say": "And all of it comes back. The bed. The door with the gap. The cereal. Monday.",
+"set": "mind",
+"a": [
+{
+"t": "prop",
+"p": "bed",
+"x": 500,
+"y": 560,
+"s": 0.6,
+"who": "you",
+"age": "kid",
+"shut": true,
+"at": 0.05,
+"pop": true
+},
+{
+"t": "prop",
+"p": "clock",
+"x": 1420,
+"y": 340,
+"s": 0.6,
+"time": [
+9,
+0
+],
+"at": 0.35,
+"pop": true
+},
+{
+"t": "prop",
+"p": "bowl",
+"x": 1350,
+"y": 800,
+"s": 2.0,
+"at": 0.55,
+"pop": true
+},
+{
+"t": "p",
+"who": "you",
+"age": "mid",
+"x": 960,
+"y": 1050,
+"s": 1.0,
+"mood": "shock",
+"look": [
+0,
+-0.3
+],
+"pose": "face"
+}
+],
+"cam": [
+960,
+560,
+1.05,
+960,
+540,
+1.2
+],
+"dream": true,
+"sfx": [
+{
+"n": "pop",
+"at": 0.05,
+"v": 0.2
+},
+{
+"n": "pop",
+"at": 0.35,
+"v": 0.2
+},
+{
+"n": "pop",
+"at": 0.55,
+"v": 0.2
+}
+]
+},
+{
+"say": "You are not fifty. You are nine, you are asleep, and none of this is here.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "mid",
+"x": 960,
+"y": 1010,
+"s": 1.25,
+"mood": "shock",
+"look": [
+0,
+0
+],
+"pose": "rest",
+"lh": [
+-90,
+-420
+],
+"rh": [
+90,
+-420
+],
+"head": [
+[
+0,
+0
+],
+[
+0.4,
+-7
+],
+[
+0.8,
+7
+]
+]
+}
+],
+"cam": [
+960,
+507.5,
+1.9,
+960,
+499.5,
+2.033
+],
+"dream": true,
+"o": {
+"sky": "grey"
+}
+},
+{
+"say": "To wake up, all you have to do is open your eyes.",
+"set": "mind",
+"a": [
+{
+"t": "prop",
+"p": "hole",
+"x": 960,
+"y": 420,
+"s": 0.8,
+"fast": true,
+"mood": "calm"
+},
+{
+"t": "p",
+"who": "you",
+"age": "mid",
+"x": 960,
+"y": 1420,
+"s": 1.7,
+"back": true,
+"pose": "rest",
+"shadow": 0
+}
+],
+"cam": [
+960,
+560,
+1.0,
+960,
+470,
+1.35
+],
+"dream": true
+},
+{
+"say": "Behind you, Nell is cutting you the biggest piece of her own cake.",
+"set": "home",
+"a": [
+{
+"t": "p",
+"who": "nell",
+"age": "young",
+"x": 960,
+"y": 970,
+"s": 1,
+"mood": "soft",
+"look": [
+0.5,
+-0.5
+],
+"rh": [
+120,
+-250
+],
+"lh": [
+-90,
+-240
+]
+},
+{
+"t": "prop",
+"p": "table",
+"x": 960,
+"y": 1090,
+"s": 1.2,
+"w": 900
+},
+{
+"t": "prop",
+"p": "cake",
+"x": 930,
+"y": 805,
+"s": 1.2,
+"n": 5,
+"out": true
+}
+],
+"cam": [
+960,
+650,
+1.4,
+960,
+620,
+1.75
+],
+"dream": true,
+"o": {
+"sky": "night",
+"fire": 0.6
+},
+"song": "tender"
+},
+{
+"say": "So you do what every child on earth does.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "mid",
+"x": 960,
+"y": 1010,
+"s": 1.25,
+"mood": "smug",
+"look": [
+0.2,
+-1
+],
+"head": -10,
+"pose": "hips"
+}
+],
+"cam": [
+960,
+447.5,
+2.4,
+960,
+439.5,
+2.568
+],
+"dream": true,
+"o": {
+"sky": "night"
+}
+},
+{
+"say": "Five more minutes.",
+"set": "town",
+"a": [
+{
+"t": "prop",
+"p": "hole",
+"x": 1300,
+"y": 250,
+"s": 0.55,
+"fast": true,
+"mood": "flat",
+"fx": -20
+},
+{
+"t": "p",
+"who": "you",
+"age": "mid",
+"x": 760,
+"y": 1020,
+"s": 1.15,
+"mood": "soft",
+"shut": true,
+"pose": "open",
+"v": "kid",
+"head": -6
+}
+],
+"cam": [
+960,
+560,
+1.15,
+840,
+540,
+1.4
+],
+"dream": true,
+"o": {
+"sky": "night",
+"tower": 0
+},
+"hold": 0.4,
+"by": "kid"
+},
+{
+"say": "Your mom sighs. The sky shuts.",
+"set": "town",
+"a": [
+{
+"t": "prop",
+"p": "hole",
+"x": 960,
+"y": 300,
+"s": 1.0,
+"fast": true,
+"mood": "weary",
+"s2": 1,
+"op": [
+[
+0,
+1
+],
+[
+0.6,
+1
+],
+[
+0.95,
+0
+]
+],
+"rot": 0
+},
+{
+"t": "p",
+"who": "you",
+"age": "mid",
+"x": 960,
+"y": 1030,
+"s": 0.8,
+"back": true,
+"pose": "rest"
+}
+],
+"cam": [
+960,
+540,
+1.1,
+960,
+520,
+1.0
+],
+"dream": true,
+"o": {
+"sky": "night",
+"tower": 0
+},
+"quake": [
+0.65
+],
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.55,
+"v": 0.3
+},
+{
+"n": "boom",
+"at": 0.65,
+"v": 0.2
+}
+]
+},
+{
+"say": "Five of your minutes turn out to be fifty more years.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "mid",
+"x": 960,
+"y": 1010,
+"s": 1.0,
+"mood": "calm",
+"look": [
+0.6,
+-0.2
+],
+"until": 0.5
+},
+{
+"t": "p",
+"who": "you",
+"age": "old",
+"x": 960,
+"y": 1010,
+"s": 1.0,
+"mood": "calm",
+"look": [
+0.6,
+-0.2
+],
+"at": 0.5
+},
+{
+"t": "prop",
+"p": "calendar",
+"x": 1420,
+"y": 430,
+"s": 0.9,
+"n": [
+50,
+70
+]
+}
+],
+"cam": [
+1080,
+640,
+1.25,
+1100,
+620,
+1.4
+],
+"dream": true,
+"chapter": "DREAM: AGE 70",
+"o": {
+"sky": "dusk"
+},
+"flash": 0.5,
+"sfx": [
+{
+"n": "tick",
+"at": 0.1,
+"v": 0.2
+},
+{
+"n": "tick",
+"at": 0.3,
+"v": 0.2
+},
+{
+"n": "tick",
+"at": 0.5,
+"v": 0.2
+}
+]
+},
+{
+"say": "But now you know. Everyone here is made out of things you saw before bedtime.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "teacher",
+"age": "old",
+"x": 620,
+"y": 1010,
+"s": 1,
+"mood": "calm",
+"look": [
+0.8,
+0
+],
+"beard": true
+},
+{
+"t": "p",
+"who": "girl",
+"age": "kid",
+"x": 880,
+"y": 1010,
+"s": 1.1,
+"mood": "happy",
+"look": [
+0.6,
+-0.4
+]
+},
+{
+"t": "p",
+"who": "dad",
+"age": "young",
+"x": 1140,
+"y": 1010,
+"s": 1,
+"mood": "happy",
+"look": [
+-0.6,
+0
+],
+"pose": "wave"
+},
+{
+"t": "p",
+"who": "you",
+"age": "old",
+"x": 1430,
+"y": 1030,
+"s": 1.05,
+"mood": "weary",
+"look": [
+-0.9,
+0
+],
+"pose": "think"
+}
+],
+"cam": [
+1000,
+640,
+1.25,
+1100,
+640,
+1.35
+],
+"dream": true,
+"o": {
+"sky": "grey"
+}
+},
+{
+"say": "You tell the baker he is not real.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "old",
+"x": 760,
+"y": 1010,
+"s": 1,
+"mood": "smug",
+"look": [
+0.8,
+0
+],
+"pose": "point",
+"v": "dad"
+},
+{
+"t": "p",
+"who": "dad",
+"age": "young",
+"x": 1200,
+"y": 1010,
+"s": 1,
+"mood": "flat",
+"look": [
+-0.8,
+0
+],
+"pose": "hold",
+"hold": "bread",
+"hs": 1.0
+}
+],
+"cam": [
+960,
+620,
+1.4,
+940,
+610,
+1.55
+],
+"dream": true,
+"o": {
+"sky": "day"
+}
+},
+{
+"say": "He still charges you for the bread.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "dad",
+"age": "young",
+"x": 960,
+"y": 1010,
+"s": 1.1,
+"mood": "smug",
+"look": [
+0.2,
+0
+],
+"pose": "reach",
+"v": "baker"
+},
+{
+"t": "prop",
+"p": "bread",
+"x": 750,
+"y": 640,
+"s": 1.2
+}
+],
+"cam": [
+900,
+596.4,
+2.0,
+900,
+588.4,
+2.14
+],
+"dream": true,
+"o": {
+"sky": "day"
+},
+"sfx": [
+{
+"n": "stamp",
+"at": 0.3,
+"v": 0.2
+}
+]
+},
+{
+"say": "You do not tell Nell. Of course you don't.",
+"set": "home",
+"a": [
+{
+"t": "p",
+"who": "nell",
+"age": "young",
+"x": 700,
+"y": 960,
+"s": 1,
+"mood": "happy",
+"look": [
+0.8,
+0
+],
+"pose": "paint"
+},
+{
+"t": "prop",
+"p": "easel",
+"x": 420,
+"y": 965,
+"s": 0.8,
+"k": 0.6,
+"kid": true
+},
+{
+"t": "p",
+"who": "you",
+"age": "old",
+"x": 1180,
+"y": 960,
+"s": 1,
+"mood": "sad",
+"look": [
+-0.8,
+0
+],
+"pose": "hips",
+"mood2": "soft",
+"when": 0.6
+}
+],
+"cam": [
+880,
+640,
+1.3,
+1040,
+610,
+1.6
+],
+"dream": true,
+"o": {
+"sky": "day"
+}
+},
+{
+"say": "Instead, you draw her. You draw her face every single night.",
+"set": "home",
+"a": [
+{
+"t": "prop",
+"p": "table",
+"x": 960,
+"y": 1150,
+"s": 1.4,
+"w": 1100
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 960,
+"y": 670,
+"s": 1.35,
+"k": [
+0.0,
+1.0
+],
+"pencil": true,
+"kid": false
+},
+{
+"t": "prop",
+"p": "crayons",
+"x": 1420,
+"y": 910,
+"s": 1.4
+}
+],
+"cam": [
+960,
+640,
+1.1,
+960,
+660,
+1.3
+],
+"dream": true,
+"o": {
+"sky": "night"
+},
+"sfx": [
+{
+"n": "paper",
+"at": 0.05,
+"v": 0.2
+},
+{
+"n": "paper",
+"at": 0.5,
+"v": 0.2
+}
+]
+},
+{
+"say": "Because dreams are slippery. Most of what you dream is very hard to get back.",
+"set": "mind",
+"a": [
+{
+"t": "prop",
+"p": "paper",
+"x": 560,
+"y": 470,
+"s": 1.0,
+"blur": [
+0,
+1
+],
+"name": "Wren",
+"rot": [
+[
+0,
+-4
+],
+[
+1,
+-30
+]
+],
+"bob": 14
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 960,
+"y": 600,
+"s": 1.0,
+"blur": [
+0,
+0.9
+],
+"name": "Nell",
+"rot": [
+[
+0,
+3
+],
+[
+1,
+26
+]
+],
+"bob": 18
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 1370,
+"y": 480,
+"s": 1.0,
+"blur": [
+0.2,
+1
+],
+"kid": true,
+"rot": [
+[
+0,
+5
+],
+[
+1,
+40
+]
+],
+"bob": 12
+}
+],
+"cam": [
+960,
+540,
+1.2,
+960,
+560,
+1.0
+],
+"dream": true,
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.3,
+"v": 0.15
+}
+]
+},
+{
+"say": "Your best chance is to be woken in the middle of one. So you get ready.",
+"set": "workshop",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "old",
+"x": 1200,
+"y": 990,
+"s": 1.05,
+"mood": "calm",
+"look": [
+-0.9,
+0
+],
+"pose": "paint"
+},
+{
+"t": "prop",
+"p": "easel",
+"x": 700,
+"y": 990,
+"s": 1.1,
+"k": [
+0.3,
+1.0
+]
+}
+],
+"cam": [
+940,
+640,
+1.25,
+860,
+620,
+1.55
+],
+"dream": true
+},
+{
+"say": "Wren goes first, one spring, in the chair by the window.",
+"set": "home",
+"a": [
+{
+"t": "prop",
+"p": "chair",
+"x": 620,
+"y": 970,
+"s": 1.3
+},
+{
+"t": "p",
+"who": "wren",
+"age": "old",
+"x": 620,
+"y": 975,
+"s": 1.0,
+"mood": "soft",
+"shut": true,
+"sit": true,
+"pose": "table"
+},
+{
+"t": "p",
+"who": "you",
+"age": "old",
+"x": 900,
+"y": 975,
+"s": 1.0,
+"mood": "cry",
+"tear": 2,
+"look": [
+-0.9,
+0.3
+],
+"rh": [
+-10,
+-300
+],
+"lh": [
+-220,
+-290
+]
+}
+],
+"cam": [
+720,
+660,
+1.4,
+660,
+640,
+1.8
+],
+"dream": true,
+"o": {
+"sky": "gold",
+"fire": 0.3
+},
+"song": "piano",
+"fade": "out"
+},
+{
+"say": "At one hundred you are in bed. The fire is low. Nell is seventy.",
+"set": "home",
+"a": [
+{
+"t": "prop",
+"p": "bed",
+"x": 800,
+"y": 950,
+"s": 1,
+"who": "you",
+"age": "ancient",
+"mood": "soft",
+"beard": true
+},
+{
+"t": "prop",
+"p": "chair",
+"x": 1050,
+"y": 960,
+"s": 1
+},
+{
+"t": "p",
+"who": "nell",
+"age": "old",
+"x": 1050,
+"y": 965,
+"s": 1,
+"sit": true,
+"mood": "sad",
+"look": [
+-0.9,
+0.3
+],
+"pose": "hold",
+"v": "nellg"
+}
+],
+"cam": [
+960,
+600,
+1.05,
+840,
+650,
+1.3
+],
+"dream": true,
+"chapter": "DREAM: AGE 100",
+"o": {
+"sky": "winter",
+"fire": 0.45,
+"frames": 18
+},
+"fade": "in"
+},
+{
+"say": "All around you are the drawings. Thousands of the same two faces.",
+"set": "home",
+"a": [
+{
+"t": "prop",
+"p": "paper",
+"x": 420,
+"y": 640,
+"s": 0.7,
+"rot": -9
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 640,
+"y": 870,
+"s": 0.62,
+"rot": 7,
+"kid": true
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 900,
+"y": 700,
+"s": 0.66,
+"rot": -3,
+"kid": true
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 1140,
+"y": 880,
+"s": 0.7,
+"rot": -11
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 1380,
+"y": 660,
+"s": 0.62,
+"rot": 8,
+"kid": true
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 1600,
+"y": 860,
+"s": 0.66,
+"rot": 4
+}
+],
+"cam": [
+760,
+560,
+1.15,
+1150,
+620,
+1.15
+],
+"dream": true,
+"o": {
+"sky": "winter",
+"fire": 0.45,
+"frames": 27
+}
+},
+{
+"say": "Dad. I know.",
+"set": "home",
+"a": [
+{
+"t": "p",
+"who": "nell",
+"age": "old",
+"x": 960,
+"y": 970,
+"s": 1.1,
+"mood": "soft",
+"look": [
+0,
+0.1
+],
+"v": "nellg",
+"tear": 1
+}
+],
+"cam": [
+960,
+514.9,
+2.5,
+960,
+506.9,
+2.6750000000000003
+],
+"dream": true,
+"o": {
+"sky": "winter",
+"fire": 0.45,
+"frames": 12
+},
+"hold": 0.5,
+"song": "tender",
+"by": "nellg"
+},
+{
+"say": "I've heard her too. The lady in the sky. Since I was five.",
+"set": "home",
+"a": [
+{
+"t": "prop",
+"p": "bed",
+"x": 800,
+"y": 950,
+"s": 1,
+"who": "you",
+"age": "ancient",
+"mood": "shock",
+"beard": true,
+"look": [
+0.9,
+-0.3
+]
+},
+{
+"t": "prop",
+"p": "chair",
+"x": 900,
+"y": 960,
+"s": 1
+},
+{
+"t": "p",
+"who": "nell",
+"age": "old",
+"x": 900,
+"y": 965,
+"s": 1,
+"sit": true,
+"mood": "soft",
+"look": [
+-0.7,
+-0.4
+],
+"pose": "pointup",
+"v": "nellg"
+}
+],
+"cam": [
+780,
+640,
+1.45,
+800,
+620,
+1.65
+],
+"dream": true,
+"o": {
+"sky": "winter",
+"fire": 0.45
+},
+"sfx": [
+{
+"n": "boom",
+"at": 0.02,
+"v": 0.15
+}
+],
+"by": "nellg"
+},
+{
+"say": "She has known for sixty-five years. She never once asked you to stay.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "nell",
+"age": "kid",
+"x": 640,
+"y": 1010,
+"s": 1.1,
+"mood": "calm",
+"look": [
+0.3,
+-0.9
+],
+"head": -6,
+"op": 0.95
+},
+{
+"t": "p",
+"who": "nell",
+"age": "young",
+"x": 960,
+"y": 1010,
+"s": 1.0,
+"mood": "calm",
+"look": [
+0.3,
+-0.9
+],
+"head": -6,
+"at": 0.3
+},
+{
+"t": "p",
+"who": "nell",
+"age": "old",
+"x": 1290,
+"y": 1010,
+"s": 1.0,
+"mood": "calm",
+"look": [
+0.3,
+-0.9
+],
+"head": -6,
+"at": 0.6
+},
+{
+"t": "prop",
+"p": "hole",
+"x": 1020,
+"y": 150,
+"s": 0.3,
+"fast": true,
+"mood": "calm"
+}
+],
+"cam": [
+960,
+600,
+1.15,
+980,
+560,
+1.25
+],
+"dream": true,
+"o": {
+"sky": "dusk",
+"tower": 0
+},
+"sfx": [
+{
+"n": "pop",
+"at": 0.3,
+"v": 0.2
+},
+{
+"n": "pop",
+"at": 0.6,
+"v": 0.2
+}
+]
+},
+{
+"say": "She just counted. One lady in the sky. Every day she still had you.",
+"set": "home",
+"a": [
+{
+"t": "prop",
+"p": "table",
+"x": 960,
+"y": 1150,
+"s": 1.4,
+"w": 1000
+},
+{
+"t": "prop",
+"p": "scroll",
+"x": 960,
+"y": 760,
+"s": 1.25
+}
+],
+"cam": [
+960,
+640,
+1.1,
+960,
+680,
+1.35
+],
+"dream": true,
+"o": {
+"sky": "night",
+"fire": 0.45
+},
+"sfx": [
+{
+"n": "paper",
+"at": 0.1,
+"v": 0.2
+}
+]
+},
+{
+"say": "You said five more minutes. You gave me fifty years. That's enough, Dad.",
+"set": "home",
+"a": [
+{
+"t": "p",
+"who": "nell",
+"age": "old",
+"x": 1100,
+"y": 970,
+"s": 1.1,
+"mood": "happy",
+"tear": 2,
+"look": [
+-0.6,
+0.4
+],
+"v": "nellg",
+"pose": "chest"
+},
+{
+"t": "prop",
+"p": "shoulder",
+"x": 420,
+"y": 1560,
+"s": 1.4,
+"c": "#2a1430"
+}
+],
+"cam": [
+980,
+620,
+1.7,
+1020,
+600,
+1.95
+],
+"dream": true,
+"o": {
+"sky": "winter",
+"fire": 0.45,
+"frames": 12
+},
+"by": "nellg"
+},
+{
+"say": "When you wake up, you'll start losing my face. So draw it first.",
+"set": "home",
+"a": [
+{
+"t": "prop",
+"p": "bed",
+"x": 800,
+"y": 950,
+"s": 1,
+"who": "you",
+"age": "ancient",
+"mood": "cry",
+"beard": true,
+"tear": 1,
+"look": [
+0.9,
+-0.3
+]
+},
+{
+"t": "p",
+"who": "nell",
+"age": "old",
+"x": 800,
+"y": 975,
+"s": 1.0,
+"mood": "soft",
+"look": [
+-0.9,
+0.4
+],
+"lh": [
+-200,
+-330
+],
+"rh": [
+-120,
+-300
+],
+"v": "nellg"
+}
+],
+"cam": [
+720,
+640,
+1.6,
+700,
+640,
+1.8
+],
+"dream": true,
+"o": {
+"sky": "winter",
+"fire": 0.4
+},
+"by": "nellg"
+},
+{
+"say": "And Dad? Find me.",
+"set": "home",
+"a": [
+{
+"t": "p",
+"who": "nell",
+"age": "old",
+"x": 960,
+"y": 970,
+"s": 1.1,
+"mood": "soft",
+"look": [
+0,
+0
+],
+"v": "nellg",
+"tear": 1
+}
+],
+"cam": [
+960,
+520.9,
+3.1,
+960,
+512.9,
+3.317
+],
+"dream": true,
+"o": {
+"sky": "winter",
+"fire": 0.4
+},
+"hold": 0.5,
+"by": "nellg"
+},
+{
+"say": "She squeezes your hand. Twice.",
+"set": "home",
+"a": [
+{
+"t": "dark",
+"o": 0.5
+},
+{
+"t": "glow",
+"x": 1000,
+"y": 540,
+"r": 600,
+"c": "#ffc070",
+"o": 0.6
+},
+{
+"t": "prop",
+"p": "grip",
+"x": 930,
+"y": 540,
+"s": 1,
+"tap": true,
+"old": true
+}
+],
+"cam": [
+1020,
+540,
+1.3,
+1040,
+530,
+1.1
+],
+"dream": true,
+"noplate": true,
+"o": {
+"sky": "winter"
+},
+"sfx": [
+{
+"n": "tick",
+"at": 0.55,
+"v": 0.35
+},
+{
+"n": "tick",
+"at": 0.68,
+"v": 0.35
+}
+]
+},
+{
+"say": "The sky opens. This time you do not argue.",
+"set": "mind",
+"a": [
+{
+"t": "prop",
+"p": "hole",
+"x": 960,
+"y": 540,
+"s": 1.2,
+"mood": "calm",
+"rot": 0,
+"s2": 0
+}
+],
+"cam": [
+960,
+540,
+1.0,
+960,
+540,
+2.6
+],
+"dream": true,
+"ct0": 0.35,
+"sfx": [
+{
+"n": "riser",
+"at": 0.1,
+"v": 0.25
+},
+{
+"n": "whoosh",
+"at": 0.75,
+"v": 0.3
+}
+]
+},
+{
+"say": "Go on. You're late for school.",
+"set": "home",
+"a": [
+{
+"t": "prop",
+"p": "bed",
+"x": 800,
+"y": 950,
+"s": 1,
+"who": "you",
+"age": "ancient",
+"mood": "happy",
+"shut": true,
+"beard": true
+},
+{
+"t": "p",
+"who": "nell",
+"age": "old",
+"x": 830,
+"y": 975,
+"s": 1.0,
+"mood": "happy",
+"look": [
+-0.9,
+0.5
+],
+"lh": [
+-200,
+-300
+],
+"v": "nellg",
+"tear": 1
+},
+{
+"t": "glow",
+"x": 600,
+"y": 600,
+"r": 900,
+"c": "#fff4d8",
+"o": [
+[
+0,
+0
+],
+[
+0.6,
+0.2
+],
+[
+1,
+1
+]
+]
+}
+],
+"cam": [
+720,
+640,
+1.5,
+640,
+660,
+1.8
+],
+"dream": true,
+"o": {
+"sky": "winter",
+"fire": 0.3
+},
+"flash": 0.92,
+"hold": 0.4,
+"by": "nellg"
+},
+{
+"say": "You wake up in a bed that is far too big, because you are far too small.",
+"set": "bedroom",
+"a": [
+{
+"t": "prop",
+"p": "bed",
+"x": 800,
+"y": 950,
+"s": 1,
+"who": "you",
+"age": "kid",
+"mood": "shock",
+"look": [
+0.8,
+-0.6
+]
+},
+{
+"t": "prop",
+"p": "clock",
+"x": 1350,
+"y": 420,
+"s": 0.55,
+"time": [
+7,
+0
+],
+"ring": true
+}
+],
+"cam": [
+760,
+660,
+1.6,
+960,
+600,
+1.05
+],
+"o": {
+"morning": true
+},
+"chapter": "TUESDAY: 7:00 AM",
+"wake": true,
+"song": "piano",
+"sfx": [
+{
+"n": "buzz",
+"at": 0.05,
+"v": 0.2
+},
+{
+"n": "buzz",
+"at": 0.4,
+"v": 0.2
+}
+]
+},
+{
+"say": "Your knee doesn't hurt. You're so upset about it that you cry.",
+"set": "bedroom",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 960,
+"y": 960,
+"s": 1.15,
+"mood": "cry",
+"tear": 2,
+"look": [
+0,
+0.9
+],
+"lh": [
+-40,
+-110
+],
+"rh": [
+50,
+-110
+],
+"head": 10,
+"sit": true
+}
+],
+"cam": [
+960,
+772.1500000000001,
+2.1,
+960,
+764.1500000000001,
+2.2470000000000003
+],
+"o": {
+"morning": true
+}
+},
+{
+"say": "Yesterday you drew horses that looked like tables.",
+"set": "kitchen",
+"a": [
+{
+"t": "prop",
+"p": "chair",
+"x": -999,
+"y": 0,
+"s": 1
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 620,
+"y": 520,
+"s": 1.0,
+"k": 0,
+"rot": -4
+},
+{
+"t": "prop",
+"p": "horse",
+"x": 620,
+"y": 520,
+"s": 1.0,
+"rot": -4
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 1300,
+"y": 520,
+"s": 1.0,
+"rot": 3,
+"name": "Nell",
+"at": 0.55,
+"pop": true
+}
+],
+"cam": [
+720,
+540,
+1.6,
+960,
+540,
+1.15
+],
+"o": {
+"fridge": 0,
+"clock": "7:03"
+},
+"sfx": [
+{
+"n": "pop",
+"at": 0.55,
+"v": 0.2
+}
+]
+},
+{
+"say": "Now you grab a crayon, and your hand simply knows what to do.",
+"set": "bedroom",
+"a": [
+{
+"t": "prop",
+"p": "table",
+"x": 960,
+"y": 1180,
+"s": 1.5,
+"w": 1000
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 960,
+"y": 660,
+"s": 1.55,
+"k": [
+0.0,
+0.85
+],
+"pencil": true
+},
+{
+"t": "prop",
+"p": "crayons",
+"x": 1430,
+"y": 930,
+"s": 1.5
+}
+],
+"cam": [
+960,
+650,
+1.2,
+940,
+640,
+1.45
+],
+"o": {
+"morning": true
+},
+"sfx": [
+{
+"n": "paper",
+"at": 0.05,
+"v": 0.2
+},
+{
+"n": "riser",
+"at": 0.4,
+"v": 0.12
+}
+]
+},
+{
+"say": "You don't wash. You don't dress. You run downstairs in one sock.",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": -100,
+"y": 960,
+"s": 1.15,
+"mood": "shock",
+"look": [
+0.9,
+0
+],
+"pose": "hold",
+"hold": "paper",
+"hs": 0.42,
+"to": [
+1100,
+960
+],
+"lin": true
+},
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1330,
+"y": 910,
+"s": 1,
+"mood": "shock",
+"belly": true,
+"look": [
+-0.9,
+0.3
+],
+"pose": "open"
+}
+],
+"cam": [
+760,
+650,
+1.2,
+1060,
+650,
+1.35
+],
+"o": {
+"clock": "7:40"
+},
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.1,
+"v": 0.25
+}
+],
+"quake": [
+0.3,
+0.5,
+0.7
+]
+},
+{
+"say": "And that is where you came in. Late for school, holding your daughter.",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1300,
+"y": 905,
+"s": 1,
+"mood": "shock",
+"look": [
+-0.9,
+0.35
+],
+"belly": true
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 760,
+"y": 900,
+"s": 1,
+"mood": "weary",
+"look": [
+0.1,
+0.0
+],
+"pose": "behind"
+},
+{
+"t": "prop",
+"p": "table",
+"x": 760,
+"y": 1000,
+"s": 1,
+"w": 860
+},
+{
+"t": "prop",
+"p": "bowl",
+"x": 450,
+"y": 812,
+"s": 1
+},
+{
+"t": "prop",
+"p": "crayons",
+"x": 1070,
+"y": 815,
+"s": 1
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 765,
+"y": 772,
+"s": 0.62,
+"holders": true
+}
+],
+"cam": [
+980,
+620,
+1.55,
+1100,
+590,
+1.28
+],
+"o": {
+"clock": "7:45"
+},
+"chapter": "TUESDAY: 7:45 AM",
+"sfx": [
+{
+"n": "boom",
+"at": 0.02,
+"v": 0.12
+}
+]
+},
+{
+"say": "Being one hundred years old in fourth grade has some problems.",
+"set": "classroom",
+"a": [
+{
+"t": "p",
+"who": "girl",
+"age": "kid",
+"x": 420,
+"y": 990,
+"s": 1.0,
+"mood": "flat",
+"look": [
+0.8,
+0
+]
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 960,
+"y": 990,
+"s": 1.1,
+"mood": "weary",
+"look": [
+0,
+0
+],
+"pose": "behind",
+"lean": 0
+},
+{
+"t": "p",
+"who": "dad",
+"age": "kid",
+"x": 1500,
+"y": 990,
+"s": 1.0,
+"mood": "happy",
+"look": [
+-0.8,
+0
+]
+},
+{
+"t": "prop",
+"p": "desk",
+"x": 420,
+"y": 1000,
+"s": 1
+},
+{
+"t": "prop",
+"p": "desk",
+"x": 960,
+"y": 1000,
+"s": 1.1
+},
+{
+"t": "prop",
+"p": "desk",
+"x": 1500,
+"y": 1000,
+"s": 1
+}
+],
+"cam": [
+960,
+620,
+1.05,
+960,
+660,
+1.35
+],
+"chapter": "TUESDAY: SCHOOL",
+"o": {
+"chalk": [
+"TUESDAY"
+]
+},
+"song": "silly"
+},
+{
+"say": "You sit down and say, oh, my knees.",
+"set": "classroom",
+"a": [
+{
+"t": "prop",
+"p": "chair",
+"x": 960,
+"y": 980,
+"s": 1.0
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 960,
+"y": 990,
+"s": 1.3,
+"mood": "weary",
+"sit": true,
+"pose": "table",
+"look": [
+0.3,
+0.5
+],
+"v": "kid",
+"to": [
+960,
+1010
+],
+"t1": 0.6
+},
+{
+"t": "prop",
+"p": "desk",
+"x": 960,
+"y": 1060,
+"s": 1.15
+}
+],
+"cam": [
+960,
+733.3,
+1.9,
+960,
+725.3,
+2.033
+],
+"o": {},
+"sfx": [
+{
+"n": "creak",
+"at": 0.4,
+"v": 0.3
+}
+]
+},
+{
+"say": "You are nine. Your knees are brand new.",
+"set": "classroom",
+"a": [
+{
+"t": "p",
+"who": "teacher",
+"age": "mid",
+"x": 960,
+"y": 990,
+"s": 1.1,
+"mood": "flat",
+"look": [
+-0.5,
+0.6
+],
+"pose": "hips",
+"v": "teacher",
+"beard": true
+}
+],
+"cam": [
+960,
+528.5999999999999,
+2.0,
+960,
+520.5999999999999,
+2.14
+],
+"o": {},
+"by": "teacher"
+},
+{
+"say": "You fold your own jacket. You thank the lunch lady for her service.",
+"set": "classroom",
+"a": [
+{
+"t": "p",
+"who": "wren",
+"age": "old",
+"x": 1200,
+"y": 990,
+"s": 1.05,
+"mood": "shock",
+"look": [
+-0.8,
+0.4
+],
+"pose": "hips"
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 760,
+"y": 990,
+"s": 1.2,
+"mood": "soft",
+"look": [
+0.9,
+-0.5
+],
+"pose": "chest",
+"head": [
+[
+0,
+0
+],
+[
+0.5,
+0
+],
+[
+0.65,
+14
+],
+[
+0.9,
+0
+]
+]
+},
+{
+"t": "prop",
+"p": "table",
+"x": 1620,
+"y": 1070,
+"s": 0.8,
+"w": 500
+},
+{
+"t": "prop",
+"p": "pot",
+"x": 1620,
+"y": 875,
+"s": 0.8
+}
+],
+"cam": [
+1040,
+680,
+1.35,
+1000,
+690,
+1.55
+],
+"o": {}
+},
+{
+"say": "You ask an eight-year-old if he is warm enough.",
+"set": "yard",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 800,
+"y": 980,
+"s": 1.3,
+"mood": "soft",
+"look": [
+0.8,
+0.2
+],
+"rh": [
+170,
+-240
+],
+"v": "kid"
+},
+{
+"t": "p",
+"who": "dad",
+"age": "kid",
+"x": 1140,
+"y": 980,
+"s": 1.05,
+"mood": "angry",
+"look": [
+-0.8,
+-0.2
+],
+"pose": "hips"
+}
+],
+"cam": [
+960,
+740,
+1.65,
+980,
+730,
+1.85
+],
+"o": {}
+},
+{
+"say": "What is seven times eight?",
+"set": "classroom",
+"a": [
+{
+"t": "p",
+"who": "teacher",
+"age": "mid",
+"x": 520,
+"y": 990,
+"s": 1,
+"mood": "calm",
+"look": [
+0.8,
+0.2
+],
+"pose": "point",
+"v": "teacher",
+"beard": true
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 1300,
+"y": 990,
+"s": 1.15,
+"mood": "calm",
+"look": [
+-0.8,
+-0.2
+]
+}
+],
+"cam": [
+940,
+620,
+1.2,
+880,
+600,
+1.35
+],
+"o": {
+"chalk": [
+"7  x  8  ="
+]
+},
+"by": "teacher"
+},
+{
+"say": "Fifty-six. But one day you will see that it hardly matters.",
+"set": "classroom",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 960,
+"y": 990,
+"s": 1.4,
+"mood": "weary",
+"look": [
+0.1,
+-0.4
+],
+"pose": "think",
+"v": "kid"
+},
+{
+"t": "prop",
+"p": "desk",
+"x": 960,
+"y": 1070,
+"s": 1.3
+}
+],
+"cam": [
+960,
+613.2,
+2.1,
+960,
+605.2,
+2.2470000000000003
+],
+"o": {
+"chalk": [
+"7  x  8  ="
+]
+},
+"by": "kid"
+},
+{
+"say": "The lunch lady looks exactly like Wren. You decide not to bring it up.",
+"set": "classroom",
+"a": [
+{
+"t": "p",
+"who": "wren",
+"age": "old",
+"x": 960,
+"y": 990,
+"s": 1.3,
+"mood": "smug",
+"look": [
+-0.4,
+0.3
+],
+"pose": "hips"
+},
+{
+"t": "prop",
+"p": "table",
+"x": 960,
+"y": 1090,
+"s": 1.0,
+"w": 800
+},
+{
+"t": "prop",
+"p": "pot",
+"x": 1220,
+"y": 850,
+"s": 0.8,
+"stir": true
+},
+{
+"t": "prop",
+"p": "shoulder",
+"x": 420,
+"y": 1500,
+"s": 1.2,
+"c": "#2a2030"
+}
+],
+"cam": [
+960,
+640,
+1.6,
+990,
+610,
+1.85
+],
+"o": {}
+},
+{
+"say": "In art, you paint a sign for the cafeteria. The principal cries.",
+"set": "classroom",
+"a": [
+{
+"t": "prop",
+"p": "sign",
+"x": 720,
+"y": 380,
+"s": 1.25,
+"text": "LUNCH",
+"c": "#e2604f",
+"done": true
+},
+{
+"t": "p",
+"who": "teacher",
+"age": "mid",
+"x": 1420,
+"y": 990,
+"s": 1.05,
+"mood": "cry",
+"tear": 2,
+"look": [
+-0.9,
+-0.5
+],
+"pose": "face",
+"beard": true,
+"at": 0.45
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 1080,
+"y": 1000,
+"s": 1.0,
+"back": true,
+"pose": "rest"
+}
+],
+"cam": [
+900,
+560,
+1.25,
+1120,
+580,
+1.3
+],
+"o": {},
+"sfx": [
+{
+"n": "ding",
+"at": 0.45,
+"v": 0.2
+}
+]
+},
+{
+"say": "After lunch, your teacher reads you a story from China, more than a thousand years old.",
+"set": "classroom",
+"a": [
+{
+"t": "p",
+"who": "teacher",
+"age": "mid",
+"x": 960,
+"y": 990,
+"s": 1.1,
+"mood": "soft",
+"look": [
+0,
+0.6
+],
+"pose": "chest",
+"beard": true,
+"hold": "paper",
+"hs": 0.45,
+"ho": {
+"k": 0.0
+}
+},
+{
+"t": "p",
+"who": "girl",
+"age": "kid",
+"x": 420,
+"y": 1090,
+"s": 1.1,
+"back": true
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 1500,
+"y": 1090,
+"s": 1.1,
+"back": true
+}
+],
+"cam": [
+960,
+640,
+1.1,
+960,
+620,
+1.35
+],
+"o": {
+"chalk": [
+"The World Inside",
+"a Pillow"
+]
+},
+"song": "piano",
+"sfx": [
+{
+"n": "paper",
+"at": 0.1,
+"v": 0.2
+}
+]
+},
+{
+"say": "A man lies down on a magic pillow, while the innkeeper starts cooking millet.",
+"set": "mind",
+"a": [
+{
+"t": "prop",
+"p": "pillow",
+"x": 560,
+"y": 640,
+"s": 1.5
+},
+{
+"t": "prop",
+"p": "pot",
+"x": 1350,
+"y": 780,
+"s": 1.7,
+"stir": true
+},
+{
+"t": "prop",
+"p": "zzz",
+"x": 640,
+"y": 420,
+"s": 1
+}
+],
+"cam": [
+960,
+560,
+1.0,
+1000,
+560,
+1.15
+],
+"noplate": true,
+"sfx": [
+{
+"n": "poof",
+"at": 0.1,
+"v": 0.15
+}
+]
+},
+{
+"say": "In his sleep he marries, gets rich, rises high, grows old, and dies.",
+"set": "mind",
+"a": [
+{
+"t": "prop",
+"p": "pillow",
+"x": 960,
+"y": 850,
+"s": 1.3
+},
+{
+"t": "prop",
+"p": "calendar",
+"x": 960,
+"y": 390,
+"s": 1.15,
+"n": [
+20,
+80
+]
+}
+],
+"cam": [
+960,
+540,
+1.1,
+960,
+520,
+1.25
+],
+"noplate": true,
+"sfx": [
+{
+"n": "tick",
+"at": 0.1,
+"v": 0.2
+},
+{
+"n": "tick",
+"at": 0.3,
+"v": 0.2
+},
+{
+"n": "tick",
+"at": 0.5,
+"v": 0.2
+},
+{
+"n": "tick",
+"at": 0.65,
+"v": 0.2
+}
+]
+},
+{
+"say": "Then he wakes up, and the millet isn't even ready.",
+"set": "mind",
+"a": [
+{
+"t": "prop",
+"p": "pot",
+"x": 960,
+"y": 790,
+"s": 2.4
+},
+{
+"t": "prop",
+"p": "clock",
+"x": 1520,
+"y": 300,
+"s": 0.6,
+"time": [
+12,
+4
+]
+}
+],
+"cam": [
+960,
+620,
+1.35,
+960,
+640,
+1.1
+],
+"noplate": true,
+"flash": 0.0,
+"sfx": [
+{
+"n": "ding",
+"at": 0.05,
+"v": 0.3
+}
+]
+},
+{
+"say": "Did he ever go looking for anybody?",
+"set": "classroom",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 960,
+"y": 990,
+"s": 1.3,
+"mood": "weary",
+"look": [
+0.1,
+-0.5
+],
+"pose": "pointup",
+"v": "kid"
+},
+{
+"t": "p",
+"who": "girl",
+"age": "kid",
+"x": 460,
+"y": 1010,
+"s": 1.0,
+"mood": "flat",
+"look": [
+0.9,
+0
+]
+},
+{
+"t": "prop",
+"p": "desk",
+"x": 460,
+"y": 1010,
+"s": 1
+},
+{
+"t": "prop",
+"p": "desk",
+"x": 960,
+"y": 1070,
+"s": 1.25
+}
+],
+"cam": [
+900,
+660,
+1.45,
+960,
+640,
+1.7
+],
+"o": {},
+"by": "kid"
+},
+{
+"say": "Your teacher looks at you for a long time. The story doesn't say.",
+"set": "classroom",
+"a": [
+{
+"t": "p",
+"who": "teacher",
+"age": "mid",
+"x": 960,
+"y": 990,
+"s": 1.1,
+"mood": "calm",
+"mood2": "sad",
+"look": [
+-0.3,
+0.6
+],
+"pose": "think",
+"beard": true
+}
+],
+"cam": [
+960,
+504.5999999999999,
+2.5,
+960,
+496.5999999999999,
+2.6750000000000003
+],
+"o": {
+"chalk": [
+"",
+"?"
+]
+}
+},
+{
+"say": "And then you hear it. Out in the hall, somebody is counting.",
+"set": "classroom",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 960,
+"y": 990,
+"s": 1.35,
+"mood": "shock",
+"look": [
+-0.9,
+0
+],
+"head": -8
+},
+{
+"t": "prop",
+"p": "voice",
+"x": 1420,
+"y": 500,
+"s": 0.7,
+"word": "28... 29...",
+"size": 90,
+"c": "#ffffff"
+}
+],
+"cam": [
+960,
+660,
+1.6,
+900,
+650,
+2.0
+],
+"o": {},
+"song": "sneaky",
+"sfx": [
+{
+"n": "riser",
+"at": 0.2,
+"v": 0.2
+}
+]
+},
+{
+"say": "Twenty-nine. Thirty. Thirty-one.",
+"set": "yard",
+"a": [
+{
+"t": "p",
+"who": "girl",
+"age": "kid",
+"x": 500,
+"y": 1000,
+"s": 1.15,
+"mood": "calm",
+"look": [
+0.6,
+0.7
+],
+"pose": "open",
+"to": [
+1060,
+1000
+],
+"lin": true,
+"bob": 14,
+"v": "girl"
+}
+],
+"cam": [
+700,
+740,
+1.5,
+1000,
+730,
+1.65
+],
+"chapter": "TUESDAY: RECESS",
+"sfx": [
+{
+"n": "tick",
+"at": 0.1,
+"v": 0.3
+},
+{
+"n": "tick",
+"at": 0.45,
+"v": 0.3
+},
+{
+"n": "tick",
+"at": 0.8,
+"v": 0.3
+}
+],
+"by": "girl"
+},
+{
+"say": "Thirty-one steps. Your heart stops.",
+"set": "yard",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 960,
+"y": 980,
+"s": 1.3,
+"mood": "shock",
+"look": [
+0.2,
+0
+],
+"pose": "chest"
+}
+],
+"cam": [
+960,
+624.4,
+2.4,
+960,
+616.4,
+2.568
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.5,
+"v": 0.25
+}
+],
+"quake": [
+0.5
+]
+},
+{
+"say": "Class, this is our new girl. Her name is Nell.",
+"set": "yard",
+"a": [
+{
+"t": "p",
+"who": "teacher",
+"age": "mid",
+"x": 1140,
+"y": 990,
+"s": 1.05,
+"mood": "happy",
+"look": [
+-0.7,
+0.4
+],
+"rh": [
+-300,
+-250
+],
+"v": "teacher",
+"beard": true
+},
+{
+"t": "p",
+"who": "girl",
+"age": "kid",
+"x": 800,
+"y": 1000,
+"s": 1.15,
+"mood": "flat",
+"look": [
+0,
+0
+]
+}
+],
+"cam": [
+960,
+660,
+1.3,
+920,
+680,
+1.5
+],
+"by": "teacher"
+},
+{
+"say": "She is nine years old. She has never seen you in her life.",
+"set": "yard",
+"a": [
+{
+"t": "p",
+"who": "girl",
+"age": "kid",
+"x": 1200,
+"y": 1000,
+"s": 1.2,
+"mood": "flat",
+"look": [
+-0.8,
+0
+],
+"pose": "hips"
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 720,
+"y": 1000,
+"s": 1.2,
+"mood": "happy",
+"look": [
+0.8,
+0
+],
+"pose": "open"
+}
+],
+"cam": [
+960,
+740,
+1.55,
+960,
+730,
+1.75
+]
+},
+{
+"say": "Do you remember a blue door?",
+"set": "yard",
+"a": [
+{
+"t": "prop",
+"p": "shoulder",
+"x": 1500,
+"y": 1500,
+"s": 1.1,
+"c": "#241028"
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 900,
+"y": 990,
+"s": 1.4,
+"mood": "soft",
+"look": [
+0.7,
+0
+],
+"pose": "chest",
+"v": "kid"
+}
+],
+"cam": [
+960,
+613.2,
+2.2,
+960,
+605.2,
+2.3540000000000005
+],
+"by": "kid"
+},
+{
+"say": "Do you remember personal space?",
+"set": "yard",
+"a": [
+{
+"t": "p",
+"who": "girl",
+"age": "kid",
+"x": 960,
+"y": 990,
+"s": 1.4,
+"mood": "smug",
+"look": [
+-0.5,
+0
+],
+"pose": "reach",
+"v": "girl"
+}
+],
+"cam": [
+960,
+633.2,
+2.0,
+960,
+625.2,
+2.14
+],
+"sfx": [
+{
+"n": "buzz",
+"at": 0.6,
+"v": 0.1
+}
+],
+"by": "girl"
+},
+{
+"say": "You show her the drawing. She studies it very carefully.",
+"set": "yard",
+"a": [
+{
+"t": "p",
+"who": "girl",
+"age": "kid",
+"x": 660,
+"y": 1000,
+"s": 1.25,
+"mood": "calm",
+"look": [
+0.9,
+0.3
+],
+"pose": "think"
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 1260,
+"y": 1000,
+"s": 1.25,
+"mood": "soft",
+"look": [
+-0.8,
+0
+],
+"lh": [
+-170,
+-230
+],
+"rh": [
+-60,
+-170
+]
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 990,
+"y": 740,
+"s": 0.75
+}
+],
+"cam": [
+960,
+740,
+1.6,
+980,
+730,
+1.9
+],
+"sfx": [
+{
+"n": "paper",
+"at": 0.1,
+"v": 0.2
+}
+]
+},
+{
+"say": "That's not me. That's somebody's grandma.",
+"set": "yard",
+"a": [
+{
+"t": "p",
+"who": "girl",
+"age": "kid",
+"x": 960,
+"y": 1000,
+"s": 1.25,
+"mood": "flat",
+"look": [
+0,
+0.4
+],
+"pose": "hold",
+"hold": "paper",
+"hs": 0.45,
+"hy": 50,
+"v": "girl"
+}
+],
+"cam": [
+960,
+770,
+1.9,
+960,
+760,
+2.1
+],
+"by": "girl"
+},
+{
+"say": "And she's right. It isn't her. It's a name, and a girl who likes numbers.",
+"set": "yard",
+"a": [
+{
+"t": "p",
+"who": "girl",
+"age": "kid",
+"x": 960,
+"y": 1000,
+"s": 1.0,
+"back": true,
+"to": [
+1650,
+930
+],
+"lin": true,
+"s2": 1
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 620,
+"y": 1040,
+"s": 1.15,
+"back": true,
+"pose": "rest"
+}
+],
+"cam": [
+960,
+700,
+1.25,
+1020,
+690,
+1.1
+],
+"song": "tender"
+},
+{
+"say": "You sit under the tree, an old man in small shoes.",
+"set": "yard",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 300,
+"y": 960,
+"s": 1.1,
+"mood": "weary",
+"look": [
+0.3,
+0.7
+],
+"sit": true,
+"pose": "table",
+"head": 9
+}
+],
+"cam": [
+330,
+720,
+1.5,
+320,
+760,
+1.95
+],
+"o": {
+"sky": "gold"
+}
+},
+{
+"say": "And finally you think it. Maybe she was never anywhere at all.",
+"set": "yard",
+"a": [
+{
+"t": "prop",
+"p": "paper",
+"x": 960,
+"y": 560,
+"s": 1.5,
+"blur": [
+0,
+0.9
+],
+"holders": true,
+"name": "Nell"
+}
+],
+"cam": [
+960,
+600,
+1.2,
+960,
+580,
+1.45
+],
+"o": {
+"sky": "grey"
+}
+},
+{
+"say": "Science isn't on your side. Researchers asked people who knew they were dreaming to count ten seconds.",
+"set": "mind",
+"a": [
+{
+"t": "prop",
+"p": "bed",
+"x": 700,
+"y": 950,
+"s": 1,
+"who": "dad",
+"age": "mid",
+"shut": true
+},
+{
+"t": "prop",
+"p": "night",
+"x": 1150,
+"y": 360,
+"s": 0.55,
+"label": "1, 2, 3",
+"slow": true
+}
+],
+"cam": [
+960,
+580,
+1.05,
+940,
+560,
+1.18
+],
+"noplate": true
+},
+{
+"say": "It took about as long as it does awake. A hundred years can't fit.",
+"set": "mind",
+"a": [
+{
+"t": "prop",
+"p": "clock",
+"x": 620,
+"y": 500,
+"s": 1.2,
+"time": [
+10,
+0
+],
+"run": 0.2
+},
+{
+"t": "prop",
+"p": "calendar",
+"x": 1300,
+"y": 500,
+"s": 1.1,
+"n": [
+100,
+100
+],
+"label": "YEARS"
+}
+],
+"cam": [
+960,
+520,
+1.1,
+960,
+520,
+1.3
+],
+"noplate": true,
+"sfx": [
+{
+"n": "tick",
+"at": 0.15,
+"v": 0.3
+},
+{
+"n": "tick",
+"at": 0.45,
+"v": 0.3
+},
+{
+"n": "buzz",
+"at": 0.75,
+"v": 0.12
+}
+]
+},
+{
+"say": "Most likely, your brain only made the feeling of them.",
+"set": "mind",
+"a": [
+{
+"t": "prop",
+"p": "brain",
+"x": 930,
+"y": 600,
+"s": 1.3
+}
+],
+"cam": [
+1020,
+560,
+1.15,
+940,
+480,
+1.45
+],
+"noplate": true
+},
+{
+"say": "Then who taught me to draw?",
+"set": "yard",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 300,
+"y": 980,
+"s": 1.3,
+"mood": "sad",
+"look": [
+0.1,
+-0.6
+],
+"pose": "open",
+"v": "kid"
+}
+],
+"cam": [
+300,
+644.4,
+2.1,
+300,
+636.4,
+2.2470000000000003
+],
+"o": {
+"sky": "gold"
+},
+"hold": 0.6,
+"fade": "out",
+"by": "kid"
+},
+{
+"say": "At home you don't eat. Your mom lowers herself into the chair next to you.",
+"set": "kitchen",
+"a": [
+{
+"t": "prop",
+"p": "chair",
+"x": 620,
+"y": 930,
+"s": 1.2
+},
+{
+"t": "prop",
+"p": "chair",
+"x": 1150,
+"y": 930,
+"s": 1.2
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 620,
+"y": 900,
+"s": 1.0,
+"mood": "sad",
+"look": [
+0.1,
+0.8
+],
+"pose": "rest"
+},
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1150,
+"y": 900,
+"s": 0.95,
+"mood": "soft",
+"belly": true,
+"look": [
+-0.9,
+0.2
+],
+"sit": true,
+"pose": "chest",
+"to": [
+1100,
+930
+],
+"t1": 0.5
+},
+{
+"t": "prop",
+"p": "table",
+"x": 880,
+"y": 1020,
+"s": 1.0,
+"w": 900
+},
+{
+"t": "prop",
+"p": "bowl",
+"x": 650,
+"y": 800,
+"s": 1
+}
+],
+"cam": [
+1000,
+620,
+1.3,
+920,
+650,
+1.5
+],
+"chapter": "TUESDAY: HOME",
+"o": {
+"clock": "6:30",
+"dim": 0.22
+},
+"fade": "in",
+"sfx": [
+{
+"n": "creak",
+"at": 0.35,
+"v": 0.25
+}
+]
+},
+{
+"say": "Tell me about her.",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1100,
+"y": 930,
+"s": 1.0,
+"mood": "soft",
+"belly": true,
+"look": [
+-0.9,
+0.3
+],
+"pose": "think",
+"v": "mum"
+}
+],
+"cam": [
+1100,
+490.0,
+2.5,
+1100,
+482.0,
+2.6750000000000003
+],
+"o": {
+"clock": "6:30",
+"dim": 0.22
+},
+"hold": 0.6,
+"by": "mum"
+},
+{
+"say": "Nobody has asked you that all day. So you tell her.",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 900,
+"y": 960,
+"s": 1.25,
+"mood": "cry",
+"mood2": "happy",
+"when": 0.6,
+"tear": 1,
+"look": [
+0.8,
+-0.3
+],
+"pose": "open",
+"v": "kid"
+}
+],
+"cam": [
+900,
+670.0,
+1.9,
+900,
+662.0,
+2.033
+],
+"o": {
+"clock": "6:30",
+"dim": 0.22
+}
+},
+{
+"say": "Wren, the blue door, and thirty-one steps to the bakery. It takes three hours.",
+"set": "town",
+"a": [
+{
+"t": "prop",
+"p": "bluehouse",
+"x": 520,
+"y": 960,
+"s": 0.85
+},
+{
+"t": "p",
+"who": "wren",
+"age": "young",
+"x": 960,
+"y": 1020,
+"s": 0.9,
+"mood": "happy",
+"look": [
+0.5,
+0
+],
+"pose": "wave"
+},
+{
+"t": "p",
+"who": "nell",
+"age": "kid",
+"x": 1250,
+"y": 1020,
+"s": 1.0,
+"mood": "happy",
+"look": [
+-0.3,
+0
+],
+"pose": "up",
+"bob": 12
+},
+{
+"t": "prop",
+"p": "clock",
+"x": 1560,
+"y": 260,
+"s": 0.6,
+"time": [
+6,
+30
+],
+"run": 190
+}
+],
+"cam": [
+940,
+660,
+1.15,
+980,
+640,
+1.3
+],
+"dream": true,
+"o": {
+"sky": "gold",
+"petals": 1
+}
+},
+{
+"say": "We were going to tell you on Sunday. Go and look at the fridge.",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1220,
+"y": 930,
+"s": 1.0,
+"mood": "soft",
+"belly": true,
+"look": [
+-0.6,
+0
+],
+"lh": [
+-40,
+-300
+],
+"rh": [
+260,
+-330
+],
+"v": "mum"
+}
+],
+"cam": [
+1400,
+560,
+1.45,
+1470,
+550,
+1.6
+],
+"o": {
+"clock": "6:30",
+"dim": 0.22
+},
+"by": "mum"
+},
+{
+"say": "It has been there since Monday, right next to your old drawings.",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 1340,
+"y": 930,
+"s": 1.0,
+"back": true,
+"pose": "rest",
+"to": [
+1430,
+930
+],
+"t1": 0.5
+}
+],
+"cam": [
+1500,
+530,
+1.5,
+1665,
+500,
+3.0
+],
+"o": {
+"clock": "6:30",
+"dim": 0.22
+},
+"sfx": [
+{
+"n": "riser",
+"at": 0.1,
+"v": 0.25
+}
+]
+},
+{
+"say": "This morning you walked right past it, holding a drawing of an old woman.",
+"set": "kitchen",
+"a": [
+{
+"t": "prop",
+"p": "scan",
+"x": 960,
+"y": 520,
+"s": 1.0,
+"size": 5
+}
+],
+"cam": [
+960,
+540,
+1.0,
+960,
+520,
+1.2
+],
+"o": {
+"fridge": 0,
+"dim": 0.55
+},
+"sfx": [
+{
+"n": "boom",
+"at": 0.02,
+"v": 0.2
+}
+]
+},
+{
+"say": "We don't know what it is yet. But on Monday, on the phone, I said, if it's a girl,",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1100,
+"y": 930,
+"s": 1.0,
+"mood": "happy",
+"belly": true,
+"look": [
+-0.9,
+0.3
+],
+"rh": [
+60,
+-300
+],
+"lh": [
+-70,
+-290
+],
+"v": "mum"
+}
+],
+"cam": [
+1100,
+560,
+1.7,
+1100,
+520,
+2.1
+],
+"o": {
+"clock": "6:30",
+"dim": 0.22
+},
+"by": "mum"
+},
+{
+"say": "Nell.",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 800,
+"y": 930,
+"s": 1.3,
+"mood": "soft",
+"tear": 2,
+"look": [
+0.7,
+-0.4
+],
+"v": "kid"
+}
+],
+"cam": [
+800,
+560.4,
+2.9,
+800,
+552.4,
+3.103
+],
+"o": {
+"clock": "6:30",
+"dim": 0.22
+},
+"hold": 0.7,
+"by": "kid"
+},
+{
+"say": "The mug hits the floor.",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1250,
+"y": 930,
+"s": 1.0,
+"mood": "shock",
+"belly": true,
+"look": [
+-0.8,
+0.4
+],
+"lh": [
+-190,
+-290
+],
+"rh": [
+110,
+-300
+]
+},
+{
+"t": "prop",
+"p": "mug",
+"x": 1055,
+"y": 690,
+"s": 1.3,
+"fall": 0.1
+},
+{
+"t": "prop",
+"p": "table",
+"x": 620,
+"y": 1020,
+"s": 1.0,
+"w": 460
+}
+],
+"cam": [
+1060,
+660,
+1.4,
+1040,
+690,
+1.55
+],
+"o": {
+"clock": "6:30",
+"dim": 0.22
+},
+"quake": [
+0.55
+],
+"sfx": [
+{
+"n": "boom",
+"at": 0.55,
+"v": 0.3
+},
+{
+"n": "snap",
+"at": 0.55,
+"v": 0.3
+}
+]
+},
+{
+"say": "One word, through a door. Your sleeping brain took it, and built her a whole life.",
+"set": "bedroom",
+"a": [
+{
+"t": "prop",
+"p": "bed",
+"x": 700,
+"y": 950,
+"s": 1,
+"who": "you",
+"age": "kid",
+"shut": true
+},
+{
+"t": "prop",
+"p": "voice",
+"x": 1420,
+"y": 520,
+"s": 0.9,
+"word": "...Nell",
+"c": "#fff2c0"
+},
+{
+"t": "glow",
+"x": 480,
+"y": 670,
+"r": 260,
+"c": "#b080ff",
+"o": [
+[
+0,
+0
+],
+[
+1,
+1
+]
+]
+}
+],
+"cam": [
+960,
+620,
+1.15,
+760,
+650,
+1.45
+],
+"o": {
+"door": 0.45
+},
+"flash": 0.0,
+"sfx": [
+{
+"n": "whoosh",
+"at": 0.3,
+"v": 0.2
+}
+]
+},
+{
+"say": "So when you asked where your daughter was, she was one step away.",
+"set": "kitchen",
+"a": [
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1300,
+"y": 905,
+"s": 1,
+"mood": "shock",
+"look": [
+-0.9,
+0.35
+],
+"belly": true
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 760,
+"y": 900,
+"s": 1,
+"mood": "weary",
+"look": [
+0.1,
+0.0
+],
+"pose": "behind"
+},
+{
+"t": "prop",
+"p": "table",
+"x": 760,
+"y": 1000,
+"s": 1,
+"w": 860
+},
+{
+"t": "prop",
+"p": "bowl",
+"x": 450,
+"y": 812,
+"s": 1
+},
+{
+"t": "prop",
+"p": "paper",
+"x": 765,
+"y": 772,
+"s": 0.62,
+"holders": true
+},
+{
+"t": "glow",
+"x": 1320,
+"y": 640,
+"r": 240,
+"c": "#ffd060",
+"o": [
+[
+0,
+0
+],
+[
+0.5,
+1
+]
+]
+}
+],
+"cam": [
+1000,
+620,
+1.35,
+1140,
+620,
+1.65
+],
+"o": {
+"clock": "7:45"
+},
+"sfx": [
+{
+"n": "ding",
+"at": 0.5,
+"v": 0.25
+}
+]
+},
+{
+"say": "Nell is born in June. She is furious about it.",
+"set": "bedroom",
+"a": [
+{
+"t": "prop",
+"p": "crib",
+"x": 960,
+"y": 1020,
+"s": 1.4
+},
+{
+"t": "prop",
+"p": "baby",
+"x": 960,
+"y": 775,
+"s": 1.7,
+"awake": true,
+"fist": true,
+"c": "#e2604f",
+"rock": true,
+"shake": 3
+},
+{
+"t": "prop",
+"p": "crib",
+"x": 960,
+"y": 1020,
+"s": 1.4,
+"front": true
+}
+],
+"cam": [
+960,
+740,
+1.4,
+960,
+740,
+1.75
+],
+"o": {
+"morning": true
+},
+"chapter": "JUNE: THE REAL ONE",
+"song": "tender",
+"sfx": [
+{
+"n": "pop",
+"at": 0.1,
+"v": 0.25
+}
+]
+},
+{
+"say": "She is not your daughter. She is your sister. You are not allowed on stairs with her.",
+"set": "home",
+"a": [
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1220,
+"y": 960,
+"s": 1,
+"mood": "weary",
+"look": [
+-0.8,
+0.5
+],
+"pose": "point"
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 760,
+"y": 960,
+"s": 1.15,
+"mood": "smug",
+"look": [
+0.8,
+-0.4
+],
+"pose": "cup",
+"hold": "baby",
+"hs": 0.75,
+"ho": {
+"c": "#e2604f",
+"awake": true
+}
+}
+],
+"cam": [
+960,
+670,
+1.45,
+900,
+690,
+1.65
+],
+"o": {
+"sky": "day"
+}
+},
+{
+"say": "At three in the morning she screams, and yours is the only hand that works.",
+"set": "bedroom",
+"a": [
+{
+"t": "p",
+"who": "mum",
+"age": "young",
+"x": 1540,
+"y": 940,
+"s": 0.95,
+"mood": "weary",
+"shut": true,
+"look": [
+0,
+0
+],
+"pose": "rest",
+"lean": 4
+},
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 620,
+"y": 960,
+"s": 1.15,
+"mood": "soft",
+"look": [
+0.8,
+0.4
+],
+"rh": [
+180,
+-210
+]
+},
+{
+"t": "prop",
+"p": "crib",
+"x": 1020,
+"y": 960,
+"s": 1.0
+},
+{
+"t": "prop",
+"p": "baby",
+"x": 1020,
+"y": 788,
+"s": 1.3,
+"awake": true,
+"fist": true,
+"c": "#e2604f",
+"shake": 2
+},
+{
+"t": "prop",
+"p": "crib",
+"x": 1020,
+"y": 960,
+"s": 1.0,
+"front": true
+}
+],
+"cam": [
+980,
+700,
+1.25,
+900,
+730,
+1.55
+],
+"o": {
+"door": 0.6
+}
+},
+{
+"say": "She takes one finger. She squeezes. Once.",
+"set": "bedroom",
+"a": [
+{
+"t": "dark",
+"o": 0.35
+},
+{
+"t": "glow",
+"x": 1000,
+"y": 540,
+"r": 600,
+"c": "#ffc070",
+"o": 0.6
+},
+{
+"t": "prop",
+"p": "grip",
+"x": 930,
+"y": 540,
+"s": 1
+}
+],
+"cam": [
+960,
+540,
+1.0,
+980,
+540,
+1.15
+],
+"noplate": true,
+"o": {},
+"sfx": [
+{
+"n": "tick",
+"at": 0.55,
+"v": 0.4
+}
+]
+},
+{
+"say": "You wait.",
+"set": "bedroom",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 900,
+"y": 960,
+"s": 1.3,
+"mood": "calm",
+"look": [
+0.7,
+0.6
+],
+"head": 4
+}
+],
+"cam": [
+900,
+590.4,
+2.7,
+900,
+582.4,
+2.8890000000000002
+],
+"o": {},
+"hold": 1.0,
+"sfx": [
+{
+"n": "tick",
+"at": 0.5,
+"v": 0.15
+}
+]
+},
+{
+"say": "Twice.",
+"set": "bedroom",
+"a": [
+{
+"t": "dark",
+"o": 0.35
+},
+{
+"t": "glow",
+"x": 1000,
+"y": 540,
+"r": 700,
+"c": "#ffd890",
+"o": 1.0
+},
+{
+"t": "prop",
+"p": "grip",
+"x": 930,
+"y": 540,
+"s": 1,
+"tap": true
+}
+],
+"cam": [
+1040,
+560,
+1.35,
+1060,
+550,
+1.55
+],
+"noplate": true,
+"o": {},
+"hold": 0.9,
+"sfx": [
+{
+"n": "tick",
+"at": 0.45,
+"v": 0.4
+},
+{
+"n": "ding",
+"at": 0.55,
+"v": 0.2
+}
+]
+},
+{
+"say": "Then she sleeps. A newborn spends more than eighty percent of its sleep in REM, the kind tied to dreams.",
+"set": "bedroom",
+"a": [
+{
+"t": "prop",
+"p": "crib",
+"x": 960,
+"y": 1020,
+"s": 1.4
+},
+{
+"t": "prop",
+"p": "baby",
+"x": 960,
+"y": 775,
+"s": 1.7,
+"c": "#e2604f"
+},
+{
+"t": "prop",
+"p": "crib",
+"x": 960,
+"y": 1020,
+"s": 1.4,
+"front": true
+},
+{
+"t": "prop",
+"p": "zzz",
+"x": 840,
+"y": 560,
+"s": 1
+}
+],
+"cam": [
+960,
+720,
+1.5,
+920,
+700,
+1.9
+],
+"o": {}
+},
+{
+"say": "So right now, in there, she might be fifty. She might have a bad knee.",
+"set": "town",
+"a": [
+{
+"t": "p",
+"who": "nell",
+"age": "mid",
+"x": 960,
+"y": 1010,
+"s": 1.1,
+"mood": "happy",
+"look": [
+0.4,
+-0.2
+],
+"pose": "hips",
+"mood2": "sad",
+"when": 0.65,
+"lean": 2
+}
+],
+"cam": [
+960,
+620,
+1.3,
+970,
+580,
+1.55
+],
+"dream": true,
+"o": {
+"sky": "gold",
+"petals": 1
+},
+"flash": 0.0
+},
+{
+"say": "She might have a very old father, who paints signs, and can't spell bread.",
+"set": "town",
+"a": [
+{
+"t": "prop",
+"p": "sign",
+"x": 960,
+"y": 360,
+"s": 0.8,
+"text": "BRED",
+"done": true
+},
+{
+"t": "p",
+"who": "nell",
+"age": "mid",
+"x": 760,
+"y": 1010,
+"s": 1,
+"mood": "happy",
+"look": [
+0.8,
+0
+],
+"pose": "reach"
+},
+{
+"t": "p",
+"who": "dad",
+"age": "old",
+"x": 1180,
+"y": 1010,
+"s": 1,
+"mood": "smug",
+"look": [
+-0.8,
+0
+],
+"pose": "hips"
+}
+],
+"cam": [
+960,
+620,
+1.1,
+960,
+590,
+1.3
+],
+"dream": true,
+"o": {
+"sky": "dusk"
+}
+},
+{
+"say": "And somewhere above her roof, a voice says it's time to get up.",
+"set": "town",
+"a": [
+{
+"t": "prop",
+"p": "bluehouse",
+"x": 760,
+"y": 1000,
+"s": 0.75
+},
+{
+"t": "prop",
+"p": "hole",
+"x": 1180,
+"y": 260,
+"s": 0.75,
+"mood": "calm"
+}
+],
+"cam": [
+960,
+620,
+1.2,
+1060,
+460,
+1.3
+],
+"dream": true,
+"o": {
+"sky": "night",
+"tower": 0
+},
+"sfx": [
+{
+"n": "rumble",
+"at": 0.2,
+"v": 0.15
+}
+]
+},
+{
+"say": "So you lean down, very gently, and you do the kindest thing you know.",
+"set": "bedroom",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 660,
+"y": 990,
+"s": 1.3,
+"mood": "soft",
+"look": [
+0.8,
+0.6
+],
+"lean": 12,
+"pose": "table"
+},
+{
+"t": "prop",
+"p": "crib",
+"x": 1210,
+"y": 990,
+"s": 1.2
+},
+{
+"t": "prop",
+"p": "baby",
+"x": 1210,
+"y": 780,
+"s": 1.5,
+"c": "#e2604f"
+},
+{
+"t": "prop",
+"p": "crib",
+"x": 1210,
+"y": 990,
+"s": 1.2,
+"front": true
+}
+],
+"cam": [
+940,
+700,
+1.35,
+980,
+730,
+1.75
+],
+"o": {}
+},
+{
+"say": "Five more minutes.",
+"set": "bedroom",
+"a": [
+{
+"t": "p",
+"who": "you",
+"age": "kid",
+"x": 660,
+"y": 990,
+"s": 1.3,
+"mood": "happy",
+"shut": false,
+"look": [
+0.9,
+0.5
+],
+"lean": 14,
+"pose": "table",
+"v": "kid"
+},
+{
+"t": "prop",
+"p": "crib",
+"x": 1210,
+"y": 990,
+"s": 1.2
+},
+{
+"t": "prop",
+"p": "baby",
+"x": 1210,
+"y": 780,
+"s": 1.5,
+"c": "#e2604f"
+},
+{
+"t": "prop",
+"p": "crib",
+"x": 1210,
+"y": 990,
+"s": 1.2,
+"front": true
+}
+],
+"cam": [
+915,
+670,
+2.45,
+925,
+675,
+2.7
+],
+"o": {},
+"hold": 1.0,
+"by": "kid"
+},
+{
+"say": "If you'd like to live another one, subscribe. Quietly.",
+"set": "bedroom",
+"a": [
+{
+"t": "prop",
+"p": "crib",
+"x": 960,
+"y": 700,
+"s": 0.95
+},
+{
+"t": "prop",
+"p": "baby",
+"x": 960,
+"y": 538,
+"s": 1.2,
+"c": "#e2604f"
+},
+{
+"t": "prop",
+"p": "crib",
+"x": 960,
+"y": 700,
+"s": 0.95,
+"front": true
+},
+{
+"t": "prop",
+"p": "zzz",
+"x": 850,
+"y": 380,
+"s": 1
+},
+{
+"t": "glow",
+"x": 960,
+"y": 520,
+"r": 500,
+"c": "#ffc070",
+"o": 0.5
+}
+],
+"cam": [
+960,
+540,
+1.0,
+960,
+540,
+1.08
+],
+"o": {},
+"noplate": true,
+"subscribe": true
+}
+]
+}
