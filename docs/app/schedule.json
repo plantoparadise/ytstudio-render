@@ -673,7 +673,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/723fb85edfb154aa6dde2cc9b38e031d2ee102f8/hx20261227a.mp4",
    "size": 1867853,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/723fb85edfb154aa6dde2cc9b38e031d2ee102f8/hx20261227a.jpg"
+  },
+  {
+   "jid": "hx20261227c_2",
+   "title": "When I'm rich: no more licking the lid",
+   "format": "short",
+   "postAt": "2027-01-18T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261227c_2/video.mp4",
+   "duration": 39.3,
+   "status": "ready",
+   "rendered": "2026-12-28T00:18+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/41a1d909392c33de449959f3dc5c47b91b58db97/hx20261227c_2.mp4",
+   "size": 2571247,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/41a1d909392c33de449959f3dc5c47b91b58db97/hx20261227c_2.jpg"
   }
  ],
- "updated": "2026-12-27T23:46+00:00"
+ "updated": "2026-12-28T00:18+00:00"
 }
