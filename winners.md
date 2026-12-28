@@ -1,7 +1,6 @@
 # Proven formats for slot b (one line per Short; the robot takes the first one each night and removes it)
 Studied 2026-12-22 from a channel with 5.7 billion Shorts views. Number = views of the original. We remake the IDEA with our cast, our places, our own last joke. No brands, no copied shots.
 Checked again 2026-12-25 (last 90 Shorts of that channel): the biggest ones are 16 s comparisons (one idea, one hard cut, two halves, one last laugh), repeated as a series with new situations. Short and perfectly clear beats long. Every line gets its own new situation, jokes and ending.
-- 49M | "How children play 2000 / 2026 / 2050": slide and mud, then a phone side by side, then capsules in a neon world.
 - 48M | "Me / Mom" putting food in hot oil: he uses a shield and throws it from far; she does it with bare hands.
 - 45M | "How the printer works": inside, a tiny worker paints every page by hand and gets more and more orders.
 - 42M | "How toast is made": inside the toaster two tiny workers with flame throwers argue about the colour, and it comes out charcoal.
