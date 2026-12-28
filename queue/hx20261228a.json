@@ -1,0 +1,296 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261228a",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 31,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Me vs Mom: frying fish 🐟",
+ "caption": "Send this to your mom who is never scared of hot oil.",
+ "description": "Send this to your mom who is never scared of hot oil.",
+ "hashtags": [
+  "#mom",
+  "#cooking",
+  "#relatable",
+  "#funny",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "me vs mom",
+  "hot oil",
+  "relatable",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 5
+  },
+  {
+   "pause": 5
+  },
+  {
+   "pause": 5
+  },
+  {
+   "pause": 5
+  },
+  {
+   "pause": 4.8
+  }
+ ],
+ "story": [
+  "Me: the farmer is scared of the pan of hot oil, hides behind a pot lid and throws a fish in from far away. Oil splashes and he screams.",
+  "Mom: she lays a fish into the oil with her bare hand, completely calm.",
+  "Me: he wears a colander helmet and lowers the fish with a long fishing rod from far behind. It splashes again.",
+  "Mom: she drops in two more fish while chatting on the phone, without looking.",
+  "Me: he builds a cardboard fort and shoots the fish with a spoon catapult. The fish lands on his own helmet.",
+  "Mom: she picks up a golden fried fish by its tail and says dinner.",
+  "Hussly, who held one tiny corn kernel since the start, drops it into the pan. Mom finds it cute. It explodes into a flood of popcorn and fearless Mom screams and hides behind the farmer's pot lid."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 2.4,
+   "text": "Me"
+  },
+  {
+   "from": 2.4,
+   "to": 4.8,
+   "text": "Mom"
+  },
+  {
+   "from": 4.8,
+   "to": 8.2,
+   "text": "Me"
+  },
+  {
+   "from": 8.2,
+   "to": 10.8,
+   "text": "Mom"
+  },
+  {
+   "from": 10.8,
+   "to": 14.4,
+   "text": "Me"
+  },
+  {
+   "from": 14.4,
+   "to": 17.0,
+   "text": "Mom"
+  },
+  {
+   "from": 17.0,
+   "to": 23.1,
+   "text": "Hussly"
+  }
+ ],
+ "song": "whistle",
+ "songs": [
+  [
+   0,
+   "epic",
+   "big"
+  ],
+  [
+   2.4,
+   "whistle",
+   "cute"
+  ],
+  [
+   4.8,
+   "battle",
+   "big"
+  ],
+  [
+   8.2,
+   "ukulele",
+   "cute"
+  ],
+  [
+   10.8,
+   "king",
+   "big"
+  ],
+  [
+   14.4,
+   "whistle",
+   "cute"
+  ],
+  [
+   17.0,
+   "lullaby",
+   "cute"
+  ],
+  [
+   20.2,
+   "bee",
+   "big"
+  ]
+ ],
+ "calls": [
+  [
+   0.08,
+   "Careful!",
+   "react"
+  ],
+  [
+   1.4,
+   "Hot! Hot!",
+   "react"
+  ],
+  [
+   3.4,
+   "So easy.",
+   "woman"
+  ],
+  [
+   6.6,
+   "No, no, no!",
+   "react"
+  ],
+  [
+   8.7,
+   "Hi, Grandma!",
+   "woman"
+  ],
+  [
+   11.1,
+   "Fire!",
+   "say"
+  ],
+  [
+   13.15,
+   "Oh no.",
+   "react"
+  ],
+  [
+   15.3,
+   "Dinner!",
+   "woman"
+  ],
+  [
+   17.45,
+   "Aww, so tiny.",
+   "woman"
+  ],
+  [
+   20.4,
+   "AAAAH!",
+   "woman"
+  ],
+  [
+   22.3,
+   "Mmm, so good.",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.0,
+   "real/sizzle",
+   0.55
+  ],
+  [
+   0.9,
+   "real/whoosh",
+   0.5
+  ],
+  [
+   1.35,
+   "splat",
+   0.8
+  ],
+  [
+   1.7,
+   "real/clang",
+   0.5
+  ],
+  [
+   6.45,
+   "splat",
+   0.7
+  ],
+  [
+   6.5,
+   "real/sizzle",
+   0.7
+  ],
+  [
+   8.3,
+   "real/sizzle",
+   0.35
+  ],
+  [
+   9.3,
+   "real/bubble",
+   0.5
+  ],
+  [
+   10.1,
+   "real/bubble",
+   0.45
+  ],
+  [
+   11.65,
+   "real/boing",
+   0.7
+  ],
+  [
+   11.75,
+   "real/whoosh",
+   0.45
+  ],
+  [
+   12.75,
+   "real/slap",
+   0.8
+  ],
+  [
+   15.2,
+   "real/chimes",
+   0.35
+  ],
+  [
+   17.2,
+   "real/steps_short",
+   0.35
+  ],
+  [
+   18.85,
+   "cut",
+   1.35
+  ],
+  [
+   19.15,
+   "pop",
+   0.4
+  ],
+  [
+   19.45,
+   "real/clock",
+   0.45
+  ],
+  [
+   20.2,
+   "real/popcorn",
+   0.9
+  ],
+  [
+   20.2,
+   "impact",
+   0.7
+  ],
+  [
+   22.02,
+   "real/crunch",
+   0.6
+  ]
+ ],
+ "postAt": "2026-12-29T16:00:00Z"
+}
