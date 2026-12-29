@@ -772,7 +772,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/3c10145fad3a74e18d0846beaae773f1face3ee9/hx20261229c.mp4",
    "size": 1784459,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/3c10145fad3a74e18d0846beaae773f1face3ee9/hx20261229c.jpg"
+  },
+  {
+   "jid": "hx20261229a",
+   "title": "Oil or water? The last one gets HUGE 🐻",
+   "format": "short",
+   "postAt": "2026-12-30T16:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261229a/video.mp4",
+   "duration": 33.4,
+   "status": "ready",
+   "rendered": "2026-12-29T23:39+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/460a33820857ca197cc6dcbf8adabe577987528d/hx20261229a.mp4",
+   "size": 2567603,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/460a33820857ca197cc6dcbf8adabe577987528d/hx20261229a.jpg"
   }
  ],
- "updated": "2026-12-29T23:24+00:00"
+ "updated": "2026-12-29T23:39+00:00"
 }
