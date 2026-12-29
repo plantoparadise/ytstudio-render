@@ -1,0 +1,244 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261228c_2",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 29,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "How the printer works 🖨️",
+ "caption": "Send this to the friend who prints 100 pages.",
+ "description": "Send this to the friend who prints 100 pages.",
+ "hashtags": [
+  "#printer",
+  "#animation",
+  "#funny",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "how the printer works",
+  "tiny worker",
+  "funny animation",
+  "roblox animation"
+ ],
+ "segments": [
+  {
+   "pause": 6.2
+  },
+  {
+   "pause": 6.6
+  },
+  {
+   "pause": 7.6
+  },
+  {
+   "pause": 12.2
+  }
+ ],
+ "story": [
+  "A big printer with an open front stands on the table. Inside lives a tiny worker in a yellow helmet. Four order cards stand on top: 1 heart, 10 cats, a BIG rainbow, 100 dragons. A tiny copy of the printer stands inside the worker's room.",
+  "The farmer says One heart, drops the card in and hits the button. The worker happily paints a red heart and it comes out of the top. The farmer loves it.",
+  "Ten cats: the worker paints with two brushes like crazy and gets dizzy. Cat pages fly out.",
+  "A giant rainbow: the worker paints with a roller, a paint bucket falls on his head, he finishes it. A huge rainbow comes out.",
+  "One hundred dragons: the worker has had enough. He walks to his own tiny printer and presses its button.",
+  "Inside the tiny printer is a tiny Hussly who calmly paints. One little flick and dragon pages flood everything. The farmer is buried, the tiny worker relaxes with a drink: Easy job."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 31.0,
+   "text": "How the printer works"
+  }
+ ],
+ "song": "trixie",
+ "turn": [
+  23.45,
+  "sneaky"
+ ],
+ "calls": [
+  [
+   0.15,
+   "One heart!",
+   "say"
+  ],
+  [
+   4.6,
+   "Wow!",
+   "react"
+  ],
+  [
+   6.45,
+   "Ten cats!",
+   "say"
+  ],
+  [
+   11.0,
+   "So cute!",
+   "react"
+  ],
+  [
+   13.05,
+   "Big rainbow!",
+   "say"
+  ],
+  [
+   18.5,
+   "Oh, wow!",
+   "react"
+  ],
+  [
+   20.55,
+   "Hundred dragons!",
+   "say"
+  ],
+  [
+   22.45,
+   "Oh, come on.",
+   "react"
+  ],
+  [
+   24.15,
+   "Your turn!",
+   "react"
+  ],
+  [
+   28.05,
+   "No, no, no, no!",
+   "react"
+  ],
+  [
+   30.25,
+   "Easy job.",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.03,
+   "real/chimes",
+   0.5
+  ],
+  [
+   1.35,
+   "real/swoosh",
+   0.4
+  ],
+  [
+   1.65,
+   "pop",
+   0.6
+  ],
+  [
+   2.0,
+   "real/swoosh",
+   0.35
+  ],
+  [
+   4.25,
+   "real/whoosh",
+   0.5
+  ],
+  [
+   4.3,
+   "ding",
+   0.5
+  ],
+  [
+   7.6,
+   "real/swoosh",
+   0.4
+  ],
+  [
+   7.87,
+   "pop",
+   0.6
+  ],
+  [
+   8.1,
+   "real/boing2",
+   0.3
+  ],
+  [
+   10.55,
+   "real/swoosh",
+   0.5
+  ],
+  [
+   14.35,
+   "real/swoosh",
+   0.4
+  ],
+  [
+   14.65,
+   "pop",
+   0.6
+  ],
+  [
+   16.2,
+   "splat",
+   0.9
+  ],
+  [
+   16.25,
+   "real/clang",
+   0.5
+  ],
+  [
+   18.05,
+   "real/whoosh",
+   0.7
+  ],
+  [
+   22.05,
+   "pop",
+   0.6
+  ],
+  [
+   22.55,
+   "real/boing",
+   0.45
+  ],
+  [
+   24.25,
+   "real/clock",
+   0.4
+  ],
+  [
+   24.3,
+   "ding",
+   0.55
+  ],
+  [
+   25.35,
+   "real/swoosh",
+   0.6
+  ],
+  [
+   26.85,
+   "real/whoosh",
+   0.7
+  ],
+  [
+   27.85,
+   "real/whoomp",
+   0.9
+  ],
+  [
+   28.0,
+   "real/chipbag",
+   0.6
+  ],
+  [
+   31.7,
+   "real/bubble",
+   0.4
+  ]
+ ],
+ "postAt": "2027-01-20T23:00:00Z"
+}
