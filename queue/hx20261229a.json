@@ -1,0 +1,303 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261229a",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 31,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Oil or water? The last one gets HUGE 🐻",
+ "caption": "Send this to your friend who is team oil.",
+ "description": "Send this to your friend who is team oil. Music: \"Also Sprach Zarathustra\" Kevin MacLeod (incompetech.com), CC BY 3.0",
+ "hashtags": [
+  "#oilorwater",
+  "#animation",
+  "#funny",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "oil or water",
+  "gummy bear",
+  "funny animation",
+  "roblox animation"
+ ],
+ "segments": [
+  {
+   "pause": 8.0
+  },
+  {
+   "pause": 8.6
+  },
+  {
+   "pause": 9.6
+  },
+  {
+   "pause": 6.8
+  }
+ ],
+ "story": [
+  "Two glass pots stand on a garden table: one with OIL, one with WATER. A potato, spaghetti and a red gummy bear wait in a row. Hussly stands beside them and is calmly fishing in the water pot.",
+  "Potato: in oil it becomes golden fries and the farmer loves it. In water it is a plain boiled potato. Meh. Oil 1.",
+  "Spaghetti: in oil it becomes a spiky ball that hurts his cheeks. In water it becomes soft yummy noodles. Water 1.",
+  "Gummy bear: in oil it melts into sticky red goo. In water it grows into a giant gummy bear. The farmer hugs it and bites its ear. Water wins.",
+  "Hussly's rod bends. He pulls a huge fish out of the little water pot. The fish swallows the giant gummy bear and dives back into the pot. The farmer cries and Hussly just keeps fishing."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 3.6,
+   "text": "Oil or water?"
+  },
+  {
+   "from": 3.6,
+   "to": 15.1,
+   "text": "OIL 1 : 0 WATER"
+  },
+  {
+   "from": 15.1,
+   "to": 24.0,
+   "text": "OIL 1 : 1 WATER"
+  },
+  {
+   "from": 24.0,
+   "to": 29.5,
+   "text": "OIL 1 : 2 WATER"
+  },
+  {
+   "from": 29.5,
+   "to": 31.4,
+   "text": "FISH WINS",
+   "color": "red"
+  }
+ ],
+ "song": "whistle",
+ "songs": [
+  [
+   0,
+   "whistle",
+   "cute"
+  ],
+  [
+   1.6,
+   "metal",
+   "big"
+  ],
+  [
+   5.0,
+   "whistle",
+   "cute"
+  ],
+  [
+   9.7,
+   "metal",
+   "big"
+  ],
+  [
+   13.0,
+   "ukulele",
+   "cute"
+  ],
+  [
+   18.4,
+   "metal",
+   "big"
+  ],
+  [
+   21.8,
+   "space",
+   "big",
+   6.2
+  ],
+  [
+   26.2,
+   "ukulele",
+   "cute"
+  ],
+  [
+   28.1,
+   "pirate",
+   "big"
+  ]
+ ],
+ "sfx": [
+  [
+   1.2,
+   "real/swoosh",
+   0.55
+  ],
+  [
+   1.55,
+   "real/sizzle",
+   0.6
+  ],
+  [
+   3.4,
+   "real/crunch",
+   0.8
+  ],
+  [
+   3.6,
+   "ding",
+   0.5
+  ],
+  [
+   5.05,
+   "real/bubble",
+   0.7
+  ],
+  [
+   6.6,
+   "real/chew",
+   0.8
+  ],
+  [
+   9.3,
+   "real/swoosh",
+   0.55
+  ],
+  [
+   9.65,
+   "real/sizzle",
+   0.6
+  ],
+  [
+   10.25,
+   "real/popcorn",
+   0.55
+  ],
+  [
+   11.4,
+   "real/crunch",
+   0.9
+  ],
+  [
+   13.05,
+   "real/bubble",
+   0.7
+  ],
+  [
+   14.7,
+   "real/chew",
+   0.8
+  ],
+  [
+   15.1,
+   "ding",
+   0.5
+  ],
+  [
+   18.0,
+   "real/swoosh",
+   0.55
+  ],
+  [
+   18.35,
+   "real/sizzle",
+   0.6
+  ],
+  [
+   18.95,
+   "splat",
+   0.7
+  ],
+  [
+   22.25,
+   "real/boing",
+   0.8
+  ],
+  [
+   23.45,
+   "real/boing2",
+   0.6
+  ],
+  [
+   24.0,
+   "ding",
+   0.5
+  ],
+  [
+   24.55,
+   "real/bite",
+   0.9
+  ],
+  [
+   28.1,
+   "real/pour",
+   0.9
+  ],
+  [
+   29.45,
+   "real/bite",
+   0.9
+  ],
+  [
+   30.5,
+   "splat",
+   0.7
+  ]
+ ],
+ "calls": [
+  [
+   0.1,
+   "Potato!",
+   "say"
+  ],
+  [
+   3.65,
+   "Mmm, so good!",
+   "react"
+  ],
+  [
+   6.9,
+   "Meh.",
+   "react"
+  ],
+  [
+   8.1,
+   "Spaghetti!",
+   "say"
+  ],
+  [
+   11.55,
+   "Ouch! Ouch!",
+   "react"
+  ],
+  [
+   15.0,
+   "Yummy!",
+   "react"
+  ],
+  [
+   16.7,
+   "Gummy bear!",
+   "say"
+  ],
+  [
+   20.5,
+   "Eww!",
+   "react"
+  ],
+  [
+   23.0,
+   "Whoa!",
+   "react"
+  ],
+  [
+   26.2,
+   "Water wins!",
+   "react"
+  ],
+  [
+   29.7,
+   "My bear!",
+   "react"
+  ]
+ ],
+ "postAt": "2026-12-30T16:00:00Z"
+}
