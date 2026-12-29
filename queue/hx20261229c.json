@@ -1,0 +1,223 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261229c",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 31,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "How toast is made 🍞",
+ "caption": "Send this to the friend who always burns the toast.",
+ "description": "Send this to the friend who always burns the toast.",
+ "hashtags": [
+  "#toast",
+  "#animation",
+  "#funny",
+  "#hussly",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "how toast is made",
+  "tiny workers",
+  "burnt toast",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 2.7
+  },
+  {
+   "pause": 3.7
+  },
+  {
+   "pause": 5.0
+  },
+  {
+   "pause": 3.0
+  },
+  {
+   "pause": 5.4
+  },
+  {
+   "pause": 3.6
+  },
+  {
+   "pause": 4.8
+  }
+ ],
+ "story": [
+  "A red toaster with an open glass front stands on the kitchen table. Inside live two tiny workers with flamethrowers, one with a yellow helmet and one with a red helmet. The farmer asks for golden toast and drops a slice in.",
+  "The yellow worker gently toasts the bread golden and is proud. The red worker wants it darker and blasts it.",
+  "They argue: golden or more fire. Both use their flamethrowers at full power and the toaster fills with fire.",
+  "The toast pops out as a black piece of charcoal. The farmer bites it, gets soot on his cheeks and says ew.",
+  "Hussly, who sat beside an empty white canvas the whole time, takes the black toast and draws with it like charcoal: a beautiful portrait of the farmer.",
+  "The farmer is amazed, then happily holds a whole stack of bread and asks for extra black. The red worker cheers."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 26.4,
+   "text": "How toast is made"
+  }
+ ],
+ "song": "banjo",
+ "turn": [
+  19.6,
+  "piano"
+ ],
+ "calls": [
+  [
+   0.15,
+   "Golden, please!",
+   "say"
+  ],
+  [
+   4.7,
+   "Ahh, golden.",
+   "react"
+  ],
+  [
+   6.6,
+   "Darker!",
+   "react"
+  ],
+  [
+   9.1,
+   "No! Golden!",
+   "react"
+  ],
+  [
+   11.5,
+   "More fire!",
+   "react"
+  ],
+  [
+   14.3,
+   "Uh oh.",
+   "react"
+  ],
+  [
+   18.25,
+   "Ew, ew, ew!",
+   "react"
+  ],
+  [
+   23.3,
+   "Whoa! That's me!",
+   "react"
+  ],
+  [
+   24.85,
+   "Extra black, please!",
+   "say"
+  ]
+ ],
+ "sfx": [
+  [
+   0.02,
+   "real/ignite",
+   0.55
+  ],
+  [
+   1.75,
+   "real/swoosh",
+   0.45
+  ],
+  [
+   2.3,
+   "real/clang",
+   0.55
+  ],
+  [
+   6.85,
+   "real/ignite",
+   0.7
+  ],
+  [
+   7.0,
+   "real/whoomp",
+   0.7
+  ],
+  [
+   9.0,
+   "real/boing",
+   0.35
+  ],
+  [
+   11.9,
+   "real/ignite",
+   0.7
+  ],
+  [
+   12.6,
+   "real/whoomp",
+   0.9
+  ],
+  [
+   14.1,
+   "rumble",
+   0.4
+  ],
+  [
+   16.2,
+   "ding",
+   0.8
+  ],
+  [
+   16.25,
+   "real/boing2",
+   0.55
+  ],
+  [
+   16.85,
+   "pop",
+   0.5
+  ],
+  [
+   17.8,
+   "real/crunch",
+   0.9
+  ],
+  [
+   19.15,
+   "real/swoosh",
+   0.5
+  ],
+  [
+   21.0,
+   "swish",
+   0.7
+  ],
+  [
+   21.55,
+   "swish",
+   0.7
+  ],
+  [
+   22.1,
+   "swish",
+   0.7
+  ],
+  [
+   23.15,
+   "real/chimes",
+   0.6
+  ],
+  [
+   25.05,
+   "pop",
+   0.55
+  ],
+  [
+   27.0,
+   "real/ignite",
+   0.6
+  ]
+ ],
+ "postAt": "2027-01-21T23:00:00Z"
+}
