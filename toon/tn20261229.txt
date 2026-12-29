@@ -1,0 +1,208 @@
+{"title": "What If You Were a God Raised by Normal Parents?", "speed": 1.04, "tags": ["what if", "god", "parents", "animation", "story"], "categoryId": "27", "hashtags": ["#whatif", "#animation", "#god"], "thumb": {"layout": "object", "a": "put it", "b": "back.", "color": "#141c52", "cast": "#glow@1110,560*1.6 hero@1100,1500*2.25:sad:sad:-.3 #moon@1530,520*1.6 mom@420,1010*.9:angry:point:.8!"}, "description": "What if you were a god raised by normal parents? It's the middle of the night, you're taller than the door, you're glowing, you're holding the moon, and your mom is telling you to put it back.\n\nTwo bakers found you in a basket and decided one thing: you would never know why the sky clears when you laugh. Twelve years of bad goose impressions, one secret notebook and one drought summer later, a man in a white suit walks down a staircase of light to take you home.\n\nWould you want to be a god raised by normal parents? Tell us in the comments.\n\nIs any of this real? The facts in this episode:\n- The smell of rain on dry ground is called petrichor. Two Australian scientists named it in 1964. Wikipedia, \"Petrichor.\"\n- Moonlight is sunlight bouncing off the Moon, which is about 384,000 kilometres away. Wikipedia, \"Moonlight\" and \"Lunar distance.\""}
+---
+=street night day=DAY_4,390
+You're taller than your front door, you're glowing, and you're holding the moon. | w | #glow@1100,450*1.5 hero@1100*1.6:sad:sad:-.3 #moon@1420,400*1.1 mom@500:angry:point:.8 | Sboom.15
+MOM: Put it back. | c500 | | H.4
+You look at your feet. You look very sorry. | c1100 | | H.3
+You're a god. | m1100 | | Sriser.1
+She's a baker who is five foot three. | m500 | | 
+And she is winning. | w | | H.3
+To understand the moon, you have to go back to a rainy Tuesday, and a basket. | i1420,400,1.5 | | Swhoosh.1
+=street night day=DAY_1
+It's four in the morning. It has rained for nine days. | w | #rain@960,540 #sign=BAKERY@1500,330 #basket@900,850 | Swhoosh.1
+Your mom opens the bakery door to check the weather. | m400 | #rain@960,540 #sign=BAKERY@1500,330 mom@400:neutral:hips:.6 #basket@900,850 | Screak.2
+And there you are, on the step. | i900,800,2.4 | #rain@960,540 hero@900,860*.34:neutral:idle #basket@900,850 | Spop.2
+No note. Well, one note. It says, back in twelve years. | i960,540,1.3 | #note=BACK_IN/12_YEARS@960,540*1.3 | Spaper.3
+Remember that. | c400 | #rain@960,540 mom@400:scared:idle:.6 #basket@900,850 hero@900,860*.34:neutral:idle | H.3
+Your dad comes out in his socks. He makes the face he makes at burnt bread. | m1200 | #rain@960,540 mom@700:scared:idle:.5 shopkeeper@1200:shock:panic:-.5 #basket@950,850 hero@950,860*.34:neutral:idle
+SHOPKEEPER: That's a baby. | c1200 | | 
+MOM: That's a wet baby. Pick it up. | c700 | mom@700:angry:point:.6 shopkeeper@1200:scared:idle:-.5 #basket@950,850 hero@950,860*.34:neutral:idle #rain@960,540 | 
+He picks you up and does the only thing he knows. A goose. | m1000 | #rain@960,540 shopkeeper@1000:happy:carry:.3 hero@1100,800*.3:neutral:idle mom@550:neutral:cross:.6 | 
+SHOPKEEPER: Honk. | c1000 | | H.3 Spop.2
+You laugh. | i1100,690,3.2 | shopkeeper@1000:happy:carry:.3 hero@1100,800*.3:happy:cheer | Sding.15
+And the rain stops. All of it, at once, like somebody shut a tap. | w | #cloud=sun@1400,200 shopkeeper@1000:shock:carry:.3 hero@1100,800*.3:happy:cheer mom@550:shock:idle:.6 | Swhoosh.15 H.4
+Your parents stare at the sky. Then at you. Then at each other. | m800 | #cloud=sun@1400,200 shopkeeper@950:scared:carry:-.5 hero@1050,800*.3:happy:idle mom@600:scared:idle:.6
+=kitchen day=DAY_1
+By sunrise, your mom has made a rule. | w2 | mom@700:angry:point:.5 shopkeeper@1250:neutral:idle:-.5 #table@960,980 #basket@960,812 hero@960,830*.3:neutral:idle
+MOM: We never, ever tell this kid why. | c700 | | H.4 Sboom.1
+SHOPKEEPER: Why what? | c1250 | | 
+MOM: Exactly. | c700 | mom@700:smug:cross:.5 shopkeeper@1250:neutral:idle:-.5 #table@960,980 #basket@960,812 hero@960,830*.3:neutral:idle
+She starts a notebook. A date, the weather, and one little letter. | i960,540,1.3 | #note=DAY_1/SUN/J@960,540*1.4 | Spaper.3
+=kitchen day=DAY_120
+Babies start to laugh at around three or four months old. You start with everything. | m960 | #table@960,980 hero@960,830*.34:happy:cheer mom@500:shock:idle:.5 shopkeeper@1420:happy:holdout:-.5+pigeon
+You laugh at a spoon. Sun. | i960,700,2.2 | #table@960,980 hero@960,830*.34:happy:cheer #cloud=sun@1150,650*.35 | Sding.1
+You sneeze, and laugh at your own sneeze. Sun. | c960 | | Spop.2
+You cry about a sock. Hail. | w2 | #table@960,980 hero@960,830*.34:sad:panic #snow@960,400 mom@500:scared:panic:.5 shopkeeper@1420:scared:panic:-.5 | Srumble.15 shake
+=beach day=DAY_1,461
+By age four, you think every family has weather like yours. | w | #cloud=sun@1450,200 hero@760*.6:happy:cheer mom@400:neutral:hips:.6 shopkeeper@1200:happy:wave:-.5 | Swhoosh.1
+Dad has a job no one has given him. Every morning, one joke. | m1200 | hero@760*.6:neutral:idle:.6 shopkeeper@1200:smug:point:-.6
+SHOPKEEPER: Why did the bread go to the doctor? | c1200 | | 
+HERO: Why? | c760 | | 
+SHOPKEEPER: It felt crummy. | c1200 | | H.3
+It is a terrible joke. You fall over laughing. | w2 | hero@760*.6:happy:cheer:.4 shopkeeper@1200:smug:hips:-.5 mom@400:sad:idle:.6 #cloud=sun@1500,230 | Sding.12
+Dad never laughs at his own jokes. Not once. Remember that too. | c1200 | hero@760*.6:happy:idle:.6 shopkeeper@1200:neutral:idle:-.5 | H.3
+=living day=DAY_1,900
+Your mom has rules for this. Rule one, no sad movies before a picnic. | w2 | mom@650:neutral:point:.6 hero@1200*.62:neutral:sit:-.4 #chair@1200,960 | Swhoosh.1
+Rule two, no tickling during the neighbor's laundry. She never says why. | m650 | mom@650:smug:cross:.6 hero@1200*.62:neutral:sit:-.4 #chair@1200,960
+When you get chicken pox, it rains for a week. Dad does jokes all seven days. | w | #rain@960,540*.5 shopkeeper@700:happy:panic:.5 hero@1200*.62:sad:sit:-.4 #chair@1200,960 | Srumble.1
+On day five he's out of jokes, so he reads you the flour bill in a duck voice. | m700 | shopkeeper@700:happy:holdout:.5+paper hero@1200*.62:sad/happy:sit:-.4 #chair@1200,960 | Spop.2
+=class day=DAY_2,190
+At six, you learn about clouds. | w | teacher@420:happy:point:.5 #desk@1000,940 hero@1000*.66:neutral:idle crowd:4@1300-1800:neutral | Swhoosh.1
+Your teacher says rain comes when tiny drops bump together and get too heavy. | m420 | teacher@420:happy:holdout:.5+paper hero@1000*.66:neutral:idle:-.5 #desk@1000,940
+You put up your hand. | m1000 | teacher@420:neutral:idle:.5 hero@1000*.66:happy:wave #desk@1000,940
+HERO: Or when somebody's sad about a sock. | c1000 | | H.3
+The whole class laughs. You laugh too, and the sun comes out so hard the blinds melt. | w2 | teacher@420:shock:panic:.5 hero@1000*.66:happy:cheer crowd:4@1300-1800:happy #cloud=sun@900,200*1.4 #desk@1000,940 | Sboom.15
+At pickup, Mom says it's a faulty blind. | m600 | mom@600:smug:cross:.5 teacher@1200:shock:idle:-.5 hero@900*.66:neutral:idle
+She says it so firmly that the teacher apologizes to the blind. | c1200 | | H.3
+=bedroom night day=DAY_2,191
+At night, you ask her. | w2 | #bed@900,960 hero@760,1120*.66:neutral:lie #blanket@900,960^ mom@1400:neutral:idle:-.6
+HERO: Am I weird? | c760 | | 
+She thinks about it for a long time. | c1400 | #bed@900,960 hero@760,1120*.66:neutral:lie #blanket@900,960^ mom@1400:sad:idle:-.6 | H.4
+MOM: You leave wet towels on the floor. That's very normal. | m1400 | #bed@900,960 hero@760,1120*.66:neutral:lie #blanket@900,960^ mom@1400:smug:point:-.6
+That is all you get. For six more years. | w | | 
+=street day=DAY_2,920
+Then comes the drought summer. Sixty-one days without rain. | w | #cloud=sun@960,200*1.6 hero@800*.72:sad:sad farmer@1300:sad:sad:-.4 mom@420:sad:idle:.4 | Swhoosh.1
+The wheat turns brown. No wheat, no flour. No flour, no bakery. | m1300 | farmer@1300:scared:holdout:-.4+paper=! mom@850:scared:idle:.5
+The whole town is praying for clouds. | w | crowd:7@200-800:sad farmer@1100:sad:idle:-.4 crowd:5@1350-1800:sad #cloud=sun@960,180*1.6
+=kitchen day=DAY_2,920
+And what does your dad do at breakfast? | c960 | #cloud=sun@1500,250 shopkeeper@960:happy:idle | H.4
+The goose. | m960 | #cloud=sun@1500,250 shopkeeper@960:happy:panic hero@500*.72:neutral:idle:.6 | 
+SHOPKEEPER: Honk! | c960 | | Spop.2
+You laugh until juice comes out of your nose. The sun gets even brighter. | w2 | shopkeeper@1100:happy:panic:-.5 hero@700*.72:happy:cheer:.4 mom@1500:angry:hips:-.6 #cloud=sun@400,250*1.5 #drop=juice@780,900*.7 | Ssplash.15
+MOM: Are you out of your mind? | c1500 | | 
+SHOPKEEPER: Sorry. Forgot. | c1100 | shopkeeper@1100:scared:idle:.5 mom@1500:angry:point:-.6 | 
+You think he's just a bit silly. | m1100 | shopkeeper@1100:happy:wave hero@700*.72:happy:idle:.5 | 
+Keep that goose in mind. | i1100,500,2.2 | | H.3 Sriser.08
+=kitchen day=DAY_3,285
+At nine, you ask Dad why he tries so hard. | w2 | hero@700*.75:neutral:idle:.6 shopkeeper@1250:neutral:reach:-.5 #table@960,980^ #dishes@960,810 | Swhoosh.1
+SHOPKEEPER: When I was little, nobody in my house laughed much. | c1250 | shopkeeper@1250:sad:idle:-.5 | H.3
+SHOPKEEPER: Then somebody left one on my step. | c1250 | shopkeeper@1250:happy:idle:-.5 | H.4
+HERO: One what? | c700 | hero@700*.75:neutral:idle:.6 |
+SHOPKEEPER: Honk. | c1250 | shopkeeper@1250:smug:idle:-.5 | Spop.2
+=living day=DAY_4,370
+Eleven years and eleven months in, you're looking for tape. | w | hero@900*.82:neutral:reach:.4 | Swhoosh.1
+You find the notebook. | i960,640,2 | #table@960,858 #note=WEATHER@960,640*.7 | Spaper.3
+There are four thousand, three hundred and seventy lines. | m900 | hero@900*.82:neutral:holdout+paper
+Every one has the weather. And almost every one has a J. | i960,540,1.3 | #note=SUN___J/SUN___J/SUN___J/SUN___J@960,540*1.5 | Spaper.3
+J for joke. | c900 | hero@900*.82:shock:holdout+paper | H.4
+Next to some days, Mom has written, town fair. Next to others, bread stall, big weekend. | i960,540,1.3 | #note=SUN___J/TOWN_FAIR/SUN___J/BREAD_STALL@960,540*1.4
+Your stomach drops. | c900 | hero@900*.82:scared:idle | Sboom.12
+You were never funny. You were never just happy. You were a weather button. | m900 | hero@900*.82:sad:sad | H.4
+But that's not the weird part. | c900 | hero@900*.82:angry:idle | 
+The weird part is what happens when you try to fake it. | w2 | hero@900*.82:neutral:idle mom@1300:happy:wave:-.5
+=kitchen day=DAY_4,371
+Breakfast. Dad does the goose. | w2 | shopkeeper@1250:happy:panic:-.5 hero@700*.82:neutral:cross:.5 #table@960,980^ | Swhoosh.1
+You make the laugh noise. Ha. Ha. Ha. | c700 | shopkeeper@1250:happy:idle:-.5 hero@700*.82:smug/neutral:cross:.5 #table@960,980^
+A small black cloud appears over the toaster. | i960,300,1.6 | #cloud=dark@960,300*.8 | Srumble.2
+It rains on the butter. | w2 | #cloud=dark@960,230 #rain@960,540*.6 shopkeeper@1250:shock:idle:-.5 hero@700*.82:neutral:cross:.5 mom@1600:shock:idle:-.6 #table@960,980^ | Ssplash.2
+Your dad looks at the butter. Then he looks at you, and his face falls. | c1250 | shopkeeper@1250:sad:idle:-.5 | H.4
+SHOPKEEPER: You didn't like the goose? | m1250 | | 
+HERO: I know about the J. | c700 | hero@700*.82:angry:point:.6 shopkeeper@1250:scared:idle:-.5 #table@960,980^ | H.4 Sboom.15
+Mom drops a whole tray of rolls. | w | hero@700*.82:angry:cross:.5 shopkeeper@1250:scared:idle:-.5 mom@1550:shock:panic:-.6 #dishes@1500,900 | Sboom.2 shake
+MOM: Sweetheart, it isn't what you think. | m1550 | | 
+HERO: Then what is it? | c700 | | 
+She opens her mouth. And she closes it again. | c1550 | mom@1550:sad:idle:-.6 | H.4
+Twelve years of not telling is a hard habit to stop. | m1550 | | 
+HERO: Fine. No more laughing. | m700 | hero@700*.82:angry:cross:.5 | H.3
+=class day=DAY_4,374
+At school, your friends try to help. | w | hero@960*.82:neutral:cross girl@500:happy:wave:.6 friend@1420:happy:cheer:-.6 | Swhoosh.1
+One falls off a chair on purpose. It's a really good fall. | m1420 | hero@960*.82:neutral:cross:.5 friend@1420:shock:panic:-.6 #chair=wood@1600,930~50 | Sboom.15
+You don't even blink. You are a locked door. | c960 | hero@960*.82:neutral:cross | H.4
+=street day=DAY_4,377
+You're very good at it. | w | hero@900*.82:angry:walk:.2 #cloud=dark@960,160*1.4 #rain@960,540 | Swhoosh.1 Srumble.1
+Six days of rain. No smile. Not even when a dog sneezes. | m900 | hero@900*.82:neutral:idle #rain@960,540 #doodledog=sleep@1300,850
+Rain on dry ground has a smell, and the smell has a name. Petrichor. | i960,900,1.8 | #rain@960,540 #drop=water@900,990 #drop=water@1150,970*.7
+Two Australian scientists named it in 1964. After six days, nobody enjoys it. | w2 | #rain@960,540 crowd:6@200-1720:sad #cloud=dark@960,170*1.4
+=kitchen day=DAY_4,380
+Your dad keeps trying. He wears a bucket. | m1000 | shopkeeper@1000:happy:cheer #bucket@1000,455~180^ hero@450*.82:neutral:cross:.6 | 
+He does the goose, the duck, and something he says is a walrus. | w2 | shopkeeper@1100:happy:panic:-.5 hero@550*.82:neutral:cross:.5 #pillows@1500,900
+Nothing. | c550 | hero@550*.82:neutral:cross:.5 | H.4
+You go to your room. Behind you, very quietly, he says honk. | m1100 | shopkeeper@1100:sad:sad:-.4 | H.5
+=street night day=DAY_4,383
+Your twelfth birthday. At sunset, you start to glow. | w | #glow@960,590*.9 hero@960*.82:shock:panic #cloud=dark@1500,180 | Sriser.15
+Then you grow. One inch a second. | w | #glow@960,500*1.4 hero@960*1.4:scared:panic | Sriser.15 shake
+Something comes down through the clouds. Stairs, made of light. | w | #beam@1400,850 hero@600*1.4:shock:idle:.6 | Sboom.2
+A man in a white suit walks down them, checking a list. | m1400 | #beam@1400,850 hero@600*1.4:shock:idle:.6 doctor@1400:neutral:walk:-.4>1200 | Swhoosh.1
+DOCTOR: Twelve years. Right on time. My name is Orrin. I've come to take you home. | c1200 | #beam@1400,850 hero@600*1.4:shock:idle:.6 doctor@1200:happy:holdout:-.5+paper | 
+HERO: I am home. | c600 | | 
+DOCTOR: Are you? Up there, nobody needs anything from you. | m1200 | #beam@1400,850 hero@600*1.4:sad:idle:.6 doctor@1200:smug:point:-.6 | H.3
+Nobody needs anything. After this week, that sounds wonderful. | c600 | | H.3
+Mom runs out with a birthday cake. | w | #beam@1400,850 doctor@1200:neutral:idle:-.6 hero@850*1.4:sad:idle:.5 mom@150:scared:carry:.6>420 | Swhoosh.15
+MOM: Wait. You haven't had cake. | c420 | #cake=12@530,720*.8 mom@420:scared:carry:.6 | 
+You look at her. You think about the notebook. And you climb. | w2 | #beam@1400,850 hero@1350,700*.9:sad:walk:.3 doctor@1500,600:neutral:walk:.3 mom@420:sad:sad:.8 | Swhoosh.1
+=sky day=DAY_4,384
+It's perfect up there. Gold pillars. Soft floor. Sun all day, every day. | w | #cloud=sun@960,200 hero@700*.82:happy:cheer doctor@1200:neutral:idle:-.5 | Sding.15
+Nobody asks you to take out the trash. | m700 | hero@700*.82:happy:hips:.3 | 
+DOCTOR: You're the Keeper of the Sky. You'll never feel a sock again. | m1200 | hero@700*.82:neutral:idle:.5 doctor@1200:happy:holdout:-.5+medal
+You tell him a joke. The bread one. | c700 | hero@700*.82:happy:point:.5 doctor@1200:neutral:idle:-.5 | 
+HERO: It felt crummy. | c700 | | H.4
+Orrin writes something down. | c1200 | doctor@1200:neutral:holdout:-.5+paper | Stick.2
+DOCTOR: We don't laugh up here. It makes a mess. | m1200 | doctor@1200:neutral:idle:-.5 hero@700*.82:sad:idle:.5 | H.4
+Then you ask what a Keeper of the Sky does all day. | w2 | hero@700*.82:happy:idle:.5 doctor@1200:neutral:idle:-.5 |
+DOCTOR: You sit. | m1200 | doctor@1200:happy:point:-.5 #chair@450,930 |
+HERO: And then? | c700 | hero@700*.82:neutral:idle:.5 |
+DOCTOR: Then you carry on sitting. The last Keeper did it for nine hundred years. | c1200 | doctor@1200:smug:cross:-.5 | H.4
+=sky day=DAY_4,386
+By day three, the sun has not moved. | w | #cloud=sun@960,220*1.3 hero@960*.82:neutral:sit | Stick.2
+You've counted the pillars eleven times. | c960 | hero@960*.82:sad:sit | 
+Then you find a hole in the clouds. Straight down is one little bakery. | m760 | hero@760*.82:neutral:reach:.6 | Swhoosh.1
+=street night day=DAY_4,386
+It's raining down there. Your dad is standing under your window. | w | #rain@960,540 #sign=BAKERY@1500,330 shopkeeper@700:neutral:idle | Srumble.1
+Your window is empty. He can see that. | i960,400,1.4 | #rain@960,540 #sign=BAKERY@1500,330 shopkeeper@700:sad:idle | H.3
+SHOPKEEPER: Why did the cloud stay home? | c700 | | 
+He waits, the way he always waits. | m700 | | H.5
+SHOPKEEPER: It was feeling under the weather. | c700 | | H.3
+The rain keeps falling. Of course it does. You can't hear him. | w | #rain@960,540 #sign=BAKERY@1500,330 shopkeeper@700:sad:sad mom@350:sad:idle:.6 | 
+He tells another one anyway. | m700 | #rain@960,540 shopkeeper@700:happy:wave mom@350:sad:idle:.6
+You watch Mom come out with an umbrella. She holds it over him, not herself. | w2 | #rain@960,540 shopkeeper@750:sad:idle mom@950:sad:holdout:-.4 #umbrella@850,600*.5 | H.4
+MOM: Come inside. He can't hear you. | c950 | |
+SHOPKEEPER: He might. | c750 | | H.6
+=sky day=DAY_4,386
+And there it is. The thing that doesn't fit. | c960 | hero@960*.82:shock:idle | Sboom.15
+If he only wanted sunshine, why is he telling jokes to an empty window? | m960 | | H.4
+And why did he honk in the drought? | c960 | | H.5 Sding.12
+The one summer when sun was the worst thing in the world. | w2 | #note=DROUGHT/SUN___J@960,330*.8 hero@960*.82:shock:idle | Spaper.3
+He wasn't pushing a weather button. He forgot the weather. | m960 | hero@960*.82:sad/happy:idle | 
+He just likes the noise you make. | c960 | hero@960*.82:happy:idle | H.6
+HERO: I want to go home. | m760 | hero@760*.82:angry:point:.6 doctor@1250:shock:idle:-.5 | Swhoosh.1
+DOCTOR: Home is where a god belongs. | c1250 | doctor@1250:smug:cross:-.5 | 
+HERO: Great. Then move. | c760 | | H.3
+=kitchen night day=DAY_4,390
+You land in the kitchen. Mom is asleep on the table, on top of the notebook. | w2 | hero@600*.82:neutral:idle:.6 #chair=wood@1200,960 mom@1200:sad:sit #table@1150,980^ #paper@950,790^ | Screak.2
+It's open to page one. You've never looked at page one. | i960,540,1.3 | #note=DAY_1/RAIN_STOPPED@960,540*1.3 | Spaper.3
+Under the weather, very small, she wrote this. | i960,540,1.45 | #note=Never_tell_him./He'll_think/he_has_to.@960,540*1.4 | H.6
+Has to be happy. Every day. For the farmers, the fair, the whole sky. | c600 | hero@600*.82:sad:idle:.6 | 
+She spent twelve years being suspicious about blinds, so you could be in a bad mood. | m1100 | hero@700*.82:sad:reach:.6 #chair=wood@1200,960 mom@1200:neutral:sit #table@1150,980^ | H.4
+Mom wakes up. | c1200 | hero@700*.82:sad:idle:.6 #chair=wood@1200,960 mom@1200:shock:sit:-.6 #table@1150,980^ | Spop.2
+HERO: You could've just told me. | c700 | | 
+MOM: And have you smiling with a stomach ache? No. | m1200 | hero@700*.82:sad:idle:.6 #chair=wood@1200,960 mom@1200:sad:sit:-.6 #table@1150,980^
+MOM: You're allowed to rain. | c1200 | | H.6
+So you do. You cry all over her apron, and outside it pours. | w2 | #rain@960,540 hero@850*.82:sad:sad:.6 mom@1000:sad:reach:-.6 | Ssplash.15
+No one runs to do a goose. It's fine. | m920 | | H.4
+HERO: Where's Dad? | c850 | hero@850*.82:neutral:idle:.6 mom@1000:neutral:point:-.6 | 
+=street night day=DAY_4,390
+Still under the window. Soaked. His voice is almost gone. | w | #rain@960,540 shopkeeper@700:sad:sad | Srumble.1
+He's had a very bad week. Now you want to hear HIM laugh. | m700 | #rain@960,540 shopkeeper@700:sad:idle hero@1400*.82:neutral:idle:-.6 | 
+You have never once managed it. | c1400 | | H.3
+So you think big. You start to glow, and you start to grow. | w | #glow@1150,450*1.4 hero@1150*1.6:smug:hips:-.3 shopkeeper@500:shock:idle:.6 | Sriser.15
+The moon is about 384,000 kilometers away. Today that's an arm's length. | w | #glow@1100,450*1.5 hero@1100*1.6:happy:reach:.4 #moon@1560,220 shopkeeper@450:shock:idle:.6 | Swhoosh.15
+It doesn't make its own light. It's only sunshine, bouncing. | i1560,220,1.8 | #moon@1560,220
+You pull it down, and put it on your head like a tiny baker's hat. | w | #glow@1000,450*1.5 hero@1000*1.6:happy:idle #moon@1000,110*.9 shopkeeper@450:shock:idle:.6 | Spop.3
+HERO: Honk. | c1000 | | H.5 Spop.2
+Your dad stares. His beard starts to shake. | c450 | #glow@1000,450*1.5 hero@1000*1.6:happy:idle #moon@1000,110*.9 shopkeeper@450:shock/happy:idle:.6 | H.4
+And he laughs. A huge, wheezing, goose of a laugh. | m450 | #glow@1000,450*1.5 hero@1000*1.6:happy:cheer #moon@1500,250 shopkeeper@450:happy:panic | Sding.15
+The sky does absolutely nothing. It's the best thing you've ever made happen. | w | #glow@1100,450*1.5 hero@1100*1.6:happy:idle:-.5 #moon@1420,400 shopkeeper@500:happy:cheer | H.4
+Up above, the stairs of light come down again. | w | #beam@1500,850 hero@900*1.6:scared:idle:.5 #moon@900,110*.9 shopkeeper@300:scared:idle:.6 doctor@1500:angry:walk:-.4>1350 | Sboom.2
+DOCTOR: That is the moon. You cannot wear the moon. | m1350 | #beam@1500,850 hero@900*1.6:sad:idle:.5 #moon@900,110*.9 shopkeeper@300:scared:idle:.6 doctor@1350:angry:point:-.6 |
+Then the front door opens. | m500 | #glow@1100,450*1.5 hero@1100*1.6:happy:idle:-.5 mom@500:angry:hips:.6 | Screak.25
+MOM: Do you know what time it is? Put it back. | c500 | #glow@1100,450*1.5 hero@1100*1.6:sad:sad:-.3 #moon@1420,400*1.1 mom@500:angry:point:.8 | 
+You put it back. Slightly crooked. | w | #glow@1100,450*1.5 hero@1100*1.6:sad:reach:.4 #moon@1600,200~25 mom@500:angry:cross:.8 | Stick.2
+Orrin clears his throat. A god, he says, belongs in the sky. | w2 | #beam@1600,850 doctor@1350:smug:holdout:-.6+paper mom@700:angry:hips:.6 hero@1000*.82:scared:idle:.4 | Swhoosh.1
+MOM: Does a god have to do dishes? | c700 | mom@700:neutral:cross:.6 |
+DOCTOR: Certainly not. | c1350 | doctor@1350:smug:idle:-.6 |
+MOM: Then he's not one until Friday. He owes me a week. | m700 | mom@700:angry:point:.6 doctor@1350:shock:idle:-.6 hero@1000*.82:happy:idle:-.4 | H.4
+She hands him a slice of birthday cake. It's a week old. | m1100 | mom@700:smug:holdout:.6+cake doctor@1350:neutral:reach:-.6 hero@1000*.82:happy:idle:.4 |
+He takes one bite. Something happens to his face. | c1350 | doctor@1350:shock:idle:-.6 | H.5
+DOCTOR: Heh. | c1350 | doctor@1350:happy:idle:-.6 | H.4 Spop.2
+It makes a mess. Orrin gets rained on, and asks if he can come back on Fridays. | w | #cloud=dark@1350,250*.8 #drop=water@1350,850 doctor@1350:happy:cheer:-.6 mom@700:happy:hips:.6 hero@1000*.82:happy:cheer:.4 | Ssplash.15
+So, would you want to be a god raised by normal parents? | w2 | #glow@960,590*.9 hero@960*.82:happy:wave mom@560:happy:idle:.5 shopkeeper@1360:happy:wave:-.5 #moon@1500,220*.8 |
