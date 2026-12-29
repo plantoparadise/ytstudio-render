@@ -729,7 +729,20 @@
    "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/6635071b43f4c5cb7704077f6745696c43fd38b2/hx20261228a.mp4",
    "size": 1704383,
    "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/6635071b43f4c5cb7704077f6745696c43fd38b2/hx20261228a.jpg"
+  },
+  {
+   "jid": "hx20261228c_2",
+   "title": "How the printer works 🖨️",
+   "format": "short",
+   "postAt": "2027-01-20T23:00:00Z",
+   "video": "https://github.com/plantoparadise/ytstudio-render/releases/download/hx20261228c_2/video.mp4",
+   "duration": 33.0,
+   "status": "ready",
+   "rendered": "2026-12-29T00:12+00:00",
+   "preview": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/a9acc8447d213ee2a24709176ad1e1735c7fbc15/hx20261228c_2.mp4",
+   "size": 1832618,
+   "poster": "https://raw.githubusercontent.com/plantoparadise/ytstudio-render/a9acc8447d213ee2a24709176ad1e1735c7fbc15/hx20261228c_2.jpg"
   }
  ],
- "updated": "2026-12-28T23:57+00:00"
+ "updated": "2026-12-29T00:12+00:00"
 }
