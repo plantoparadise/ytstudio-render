@@ -1,0 +1,185 @@
+{"title": "What If You Got the POWER of Every Animal You HELPED?", "speed": 1.04, "tags": ["what if", "animal powers", "elephant", "animation", "story"], "categoryId": "27", "hashtags": ["#whatif", "#animation", "#animals"], "thumb": {"layout": "tiny", "a": "i just", "b": "helped..", "place": "yard", "cast": "#elephant@1330,960*1.4 hero@390,1120*1.55:sad:sad:.3! #trunk@404,581*1.55! girl@1750,1020*1.1:shock:point:-.6"}, "description": "What if you got the power of every animal you helped? You give a thirsty elephant one bucket of water, and ten minutes later her nose is on your face.\n\nThe Town Games are on Saturday, a three-time champion wants you to lose, and a referee has to keep inventing rules. A frog, a pigeon and one very small animal you forgot about are about to change who wins.\n\nWould you want the power of every animal you helped? Tell us in the comments.\n\nIs any of this real? The facts in this episode:\n- An elephant's trunk has no bones and can suck up several liters of water at once (about 8). Wikipedia, \"Elephant trunk.\"\n- Many frogs can jump more than ten times their body length. Wikipedia, \"Frog.\"\n- Homing pigeons can find their way home over hundreds of kilometres. Wikipedia, \"Homing pigeon.\"\n- Ants carry many times their body weight and lay scent trails that others follow. Wikipedia, \"Ant\" and \"Trail pheromone.\""}
+---
+=yard
+You helped an elephant, and now you have her nose. | w | #elephant@1330,940 hero@800:sad:sad #trunk@800,645*0.82 crowd:3@120-420:shock | Sboom.15
+It's as long as your arm. It's gray. It's on your face. | c800 | | Sriser.08
+GIRL: Is that your nose? | m400 | girl@420:shock:point:.6 hero@900:sad:idle:-.5 #trunk@888,645*0.82 #elephant@1450,940 | H.3
+And all you did was give her a drink. | m1200 | hero@800:neutral:idle:.6 #trunk@815,645*0.82 #elephant@1330,940 |
+But the elephant isn't the strongest animal in this story. | i1330,560,1.6 | | Swhoosh.1
+On Saturday night, the smallest one will beat her. And you don't even remember helping it. | w | | H.4 Sriser.1
+=street
+Ten minutes ago, you had a normal face. | c700 | hero@700:happy:idle | Swhoosh.15
+It's a hot Wednesday, and a truck has broken down outside your house. | w | #elephant@1400,860*.9 driver@850:sad:idle:.4 hero@420:shock:idle:.5 |
+Inside the truck is Bertha. Bertha is an elephant. | i1330,500,1.5 | | Spop.2
+DRIVER: She's moving to a big park. I can't fix this truck until Sunday. | c850 | | 
+Sunday. Remember that. | c420 | | H.3
+DRIVER: She's really thirsty. Got a bucket? | m850 | driver@850:scared:reach:-.5 hero@420:neutral:idle:.5 #elephant@1400,860*.9 |
+You fill your yellow bucket at the garden tap. | m700 | hero@700:happy:reach:.3 #bucket@880,800 | Ssplash.15
+Something small and red is paddling in it. | i880,735,3.6 | #bucket@880,800 #ant@880,735*.6 hero@700:happy:reach:.3 |
+An ant. You lift it out on a leaf, without even thinking. | i880,720,3 | #bucket@880,800 #ant@940,716*.6 hero@700:neutral:reach:.3 | Spop.1
+That's not important. Forget it. | c700 | hero@700:chill:idle | H.3
+Bertha dips her trunk in the bucket and empties it. | w2 | #elephant@1250,860*.9 #bucket@820,800 hero@560:happy:cheer:.4 driver@1750:happy:idle:-.4 | Ssplash.2
+An elephant's trunk can suck up about eight liters of water in one go. | i880,620,1.6 | |
+And it has no bones at all. It's all muscle. | i860,600,2 | |
+Then Bertha taps you on the nose. | m620 | #elephant@1080,860*.9 hero@640:shock:idle:.5 | Spop.2
+You sneeze. | c640 | #elephant@1080,860*.9 hero@640:scared:panic:.2 | shake Ssplash.15
+And your nose keeps on sneezing. Down, and down, and down. | i640,640,2.2 | hero@640:shock:idle #trunk@640,565*0.82 #elephant@1350,860*.9 | Sriser.15
+DRIVER: Huh. That's new. | c1500 | driver@1500:shock:idle:-.5 hero@700:scared:idle:.5 #trunk@712,565*0.82 | H.4
+=bedroom
+You try everything. | w2 | hero@900:sad:idle #trunk@900,645*0.82 #mirror@1350,620 | Swhoosh.1
+You try hiding it under a blanket. The trunk throws the blanket off. | m900 | hero@900:angry:idle #trunk@900,645*0.82 #mirror@1350,620 #blanket@620,880*.3~25 | Spop.2
+You try pushing it back in. It pushes back. | m900 | hero@900:scared:panic #trunk@900,645*0.82 |
+The worst part is that Saturday is the Town Games. | i960,540,1.6 | #note=TOWN_GAMES/SATURDAY@960,540*1.2 | Spaper.3
+Three rounds, one golden bell, and the whole town watching your face. | c900 | hero@900:sad:sad #trunk@900,645*0.82 | H.3
+=hall
+At school, everybody stares. Except one person, who laughs. | w | hero@800:sad:sad:.3 #trunk@807,645*0.82 girl@1250:happy:hips:-.5 crowd:4@200-520:shock | Swhoosh.1
+This is Tess. Tess has won the Town Games three years in a row. | m1250 | girl@1250:smug:cross:-.5 hero@800:neutral:idle:.5 #trunk@812,645*0.82 #medal@1500,520*1.2 |
+GIRL: Nice nose. Is it slow? Because I'm not. | c1250 | | H.3
+And this is Mr. Pim, the referee. He has been the referee for thirty-one years. | m960 | shopkeeper@960:neutral:holdout+paper hero@420:neutral:idle:.6 #trunk@435,645*0.82 girl@1500:smug:cross:-.6 |
+SHOPKEEPER: I have forty-seven rules. Not one of them is about noses. | c960 | | Spaper.3
+GIRL: Then make one! | c1500 | shopkeeper@960:neutral:holdout:.5+paper hero@420:neutral:idle:.6 #trunk@435,645*0.82 girl@1500:angry:point:-.6 |
+SHOPKEEPER: On Saturday, I only follow what's written. | c960 | shopkeeper@960:smug:holdout+paper hero@420:neutral:idle:.6 #trunk@435,645*0.82 girl@1500:sad:cross:-.6 |
+So you're in. Tess has three golden trophies. You have one ribbon for showing up. | m420 | hero@420:sad:idle:.4 #trunk@430,645*0.82 girl@1500:smug:hips:-.6 #medal@760,620 | H.3
+HERO: It's only until Sunday. | c420 | hero@420:angry:idle:.4 #trunk@430,645*0.82 girl@1500:smug:hips:-.6 |
+GIRL: Great. The games are Saturday. | c1500 | | H.3
+=street
+On the way home, you notice something. | w2 | hero@700:neutral:walk:.4>900 #trunk@710,565*0.82>910 #bucket@1350,800*1.3 | Swhoosh.1
+A frog is stuck at the bottom of an old bucket. The sides are too slippery. | i1350,760,2.4 | #bucket@1350,800*1.3 #frog@1350,740*.7 hero@900:neutral:idle:.5 #trunk@912,565*0.82 | Spop.2
+You tip it over very gently, and the frog hops out. | m1100 | #bucket@1350,800*1.3~80 #frog@1600,850 hero@1100:happy:reach:.5 #trunk@1112,565*0.82 |
+It looks at you. It says one thing. | i1600,800,3.2 | |
+FISH: Ribbit. | i1600,800,3.6 | | H.3
+Then your knees start to tingle. | c1100 | hero@1100:shock:idle #trunk@1100,565*0.82 #frog@1600,850 | Sriser.1
+You take one small step, and you're on the roof. | w | hero@900,420:shock:panic #trunk@900,135*0.82 #frog@1500,850 | Swhoosh.2 shake
+Many frogs can jump more than ten times the length of their own body. | i900,250,1.8 | | 
+You are one hundred and forty centimeters tall. You do the math on the way down. | w | hero@900,520:scared:panic #trunk@900,235*0.82 | Sriser.1
+You land in your own yard, and you're so happy that you croak. | w2 | hero@900:happy:cheer #trunk@900,565*0.82 #frog@1350,850 | Sboom.15
+HERO: Ribbit. | c900 | hero@900:shock:idle #trunk@900,565*0.82 | H.4
+That's the catch. Every animal gives you its best thing, and one of its habits. | m900 | hero@900:neutral:hips #trunk@900,565*0.82 | 
+=kitchen
+By Thursday, you have a theory. You help an animal that really needs it. You get its power. | w2 | hero@800:smug:point:.3 #trunk@807,645*0.82 #table@1200,980 #note=THE_RULE@1200,720*.5 | Swhoosh.1
+So what else is out there? | c800 | hero@800:happy:idle #trunk@800,645*0.82 | 
+=yard
+A pigeon. It has kite string wrapped around both its feet. | i1150,760,2.2 | #pigeon@1150,790 #pencil@1150,860*.3~90 hero@700:neutral:idle:.5 #trunk@712,645*0.82 | Spop.2
+You sit down and untie it, one knot at a time. It takes forty minutes. | m900 | hero@900:chill:sit:.5 #trunk@912,707*0.82 #pigeon@1150,840 |
+Your legs go to sleep. Your trunk holds the other end. | c900 | | H.3
+When the last knot opens, the pigeon bows, and flies off. | w | hero@900:happy:wave:.5 #trunk@912,645*0.82 #pigeon@1350,300*.8 | Swhoosh.15
+Now you always know where everything is. Home. The library. Your left sock. | m900 | hero@900:smug:point:.3 #trunk@907,645*0.82 | Sding.12
+You find your mom's lost phone in four seconds. It was in the fridge. | i960,720,2 | #table@960,858 #phone@960,720*1.3 | Sding.12
+Homing pigeons can find their way home from hundreds of kilometers away. | i1350,260,1.8 | #pigeon@1350,300*.8 hero@900:happy:idle:.5 #trunk@912,645*0.82 | 
+The catch? Your head bobs when you walk. | w2 | hero@500:sad:walk:.4>1100 #trunk@510,645*0.82>1110 | Stick.2
+=gym
+On Friday, you catch Tess in the gym. She's holding a frog. | w2 | girl@900:smug:holdout:.4 #frog@1010,700*.8 #bucket@1400,900 hero@300:shock:idle:.5 #trunk@312,645*0.82 | Swhoosh.1
+She drops it in the bucket. Then she pulls it right back out. | m1200 | girl@1200:happy:reach:.5 #bucket@1400,900 #frog@1400,820*.8 |
+GIRL: There. I saved you. Now give me the legs. | c1200 | girl@1200:smug:holdout:.4 #frog@1310,700*.8 |
+The frog gives her nothing. Except a small puddle in her hand. | i1310,700,2.8 | | Ssplash.1 H.3
+GIRL: It only works for you! | c1200 | girl@1200:angry:point:-.6 hero@500:neutral:idle:.6 #trunk@515,645*0.82 |
+HERO: It only works if it needed help. | c500 | | H.3
+Tess goes very quiet. | c1200 | girl@1200:sad:sad:-.4 hero@500:neutral:idle:.6 #trunk@515,645*0.82 | H.5
+Then she runs across the gym so fast that the flags blow off the wall. | w | girl@200:angry:walk:.5>1750 hero@900:shock:panic #trunk@900,645*0.82 | Sjet.2 shake
+That's not fast for a kid. That's fast for a horse. | c900 | hero@900:shock:idle #trunk@900,645*0.82 | Sboom.15
+GIRL: You think you're the only one? | m1300 | girl@1300:sad:cross:-.5 hero@700:shock:idle:.5 #trunk@712,645*0.82 | H.4
+When she was seven, she found a horse with its leg caught in a fence. | i960,540,1.4 | #note=AGE_7/A_HORSE@960,540*1.2 | Spaper.3
+She held its head and sang to it until help came. And ever since, she's been fast. | m1300 | girl@1300:sad:idle:-.5 hero@700:neutral:idle:.5 #trunk@712,645*0.82 |
+She never told anyone. Not her coach, not even her mom. | c1300 | girl@1300:sad:idle:-.3 hero@700:neutral:idle:.5 #trunk@712,645*0.82 | H.3
+HERO: So you've helped other animals too? | c700 | | 
+GIRL: No. What if I got a nose? | c1300 | | H.3
+She hasn't helped anything in four years. | c1300 | girl@1300:sad:sad:-.3 hero@700:sad:idle:.5 #trunk@712,645*0.82 | 
+GIRL: If I don't win tomorrow, I'm just a girl who's okay at spelling. | c1300 | | H.4
+=gym
+Saturday. Round one is the high jump. The whole town is here. | w | #sign=HIGH_JUMP@960,300 hero@700:neutral:idle #trunk@700,645*0.82 girl@1150:smug:hips:-.3 crowd:5@100-460:happy crowd:3@1450-1850:happy | Sding.15
+Tess goes first. She gallops, jumps, and touches the top of the basketball hoop. | w | girl@960,600:happy:cheer hero@500:shock:idle:.5 #trunk@512,645*0.82 shopkeeper@1550:shock:idle:-.5 | Sjet.15
+SHOPKEEPER: A new record! | c1550 | | Spop.2
+Your turn. You bend your knees. | m700 | hero@700:angry:idle #trunk@700,645*0.82 girl@1150:smug:cross:-.5 |
+You go over the hoop, over the scoreboard, and out through the skylight. | w | hero@960,300:shock:panic #trunk@960,15*0.82 crowd:6@150-700:shock crowd:4@1300-1800:shock | Swhoosh.2 shake
+You come back in through the door, eating a leaf. | w2 | hero@1200:chill:walk:-.4>900 #trunk@1190,645*0.82>890 shopkeeper@400:shock:idle:.6 |
+You're so pleased that you croak into the microphone. | c900 | hero@900:happy:cheer #trunk@900,645*0.82 | Sboom.2
+SHOPKEEPER: Rule forty-eight. No croaking. | c400 | hero@900:neutral:idle:-.5 #trunk@888,645*0.82 shopkeeper@400:angry:holdout:.5+paper | Spaper.3
+You: one. Tess: zero. | w2 | hero@700:smug:hips:.3 #trunk@707,645*0.82 girl@1250:sad:sad:-.3 #sign=1_:_0@960,330 | Sding.15
+The whole town is shouting your name. That has never happened before. | w2 | hero@900:happy:cheer #trunk@900,645*0.82 crowd:5@120-560:happy crowd:5@1350-1800:happy |
+You like it. You like it a lot. | c900 | hero@900:smug:idle #trunk@900,645*0.82 | H.3
+=yard
+Round two. Carry water from the pond and fill a barrel. First full barrel wins. | w | hero@600:neutral:idle #trunk@600,645*0.82 girl@1300:angry:idle #bucket@1520,890 #bucket@820,890 shopkeeper@960:neutral:point | Swhoosh.1
+Tess runs with a bucket in each hand. Back, forth, back, forth. | w | girl@1750:angry:walk:-.5>1100 #bucket@1500,890 hero@500:chill:cross:.4 #trunk@510,645*0.82 | Sjet.1
+You don't run. You've got a hose on your face. | c500 | hero@500:smug:idle #trunk@500,645*0.82 | H.3
+Eight liters. Then eight more. | m700 | hero@700:happy:idle:.5 #trunk=up@712,645*0.82 #bucket@1150,890*1.4 #drop@900,560 #drop@1000,640 | Ssplash.2
+By the time Tess has made three trips, your barrel is almost full. | w2 | hero@600:smug:hips:.3 #trunk@607,645*0.82 girl@1400:scared:carry:-.5 #bucket@860,890*1.5 crowd:4@1600-1850:happy |
+And this is where you make your mistake. | c600 | hero@600:smug:idle #trunk@600,645*0.82 | H.3 Sriser.1
+You want them to cheer louder. So you point your trunk at the sky and blow. | m600 | hero@600:happy:cheer:.2 #trunk=up@605,645*0.82 | Ssplash.2
+It rains on the crowd, on the cake table, and on Mr. Pim. | w | #rain@1300,500 hero@400:shock:idle #trunk=up@400,645*0.82 shopkeeper@1000:angry:idle:-.5 crowd:5@1300-1850:angry #cake@1150,850 | Ssplash.25 shake
+SHOPKEEPER: Rule forty-nine. No watering the referee. Round two goes to Tess. | c1000 | hero@400:sad:sad #trunk@400,645*0.82 shopkeeper@1000:angry:holdout:-.5+paper | Spaper.3
+One to one. | w2 | hero@700:sad:sad #trunk@700,645*0.82 girl@1250:smug:cross:-.3 #sign=1_:_1@960,330 | Sboom.12
+=ditch
+Round three is after dark. A golden bell is hidden in the woods. Find it, and ring it first. | w | hero@500:neutral:idle:.5 #trunk@512,645*0.82 girl@1450:neutral:idle:-.5 shopkeeper@960,930:neutral:point | Swhoosh.1
+Tess is fast. But she doesn't know where the bell is. | m1450 | girl@1450:scared:idle:-.3 |
+You do. Pigeon brain. It's left, then straight, then a big jump. | c500 | hero@500:smug:point:.4 #trunk@510,645*0.82 | Sding.12
+SHOPKEEPER: Go! | c960 | hero@500:angry:idle:.5 #trunk@512,645*0.82 girl@1450:angry:idle:-.5 shopkeeper@960:happy:cheer | Spop.2
+You're halfway there when you hear a crack, and a thump. | w | hero@300:shock:idle:.6 #trunk@315,645*0.82 | Screak.2 Sboom.15 shake
+Tess has run straight into an old ditch, in the dark. | w2 | girl@960,1090:scared:panic hero@300:shock:idle:.6 #trunk@315,645*0.82 | H.3
+GIRL: My ankle. I can't get up. | c960 | girl@960,1090:sad:idle hero@300:neutral:idle:.6 #trunk@315,645*0.82 |
+The bell is thirty steps away. You can see it shine. | i1650,640,2.4 | #moon@1650,640*.25 #glow@1650,640*.5 girl@960,1090:sad:idle | Sding.15
+GIRL: Go on. Ring it. Nobody comes back anyway. | c960 | hero@300:sad:idle:.6 #trunk@315,645*0.82 girl@960,1090:sad:sad | H.5
+You look at the bell. You look at her. | c300 | | H.4
+And you come back. | m500 | hero@300:angry:walk:.6>520 #trunk@315,645*0.82>535 girl@960,1090:shock:idle | Swhoosh.1
+=ditch
+No problem. You have three powers and a very long nose. | w2 | hero@500:smug:hips:.5 #trunk@512,645*0.82 girl@960,1090:neutral:idle |
+Frog legs first. You jump down, grab her, and jump. | m960 | hero@830,1060:angry:carry:.3 #trunk@837,775*0.82 girl@1050,1090:scared:panic | Sriser.08
+Frogs don't carry luggage. You both land back in the mud. | w2 | hero@780,1090:shock:panic #trunk@780,805*0.82 girl@1100,1090:angry:idle | Ssplash.2 shake
+Trunk next. You stand on the edge and pull. | m600 | hero@540:angry:reach:.5 #trunk@552,645*0.82 girl@960,1060:scared:reach:-.5 | Screak.2
+Your nose is strong. But your feet are on wet leaves. | i640,860,1.8 | hero@620:shock:panic #trunk@620,645*0.82 girl@960,1090:shock:idle:-.5 | Swhoosh.15
+And in you go. | w2 | hero@800,1090:sad:idle #trunk@800,805*0.82 girl@1120,1090:sad:idle | Ssplash.15
+Now there are two kids in the hole, and one of them is mostly nose. | w | hero@780,1090:sad:idle #trunk@780,805*0.82 girl@1120,1090:angry:idle | H.3
+The pigeon power knows the way home perfectly. It doesn't care that she can't walk. | c800 | | 
+Then it starts to rain. | w | #rain@960,540 hero@780,1090:sad:idle #trunk@780,805*0.82 girl@1140,1090:sad:idle | Srumble.15
+You sit in that hole for forty minutes. | w2 | | H.6
+You shout until your voice is gone. The town is too far away. | c780 | hero@780,1090:scared:panic #trunk@780,805*0.82 girl@1140,1090:sad:idle #rain@960,540 |
+Tess's teeth are chattering. You wrap your trunk around her like a scarf. | w2 | hero@780,1090:neutral:idle:.6 #trunk@795,805*0.82 girl@1010,1090:neutral:idle:-.5 #rain@960,540 |
+GIRL: You could've had the bell. | c1140 | | 
+HERO: I know. | c780 | | H.3
+GIRL: I wouldn't have come back for you. | c1140 | | H.5
+HERO: You might next time. | c780 | hero@780,1090:happy:idle:.5 #trunk@792,805*0.82 girl@1140,1090:sad:idle:-.5 #rain@960,540 | H.4
+It's the only joke-free thing you say all week. | w | | 
+Because you're not strong enough. Frog, elephant, pigeon. It isn't enough. | c780 | hero@780,1090:sad:sad #trunk@780,805*0.82 girl@1140,1090:sad:sad #rain@960,540 | H.5
+Then something tickles the end of your trunk. | i780,830,2.6 | hero@780,1090:neutral:idle #trunk@780,805*0.82 #ant@822,884*.6 girl@1140,1090:sad:idle | Spop.1
+It's small. It's red. It's soaking wet. | i822,884,5 | | 
+You've met. | c780 | hero@780,1090:shock:idle #trunk@780,805*0.82 #ant@822,884*.6 girl@1140,1090:neutral:idle | H.4 Sding.1
+The bucket. The leaf. The thing that wasn't important. | i960,735,3 | #bucket@960,800 #ant@960,735*.6 | Swhoosh.2
+You saved an ant on Wednesday. So you've had its power since Wednesday. You just never used it. | c780 | hero@780,1090:shock:idle #trunk@780,805*0.82 #ant@822,884*.6 girl@1140,1090:neutral:idle | 
+GIRL: What can an ant do? Lift stuff? | c1140 | | 
+Ants can carry many times their own weight. But that's not their best trick. | i822,884,4 | | H.3
+When an ant finds something too big to move, it goes and gets the others. | i960,860,1.8 | #ant@700,870 #ant@860,890 #ant@1020,870 #ant@1180,890 #cake@1340,850*.7 |
+It leaves a smell on the ground, and they follow it. | w2 | #ant@400,880 #ant@560,900 #ant@720,880 #ant@880,900 #ant@1040,880 #ant@1200,900 |
+So that's the power. You can call. | c780 | hero@780,1090:neutral:idle #trunk@780,805*0.82 girl@1140,1090:neutral:idle:-.5 | Sriser.15
+There's only one catch. You have to ask. | c780 | hero@780,1090:scared:idle #trunk@780,805*0.82 girl@1140,1090:neutral:idle:-.5 | H.4
+And you never do. Not at school, not with homework, not even with jars. | m780 | hero@780,1090:sad:idle #trunk@780,805*0.82 girl@1140,1090:neutral:idle:-.5 | 
+You open your mouth, somewhere under the nose. | i780,820,2.6 | | H.3
+HERO: Help. | c780 | hero@780,1090:sad:idle #trunk@780,805*0.82 girl@1140,1090:shock:idle:-.5 | H.6
+It comes out tiny. | w | #rain@960,540 hero@780,1090:sad:idle #trunk@780,805*0.82 girl@1140,1090:sad:idle | H.8
+Then the ground starts to shake. | w2 | hero@780,1090:shock:idle #trunk@780,805*0.82 girl@1140,1090:scared:panic | Srumble.3 shake
+First comes a frog. Then a pigeon. | m1500 | #frog@1500,930 #pigeon@1400,500 hero@780,1090:happy:idle:.6 #trunk@795,805*0.82 girl@1140,1090:shock:idle | Spop.2
+Then a line of ants as long as a bus. | w2 | #ant@200,940 #ant@320,955 #ant@440,940 #ant@560,955 #ant@1360,950 #ant@1480,940 hero@780,1090:happy:idle #trunk@780,805*0.82 girl@1140,1090:shock:idle | 
+Then Bertha. Her truck still isn't fixed. It's not Sunday. | w | #elephant@1600,940*.95 hero@780,1090:happy:cheer #trunk@780,805*0.82 girl@1140,1090:shock:idle:.6 | Sboom.25 shake
+Behind her is the driver, in pajamas, and Mr. Pim, with an umbrella. | w | #elephant@1650,940*.9 driver@330:shock:idle:.5 shopkeeper@560:shock:idle:.5 #umbrella@560,800*.45 hero@800,1090:happy:idle #trunk@800,805*0.82 girl@1100,1090:happy:idle | 
+The pigeon showed them the way. It's very proud. | i960,420,2 | #pigeon@960,420*1.4 | Spop.2
+DRIVER: She just stood up and walked. I only followed. | c330 | driver@330:shock:idle:.5 shopkeeper@560:shock:idle:.5 | 
+Bertha reaches down, wraps her trunk around Tess, and lifts. | w2 | #elephant@1500,940 girl@960,700:shock:panic hero@700,1090:happy:cheer #trunk@700,805*0.82 | Sriser.15
+You hang on to Bertha's tail and croak the whole way up. | w2 | hero@500:happy:cheer:.5 #trunk@512,645*0.82 girl@850:happy:idle:-.5 #elephant@1420,940 #frog@230,930 | Sding.15
+=ditch
+The bell is still there. Nobody has rung it. | i960,640,2 | #moon@960,640*.3 #glow@960,640*.6 | Sding.12
+GIRL: It's yours. Go. | c700 | girl@700:happy:point:.5 hero@1200:neutral:idle:-.5 #trunk@1188,645*0.82 #moon@960,500*.3 |
+HERO: I can't reach. My arms are tired. Help? | c1200 | girl@700:shock:idle:.5 hero@1200:happy:idle:-.5 #trunk@1188,645*0.82 #moon@960,500*.3 | H.3
+It's your second time, and it's easier. | c1200 | | 
+She takes one side. You take the other. | w2 | girl@740:happy:reach:.6 hero@1180:happy:reach:-.6 #trunk@1165,645*0.82 #moon@960,600*.35 #glow@960,600*.6 | 
+And you ring it together. | w | girl@740:happy:cheer:.4 hero@1180:happy:cheer:-.4 #trunk@1170,645*0.82 #moon@960,500*.45 #glow@960,500 crowd:4@100-460:happy crowd:4@1460-1850:happy | Sding.3 shake
+Mr. Pim looks through his rules for a very long time. | m960 | shopkeeper@960:scared:holdout+paper #umbrella@1010,800*.45 | Spaper.3
+SHOPKEEPER: There's nothing about two winners. | c960 | | H.3
+Then he takes out his pencil. | i960,700,2 | #pencil@960,700 #note=RULE_50@960,520*.6 | Spaper.3
+SHOPKEEPER: Rule fifty. Asking for help is allowed. | c960 | shopkeeper@960:happy:holdout+paper | H.4
+Thirty-one years, and it's the first rule he's written that lets somebody do something. | m960 | | 
+=yard
+On Sunday, the truck is fixed. Bertha taps your nose goodbye. | w2 | #elephant@1150,940 hero@640:sad:wave:.5 #trunk@652,645*0.82 driver@1780:happy:wave:-.5 | Swhoosh.1
+One last sneeze, and it's gone. | c640 | #elephant@1150,940 hero@640:scared:panic:.2 | Sboom.15 shake Ssplash.2
+You've never been so happy to see your own nostrils. | c640 | #elephant@1150,940 hero@640:happy:idle | H.3
+Tess is waiting by the gate with a very muddy dog. | w2 | girl@900:happy:wave:.3 #doodledog@1300,860*.6 hero@400:happy:idle:.5 |
+GIRL: He's stuck in my sleeve. Help me? | c900 | girl@900:scared:panic:-.3 #doodledog@1100,800*.5 hero@400:happy:idle:.5 |
+And on your shoe, an ant is waving. Probably. | i470,915,4 | hero@400:happy:idle:.5 #ant@470,915*.45 | Spop.1
+So, would you want the power of every animal you helped? | w | hero@700:happy:hips:.3 girl@1150:happy:wave:-.3 #doodledog@1500,860*.6 #elephant@1800,940*.5 | 
