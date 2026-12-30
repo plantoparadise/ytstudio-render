@@ -1,7 +1,6 @@
 # Proven formats for slot b (one line per Short; the robot takes the first one each night and removes it)
 Studied 2026-12-22 from a channel with 5.7 billion Shorts views. Number = views of the original. We remake the IDEA with our cast, our places, our own last joke. No brands, no copied shots.
 Checked again 2026-12-25 (last 90 Shorts of that channel): the biggest ones are 16 s comparisons (one idea, one hard cut, two halves, one last laugh), repeated as a series with new situations. Short and perfectly clear beats long. Every line gets its own new situation, jokes and ending.
-- 41M | "Do not waste food": one makes a disgusting tower of food and throws it away; the friend quietly packs it, repairs it and gives it to people who are hungry. Warm.
 - 41M | "Getting a fly out": the window is wide open, the fly hits the glass right beside it again and again; at the end he opens the whole wall.
 - 40M | "When I miss the bus": first person: he runs over roofs, swings, slides, jumps like an action hero, arrives before the bus, and it does not stop.
 - 38M | "Older brother now / before": now kind and brings pancakes; before: wrestling champion of the living room.
