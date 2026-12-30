@@ -1,0 +1,249 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20261230a",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 23,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "When I miss the bus 🚌",
+ "caption": "Send this to the friend who never runs for the bus.",
+ "description": "Send this to the friend who never runs for the bus.",
+ "hashtags": [
+  "#bus",
+  "#parkour",
+  "#animation",
+  "#funny",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "miss the bus",
+  "parkour",
+  "funny animation",
+  "roblox animation"
+ ],
+ "segments": [
+  {
+   "pause": 3
+  },
+  {
+   "pause": 5
+  },
+  {
+   "pause": 5
+  },
+  {
+   "pause": 5
+  },
+  {
+   "pause": 5
+  },
+  {
+   "pause": 2.9
+  },
+  {
+   "pause": 5.4
+  }
+ ],
+ "story": [
+  "The farmer's bus is driving away. Hussly sits calmly on the bench at the stop, reading a newspaper, and does not run.",
+  "The farmer runs like an action hero: he jumps onto roofs and over a gap. Boxer shorts from a clothesline land on his hat.",
+  "He swings on a rope over a pond and lands in a bush. A bird sits down on his hat.",
+  "He races down a red slide into a paddling pool and a rubber duck lands on his head.",
+  "He bounces on a trampoline and flies over the bus in slow motion, with sunglasses and a juice box.",
+  "He reaches the next stop before the bus and is very happy. The bus stops and opens its door.",
+  "Back at the first stop Hussly lifts his hand. The bus drives backwards all the way to Hussly, he gets in and rides away, while the farmer runs after it again."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 29.6,
+   "text": "When I miss the bus"
+  }
+ ],
+ "song": "gallop",
+ "turn": [
+  25.9,
+  "whistle"
+ ],
+ "sfx": [
+  [
+   0.05,
+   "real/steps",
+   0.6
+  ],
+  [
+   2.2,
+   "real/whoosh",
+   0.6
+  ],
+  [
+   3.05,
+   "real/steps",
+   0.5
+  ],
+  [
+   4.2,
+   "real/swoosh",
+   0.6
+  ],
+  [
+   5.85,
+   "real/slap",
+   0.8
+  ],
+  [
+   8.45,
+   "real/whoosh",
+   0.7
+  ],
+  [
+   10.82,
+   "real/whoomp",
+   0.55
+  ],
+  [
+   11.3,
+   "real/chimes",
+   0.4
+  ],
+  [
+   13.8,
+   "real/swoosh",
+   0.7
+  ],
+  [
+   15.3,
+   "splat",
+   0.8
+  ],
+  [
+   15.35,
+   "real/pour",
+   0.6
+  ],
+  [
+   16.15,
+   "real/boing2",
+   0.6
+  ],
+  [
+   18.45,
+   "real/boing",
+   0.9
+  ],
+  [
+   19.55,
+   "real/idea",
+   0.4
+  ],
+  [
+   20.35,
+   "real/bubble",
+   0.6
+  ],
+  [
+   22.55,
+   "impact",
+   0.8
+  ],
+  [
+   24.6,
+   "real/blow",
+   0.45
+  ],
+  [
+   24.85,
+   "real/chimes",
+   0.45
+  ],
+  [
+   26.35,
+   "real/cork",
+   0.7
+  ],
+  [
+   26.75,
+   "cut",
+   0.5
+  ],
+  [
+   27.0,
+   "ding",
+   0.4
+  ],
+  [
+   27.45,
+   "ding",
+   0.4
+  ],
+  [
+   27.9,
+   "ding",
+   0.4
+  ],
+  [
+   28.3,
+   "real/blow",
+   0.4
+  ],
+  [
+   28.75,
+   "real/steps",
+   0.45
+  ]
+ ],
+ "calls": [
+  [
+   0.1,
+   "My bus!",
+   "react"
+  ],
+  [
+   4.25,
+   "Woohoo!",
+   "react"
+  ],
+  [
+   6.25,
+   "Eww!",
+   "react"
+  ],
+  [
+   11.95,
+   "Bad bird!",
+   "react"
+  ],
+  [
+   13.8,
+   "Aaaaah!",
+   "react"
+  ],
+  [
+   20.7,
+   "Too easy.",
+   "react"
+  ],
+  [
+   23.3,
+   "I beat you!",
+   "react"
+  ],
+  [
+   27.35,
+   "Huh?!",
+   "react"
+  ],
+  [
+   29.2,
+   "Hey! My bus!",
+   "react"
+  ]
+ ],
+ "postAt": "2026-12-31T16:00:00Z"
+}
