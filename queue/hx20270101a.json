@@ -1,0 +1,286 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20270101a",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 41,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Big brother: before vs now 🥞",
+ "caption": "Send this to your big brother. He knows what he did.",
+ "description": "Send this to your big brother. He knows what he did.\n\nMusic: \"Also Sprach Zarathustra\" Kevin MacLeod (incompetech.com), CC BY 3.0",
+ "hashtags": [
+  "#bigbrother",
+  "#siblings",
+  "#relatable",
+  "#animation",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "big brother",
+  "siblings",
+  "before and now",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 2.4
+  },
+  {
+   "pause": 2.4
+  },
+  {
+   "pause": 2.4
+  },
+  {
+   "pause": 2.4
+  },
+  {
+   "pause": 2.4
+  },
+  {
+   "pause": 3.0
+  },
+  {
+   "pause": 3.0
+  },
+  {
+   "pause": 3.6
+  }
+ ],
+ "story": [
+  "Before: the big brother, with a red headband and a champion belt, drops from the air onto his little brother on the living room rug.",
+  "Now: the same big brother wears a pink apron and kindly brings a tall stack of pancakes.",
+  "Before he spun him over his head and gave him a noogie. Now he tucks him in with a blanket and feeds him.",
+  "Hussly, who has been sitting beside a ringside bell the whole time, rings it. The big brother instantly turns into the champion again and jumps.",
+  "Mom, whose old champion photo hangs on the wall, flies in, flattens him, takes the belt and holds it up. The little brother cheers."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 2.4,
+   "text": "Big bro: before"
+  },
+  {
+   "from": 2.4,
+   "to": 4.8,
+   "text": "Big bro: now"
+  },
+  {
+   "from": 4.8,
+   "to": 7.2,
+   "text": "Big bro: before"
+  },
+  {
+   "from": 7.2,
+   "to": 9.6,
+   "text": "Big bro: now"
+  },
+  {
+   "from": 9.6,
+   "to": 12.0,
+   "text": "Big bro: before"
+  },
+  {
+   "from": 12.0,
+   "to": 15.0,
+   "text": "Big bro: now"
+  },
+  {
+   "from": 15.0,
+   "to": 18.0,
+   "text": "Big bro: before",
+   "color": "red"
+  },
+  {
+   "from": 18.0,
+   "to": 20.0,
+   "text": "Mom: before him",
+   "color": "red"
+  }
+ ],
+ "song": "ukulele",
+ "songs": [
+  [
+   0,
+   "metal",
+   "big"
+  ],
+  [
+   2.4,
+   "ukulele",
+   "cute"
+  ],
+  [
+   4.8,
+   "metal",
+   "big"
+  ],
+  [
+   7.2,
+   "ukulele",
+   "cute"
+  ],
+  [
+   9.6,
+   "metal",
+   "big"
+  ],
+  [
+   12.0,
+   "ukulele",
+   "cute"
+  ],
+  [
+   15.5,
+   "metal",
+   "big"
+  ],
+  [
+   18.0,
+   "space",
+   "big",
+   7.0
+  ]
+ ],
+ "calls": [
+  [
+   0.05,
+   "No, no, no!",
+   "react"
+  ],
+  [
+   2.65,
+   "Pancakes!",
+   "react"
+  ],
+  [
+   4.95,
+   "Put me down!",
+   "react"
+  ],
+  [
+   7.25,
+   "Mmm, so cozy.",
+   "react"
+  ],
+  [
+   9.85,
+   "Mom! Help!",
+   "react"
+  ],
+  [
+   12.2,
+   "Love you, bro.",
+   "react"
+  ],
+  [
+   15.75,
+   "Oh no.",
+   "react"
+  ],
+  [
+   18.3,
+   "Still the champ!",
+   "woman"
+  ],
+  [
+   20.22,
+   "Go, Mom!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.02,
+   "real/swoosh",
+   0.6
+  ],
+  [
+   0.72,
+   "impact",
+   0.85
+  ],
+  [
+   2.4,
+   "pop",
+   0.4
+  ],
+  [
+   3.5,
+   "real/chimes",
+   0.35
+  ],
+  [
+   4.82,
+   "real/whoosh",
+   0.55
+  ],
+  [
+   7.5,
+   "real/swoosh",
+   0.25
+  ],
+  [
+   8.35,
+   "pop",
+   0.35
+  ],
+  [
+   9.65,
+   "real/boing2",
+   0.4
+  ],
+  [
+   10.5,
+   "whoosh",
+   0.25
+  ],
+  [
+   13.22,
+   "real/chew",
+   0.8
+  ],
+  [
+   15.0,
+   "ding",
+   0.9
+  ],
+  [
+   15.0,
+   "cut",
+   0.5
+  ],
+  [
+   16.2,
+   "real/boing2",
+   0.5
+  ],
+  [
+   17.35,
+   "real/whoosh",
+   0.7
+  ],
+  [
+   18.0,
+   "impact",
+   0.9
+  ],
+  [
+   18.7,
+   "real/slap",
+   0.5
+  ],
+  [
+   19.35,
+   "real/applause",
+   0.4
+  ]
+ ],
+ "postAt": "2027-01-01T16:00:00Z"
+}
