@@ -1,0 +1,307 @@
+{
+ "kind": "scene3d",
+ "channel": "hussly",
+ "scene": "hx20270101c",
+ "format": "short",
+ "series": {},
+ "music": "song",
+ "seed": 53,
+ "chunk": 72,
+ "tail": 0.4,
+ "ambience": 0,
+ "captions": false,
+ "title": "Bug in the house: Me vs Mom 🐛",
+ "caption": "Send this to the friend who screams at every bug.",
+ "description": "Send this to the friend who screams at every bug.",
+ "hashtags": [
+  "#mevsmom",
+  "#relatable",
+  "#bug",
+  "#animation",
+  "#shorts"
+ ],
+ "tags": [
+  "hussly",
+  "me vs mom",
+  "bug",
+  "slipper",
+  "funny animation"
+ ],
+ "segments": [
+  {
+   "pause": 2.4
+  },
+  {
+   "pause": 2.6
+  },
+  {
+   "pause": 4.2
+  },
+  {
+   "pause": 2.4
+  },
+  {
+   "pause": 4.0
+  },
+  {
+   "pause": 3.2
+  },
+  {
+   "pause": 2.6
+  },
+  {
+   "pause": 4.2
+  },
+  {
+   "pause": 5.4
+  }
+ ],
+ "story": [
+  "Me: a purple bug walks on the table and the farmer screams on a stool. Mom: she sips tea and flattens the bug with one pink slipper.",
+  "Me: he uses a huge can of bug spray; the bug dances and the green cloud comes back into his face. Mom: looking at her phone, one slipper, done.",
+  "Me: he takes a flamethrower and burns the whole house down; the bug is fine. Mom: eating a cookie, one slipper, done.",
+  "Hussly has been polishing a tiny pink slipper the whole time. While the farmer laughs at the flat bug, Hussly tosses the tiny slipper to it.",
+  "The bug gets up, takes the slipper, jumps and slaps the farmer on the cheek. The farmer cries with a red slipper print while the bug waves its slipper like a champion."
+ ],
+ "labels": [
+  {
+   "from": 0,
+   "to": 2.5,
+   "text": "Me"
+  },
+  {
+   "from": 2.5,
+   "to": 5.0,
+   "text": "Mom"
+  },
+  {
+   "from": 5.0,
+   "to": 9.2,
+   "text": "Me"
+  },
+  {
+   "from": 9.2,
+   "to": 11.6,
+   "text": "Mom"
+  },
+  {
+   "from": 11.6,
+   "to": 18.8,
+   "text": "Me"
+  },
+  {
+   "from": 18.8,
+   "to": 21.4,
+   "text": "Mom"
+  },
+  {
+   "from": 21.4,
+   "to": 29.2,
+   "text": "Me",
+   "color": "red"
+  }
+ ],
+ "song": "whistle",
+ "songs": [
+  [
+   0,
+   "bee",
+   "big"
+  ],
+  [
+   2.5,
+   "whistle",
+   "cute"
+  ],
+  [
+   5.0,
+   "metal",
+   "big"
+  ],
+  [
+   9.2,
+   "whistle",
+   "cute"
+  ],
+  [
+   11.6,
+   "king",
+   "big"
+  ],
+  [
+   18.8,
+   "whistle",
+   "cute"
+  ],
+  [
+   21.4,
+   "ukulele",
+   "calm"
+  ],
+  [
+   27.85,
+   "battle",
+   "big"
+  ]
+ ],
+ "calls": [
+  [
+   0.05,
+   "A bug!",
+   "say"
+  ],
+  [
+   1.12,
+   "No, no, no!",
+   "react"
+  ],
+  [
+   5.05,
+   "Bug spray!",
+   "say"
+  ],
+  [
+   7.3,
+   "Eww!",
+   "react"
+  ],
+  [
+   11.75,
+   "Burn, bug!",
+   "say"
+  ],
+  [
+   16.8,
+   "My house!",
+   "react"
+  ],
+  [
+   21.6,
+   "Ha ha! Loser!",
+   "react"
+  ],
+  [
+   26.2,
+   "Uh oh.",
+   "react"
+  ],
+  [
+   28.55,
+   "Ow! Mom!",
+   "react"
+  ]
+ ],
+ "sfx": [
+  [
+   0.02,
+   "real/boing2",
+   0.5
+  ],
+  [
+   2.52,
+   "pop",
+   0.4
+  ],
+  [
+   3.65,
+   "real/slap",
+   0.9
+  ],
+  [
+   5.0,
+   "real/swoosh",
+   0.4
+  ],
+  [
+   6.4,
+   "real/blow",
+   0.8
+  ],
+  [
+   8.6,
+   "real/cough",
+   0.7
+  ],
+  [
+   10.45,
+   "real/slap",
+   0.9
+  ],
+  [
+   11.6,
+   "real/swoosh",
+   0.4
+  ],
+  [
+   13.45,
+   "real/ignite",
+   0.8
+  ],
+  [
+   13.75,
+   "real/whoomp",
+   0.9
+  ],
+  [
+   14.5,
+   "real/fire",
+   0.6
+  ],
+  [
+   15.6,
+   "impact",
+   0.9
+  ],
+  [
+   15.8,
+   "real/sizzle",
+   0.35
+  ],
+  [
+   20.05,
+   "real/slap",
+   0.9
+  ],
+  [
+   23.75,
+   "real/whoosh",
+   0.45
+  ],
+  [
+   24.55,
+   "pop",
+   0.6
+  ],
+  [
+   25.3,
+   "real/boing",
+   0.6
+  ],
+  [
+   26.0,
+   "ding",
+   0.4
+  ],
+  [
+   27.15,
+   "cut",
+   0.7
+  ],
+  [
+   27.45,
+   "real/whoosh",
+   0.7
+  ],
+  [
+   27.85,
+   "real/slap",
+   0.9
+  ],
+  [
+   30.25,
+   "ding",
+   0.6
+  ]
+ ],
+ "postAt": "2027-01-24T23:00:00Z"
+}
