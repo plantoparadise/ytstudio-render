@@ -1,0 +1,177 @@
+{"title": "What If You Beat EVERY School Champion With Pure BALANCE?", "speed": 1.04, "tags": ["what if", "balance", "sports day", "animation", "story"], "categoryId": "27", "hashtags": ["#whatif", "#animation", "#balance"], "description": "What if you beat every school champion with pure balance? There is a school bus on your finger, and the biggest kid you know is on his knees.\n\nYou can't do one push-up. You have one silly skill, five rules to go with it, and only four of them are written in your head. The fifth one belongs to the person who taught you, and that person is waiting in the final with a broom.\n\nWould you want one silly skill that nobody can beat? Tell us in the comments.\n\nIs any of this real? The facts in this episode:\n- A long stick is easier to balance than a short one, because it tips over more slowly. Wikipedia, \"Inverted pendulum.\"\n- Tightrope walkers often carry a long pole, which makes them harder to tip. Wikipedia, \"Tightrope walking.\"\n- Your inner ear has three small loops full of liquid that help you feel when your head turns. Wikipedia, \"Semicircular canals.\"", "thumb": {"layout": "crowd", "a": "please don't", "b": "sneeze..", "place": "field", "cast": "crowd:7@80-1840,860:shock bully@1500,1250*1.9:shock:sit:-.6 #bus@975,509*.6~-86! hero@620,1180*1.4:scared:snap:.3!"}}
+---
+=field
+There is a school bus on your finger. | w | #bus@1165,470*.5~-90 hero@960:neutral:snap crowd:4@120-520:shock bully@1500*1.3:shock:sit:-.6 | Sboom.15
+And the biggest champion in school is on his knees. | m1500 | | H.3 Srumble.08
+This morning, you couldn't do one single push-up. | c960 | #bus@1165,470*.5~-90 hero@960:chill:snap crowd:4@120-520:shock bully@1500*1.3:shock:sit:-.6 |
+You still can't. That's not how you got here. | m960 | hero@960:smug:snap #bus@1165,470*.5~-90 crowd:4@120-520:happy |
+You got here with one silly skill, and five rules. | i1130,470,1.4 | | Sriser.08
+You only know four of them. The fifth is still one game away. | c960 | hero@960:scared:snap #bus@1165,470*.5~-90 | H.4
+=bedroom
+Seven o'clock this morning. You try a push-up. | w | hero@960:scared:reach | Swhoosh.15
+You get halfway up. Then your face goes to visit the floor. | c960 | hero@960,1060:sad:lie | Sboom.12
+You can't throw. You can't catch. You run like a wet sock. | m960 | hero@960:sad:sad |
+But you can balance anything. | w | hero@800:smug:snap #chair@908,705*.8 #bed@1500,930*.7 | Sding.15
+A spoon. A chair. Your little neighbor's fishbowl, until the neighbor noticed. | w2 | hero@800:happy:snap #fishbowl@908,660 shopkeeper@1500:neutral:idle:-.4 | Spop.1
+Your toothbrush has not touched a shelf since spring. It lives on your nose. | c960 | hero@960:chill:idle #pencil@965,640*.5 | Spop.1
+=field
+Eight o'clock. Sports Day. Seven games, and one golden cup. | w | #cup@960,760*1.4 crowd:6@150-700:happy crowd:6@1220-1770:happy | Swhoosh.15
+Nobody expects you to touch that cup. | m700 | hero@700:neutral:idle:.4 #cup@1200,800 bully@1500*1.3:smug:cross:-.5 |
+Last year you came forty-first. There were forty kids. | c700 | hero@700:sad:idle:.4 #cup@1200,800 bully@1500*1.3:smug:cross:-.5 | H.4
+A parent ran by and beat you by accident. | m700 | hero@700:shock:idle:.5 driver@1300:happy:walk:-.4>300 | Swhoosh.15
+This is Brock. Brock is thirteen, and roughly the size of a door. | m1400 | bully@1400*1.35:smug:hips:-.5 hero@700:scared:idle:.5 | Spop.2
+BULLY: Brock has won Sports Day three times. Brock does not lose. | c1400 | | H.3
+He says his own name a lot. He likes how it sounds. | m1400 | bully@1400*1.35:happy:cheer:-.3 hero@700:neutral:idle:.5 |
+And this is Mr. Abel. He cleans the school. | m500 | shopkeeper@500:happy:holdout:.4+soup hero@950:happy:wave:-.5 crowd:3@1450-1800 |
+SHOPKEEPER: Morning, champ. Did you sleep? | c500 | shopkeeper@500:happy:holdout:.4+soup hero@950:happy:idle:-.5 |
+As he says it, his hand shakes, and coffee jumps out of his cup. | i590,690,2.6 | shopkeeper@500:shock:holdout:.4+soup #drop=juice@700,760*.4 hero@950:neutral:idle:-.5 | Ssplash.15 shake
+He laughs. Remember that coffee. | c500 | shopkeeper@500:happy:holdout:.4+soup hero@950:neutral:idle:-.5 | H.4
+=field
+Game one. Egg and spoon. | w | #eggspoon@760,700 hero@700:neutral:holdout bully@1200*1.25:smug:holdout:.2+eggspoon crowd:4@1500-1850:happy | Sding.12
+Brock stares at his egg. He stares so hard that he sweats. | c1200 | hero@700:neutral:holdout+eggspoon bully@1200*1.25:angry:holdout:-.2+eggspoon |
+Rule one pops into your head. Don't look at your hand. Look at the top. | c700 | hero@700:chill:holdout+eggspoon bully@1200*1.25:angry:holdout:-.2+eggspoon | Spop.2
+So you look at the top of the egg, and you run. | w | hero@400:happy:walk:.4+eggspoon>1300 bully@800*1.25:angry:holdout:.3+eggspoon>900 | Swhoosh.2
+Halfway there, you're bored. So you put the egg on your nose. | c960 | hero@960:chill:idle #eggspoon@965,690*.7 | Spop.2
+You finish in nine seconds. Brock finishes with an omelette on his shoe. | w2 | hero@1400:happy:cheer:-.4 bully@600*1.25:shock:panic:.4 #drop=juice@640,930*.7 crowd:3@150-350:happy | Ssplash.2
+BULLY: Brock's egg was broken already. | c600 | | H.3
+The egg is on his sock too. Nobody mentions the sock. | i640,880,2 | #drop=juice@640,930*.9 | Ssplash.1
+=field
+Game two. Sack race. | w | hero@600:neutral:idle:.3 #sack@600,935*1.15^ bully@1100*1.25:smug:idle:.3 #sack@1100,935*1.6^ crowd:4@1500-1850 | Sding.12
+Brock hops like an angry kangaroo. Big hops. Huge hops. | m1100 | hero@600:neutral:idle:.3 #sack@600,935*1.15^ bully@1100,850*1.25:angry:cheer #sack@1100,855*1.6^ | Sboom.12 shake
+Rule two. Fix the wobble while it's still tiny. | c600 | hero@600:chill:idle:.3 #sack@600,935*1.15^ | Spop.2
+You never wobble, because you catch every wobble before it starts. | w | hero@500:chill:walk>1400 #sack@500,935*1.15>1400^ bully@900,930*1.25:scared:panic:.8 #sack@900,935*1.6^ | Swhoosh.15
+Two games. Two wins. People are starting to learn your name. | w2 | hero@960:happy:wave crowd:6@150-650:happy crowd:6@1270-1770:happy | Stick.2
+Somebody gets it wrong, but they're really trying. | c960 | hero@960:neutral:idle crowd:6@150-650:happy crowd:6@1270-1770:happy #sign=GO_HERBERT!@960,330 | H.3
+=gym
+Game three. The beam. It's one hand wide, and five meters long. | w | #desk@520,930 #desk@1400,930 #table@960,900*1.5 hero@500,680:neutral:idle:.5 bully@1650*1.25:smug:cross:-.6 | Swhoosh.1
+Your ears help you here. Inside each one are three tiny loops full of liquid. | i500,420,2.4 | | 
+When your head turns, the liquid moves, and your brain knows. | c500 | #table@960,900*1.5 #desk@520,930 #desk@1400,930 hero@500,680:happy:idle | Sding.1
+You walk across the beam. Then you walk back, reading a comic. | w2 | #table@960,900*1.5 #desk@520,930 #desk@1400,930 hero@1300,680:chill:walk:-.4+paper>600 bully@1650*1.25:shock:idle:-.6 |
+On the way back you stand on one foot, to finish the page. | c600 | #table@960,900*1.5 #desk@520,930 #desk@1400,930 hero@600,680:chill:holdout+paper | H.3
+BULLY: That's cheating! Brock has ears too! | c1650 | bully@1650*1.25:angry:panic:-.6 hero@600,680:chill:idle:.4 #table@960,900*1.5 #desk@520,930 #desk@1400,930 | H.3
+=hallnight night
+!grow 0.6
+Here's what you remember. You're five years old. It's dark at school. | w | hero@960:sad:sad | Spoof.1
+A broom is standing on somebody's finger. It doesn't fall. | w2 | shopkeeper@760:happy:snap:.3 #broom@890,662 hero@1250:shock:idle:-.4 | Sding.1
+You've practised every afternoon since then. Seven years. | i890,420,1.5 | |
+But when you try to see who's holding that broom, you can't. The face is gone. | c1250 | hero@1250:neutral:idle:-.4 | H.4
+=hall
+!grow 0.82
+At school, lunch is early today. You pass Mr. Abel's little cupboard. | w | shopkeeper@1400:neutral:reach:-.4 #mop@1560,760 #bucket@1700,880 hero@500:happy:walk:.4>800 | Swhoosh.1
+He drops his keys. He picks them up. He drops them again. | m1400 | shopkeeper@1400:sad:reach:-.4 #mop@1560,760 hero@800:neutral:idle:.4 | Sding.15
+SHOPKEEPER: Butterfingers. Don't mind me. It's my last Friday. | c1400 | shopkeeper@1400:happy:hips:-.4 hero@800:shock:idle:.4 |
+HERO: Your last what? | c800 | | Spop.1
+SHOPKEEPER: I'm retiring, champ. Forty years of floors is plenty. | c1400 | shopkeeper@1400:happy:hips:-.4 hero@800:sad:idle:.4 |
+You say, oh. You say, cool. Then you run to game four. | m800 | shopkeeper@1400:neutral:idle:-.4 hero@800:neutral:walk:-.4>300 | H.3
+You'll think about that later. That was mistake number one. | c1400 | shopkeeper@1400:sad:sad:-.4 #mop@1560,760 | H.4 Sriser.08
+=field
+Game four. Hurdles, while carrying a full bucket of water. | w | hero@500:neutral:holdout:.4+bucket bully@900*1.25:smug:holdout:.4+bucket #chair=wood@1250,930 #chair=wood@1600,930 | Sding.12
+Brock arrives with about one spoonful left. | m700 | bully@700*1.25:sad:holdout:.3+bucket #drop=water@720,935*.9 hero@1400:happy:idle:-.4 | Ssplash.15
+You arrive with the bucket on your head, and not one drop missing. | c960 | hero@960:chill:hips #bucket@960,560 | Sding.12
+BULLY: Brock's bucket had a hole. | c700 | bully@700*1.25:angry:cross:.3 hero@1400:happy:idle:-.4 |
+=field
+Game five. The tower. Who can balance the most chairs? | w | #chair=wood@760,930 #chair=wood@1200,930 hero@450:neutral:hips:.4 bully@1550*1.3:smug:cross:-.4 crowd:3@80-250 | Sding.12
+Brock stacks five chairs in his arms. The crowd goes quiet. | m1400 | bully@1400*1.3:smug:carry #chair=wood@1400,650*.6 #chair=wood@1400,500*.6 #chair=wood@1400,350*.6 hero@600:shock:idle:.5 | Srumble.1
+Rule three. Big things fall slowly. So don't be scared of big. | c600 | hero@600:chill:idle:.5 #chair=wood@900,930 | Spop.2
+This one is true. A long broom is easier to balance than a short pencil. | w2 | hero@600:happy:snap #broom@708,705 #pencil@1200,560 | 
+The pencil tips over before you can move. The broom gives you time. | i1200,600,1.7 | #pencil@1200,760~70 #broom@708,705 hero@600:neutral:snap | Stick.2
+You put fourteen chairs on one finger. | w | hero@900:chill:snap #chair=wood@1008,705*.5 #chair=wood@1008,570*.5 #chair=wood@1008,435*.5 #chair=wood@1008,300*.5 #chair=wood@1008,165*.5 | Sriser.15
+Then, because there are no more chairs, you add the gym teacher's chair. With the gym teacher. | w2 | hero@900:happy:snap #chair=wood@1008,705*.5 #chair=wood@1008,570*.5 #chair=wood@1008,435*.5 #chair=wood@1008,300*.5 teacher@1008,210*.6:shock:panic crowd:4@1400-1800:shock | Spop.25
+TEACHER: I have a meeting at two! | c1008 | | H.3
+=field
+Five games. Five wins. And that's when Brock stops smiling. | c1300 | bully@1300*1.3:angry:cross:-.5 hero@600:happy:hips:.5 | H.3 Srumble.08
+He looks at his three old medals. Then he looks at you. | i960,560,1.5 | #medal@660,560*1.6 #medal@960,560*1.6 #medal@1260,560*1.6 | Spop.1
+He had a space saved for a fourth one. He drew the space on his wall. | c1300 | bully@1300*1.3:sad:cross:-.5 hero@600:neutral:idle:.5 | H.4
+=cafe
+At lunch, he sits down across from you. The bench complains. | w2 | #table@960,980 bully@1250*1.3:neutral:sit:-.5 hero@650:scared:idle:.5 #pizza@720,795 | Screak.2
+BULLY: You know what happens if you win six? | c1250 | #table@960,980 bully@1250*1.3:neutral:idle:-.5 hero@650:neutral:idle:.5 |
+HERO: Is it a bigger lunch? | c650 | #table@960,980 bully@1250*1.3:neutral:sit:-.5 hero@650:happy:idle:.5 #pizza@720,795 | Spop.1
+BULLY: You play the Keeper of the Cup. One game. Winner takes it. | m1250 | #table@960,980 bully@1250*1.3:smug:holdout:-.5+cup hero@650:shock:idle:.5 |
+BULLY: Nobody has ever beaten him. He won it forty years ago. | c1250 | #table@960,980 bully@1250*1.3:neutral:idle:-.5 hero@650:shock:idle:.5 | Sriser.08
+BULLY: Brock was going to be the first. Brock made a speech. | c1250 | #table@960,980 bully@1250*1.3:sad:holdout:-.5+paper hero@650:neutral:idle:.5 | Spaper.2
+BULLY: It's mostly the word Brock. | c1250 | | H.4
+Forty years. You've heard that number today. | c650 | hero@650:shock/scared:idle | H.5
+Through the window, Mr. Abel is balancing his mop on one finger. | w | #mop@1070,650 shopkeeper@940:happy:snap:-.3 crowd:2@200-420:neutral | Sboom.15
+And just like that, the face in your memory comes back. | c940 | shopkeeper@940:happy:snap:.2 #mop@1070,650 | Sding.2 H.4
+It's him. It was always him. He's the one who taught you. | m960 | hero@650:shock:idle:.6 shopkeeper@1250:neutral:snap:-.5 #mop@1380,650 | H.3
+Then the mop slides off his finger and hits the floor. | w2 | shopkeeper@1250:shock:reach:-.4 #mop@1500,900~85 hero@650:shock:idle:.5 | Sboom.2 shake
+He looks around to see if anybody saw. You did. | c1250 | shopkeeper@1250:sad:sad:-.5 | H.5
+Think about it. The coffee. The keys. Now the mop. | i1500,860,1.7 | #mop@1500,900~85 #drop=juice@1250,900*.5 | Sriser.1
+If you play him, you'll probably beat him. On his last Friday. In front of everyone. | c650 | hero@650:sad:idle | H.5
+=yard
+You find him behind the school, sitting on an old chair. | w | #chair=wood@1150,930 shopkeeper@1150:sad:sit:-.4 hero@450:sad:walk:.4>700 | Swhoosh.1
+SHOPKEEPER: Forty years ago, I could balance a ladder with a man on it. | c1150 | #chair=wood@1150,930 shopkeeper@1150:happy:sit:-.4 hero@700:neutral:idle:.5 |
+SHOPKEEPER: Last winter, a spoon beat me. | c1150 | #chair=wood@1150,930 shopkeeper@1150:sad:sit:-.4 hero@700:sad:idle:.5 | H.5
+HERO: I'm quitting. I won't play you. | c700 | #chair=wood@1150,930 shopkeeper@1150:neutral:sit:-.4 hero@700:angry:cross:.5 |
+SHOPKEEPER: Because of my hands. | c1150 | #chair=wood@1150,930 shopkeeper@1150:sad:sit:-.4 hero@700:sad:idle:.5 | H.4
+HERO: I can lose. I'll drop it a little early. Nobody will know. | c700 | #chair=wood@1150,930 shopkeeper@1150:neutral:sit:-.4 hero@700:happy:idle:.5 |
+SHOPKEEPER: I'll know. | c1150 | #chair=wood@1150,930 shopkeeper@1150:angry:sit:-.4 hero@700:shock:idle:.5 | H.5
+SHOPKEEPER: I've had forty years of people being nice to the old man. | m1150 | |
+SHOPKEEPER: Drop it on purpose, and I will never forgive you. | c1150 | | H.3
+HERO: And rule five? You never told me rule five. | c700 | #chair=wood@1150,930 shopkeeper@1150:neutral:sit:-.4 hero@700:neutral:idle:.5 |
+SHOPKEEPER: Play me, and you'll get it. | c1150 | #chair=wood@1150,930 shopkeeper@1150:smug:sit:-.4 hero@700:neutral:idle:.5 | H.4 Sriser.1
+=field
+Game six. The big one. Anybody may balance anything. | w | #bus@500,1000*.8 #piano@1450,930 bully@1150*1.3:smug:hips:.4 hero@850:neutral:idle:.4 crowd:3@1700-1880 | Sding.15
+Brock picks the piano from the music room. | m1450 | #piano@1450,930 bully@1150*1.3:smug:reach:.5 hero@500:neutral:idle:.5 |
+He gets it up over his head. It's honestly amazing. | w2 | bully@1150*1.3:angry:cheer #piano@1150,450*.8 hero@500:shock:idle:.5 crowd:4@1500-1850:shock | Srumble.15 shake
+Then he sees Mr. Abel walking past, and he has to be funny. | m1500 | bully@900*1.3:smug:cheer #piano@900,450*.8 shopkeeper@1500:neutral:holdout:-.4+soup hero@350:neutral:idle:.5 |
+BULLY: Careful, shaky! Don't spill your mop! | c900 | bully@900*1.3:smug:cheer #piano@900,450*.8 shopkeeper@1500:sad:holdout:-.4+soup | H.4
+Some people laugh. Mr. Abel looks at his hands. | c1500 | shopkeeper@1500:sad:sad:-.2 crowd:3@1000-1250:happy | H.4
+Something hot climbs up your neck. You grab the school bus. | w | #bus@1000,1000*.8 hero@350:angry:reach:.6 driver@1750:shock:idle:-.5 | Sriser.15
+You get it up on one finger, and it starts to shake. | w2 | hero@800:angry:snap #bus@1005,470*.5~-78 crowd:4@1450-1850:scared | Screak.2 shake
+Left. Right. It's tipping. The driver is hiding behind a very small flag. | m800 | hero@800:scared:snap #bus@1005,470*.5~-105 driver@1600:scared:panic:-.5 | Ssiren.06 shake
+Rule four. Never balance angry. | c800 | hero@800:angry/neutral:snap #bus@1005,470*.5~-98 | H.4
+You breathe out, slowly. You look at the top. Only the top. | i960,420,1.3 | hero@800:chill:snap #bus@1005,470*.5~-90 | Sding.1
+And the bus stops moving. | w | hero@800:chill:snap #bus@1005,470*.5~-90 crowd:5@1350-1850:shock | mute H.6
+=field
+Brock is watching you so hard that he forgets about the piano. | c1400 | bully@1400*1.3:shock:cheer #piano@1400,450*.8~10 hero@500:chill:snap #bus@705,470*.5~-90 |
+It slides off behind him and lands with every note at once. | w | bully@1400*1.3:shock:panic #piano@1740,930~30 hero@500:chill:snap #bus@705,470*.5~-90 | Sboom.3 shake
+And Brock's knees just give up. | m1400 | bully@1400*1.3:shock:sit:-.5 #piano@1740,930~30 | Srumble.1
+Six games. Six wins. The whole school is screaming your name. Even the right one. | w2 | hero@800:happy:snap #bus@1005,470*.5~-90 crowd:6@150-550:happy crowd:6@1350-1850:happy bully@1150*1.3:sad:sit | Sding.15
+You should feel great. But Brock isn't getting up. | c1150 | bully@1150*1.3:sad:sit | H.5
+And there's still one game left. | w | #broom@880,930*1.1 #broom@1040,930*1.1 | H.4 Sriser.1
+=field
+The final. Two brooms. Same size. One finger each. | w | hero@650:neutral:snap:.4 #broom@758,705 shopkeeper@1250:neutral:snap:-.4 #broom@1380,660 crowd:4@80-380 crowd:4@1580-1880 | Sding.15
+It's his broom. The one from that night. | i1380,450,1.7 | |
+SHOPKEEPER: Seven years of afternoons. Two thousand of them, about. | c1250 | shopkeeper@1250:neutral:snap:-.4 #broom@1380,660 hero@650:neutral:snap:.4 #broom@758,705 |
+SHOPKEEPER: You stopped asking who I was. You just said, again. | c1250 | | H.3
+SHOPKEEPER: You were five. Your mom was two hours late. | c1250 | | 
+SHOPKEEPER: You were crying so hard you couldn't breathe. | m1250 | |
+SHOPKEEPER: I didn't teach you balance, champ. I taught you to stop crying. | c1250 | shopkeeper@1250:happy:snap:-.4 #broom@1380,660 hero@650:shock:snap:.4 #broom@758,705 | H.6
+SHOPKEEPER: A broom was all I had. | c1250 | | H.5
+Your eyes sting. Your broom leans. | c650 | hero@650:sad:snap:.4 #broom@758,705~14 | Screak.15
+SHOPKEEPER: Eyes on the top. | c1250 | shopkeeper@1250:neutral:snap:-.4 #broom@1380,660 hero@650:sad:snap:.4 #broom@758,705~10 |
+He could have let you fall. He still wants a real game. | w2 | hero@650:neutral:snap:.4 #broom@758,705 shopkeeper@1250:smug:snap:-.4 #broom@1380,660 |
+Five minutes. Ten minutes. The crowd starts eating sandwiches. | w | hero@650:neutral:snap:.4 #broom@758,705 shopkeeper@1250:neutral:snap:-.4 #broom@1380,660 crowd:5@80-420:neutral crowd:5@1550-1880:neutral #clock=1:10@960,300 | Stick.2
+Tightrope walkers carry a long pole, because it makes them harder to tip. | m960 | hero@650:chill:snap:.4 #broom@758,705 shopkeeper@1250:neutral:snap:-.4 #broom@1380,660 |
+A long broom is kind to you like that. It warns you before it falls. | i760,420,1.6 | | 
+A pigeon lands on your broom. You don't even blink. | w2 | hero@650:neutral:snap:.4 #broom@758,705 #pigeon@758,130 shopkeeper@1250:shock:snap:-.4 #broom@1380,660 | Spop.2
+Then it moves to his. | c1250 | hero@650:neutral:snap:.4 #broom@758,705 shopkeeper@1250:scared:snap:-.4 #broom@1380,660~4 #pigeon@1400,90 | Swhoosh.15
+Fifteen minutes. His hand starts to shake. | c1250 | shopkeeper@1250:scared:snap:-.4 #broom@1380,660~6 | Screak.15
+You could drop yours now. It would be so easy. | c650 | hero@650:sad:snap:.4 #broom@758,705 | H.4
+You don't. You give him the best game you've got. | m650 | hero@650:angry/chill:snap:.4 #broom@758,705 | H.3
+At nineteen minutes, his broom tips, and hits the grass. | w2 | hero@650:shock:snap:.4 #broom@758,705 shopkeeper@1250:shock:reach:-.4 #broom@1420,920~82 crowd:4@80-380:shock | mute Sboom.2
+You've won every single game. | w | hero@800:neutral:holdout:.3+cup crowd:6@150-550:happy crowd:6@1350-1850:happy | Sding.2
+Nobody has ever felt worse holding a cup. | c800 | hero@800:sad:holdout:.3+cup | H.5
+Then you look at him. He's smiling so much his beard moves. | c1200 | shopkeeper@1200:happy:hips:-.4 hero@650:shock:idle:.5 | H.3
+SHOPKEEPER: That's the best game I ever lost. | c1200 | | H.4
+SHOPKEEPER: Forty years, I was scared it would stop with me. | m1200 | shopkeeper@1200:happy:idle:-.4 hero@650:neutral:holdout:.4+cup |
+SHOPKEEPER: Ready for rule five? | c1200 | | H.5 Sriser.1
+He doesn't say it. He just points. | w2 | shopkeeper@800:neutral:point:.6 hero@450:neutral:idle:.6 bully@1450*1.3:sad:sit:-.4 |
+Brock is still on the grass, and he's crying. He has never lost anything before. | c1450 | bully@1450*1.3:sad:sit:-.4 #drop=water@1500,900*.4 | H.4
+He's breathing in little jumps. You know that kind of breathing. | c1450 | | H.4
+SHOPKEEPER: When somebody else is wobbling, give them something to hold up. | c800 | shopkeeper@800:happy:idle:.6 hero@450:neutral:idle:.6 bully@1450*1.3:sad:sit:-.4 | H.5
+So you pick up the broom, and you kneel down next to him. | m1200 | bully@1400*1.3:sad:sit:-.4 hero@950:happy:holdout:.5 #broom@1070,900 | Spop.1
+BULLY: Brock can't. Brock's no good at this. | c1400 | bully@1400*1.3:sad:sit:-.4 hero@950:neutral:holdout:.5 #broom@1070,900 |
+HERO: Don't look at your hand. Look at the top. | c950 | bully@1400*1.3:neutral:sit:-.4 hero@950:happy:idle:.5 #broom@1170,760 | H.4
+The broom stands up on one huge finger. One second. Two. | w2 | bully@1300*1.3:shock:snap:-.3 #broom@1470,650 hero@800:happy:idle:.5 | Stick.2
+Three seconds. Then it bonks him on the head. | c1300 | bully@1300*1.3:shock:idle:-.3 #broom@1330,640~-70 hero@800:happy:idle:.5 | Sboom.15 shake
+BULLY: Brock did three seconds! | c1300 | bully@1300*1.3:happy:cheer:-.3 hero@800:happy:cheer:.4 | Sding.15
+SHOPKEEPER: The champ only did two, his first time. | c500 | shopkeeper@500:happy:hips:.5 hero@850:shock:idle:-.5 bully@1300*1.3:happy:cheer:-.3 | H.4
+=field
+On Monday, there's a new man cleaning the floors. | w | doctor@1300:neutral:reach:-.3 #mop@1450,760 hero@500:neutral:idle:.4 | Swhoosh.1
+He misses a spot. Then he misses the same spot again. | c1300 | doctor@1300:sad:reach:-.3 #mop@1450,760 hero@500:neutral:idle:.4 | Spop.1
+But at three o'clock, Mr. Abel is still here, in his chair, with his coffee. | w2 | #chair=wood@450,930 shopkeeper@450:happy:sit:.4+soup hero@900:happy:snap #broom@1008,705 bully@1400*1.3:happy:snap:-.3 #broom@1600,640 |
+You teach Brock rule two. Brock teaches you a push-up. | m1200 | hero@900:scared:idle:.4 bully@1400*1.3:happy:hips:-.3 | H.3
+You still can't do one. | c900 | hero@900:sad:sad | Spop.2
+So, would you want one silly skill that nobody can beat? | w | #chair=wood@450,930 shopkeeper@450:happy:sit:.4 hero@960:happy:snap #broom@1068,705 bully@1450*1.3:happy:wave:-.3 crowd:3@1700-1880:happy |
