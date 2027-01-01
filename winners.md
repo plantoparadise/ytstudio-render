@@ -1,7 +1,6 @@
 # Proven formats for slot b (one line per Short; the robot takes the first one each night and removes it)
 Studied 2026-12-22 from a channel with 5.7 billion Shorts views. Number = views of the original. We remake the IDEA with our cast, our places, our own last joke. No brands, no copied shots.
 Checked again 2026-12-25 (last 90 Shorts of that channel): the biggest ones are 16 s comparisons (one idea, one hard cut, two halves, one last laugh), repeated as a series with new situations. Short and perfectly clear beats long. Every line gets its own new situation, jokes and ending.
-- 38M | "Older brother now / before": now kind and brings pancakes; before: wrestling champion of the living room.
 - 35M | "Me / Mom" and a bug: he burns the house down; she uses one slipper.
 - 34M | "Delivery 2000 / 2026 / 2050": waits for hours; waits 10 minutes; it lands before he finished tapping.
 - 29M | "Monday / Sunday": one minute on Monday lasts forever; on Sunday he blinks and it is over.
